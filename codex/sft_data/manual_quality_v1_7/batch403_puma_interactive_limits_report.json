@@ -1,0 +1,206 @@
+{
+  "batch": "batch403_puma_interactive_limits",
+  "broad": {
+    "api_mentions": 310,
+    "changed_records": 7,
+    "constant_mentions": 500,
+    "cue_mentions": 155,
+    "diagnostic_mentions": 750,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000423_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000423_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch403.jsonl",
+    "records": 3451,
+    "robot_mentions": 597,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 1089,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/puma_interactive_limits_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch402.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch402.jsonl",
+  "mix": {
+    "api_mentions": 310,
+    "changed_records": 7,
+    "constant_mentions": 500,
+    "cue_mentions": 155,
+    "diagnostic_mentions": 750,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000423_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000423_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch403.jsonl",
+    "records": 3580,
+    "robot_mentions": 597,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 1089,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_interactive_limits.py",
+          "PUMA six-joint interactive-limit parameters, q-sum relation, limit status, torsional coil visuals, Cartesian drag coil, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, PUMA, controlActive, joint_count, q_sum, limits, torsionalSpringVisuals, cartesianDragCoil, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000423_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_interactive_limits.py",
+          "PUMA six-joint interactive-limit parameters, q-sum relation, limit status, torsional coil visuals, Cartesian drag coil, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, PUMA, controlActive, joint_count, q_sum, limits, torsionalSpringVisuals, cartesianDragCoil, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000423_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_interactive_limits.py",
+          "PUMA six-joint interactive-limit parameters, q-sum relation, limit status, torsional coil visuals, Cartesian drag coil, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, PUMA, controlActive, joint_count, q_sum, limits, torsionalSpringVisuals, cartesianDragCoil, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000423_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b5b0072c444aaf3164cc38a9a34107a7c4beb937e1f4f00d5e12776c050ba7b8"
+      ],
+      "python_hashes_before": [
+        "e90cdf4d078e010b44527482634b503fe378dbf68195f3ec9ca7ac4dfb63c2b7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_interactive_limits.py",
+          "PUMA six-joint interactive-limit parameters, q-sum relation, limit status, torsional coil visuals, Cartesian drag coil, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, PUMA, controlActive, joint_count, q_sum, limits, torsionalSpringVisuals, cartesianDragCoil, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000423_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a86014a0a865dabde91e75280f03337e1cd298d6b326fda0ede35d267bbc1689"
+      ],
+      "python_hashes_before": [
+        "e90cdf4d078e010b44527482634b503fe378dbf68195f3ec9ca7ac4dfb63c2b7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_interactive_limits.py",
+          "PUMA six-joint interactive-limit parameters, q-sum relation, limit status, torsional coil visuals, Cartesian drag coil, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, PUMA, controlActive, joint_count, q_sum, limits, torsionalSpringVisuals, cartesianDragCoil, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000423_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "21e12d32ccd84b5864acfe29c81eb884ea830394bcceebe483c827a257335612"
+      ],
+      "python_hashes_before": [
+        "9fb8fc2f326ecdb939ae880c850579cc3a54892aa6bb883422b6b22f0f4779f3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_interactive_limits.py",
+          "PUMA six-joint interactive-limit parameters, q-sum relation, limit status, torsional coil visuals, Cartesian drag coil, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, PUMA, controlActive, joint_count, q_sum, limits, torsionalSpringVisuals, cartesianDragCoil, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000423_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "93615a6f1e48dd88c368d309748bc8151483a15d1e26910ab88b0d3fbfd6cd1e"
+      ],
+      "python_hashes_before": [
+        "65c3454c037b932da7169bcbe3112f583730cee8e9dd9f8cc8c2c541cc219d3b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_interactive_limits.py",
+          "PUMA six-joint interactive-limit parameters, q-sum relation, limit status, torsional coil visuals, Cartesian drag coil, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, PUMA, controlActive, joint_count, q_sum, limits, torsionalSpringVisuals, cartesianDragCoil, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000423_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/puma_interactive_limits_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

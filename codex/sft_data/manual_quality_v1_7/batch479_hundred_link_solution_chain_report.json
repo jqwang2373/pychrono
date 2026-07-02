@@ -1,0 +1,213 @@
+{
+  "batch": "batch479_hundred_link_solution_chain",
+  "broad": {
+    "api_mentions": 124,
+    "changed_records": 7,
+    "constant_mentions": 646,
+    "cue_mentions": 112,
+    "diagnostic_mentions": 519,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 403,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000499_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000499_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch479.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 46,
+    "visual_mentions": 419,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/hundred_link_solution_viewer_chain_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch478.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch478.jsonl",
+  "mix": {
+    "api_mentions": 124,
+    "changed_records": 7,
+    "constant_mentions": 646,
+    "cue_mentions": 112,
+    "diagnostic_mentions": 519,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 403,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000499_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000499_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch479.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 46,
+    "visual_mentions": 419,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_test.py",
+          "100-link chain constants, sampled link visuals, reference trace, and last-joint diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0 while chain_links remains 100",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, last_pos, disp_norm, result_like, chain_links, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000499_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_test.py",
+          "100-link chain constants, sampled link visuals, reference trace, and last-joint diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0 while chain_links remains 100",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, last_pos, disp_norm, result_like, chain_links, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000499_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_test.py",
+          "100-link chain constants, sampled link visuals, reference trace, and last-joint diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0 while chain_links remains 100",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, last_pos, disp_norm, result_like, chain_links, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000499_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "12a71705684ade0c5523e7f5dbcff2e8ae4783941b6b7dfaf9cbf7865654fe2b"
+      ],
+      "python_hashes_before": [
+        "7a87b1c830d5aac7da7ec5e55313577147d1df236bd8d40749b1a421429479de"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_test.py",
+          "100-link chain constants, sampled link visuals, reference trace, and last-joint diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0 while chain_links remains 100",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, last_pos, disp_norm, result_like, chain_links, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000499_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ad97e36af59b44d890c57dc13ef84e5b1b12dcccf1d6dd2b2572e8610ee62197"
+      ],
+      "python_hashes_before": [
+        "7a87b1c830d5aac7da7ec5e55313577147d1df236bd8d40749b1a421429479de"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_test.py",
+          "100-link chain constants, sampled link visuals, reference trace, and last-joint diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0 while chain_links remains 100",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, last_pos, disp_norm, result_like, chain_links, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000499_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "61c9e5e431120a1c03877c21c0538eb2b9fcbb35bb5f662c268589a263faebe6"
+      ],
+      "python_hashes_before": [
+        "5d50ca3e9be2daa29dbff695a2fceb6796413658d4dd996e665000794fa8a3c2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_test.py",
+          "100-link chain constants, sampled link visuals, reference trace, and last-joint diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0 while chain_links remains 100",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, last_pos, disp_norm, result_like, chain_links, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000499_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "52c4552f9d602bc949bd9bb8ef54ba31eb5ada6dad192f2100d26b7e2240f91f"
+      ],
+      "python_hashes_before": [
+        "03e648a579654331dc00a496800645aa05d26a7f8a2753c1232476068f1d0803"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_test.py",
+          "100-link chain constants, sampled link visuals, reference trace, and last-joint diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0 while chain_links remains 100",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, last_pos, disp_norm, result_like, chain_links, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000499_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/hundred_link_solution_viewer_chain_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,214 @@
+{
+  "batch": "batch489_neural_cable_robot",
+  "broad": {
+    "api_mentions": 134,
+    "changed_records": 7,
+    "constant_mentions": 603,
+    "cue_mentions": 99,
+    "diagnostic_mentions": 846,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 740,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000509_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000509_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch489.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 58,
+    "visual_mentions": 265,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/neural_cable_robot_correction_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch488.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch488.jsonl",
+  "mix": {
+    "api_mentions": 134,
+    "changed_records": 7,
+    "constant_mentions": 603,
+    "cue_mentions": 99,
+    "diagnostic_mentions": 846,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 740,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000509_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000509_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch489.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 58,
+    "visual_mentions": 265,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tutorial_neural_network.py",
+          "neural cable constants, towers, rigid body, native cable coils, correction samples, and error diagnostics preserved",
+          "actual visible body count resolved to 48 with links kept at 2",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, samples, rmse, pred_diff, error_uncorrected, error_corrected, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000509_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tutorial_neural_network.py",
+          "neural cable constants, towers, rigid body, native cable coils, correction samples, and error diagnostics preserved",
+          "actual visible body count resolved to 48 with links kept at 2",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, samples, rmse, pred_diff, error_uncorrected, error_corrected, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000509_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tutorial_neural_network.py",
+          "neural cable constants, towers, rigid body, native cable coils, correction samples, and error diagnostics preserved",
+          "actual visible body count resolved to 48 with links kept at 2",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, samples, rmse, pred_diff, error_uncorrected, error_corrected, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000509_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "6e53bbbbc9e1f2f371bbb38ee8617812cb7b5d1c3dd14670d11166f05b159237"
+      ],
+      "python_hashes_before": [
+        "3fdd1928bf67acc8f1ed6ade73bce0dab3dc0274bc311011850410d54f3ccce8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tutorial_neural_network.py",
+          "neural cable constants, towers, rigid body, native cable coils, correction samples, and error diagnostics preserved",
+          "actual visible body count resolved to 48 with links kept at 2",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, samples, rmse, pred_diff, error_uncorrected, error_corrected, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000509_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4dddd98c7e8d4e13fd2b52346eefc5952492b24896e9c81f909679ef8359e960"
+      ],
+      "python_hashes_before": [
+        "3fdd1928bf67acc8f1ed6ade73bce0dab3dc0274bc311011850410d54f3ccce8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tutorial_neural_network.py",
+          "neural cable constants, towers, rigid body, native cable coils, correction samples, and error diagnostics preserved",
+          "actual visible body count resolved to 48 with links kept at 2",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, samples, rmse, pred_diff, error_uncorrected, error_corrected, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000509_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "bcdfe647498b98188e79b72f8df98a1fe68acbe594f79c0b885163d2dd3ce4eb"
+      ],
+      "python_hashes_before": [
+        "25742feedcd693b36865786f9611798a997e861293888a93ec486bac97f8adab"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tutorial_neural_network.py",
+          "neural cable constants, towers, rigid body, native cable coils, correction samples, and error diagnostics preserved",
+          "actual visible body count resolved to 48 with links kept at 2",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, samples, rmse, pred_diff, error_uncorrected, error_corrected, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000509_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "eb6559e85a1060e4c55f2059f8ba587c10f9aeabcae3eca67a61946dac498a52"
+      ],
+      "python_hashes_before": [
+        "82c2a1f44cd256bc5cd4e02eeb8116f313e339c341c82e69c78a28d575e65c73"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tutorial_neural_network.py",
+          "neural cable constants, towers, rigid body, native cable coils, correction samples, and error diagnostics preserved",
+          "actual visible body count resolved to 48 with links kept at 2",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, samples, rmse, pred_diff, error_uncorrected, error_corrected, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000509_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/neural_cable_robot_correction_records.jsonl",
+  "spot_check": "mode=neural_cable t=0.2000 samples=576+80 rmse=[+0.000216,+0.000222] pred_diff=[-0.02953,-0.01626] error_uncorrected=0.050183 error_corrected=0.000344 bodies=48 visible_bodies=48 links=2 all_physical_bodies_visible=True",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

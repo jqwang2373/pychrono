@@ -1,0 +1,204 @@
+{
+  "batch": "batch224_puma_inverse_kinematics",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 81,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "ik_mentions": 176,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000224_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000224_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch224.jsonl",
+    "records": 3451,
+    "residual_mentions": 106,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 106,
+    "visual_mentions": 263,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/puma_inverse_kinematics_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch223.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch223.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 81,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "ik_mentions": 176,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000224_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000224_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch224.jsonl",
+    "records": 3580,
+    "residual_mentions": 106,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 106,
+    "visual_mentions": 263,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_inverse_kinematics.py",
+          "PUMA DH model, DLS IK solver, target trace, reference frames, actual and target TCP markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "IK residual, path success, sample, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000224_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_inverse_kinematics.py",
+          "PUMA DH model, DLS IK solver, target trace, reference frames, actual and target TCP markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "IK residual, path success, sample, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000224_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_inverse_kinematics.py",
+          "PUMA DH model, DLS IK solver, target trace, reference frames, actual and target TCP markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "IK residual, path success, sample, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000224_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b89685dc5517aa3ff417b3ccad8ff5826b4ec66fe4799543a3788e62bf2b2710"
+      ],
+      "python_hashes_before": [
+        "119c3dc538431db6f40145373e708cb236f15585c7c91b86be02ff00531f12f3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_inverse_kinematics.py",
+          "PUMA DH model, DLS IK solver, target trace, reference frames, actual and target TCP markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "IK residual, path success, sample, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000224_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6b6e8b25a72cc269bedc896e5a398a80330db1499d6340e4d84ffc8dbca8fbc8"
+      ],
+      "python_hashes_before": [
+        "119c3dc538431db6f40145373e708cb236f15585c7c91b86be02ff00531f12f3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_inverse_kinematics.py",
+          "PUMA DH model, DLS IK solver, target trace, reference frames, actual and target TCP markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "IK residual, path success, sample, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000224_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "3fda0130ccf5b2466778536fbeec52610ee589a965f4f3f305651dcb7dddcf59"
+      ],
+      "python_hashes_before": [
+        "f6586382189a9dfecd28b11e6d0b0a9a04150775bbaad22e729ff7305a696ad2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_inverse_kinematics.py",
+          "PUMA DH model, DLS IK solver, target trace, reference frames, actual and target TCP markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "IK residual, path success, sample, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000224_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a0f2334f67a4b6703651ec5e9d873de8d5d15340513142350f6daecc323ba3a4"
+      ],
+      "python_hashes_before": [
+        "0d227abfb32ca73394d8c8cfbd8dd0534f2f3da9cee7b53ed7408130809976ef"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_inverse_kinematics.py",
+          "PUMA DH model, DLS IK solver, target trace, reference frames, actual and target TCP markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "IK residual, path success, sample, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000224_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/puma_inverse_kinematics_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

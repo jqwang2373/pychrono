@@ -1,0 +1,214 @@
+{
+  "batch": "batch308_ancf_beam_five_case",
+  "broad": {
+    "ancf_mentions": 177,
+    "body_mentions": 207,
+    "case_mentions": 276,
+    "changed_records": 7,
+    "constant_mentions": 123,
+    "diagnostic_mentions": 251,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "load_mentions": 453,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000308_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000308_06_nl2code_precise"
+    ],
+    "node_mentions": 340,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch308.jsonl",
+    "records": 3451,
+    "section_mentions": 236,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 100,
+    "visual_mentions": 331,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_beam_five_case_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch307.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch307.jsonl",
+  "mix": {
+    "ancf_mentions": 177,
+    "body_mentions": 207,
+    "case_mentions": 276,
+    "changed_records": 7,
+    "constant_mentions": 123,
+    "diagnostic_mentions": 251,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "load_mentions": 453,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000308_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000308_06_nl2code_precise"
+    ],
+    "node_mentions": 340,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch308.jsonl",
+    "records": 3580,
+    "section_mentions": 236,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 100,
+    "visual_mentions": 331,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_test.py",
+          "five ANCF benchmark cases, reference/deformed centerlines, node markers, load arrows, torque cue, and section constants preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "case counts, element/node counts, load/torque counts, tip vectors, section constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000308_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_test.py",
+          "five ANCF benchmark cases, reference/deformed centerlines, node markers, load arrows, torque cue, and section constants preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "case counts, element/node counts, load/torque counts, tip vectors, section constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000308_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_test.py",
+          "five ANCF benchmark cases, reference/deformed centerlines, node markers, load arrows, torque cue, and section constants preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "case counts, element/node counts, load/torque counts, tip vectors, section constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000308_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c503cb492f32fb19f35cb1fca2931ce9771c8784af5ee7834655828ea332d82a"
+      ],
+      "python_hashes_before": [
+        "aca767fe187b2c2b98df08c7f204e784eb70f2803a58fe87685dc0c6d0d834a7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_test.py",
+          "five ANCF benchmark cases, reference/deformed centerlines, node markers, load arrows, torque cue, and section constants preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "case counts, element/node counts, load/torque counts, tip vectors, section constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000308_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4edb3533a514c6961e124cb8440790c39029f6faa8248f521acfec779cc7f0af"
+      ],
+      "python_hashes_before": [
+        "aca767fe187b2c2b98df08c7f204e784eb70f2803a58fe87685dc0c6d0d834a7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_test.py",
+          "five ANCF benchmark cases, reference/deformed centerlines, node markers, load arrows, torque cue, and section constants preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "case counts, element/node counts, load/torque counts, tip vectors, section constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000308_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "aa1dfbddc51e731e6b41f6fab916bc5c6488d799b458259b62c8fd71282cf976"
+      ],
+      "python_hashes_before": [
+        "060f8bfd4e9b563ff578b3256f0eac84a300b1ffc9ed5c3db036a84a42298f00"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_test.py",
+          "five ANCF benchmark cases, reference/deformed centerlines, node markers, load arrows, torque cue, and section constants preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "case counts, element/node counts, load/torque counts, tip vectors, section constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000308_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a566f450781ccf4a1ce6f05987c647b847f3720fa10c2619f659b3f10ff9b7d6"
+      ],
+      "python_hashes_before": [
+        "915343394952e9ea397e1251371003c87ff12d4ae71929030c5e99d07afb0e10"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_test.py",
+          "five ANCF benchmark cases, reference/deformed centerlines, node markers, load arrows, torque cue, and section constants preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "case counts, element/node counts, load/torque counts, tip vectors, section constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000308_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_beam_five_case_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

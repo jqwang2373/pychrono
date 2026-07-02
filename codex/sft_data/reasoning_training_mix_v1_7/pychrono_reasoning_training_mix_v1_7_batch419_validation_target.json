@@ -1,0 +1,47 @@
+{
+  "dataset": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch419.jsonl",
+  "extract": "/tmp/pychrono_batch419_target_code.jsonl",
+  "failed": 0,
+  "outputs": [
+    {
+      "id": "pychrono_manual_gold_v2_000439_03_nl2api_weak",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch419_03_nl2api_weak.py",
+      "stderr": "",
+      "stdout": "demo=ffrf_rotor_acceleration_curated  t=0.200  mode=rotor_acceleration  nModes=8  stiffnessScale=+0.0006  unbalance=+0.1  initialAngularVelocity=50*2*pi  source_acceleration_sum=+61576.3  reported_testResult=+0.1  visible_coils=2  bodies=117  visible_bodies=117  links=2  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000439_04_nl2api_precise",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch419_04_nl2api_precise.py",
+      "stderr": "",
+      "stdout": "demo=ffrf_rotor_acceleration_curated  t=0.200  mode=rotor_acceleration  nModes=8  stiffnessScale=+0.0006  unbalance=+0.1  initialAngularVelocity=50*2*pi  source_acceleration_sum=+61576.3  reported_testResult=+0.1  visible_coils=2  bodies=117  visible_bodies=117  links=2  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000439_05_nl2code_weak",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch419_05_nl2code_weak.py",
+      "stderr": "",
+      "stdout": "demo=ffrf_rotor_acceleration_curated  t=0.200  mode=rotor_acceleration  nModes=8  stiffnessScale=+0.0006  unbalance=+0.1  initialAngularVelocity=50*2*pi  source_acceleration_sum=+61576.3  reported_testResult=+0.1  visible_coils=2  bodies=117  visible_bodies=117  links=2  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000439_06_nl2code_precise",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch419_06_nl2code_precise.py",
+      "stderr": "",
+      "stdout": "demo=ffrf_rotor_acceleration_curated  t=0.200  mode=rotor_acceleration  nModes=8  stiffnessScale=+0.0006  unbalance=+0.1  initialAngularVelocity=50*2*pi  source_acceleration_sum=+61576.3  reported_testResult=+0.1  visible_coils=2  bodies=117  visible_bodies=117  links=2  all_physical_bodies_visible=True"
+    }
+  ],
+  "run_attempted": 4,
+  "run_ok": 4,
+  "target_ids": [
+    "pychrono_manual_gold_v2_000439_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000439_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000439_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000439_06_nl2code_precise"
+  ]
+}

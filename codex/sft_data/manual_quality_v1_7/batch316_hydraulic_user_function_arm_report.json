@@ -1,0 +1,214 @@
+{
+  "batch": "batch316_hydraulic_user_function_arm",
+  "broad": {
+    "actuator_mentions": 290,
+    "arm_mentions": 320,
+    "body_mentions": 291,
+    "changed_records": 7,
+    "constant_mentions": 153,
+    "diagnostic_mentions": 197,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 250,
+    "hydraulic_mentions": 563,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000316_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000316_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch316.jsonl",
+    "pressure_mentions": 225,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 126,
+    "visual_mentions": 307,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/hydraulic_user_function_arm_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch315.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch315.jsonl",
+  "mix": {
+    "actuator_mentions": 290,
+    "arm_mentions": 320,
+    "body_mentions": 291,
+    "changed_records": 7,
+    "constant_mentions": 153,
+    "diagnostic_mentions": 197,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 250,
+    "hydraulic_mentions": 563,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000316_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000316_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch316.jsonl",
+    "pressure_mentions": 225,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 126,
+    "visual_mentions": 307,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/hydraulics_user_function.py",
+          "hydraulic ForceFunctor, two chamber pressures, target length command, revolute arm, TSDA actuator, coil visual, and pressure/force gauge visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "arm angle, actuator distance/target/error, connector/user force, pressures/rates, valves, constants, gauge/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000316_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/hydraulics_user_function.py",
+          "hydraulic ForceFunctor, two chamber pressures, target length command, revolute arm, TSDA actuator, coil visual, and pressure/force gauge visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "arm angle, actuator distance/target/error, connector/user force, pressures/rates, valves, constants, gauge/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000316_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/hydraulics_user_function.py",
+          "hydraulic ForceFunctor, two chamber pressures, target length command, revolute arm, TSDA actuator, coil visual, and pressure/force gauge visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "arm angle, actuator distance/target/error, connector/user force, pressures/rates, valves, constants, gauge/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000316_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "323674f8992631f3aa297d40d70c08c462d8acfa2305871d0851f4d49be3e4ab"
+      ],
+      "python_hashes_before": [
+        "ed7998530e5c376abc363e928ef0f6f69c3f27ac97156e691d9487dd9c2fca3f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/hydraulics_user_function.py",
+          "hydraulic ForceFunctor, two chamber pressures, target length command, revolute arm, TSDA actuator, coil visual, and pressure/force gauge visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "arm angle, actuator distance/target/error, connector/user force, pressures/rates, valves, constants, gauge/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000316_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e0c938a90d55b62aba4ebb6a81f28ff18a81253b4a87744733f508c6edbde378"
+      ],
+      "python_hashes_before": [
+        "ed7998530e5c376abc363e928ef0f6f69c3f27ac97156e691d9487dd9c2fca3f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/hydraulics_user_function.py",
+          "hydraulic ForceFunctor, two chamber pressures, target length command, revolute arm, TSDA actuator, coil visual, and pressure/force gauge visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "arm angle, actuator distance/target/error, connector/user force, pressures/rates, valves, constants, gauge/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000316_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5446e7aa79c44d61ac8c8950452116fc53c87232eff1ee5fcb1a046d6662cb77"
+      ],
+      "python_hashes_before": [
+        "b22ca63f852ca331ea9ae16cae7ef53cf6d1b7f5a16ee6c9a091db5781f9fff6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/hydraulics_user_function.py",
+          "hydraulic ForceFunctor, two chamber pressures, target length command, revolute arm, TSDA actuator, coil visual, and pressure/force gauge visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "arm angle, actuator distance/target/error, connector/user force, pressures/rates, valves, constants, gauge/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000316_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "323f97d74a8a15b840a2230f3bffc7bb4a010422e8c9e8a78314d0f4908314df"
+      ],
+      "python_hashes_before": [
+        "bb0895176d0b20015af50642b21ae227d68e6b4e365ed6f5cf89f9156b212e8a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/hydraulics_user_function.py",
+          "hydraulic ForceFunctor, two chamber pressures, target length command, revolute arm, TSDA actuator, coil visual, and pressure/force gauge visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "arm angle, actuator distance/target/error, connector/user force, pressures/rates, valves, constants, gauge/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000316_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/hydraulic_user_function_arm_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

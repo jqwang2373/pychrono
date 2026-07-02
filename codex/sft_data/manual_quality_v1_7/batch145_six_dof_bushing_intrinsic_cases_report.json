@@ -1,0 +1,208 @@
+{
+  "batch": "batch145_six_dof_bushing_intrinsic_cases",
+  "broad": {
+    "bushing_mentions": 80,
+    "changed_records": 7,
+    "diagnostic_mentions": 120,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000145_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000145_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch145.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 97,
+    "visual_spring_mentions": 68,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch144.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch144.jsonl",
+  "mix": {
+    "bushing_mentions": 80,
+    "changed_records": 7,
+    "diagnostic_mentions": 120,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000145_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000145_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch145.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 97,
+    "visual_spring_mentions": 68,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_spring_damper_intrinsic.py",
+          "removed vehicle/path-following contamination from old records",
+          "ChLinkBushing is the physical connector and TSDA is visual-only",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000145_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_spring_damper_intrinsic.py",
+          "removed vehicle/path-following contamination from old records",
+          "ChLinkBushing is the physical connector and TSDA is visual-only",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000145_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_spring_damper_intrinsic.py",
+          "removed vehicle/path-following contamination from old records",
+          "ChLinkBushing is the physical connector and TSDA is visual-only",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000145_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "3c1b0814b21019eb0666d844d79c7b8b2524f624dd160d60d35a6e6947dbcb49"
+      ],
+      "python_hashes_before": [
+        "72b1ace9944a263c5dfa04e28481c94bdfe30cee5026129a8eae03783e0fb1ca"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_spring_damper_intrinsic.py",
+          "removed vehicle/path-following contamination from old records",
+          "ChLinkBushing is the physical connector and TSDA is visual-only",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000145_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4abf37e18e0dc452f45333b9cb3efc8cc37e3305c01d8515249dc0fb441aec2e"
+      ],
+      "python_hashes_before": [
+        "72b1ace9944a263c5dfa04e28481c94bdfe30cee5026129a8eae03783e0fb1ca"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_spring_damper_intrinsic.py",
+          "removed vehicle/path-following contamination from old records",
+          "ChLinkBushing is the physical connector and TSDA is visual-only",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000145_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7762256f0f3329b1d315d8db50e44d0e44b70ed9ee0717ed766595727da9fad5"
+      ],
+      "python_hashes_before": [
+        "5f09f94edf082f405f29b6fb4529cfa1c8b24467f655889075dc501211af16e1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_spring_damper_intrinsic.py",
+          "removed vehicle/path-following contamination from old records",
+          "ChLinkBushing is the physical connector and TSDA is visual-only",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000145_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d1b5f8ab29d22001ed12fb20c39982bda2b3d485c63e19c88a9c76ac375351e3"
+      ],
+      "python_hashes_before": [
+        "56b94565e011bfcae12fce04c339f340c3737daddc8424b36d2688a9ccba92eb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_spring_damper_intrinsic.py",
+          "removed vehicle/path-following contamination from old records",
+          "ChLinkBushing is the physical connector and TSDA is visual-only",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000145_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/bushing_intrinsic_cases_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

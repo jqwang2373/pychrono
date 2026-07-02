@@ -1,0 +1,26 @@
+{
+  "api2nl_max_prefix_reuse": 9,
+  "api2nl_prefix_buckets": 25,
+  "code_export": "codex/sft_data/gold_rewrite/pychrono_sft_gold_rewrite_v1_1.jsonl",
+  "domains": 41,
+  "duplicate_ids": [],
+  "duplicate_user_prompts": 0,
+  "export": "codex/sft_data/gold_rewrite/pychrono_sft_gold_rewrite_v1_1_all.jsonl",
+  "local_demo_mentions": 0,
+  "nl2api_max_prefix_reuse": 2,
+  "nl2api_prefix_buckets": 84,
+  "nl2api_python_errors": [],
+  "nl2api_visual_comment_hits": 0,
+  "old_api2nl_template_hits": 0,
+  "old_nl2api_template_hits": 0,
+  "prompt_strengths": {
+    "precise": 129,
+    "weak": 129
+  },
+  "records": 258,
+  "task_families": {
+    "api2nl": 86,
+    "nl2api": 86,
+    "nl2code": 86
+  }
+}

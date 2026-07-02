@@ -1,0 +1,214 @@
+{
+  "batch": "batch319_spatial_slider_crank_3d_benchmark",
+  "broad": {
+    "body_mentions": 236,
+    "changed_records": 7,
+    "constant_mentions": 265,
+    "crank_mentions": 349,
+    "diagnostic_mentions": 173,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 272,
+    "joint_mentions": 163,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000319_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000319_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch319.jsonl",
+    "records": 3451,
+    "rod_mentions": 370,
+    "self_judge_passes": 7,
+    "slider_mentions": 284,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 100,
+    "visual_mentions": 134,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/spatial_slider_crank_3d_benchmark_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch318.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch318.jsonl",
+  "mix": {
+    "body_mentions": 236,
+    "changed_records": 7,
+    "constant_mentions": 265,
+    "crank_mentions": 349,
+    "diagnostic_mentions": 173,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 272,
+    "joint_mentions": 163,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000319_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000319_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch319.jsonl",
+    "records": 3580,
+    "rod_mentions": 370,
+    "self_judge_passes": 7,
+    "slider_mentions": 284,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 100,
+    "visual_mentions": 134,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_benchmark.py",
+          "spatial A/B/C geometry, visible crank/rod/slider bodies, joint-role markers, and slider replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "slider_x, crank_w, conrod_norm, A/B/C coordinates, lengths, masses, joint count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000319_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_benchmark.py",
+          "spatial A/B/C geometry, visible crank/rod/slider bodies, joint-role markers, and slider replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "slider_x, crank_w, conrod_norm, A/B/C coordinates, lengths, masses, joint count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000319_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_benchmark.py",
+          "spatial A/B/C geometry, visible crank/rod/slider bodies, joint-role markers, and slider replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "slider_x, crank_w, conrod_norm, A/B/C coordinates, lengths, masses, joint count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000319_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "503477c587983eee9044eee4c7cf1501572aeb50e7345e1f618a71da6896177d"
+      ],
+      "python_hashes_before": [
+        "d187b618cd6fe2579b32fbb0f7175aa3ba4a876854b7bb304b1ca5d14f8051de"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_benchmark.py",
+          "spatial A/B/C geometry, visible crank/rod/slider bodies, joint-role markers, and slider replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "slider_x, crank_w, conrod_norm, A/B/C coordinates, lengths, masses, joint count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000319_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3ec8cb7686b54f89348579a89bd83e74a2c39504fd43c3f5694fbd2600374af1"
+      ],
+      "python_hashes_before": [
+        "d187b618cd6fe2579b32fbb0f7175aa3ba4a876854b7bb304b1ca5d14f8051de"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_benchmark.py",
+          "spatial A/B/C geometry, visible crank/rod/slider bodies, joint-role markers, and slider replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "slider_x, crank_w, conrod_norm, A/B/C coordinates, lengths, masses, joint count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000319_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c06bce0392a6a1620b0acd860ac819bf26a652ae44f9defb733713fd1a342594"
+      ],
+      "python_hashes_before": [
+        "dd52813ad112b155fd3b823c54c2298be514b23331b972146894a92c6c5a68e8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_benchmark.py",
+          "spatial A/B/C geometry, visible crank/rod/slider bodies, joint-role markers, and slider replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "slider_x, crank_w, conrod_norm, A/B/C coordinates, lengths, masses, joint count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000319_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "981e52bb28a35417db943870a8d3f8c9834686dec23917cf1619447351cf5ce5"
+      ],
+      "python_hashes_before": [
+        "fccb05441253256220b82c384ec257fc1297e1cee63faf2bf4e0659c5ec82bc6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_benchmark.py",
+          "spatial A/B/C geometry, visible crank/rod/slider bodies, joint-role markers, and slider replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "slider_x, crank_w, conrod_norm, A/B/C coordinates, lengths, masses, joint count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000319_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/spatial_slider_crank_3d_benchmark_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

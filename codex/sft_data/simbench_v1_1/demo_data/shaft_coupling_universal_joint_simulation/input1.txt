@@ -1,0 +1,1 @@
+Can you make a PyChrono universal-joint demo where a driven input shaft turns a bent output shaft, and print a no-vis speed-ratio check?

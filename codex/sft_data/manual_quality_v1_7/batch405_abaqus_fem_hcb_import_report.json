@@ -1,0 +1,206 @@
+{
+  "batch": "batch405_abaqus_fem_hcb_import",
+  "broad": {
+    "api_mentions": 211,
+    "changed_records": 7,
+    "constant_mentions": 449,
+    "cue_mentions": 107,
+    "diagnostic_mentions": 506,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "fem_mentions": 790,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000425_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000425_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch405.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 74,
+    "visual_mentions": 866,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/abaqus_fem_hcb_import_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch404.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch404.jsonl",
+  "mix": {
+    "api_mentions": 211,
+    "changed_records": 7,
+    "constant_mentions": 449,
+    "cue_mentions": 107,
+    "diagnostic_mentions": 506,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "fem_mentions": 790,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000425_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000425_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch405.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 74,
+    "visual_mentions": 866,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/abaqus_import_test.py",
+          "Abaqus element variants, HCB RBE2 boundary label, nModes, source_result, tip vectors, tip_sum_replay relation, displacement curves, node clouds, and tip sensors preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nModes, HCB, source_result, tip_sum_replay, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000425_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/abaqus_import_test.py",
+          "Abaqus element variants, HCB RBE2 boundary label, nModes, source_result, tip vectors, tip_sum_replay relation, displacement curves, node clouds, and tip sensors preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nModes, HCB, source_result, tip_sum_replay, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000425_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/abaqus_import_test.py",
+          "Abaqus element variants, HCB RBE2 boundary label, nModes, source_result, tip vectors, tip_sum_replay relation, displacement curves, node clouds, and tip sensors preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nModes, HCB, source_result, tip_sum_replay, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000425_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e9c4f96bf975732c38e8b533f1904a4fadb6901c9733b818b0563fa747be1ec9"
+      ],
+      "python_hashes_before": [
+        "1f1c7eeb310db4478dcbe69fb4c5305f58239fbe445b2af0991bd1506cb1dffb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/abaqus_import_test.py",
+          "Abaqus element variants, HCB RBE2 boundary label, nModes, source_result, tip vectors, tip_sum_replay relation, displacement curves, node clouds, and tip sensors preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nModes, HCB, source_result, tip_sum_replay, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000425_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5b092c98eccdec279e662727af45c594ea3fc03a6d40e04e3b2d94c7e49f7500"
+      ],
+      "python_hashes_before": [
+        "1f1c7eeb310db4478dcbe69fb4c5305f58239fbe445b2af0991bd1506cb1dffb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/abaqus_import_test.py",
+          "Abaqus element variants, HCB RBE2 boundary label, nModes, source_result, tip vectors, tip_sum_replay relation, displacement curves, node clouds, and tip sensors preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nModes, HCB, source_result, tip_sum_replay, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000425_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d53e2bb5e1ec92380ccf32f1f9fd726a9d2222b5444da6539948d2d7a0da2957"
+      ],
+      "python_hashes_before": [
+        "d092c1633f1d5258c3794e7bc738c69028e7d1804aa34ec0b52869b034a45ca6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/abaqus_import_test.py",
+          "Abaqus element variants, HCB RBE2 boundary label, nModes, source_result, tip vectors, tip_sum_replay relation, displacement curves, node clouds, and tip sensors preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nModes, HCB, source_result, tip_sum_replay, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000425_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c737e5583b8e51c1c633a73e1b2288b579a4554ba34dc3bb0ad093b58be246c6"
+      ],
+      "python_hashes_before": [
+        "6f2c8dee401eb8a91a0dab7941b5e471b9191c49060789f7b573372a4a47e1d8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/abaqus_import_test.py",
+          "Abaqus element variants, HCB RBE2 boundary label, nModes, source_result, tip vectors, tip_sum_replay relation, displacement curves, node clouds, and tip sensors preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nModes, HCB, source_result, tip_sum_replay, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000425_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/abaqus_fem_hcb_import_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

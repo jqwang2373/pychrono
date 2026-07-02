@@ -1,0 +1,306 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 422,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 356,
+    "local_source_mentions": 7,
+    "loop_mentions": 40,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch061.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 126,
+    "tire_mentions": 192,
+    "vehicle_mentions": 166,
+    "visual_mentions": 75,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 422,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 356,
+    "local_source_mentions": 7,
+    "loop_mentions": 40,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch061.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 126,
+    "tire_mentions": 192,
+    "vehicle_mentions": 166,
+    "visual_mentions": 75,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "0e79843c42165598efd9fb48a6db318ba6344684",
+      "assistant_hash_before": "a63dbee944cda699955cb7afff29856de8c82cee",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local tire.py APIs and structure: HMMWV_Full, SetTireType, TireModelType_TMEASY, TireModelType_RIGID, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive tire-model prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks tire model, mass, position, speed, max speed, driver inputs, terrain friction/restitution, contact method, and tire step",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, wrong source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000061_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "b052be24906cce6212900459fd4559366817053b",
+      "assistant_hash_before": "bf55bb69f1f25939903f7f3cb9bd0f017973bc32",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local tire.py APIs and structure: HMMWV_Full, SetTireType, TireModelType_TMEASY, TireModelType_RIGID, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive tire-model prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks tire model, mass, position, speed, max speed, driver inputs, terrain friction/restitution, contact method, and tire step",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, wrong source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000061_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "277636235f0e03a1025b3de384a4db1ba4363533",
+      "assistant_hash_before": "27aa97515a27589acc2fe422e0ff28409daf8fbd",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local tire.py APIs and structure: HMMWV_Full, SetTireType, TireModelType_TMEASY, TireModelType_RIGID, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive tire-model prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks tire model, mass, position, speed, max speed, driver inputs, terrain friction/restitution, contact method, and tire step",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, wrong source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono HMMWV tire-selection usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000061_03_nl2api_weak",
+      "python_hashes_after": [
+        "9cf3b1cab1b144f5a29c57389872559606a2d602"
+      ],
+      "python_hashes_before": [
+        "f458842223a9a009c04190664d3f6822caad7e87"
+      ]
+    },
+    {
+      "assistant_hash_after": "14a8e79a02678a26ba007269d48ed1ab6d71036e",
+      "assistant_hash_before": "27aa97515a27589acc2fe422e0ff28409daf8fbd",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local tire.py APIs and structure: HMMWV_Full, SetTireType, TireModelType_TMEASY, TireModelType_RIGID, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive tire-model prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks tire model, mass, position, speed, max speed, driver inputs, terrain friction/restitution, contact method, and tire step",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, wrong source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono HMMWV tire-selection usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000061_04_nl2api_precise",
+      "python_hashes_after": [
+        "9cf3b1cab1b144f5a29c57389872559606a2d602"
+      ],
+      "python_hashes_before": [
+        "f458842223a9a009c04190664d3f6822caad7e87"
+      ]
+    },
+    {
+      "assistant_hash_after": "320c9128452f4a27686f7cdc8e5c161e6cf86be5",
+      "assistant_hash_before": "dffc8d6240e2ba70f963b5d62d2b1c4780669760",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local tire.py APIs and structure: HMMWV_Full, SetTireType, TireModelType_TMEASY, TireModelType_RIGID, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive tire-model prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks tire model, mass, position, speed, max speed, driver inputs, terrain friction/restitution, contact method, and tire step",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, wrong source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000061_05_nl2code_weak",
+      "python_hashes_after": [
+        "dc66f21e539afd322d8888ea2d19c8209e2fd5a7"
+      ],
+      "python_hashes_before": [
+        "dc66f21e539afd322d8888ea2d19c8209e2fd5a7"
+      ]
+    },
+    {
+      "assistant_hash_after": "637ba982515efe9420e5cf4826cb1616856d5efa",
+      "assistant_hash_before": "17bcf9ba3ceba985dbeeefee635e60df52d94381",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local tire.py APIs and structure: HMMWV_Full, SetTireType, TireModelType_TMEASY, TireModelType_RIGID, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive tire-model prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks tire model, mass, position, speed, max speed, driver inputs, terrain friction/restitution, contact method, and tire step",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, wrong source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000061_06_nl2code_precise",
+      "python_hashes_after": [
+        "63901ddc150541695db61ca8c5212798dbe4269f"
+      ],
+      "python_hashes_before": [
+        "63901ddc150541695db61ca8c5212798dbe4269f"
+      ]
+    },
+    {
+      "assistant_hash_after": "13f6cdd8f469bf2742f13f0568daadba8c193c75",
+      "assistant_hash_before": "271dc0fba66c99ce5538102106a7ca38bfa932d7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local tire.py APIs and structure: HMMWV_Full, SetTireType, TireModelType_TMEASY, TireModelType_RIGID, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive tire-model prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks tire model, mass, position, speed, max speed, driver inputs, terrain friction/restitution, contact method, and tire step",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, wrong source paths, and the generic vehicle bucket",
+          "focuses the repair on replacing input(), adding argparse/no-vis validation, and preserving real vehicle/tire APIs"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000061_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000061_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000061_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000061_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000061_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000061_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000061_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000061_07_repair_mixed"
+  ]
+}

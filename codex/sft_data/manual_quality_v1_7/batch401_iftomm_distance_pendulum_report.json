@@ -1,0 +1,206 @@
+{
+  "batch": "batch401_iftomm_distance_pendulum",
+  "broad": {
+    "api_mentions": 210,
+    "changed_records": 7,
+    "constant_mentions": 432,
+    "cue_mentions": 83,
+    "diagnostic_mentions": 712,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000421_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000421_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch401.jsonl",
+    "pendulum_mentions": 563,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 492,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/iftomm_distance_pendulum_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch400.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch400.jsonl",
+  "mix": {
+    "api_mentions": 210,
+    "changed_records": 7,
+    "constant_mentions": 432,
+    "cue_mentions": 83,
+    "diagnostic_mentions": 712,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000421_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000421_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch401.jsonl",
+    "pendulum_mentions": 563,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 492,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_iftomm_benchmark.py",
+          "IFToMM distance pendulum constants, negative-y gravity, exact ChLinkDistance relation, length-error diagnostic, energy diagnostic, and visible distance segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, vel, distance_error, energy, LENGTH, MASS, GRAVITY, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000421_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_iftomm_benchmark.py",
+          "IFToMM distance pendulum constants, negative-y gravity, exact ChLinkDistance relation, length-error diagnostic, energy diagnostic, and visible distance segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, vel, distance_error, energy, LENGTH, MASS, GRAVITY, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000421_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_iftomm_benchmark.py",
+          "IFToMM distance pendulum constants, negative-y gravity, exact ChLinkDistance relation, length-error diagnostic, energy diagnostic, and visible distance segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, vel, distance_error, energy, LENGTH, MASS, GRAVITY, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000421_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "78388dd9f64ae0d088216c6ba8760a985373b8dddc6dc18f12666a4e16299f4c"
+      ],
+      "python_hashes_before": [
+        "e4399cfd34d25ca5e03e8146e81f7841665eb32c833d5b9c927fe485ff65b056"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_iftomm_benchmark.py",
+          "IFToMM distance pendulum constants, negative-y gravity, exact ChLinkDistance relation, length-error diagnostic, energy diagnostic, and visible distance segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, vel, distance_error, energy, LENGTH, MASS, GRAVITY, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000421_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0790fd1638314ae8f78adae7910cbeb0caeef012918efc98e6bf0135230e70d6"
+      ],
+      "python_hashes_before": [
+        "e4399cfd34d25ca5e03e8146e81f7841665eb32c833d5b9c927fe485ff65b056"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_iftomm_benchmark.py",
+          "IFToMM distance pendulum constants, negative-y gravity, exact ChLinkDistance relation, length-error diagnostic, energy diagnostic, and visible distance segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, vel, distance_error, energy, LENGTH, MASS, GRAVITY, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000421_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "2e321e6e2983230758514e87bf51f814e3358ed4b5ab902641eeaddab01b1831"
+      ],
+      "python_hashes_before": [
+        "e17ae7ccfc4d2917788569ece80352465fd12c2c3a152c8ab6382740b4439d9d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_iftomm_benchmark.py",
+          "IFToMM distance pendulum constants, negative-y gravity, exact ChLinkDistance relation, length-error diagnostic, energy diagnostic, and visible distance segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, vel, distance_error, energy, LENGTH, MASS, GRAVITY, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000421_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9f407116cb5800c021d3aebe95a37262a8c98012e57901d2ed5875380fe98e97"
+      ],
+      "python_hashes_before": [
+        "96c972719cec18d3f24e31bb598a38a278e274d7ebbe6aadffdacff4b26c5067"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_iftomm_benchmark.py",
+          "IFToMM distance pendulum constants, negative-y gravity, exact ChLinkDistance relation, length-error diagnostic, energy diagnostic, and visible distance segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, vel, distance_error, energy, LENGTH, MASS, GRAVITY, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000421_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/iftomm_distance_pendulum_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

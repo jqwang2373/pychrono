@@ -1,0 +1,320 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 429,
+    "driver_mentions": 505,
+    "expected_code_fix_hash_changes": [
+      "pychrono_manual_gold_v2_000080_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000080_06_nl2code_precise"
+    ],
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "heightmap_mentions": 253,
+    "hmmwv_mentions": 113,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [
+      "pychrono_manual_gold_v2_000080_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000080_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch080.jsonl",
+    "records": 3451,
+    "scm_mentions": 348,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 418,
+    "visual_mentions": 205,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 429,
+    "driver_mentions": 505,
+    "expected_code_fix_hash_changes": [
+      "pychrono_manual_gold_v2_000080_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000080_06_nl2code_precise"
+    ],
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "heightmap_mentions": 253,
+    "hmmwv_mentions": 113,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [
+      "pychrono_manual_gold_v2_000080_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000080_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch080.jsonl",
+    "records": 3580,
+    "scm_mentions": 348,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 418,
+    "visual_mentions": 205,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "a4b91f1c938587f9ed5c9d82b407a76897d44bec",
+      "assistant_hash_before": "82d029c96815c6c3f093ea4fb4a0c9f90feb07c6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full and SCM deformable-terrain content",
+          "uses the local scm_hill.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, AddMovingPatch request, PLOT_SINKAGE, bump64 height map, dirt texture, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SCM height-map terrain and sinkage plotting as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the SCM hill scene: mesh vehicle parts, height-map hill, dirt texture, sinkage coloring, attached viewer, logo, light, skybox, and chase camera",
+          "checks heightmap, texture, pose, speed, max speed, min z, sinkage proxy, contact count, max contact count, moving-patch availability, soil constants, grid, tire, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale template wording, and unrelated trajectory wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000080_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "6583f3f8d6c6076a27a2c29ef5f5cdf2fb3638ee",
+      "assistant_hash_before": "bc7ed08cb0a7d774093f23c17fa6690a9a348b8a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full and SCM deformable-terrain content",
+          "uses the local scm_hill.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, AddMovingPatch request, PLOT_SINKAGE, bump64 height map, dirt texture, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SCM height-map terrain and sinkage plotting as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the SCM hill scene: mesh vehicle parts, height-map hill, dirt texture, sinkage coloring, attached viewer, logo, light, skybox, and chase camera",
+          "checks heightmap, texture, pose, speed, max speed, min z, sinkage proxy, contact count, max contact count, moving-patch availability, soil constants, grid, tire, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale template wording, and unrelated trajectory wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000080_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "e1c5e14926eff810da36ed1523c3b7b34e7cd0bd",
+      "assistant_hash_before": "ecac45e39fa54932cdd3028bcad2596dd7615fb9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full and SCM deformable-terrain content",
+          "uses the local scm_hill.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, AddMovingPatch request, PLOT_SINKAGE, bump64 height map, dirt texture, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SCM height-map terrain and sinkage plotting as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the SCM hill scene: mesh vehicle parts, height-map hill, dirt texture, sinkage coloring, attached viewer, logo, light, skybox, and chase camera",
+          "checks heightmap, texture, pose, speed, max speed, min z, sinkage proxy, contact count, max contact count, moving-patch availability, soil constants, grid, tire, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale template wording, and unrelated trajectory wording",
+          "includes a runnable PyChrono HMMWV SCM usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000080_03_nl2api_weak",
+      "python_hashes_after": [
+        "922ff1c650614fdf402a91c2a2965184bf357222"
+      ],
+      "python_hashes_before": [
+        "0c18962e1f5aa699f72a648a6ed6f58fe4a92e69"
+      ]
+    },
+    {
+      "assistant_hash_after": "1f8d60dec9fd8d8d6cc72b8544459bb0e950dc60",
+      "assistant_hash_before": "a181ab5065c6b6dacb581f7806f2ee0524182402",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full and SCM deformable-terrain content",
+          "uses the local scm_hill.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, AddMovingPatch request, PLOT_SINKAGE, bump64 height map, dirt texture, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SCM height-map terrain and sinkage plotting as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the SCM hill scene: mesh vehicle parts, height-map hill, dirt texture, sinkage coloring, attached viewer, logo, light, skybox, and chase camera",
+          "checks heightmap, texture, pose, speed, max speed, min z, sinkage proxy, contact count, max contact count, moving-patch availability, soil constants, grid, tire, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale template wording, and unrelated trajectory wording",
+          "includes a runnable PyChrono HMMWV SCM usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000080_04_nl2api_precise",
+      "python_hashes_after": [
+        "922ff1c650614fdf402a91c2a2965184bf357222"
+      ],
+      "python_hashes_before": [
+        "0c18962e1f5aa699f72a648a6ed6f58fe4a92e69"
+      ]
+    },
+    {
+      "assistant_hash_after": "394fc7d7437493a44b0995c8a418e6eac02a6b1b",
+      "assistant_hash_before": "6acc52447b0cb672b1da87c600aee4f7b621a92f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full and SCM deformable-terrain content",
+          "uses the local scm_hill.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, AddMovingPatch request, PLOT_SINKAGE, bump64 height map, dirt texture, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SCM height-map terrain and sinkage plotting as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the SCM hill scene: mesh vehicle parts, height-map hill, dirt texture, sinkage coloring, attached viewer, logo, light, skybox, and chase camera",
+          "checks heightmap, texture, pose, speed, max speed, min z, sinkage proxy, contact count, max contact count, moving-patch availability, soil constants, grid, tire, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale template wording, and unrelated trajectory wording",
+          "preserves no-vis behavior and fixes the visual loop so `step_modules` receives `inputs`"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000080_05_nl2code_weak",
+      "python_hashes_after": [
+        "41f9533cdb1c94c185481ab5f5479f24ceb8baf6"
+      ],
+      "python_hashes_before": [
+        "8e34aba07708b807d655b0e62832c3e3654b6d00"
+      ]
+    },
+    {
+      "assistant_hash_after": "34a072896a8013d13b27ca99d720bf512f142993",
+      "assistant_hash_before": "b67fa05ff7ae2396844bf9462832157d7de59a25",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full and SCM deformable-terrain content",
+          "uses the local scm_hill.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, AddMovingPatch request, PLOT_SINKAGE, bump64 height map, dirt texture, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SCM height-map terrain and sinkage plotting as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the SCM hill scene: mesh vehicle parts, height-map hill, dirt texture, sinkage coloring, attached viewer, logo, light, skybox, and chase camera",
+          "checks heightmap, texture, pose, speed, max speed, min z, sinkage proxy, contact count, max contact count, moving-patch availability, soil constants, grid, tire, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale template wording, and unrelated trajectory wording",
+          "preserves no-vis behavior and fixes the visual loop so `step_modules` receives `inputs`"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000080_06_nl2code_precise",
+      "python_hashes_after": [
+        "139aa365bd909f955bbd6389091b06d910916e0d"
+      ],
+      "python_hashes_before": [
+        "65dbf90c486d00864c284806ad08c28d123b4bcc"
+      ]
+    },
+    {
+      "assistant_hash_after": "9aacb49846622c5213e1fc433753e91852782553",
+      "assistant_hash_before": "b88969e1efeb6b96b3be3a3f6d7524c5a92bad00",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full and SCM deformable-terrain content",
+          "uses the local scm_hill.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, AddMovingPatch request, PLOT_SINKAGE, bump64 height map, dirt texture, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SCM height-map terrain and sinkage plotting as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the SCM hill scene: mesh vehicle parts, height-map hill, dirt texture, sinkage coloring, attached viewer, logo, light, skybox, and chase camera",
+          "checks heightmap, texture, pose, speed, max speed, min z, sinkage proxy, contact count, max contact count, moving-patch availability, soil constants, grid, tire, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale template wording, and unrelated trajectory wording",
+          "focuses the repair on SCMTerrain preservation, height-map initialization, guarded AddMovingPatch, sinkage plotting, texture, and no-vis diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000080_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000080_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000080_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000080_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000080_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000080_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000080_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000080_07_repair_mixed"
+  ]
+}

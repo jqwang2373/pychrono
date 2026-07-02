@@ -1,0 +1,274 @@
+<?xml version="1.0"?>
+<robot name="minimal_urdf_robot_dog">
+  <material name="body_cyan">
+    <color rgba="0.14 0.58 0.62 1"/>
+  </material>
+  <material name="leg_blue">
+    <color rgba="0.12 0.30 0.82 1"/>
+  </material>
+  <material name="foot_dark">
+    <color rgba="0.04 0.04 0.05 1"/>
+  </material>
+  <material name="head_black">
+    <color rgba="0.08 0.08 0.09 1"/>
+  </material>
+
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0"/>
+      <mass value="8.0"/>
+      <inertia ixx="0.050" ixy="0" ixz="0" iyy="0.160" iyz="0" izz="0.180"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <box size="0.55 0.22 0.14"/>
+      </geometry>
+      <material name="body_cyan"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <box size="0.55 0.22 0.14"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <link name="head_link">
+    <inertial>
+      <origin xyz="0 0 0"/>
+      <mass value="0.6"/>
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <box size="0.14 0.14 0.11"/>
+      </geometry>
+      <material name="head_black"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <box size="0.14 0.14 0.11"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="head_fixed_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="head_link"/>
+    <origin xyz="0.36 0 0.04" rpy="0 -0.12 0"/>
+  </joint>
+
+  <link name="front_left_leg">
+    <inertial>
+      <origin xyz="0 0 -0.13"/>
+      <mass value="0.45"/>
+      <inertia ixx="0.003" ixy="0" ixz="0" iyy="0.003" iyz="0" izz="0.0005"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.13"/>
+      <geometry>
+        <cylinder radius="0.025" length="0.26"/>
+      </geometry>
+      <material name="leg_blue"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.13"/>
+      <geometry>
+        <cylinder radius="0.025" length="0.26"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="front_left_hip_joint" type="revolute">
+    <parent link="base_link"/>
+    <child link="front_left_leg"/>
+    <origin xyz="0.22 0.13 -0.04"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.7" upper="0.7" effort="20" velocity="4"/>
+  </joint>
+  <link name="front_left_foot">
+    <inertial>
+      <origin xyz="0 0 0"/>
+      <mass value="0.18"/>
+      <inertia ixx="0.0002" ixy="0" ixz="0" iyy="0.0002" iyz="0" izz="0.0002"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <sphere radius="0.040"/>
+      </geometry>
+      <material name="foot_dark"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <sphere radius="0.040"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="front_left_foot_fixed" type="fixed">
+    <parent link="front_left_leg"/>
+    <child link="front_left_foot"/>
+    <origin xyz="0.05 0 -0.27"/>
+  </joint>
+
+  <link name="front_right_leg">
+    <inertial>
+      <origin xyz="0 0 -0.13"/>
+      <mass value="0.45"/>
+      <inertia ixx="0.003" ixy="0" ixz="0" iyy="0.003" iyz="0" izz="0.0005"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.13"/>
+      <geometry>
+        <cylinder radius="0.025" length="0.26"/>
+      </geometry>
+      <material name="leg_blue"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.13"/>
+      <geometry>
+        <cylinder radius="0.025" length="0.26"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="front_right_hip_joint" type="revolute">
+    <parent link="base_link"/>
+    <child link="front_right_leg"/>
+    <origin xyz="0.22 -0.13 -0.04"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.7" upper="0.7" effort="20" velocity="4"/>
+  </joint>
+  <link name="front_right_foot">
+    <inertial>
+      <origin xyz="0 0 0"/>
+      <mass value="0.18"/>
+      <inertia ixx="0.0002" ixy="0" ixz="0" iyy="0.0002" iyz="0" izz="0.0002"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <sphere radius="0.040"/>
+      </geometry>
+      <material name="foot_dark"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <sphere radius="0.040"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="front_right_foot_fixed" type="fixed">
+    <parent link="front_right_leg"/>
+    <child link="front_right_foot"/>
+    <origin xyz="0.05 0 -0.27"/>
+  </joint>
+
+  <link name="rear_left_leg">
+    <inertial>
+      <origin xyz="0 0 -0.13"/>
+      <mass value="0.45"/>
+      <inertia ixx="0.003" ixy="0" ixz="0" iyy="0.003" iyz="0" izz="0.0005"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.13"/>
+      <geometry>
+        <cylinder radius="0.025" length="0.26"/>
+      </geometry>
+      <material name="leg_blue"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.13"/>
+      <geometry>
+        <cylinder radius="0.025" length="0.26"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rear_left_hip_joint" type="revolute">
+    <parent link="base_link"/>
+    <child link="rear_left_leg"/>
+    <origin xyz="-0.22 0.13 -0.04"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.7" upper="0.7" effort="20" velocity="4"/>
+  </joint>
+  <link name="rear_left_foot">
+    <inertial>
+      <origin xyz="0 0 0"/>
+      <mass value="0.18"/>
+      <inertia ixx="0.0002" ixy="0" ixz="0" iyy="0.0002" iyz="0" izz="0.0002"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <sphere radius="0.040"/>
+      </geometry>
+      <material name="foot_dark"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <sphere radius="0.040"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rear_left_foot_fixed" type="fixed">
+    <parent link="rear_left_leg"/>
+    <child link="rear_left_foot"/>
+    <origin xyz="-0.05 0 -0.27"/>
+  </joint>
+
+  <link name="rear_right_leg">
+    <inertial>
+      <origin xyz="0 0 -0.13"/>
+      <mass value="0.45"/>
+      <inertia ixx="0.003" ixy="0" ixz="0" iyy="0.003" iyz="0" izz="0.0005"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 -0.13"/>
+      <geometry>
+        <cylinder radius="0.025" length="0.26"/>
+      </geometry>
+      <material name="leg_blue"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 -0.13"/>
+      <geometry>
+        <cylinder radius="0.025" length="0.26"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rear_right_hip_joint" type="revolute">
+    <parent link="base_link"/>
+    <child link="rear_right_leg"/>
+    <origin xyz="-0.22 -0.13 -0.04"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.7" upper="0.7" effort="20" velocity="4"/>
+  </joint>
+  <link name="rear_right_foot">
+    <inertial>
+      <origin xyz="0 0 0"/>
+      <mass value="0.18"/>
+      <inertia ixx="0.0002" ixy="0" ixz="0" iyy="0.0002" iyz="0" izz="0.0002"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <sphere radius="0.040"/>
+      </geometry>
+      <material name="foot_dark"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0"/>
+      <geometry>
+        <sphere radius="0.040"/>
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rear_right_foot_fixed" type="fixed">
+    <parent link="rear_right_leg"/>
+    <child link="rear_right_foot"/>
+    <origin xyz="-0.05 0 -0.27"/>
+  </joint>
+</robot>

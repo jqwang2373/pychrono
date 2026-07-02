@@ -1,0 +1,292 @@
+{
+  "batch": "batch109_cartesian_bushing_spring_damper",
+  "broad": {
+    "bushing_mentions": 128,
+    "changed_records": 7,
+    "diagnostic_mentions": 146,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000109_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000109_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch109.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visual_body_mentions": 215,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch108.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch108.jsonl",
+  "mix": {
+    "bushing_mentions": 128,
+    "changed_records": 7,
+    "diagnostic_mentions": 146,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000109_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000109_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch109.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visual_body_mentions": 215,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "2c5de9a741e94ae5dd5c575eef1b55b5eb553aa0",
+      "assistant_hash_before": "f143ba2c85da4d69ec204194652e8751925afa0f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Cartesian bushing spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkBushing, ChMatrix66d, ChForce, ChLinkTSDA, and ChVisualShapeSpring correctly",
+          "makes ChLinkBushing the physical 3D spring-damper and keeps ChLinkTSDA zero-force and visual-only",
+          "ensures every created body is visible: anchor sphere, mass sphere, and y reference rail",
+          "checks static_y, bushing force, model restoring force, force balance, visual spring length, body/link count, and visibility",
+          "removes unrelated subsystem residue, plus-N residue, stale source metadata, and external-source wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000109_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "dad55cd670cceab30f277a56d5512b51a5b572f2",
+      "assistant_hash_before": "a262ab42ca20ee7b2075b03fc23ae4320e392bba",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Cartesian bushing spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkBushing, ChMatrix66d, ChForce, ChLinkTSDA, and ChVisualShapeSpring correctly",
+          "makes ChLinkBushing the physical 3D spring-damper and keeps ChLinkTSDA zero-force and visual-only",
+          "ensures every created body is visible: anchor sphere, mass sphere, and y reference rail",
+          "checks static_y, bushing force, model restoring force, force balance, visual spring length, body/link count, and visibility",
+          "removes unrelated subsystem residue, plus-N residue, stale source metadata, and external-source wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000109_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "9af581cc26043437941da3dd5b259b632b04b8c3",
+      "assistant_hash_before": "2a57e53c5a22a060d25960a29e8b4ac6385f17d7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Cartesian bushing spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkBushing, ChMatrix66d, ChForce, ChLinkTSDA, and ChVisualShapeSpring correctly",
+          "makes ChLinkBushing the physical 3D spring-damper and keeps ChLinkTSDA zero-force and visual-only",
+          "ensures every created body is visible: anchor sphere, mass sphere, and y reference rail",
+          "checks static_y, bushing force, model restoring force, force balance, visual spring length, body/link count, and visibility",
+          "removes unrelated subsystem residue, plus-N residue, stale source metadata, and external-source wording",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000109_03_nl2api_weak",
+      "python_hashes_after": [
+        "0605a927b2053ffd18bd3d477c2dcf3e0c0bbd93"
+      ],
+      "python_hashes_before": [
+        "b08b7e8e6a11c1a63c9c67ad8c289b07e83ac95b"
+      ]
+    },
+    {
+      "assistant_hash_after": "3ae2384aa2ad7ecb7d446de75c34db3a012f55de",
+      "assistant_hash_before": "d3475f0ab7a287a0ab5aaec2dca4482985e3742f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Cartesian bushing spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkBushing, ChMatrix66d, ChForce, ChLinkTSDA, and ChVisualShapeSpring correctly",
+          "makes ChLinkBushing the physical 3D spring-damper and keeps ChLinkTSDA zero-force and visual-only",
+          "ensures every created body is visible: anchor sphere, mass sphere, and y reference rail",
+          "checks static_y, bushing force, model restoring force, force balance, visual spring length, body/link count, and visibility",
+          "removes unrelated subsystem residue, plus-N residue, stale source metadata, and external-source wording",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000109_04_nl2api_precise",
+      "python_hashes_after": [
+        "0605a927b2053ffd18bd3d477c2dcf3e0c0bbd93"
+      ],
+      "python_hashes_before": [
+        "b08b7e8e6a11c1a63c9c67ad8c289b07e83ac95b"
+      ]
+    },
+    {
+      "assistant_hash_after": "2a5f9e98fe1df5cbd5a9bcfb0ef756d387b765ce",
+      "assistant_hash_before": "8a29b5cd9b3660b94f67e73424ab5f69bee8da9b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Cartesian bushing spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkBushing, ChMatrix66d, ChForce, ChLinkTSDA, and ChVisualShapeSpring correctly",
+          "makes ChLinkBushing the physical 3D spring-damper and keeps ChLinkTSDA zero-force and visual-only",
+          "ensures every created body is visible: anchor sphere, mass sphere, and y reference rail",
+          "checks static_y, bushing force, model restoring force, force balance, visual spring length, body/link count, and visibility",
+          "removes unrelated subsystem residue, plus-N residue, stale source metadata, and external-source wording",
+          "the runnable code exposes bushing-specific diagnostics and visible-body diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000109_05_nl2code_weak",
+      "python_hashes_after": [
+        "4a1e853b2fe3f75512222d559373221fdec56226"
+      ],
+      "python_hashes_before": [
+        "02bb46a8c5d347dd1344a2cb41a3e53c29f7019b"
+      ]
+    },
+    {
+      "assistant_hash_after": "e2a77a2b5c2c12603dd9e73f5d30f8b65a3ba9b5",
+      "assistant_hash_before": "3bdca1da5f355d883aaa8980a67d452270b1f2a6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Cartesian bushing spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkBushing, ChMatrix66d, ChForce, ChLinkTSDA, and ChVisualShapeSpring correctly",
+          "makes ChLinkBushing the physical 3D spring-damper and keeps ChLinkTSDA zero-force and visual-only",
+          "ensures every created body is visible: anchor sphere, mass sphere, and y reference rail",
+          "checks static_y, bushing force, model restoring force, force balance, visual spring length, body/link count, and visibility",
+          "removes unrelated subsystem residue, plus-N residue, stale source metadata, and external-source wording",
+          "the runnable code exposes bushing-specific diagnostics and visible-body diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000109_06_nl2code_precise",
+      "python_hashes_after": [
+        "8b86c76ccf5aa51105bb28248fa1de9358293e3d"
+      ],
+      "python_hashes_before": [
+        "02115dc63c1a7e0e801eb7e8c0e2b7ab92d2f708"
+      ]
+    },
+    {
+      "assistant_hash_after": "1c50e932fa6d39d6d69de781a2d2f9a0063286ca",
+      "assistant_hash_before": "2e10c1995a7b9b0e9b0c7a8a9c4e350120e9cdde",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Cartesian bushing spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkBushing, ChMatrix66d, ChForce, ChLinkTSDA, and ChVisualShapeSpring correctly",
+          "makes ChLinkBushing the physical 3D spring-damper and keeps ChLinkTSDA zero-force and visual-only",
+          "ensures every created body is visible: anchor sphere, mass sphere, and y reference rail",
+          "checks static_y, bushing force, model restoring force, force balance, visual spring length, body/link count, and visibility",
+          "removes unrelated subsystem residue, plus-N residue, stale source metadata, and external-source wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000109_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

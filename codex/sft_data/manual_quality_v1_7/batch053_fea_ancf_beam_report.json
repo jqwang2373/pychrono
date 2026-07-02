@@ -1,0 +1,331 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 1139,
+    "displacement_mentions": 126,
+    "element_3243_mentions": 50,
+    "element_3333_mentions": 50,
+    "element_type_mentions": 70,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gravity_disabled_mentions": 48,
+    "hht_mentions": 93,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 36,
+    "mesh_mentions": 36,
+    "nl2api_sketches_rewritten": 2,
+    "node_3243_mentions": 44,
+    "node_3333_mentions": 92,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch053.jsonl",
+    "ramp_force_mentions": 91,
+    "records": 3451,
+    "root_fixed_mentions": 51,
+    "self_judge_passes": 7,
+    "solver_mentions": 75,
+    "system_mentions": 36,
+    "template_residue_mentions": 0,
+    "visual_fea_mentions": 73,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 1139,
+    "displacement_mentions": 126,
+    "element_3243_mentions": 50,
+    "element_3333_mentions": 50,
+    "element_type_mentions": 70,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gravity_disabled_mentions": 48,
+    "hht_mentions": 93,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 36,
+    "mesh_mentions": 36,
+    "nl2api_sketches_rewritten": 2,
+    "node_3243_mentions": 44,
+    "node_3333_mentions": 92,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch053.jsonl",
+    "ramp_force_mentions": 91,
+    "records": 3580,
+    "root_fixed_mentions": 51,
+    "self_judge_passes": 7,
+    "solver_mentions": 75,
+    "system_mentions": 36,
+    "template_residue_mentions": 0,
+    "visual_fea_mentions": 73,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "83d5f641c4e8a00f85c281a1ace8ec4c72fce934",
+      "assistant_hash_before": "456318b73f43c99a1b7ef12c0a22924b130071d0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual beamsANCF.py APIs: ChSystemSMC, ChMesh, ChMaterialBeamANCF, ChNodeFEAxyzDDD, ChNodeFEAxyzDD, ChElementBeamANCF_3243, ChElementBeamANCF_3333, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the correct node and element pairing for both ANCF beam families",
+          "replaces interactive element selection with an automated --element-type argument in code records and usage sketches",
+          "keeps mesh automatic gravity disabled and validates the cosine-ramped -Z tip force",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks element, nodes, elements, tip, tip_disp, max_tip_disp, tip_force_z, ramp_formula, gravity_disabled_on_mesh, and length in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000053_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "252af1c5614a374e71b17af57c698e0331c15a15",
+      "assistant_hash_before": "702d01a33e8a18cc5f27d76775af89b128192480",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual beamsANCF.py APIs: ChSystemSMC, ChMesh, ChMaterialBeamANCF, ChNodeFEAxyzDDD, ChNodeFEAxyzDD, ChElementBeamANCF_3243, ChElementBeamANCF_3333, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the correct node and element pairing for both ANCF beam families",
+          "replaces interactive element selection with an automated --element-type argument in code records and usage sketches",
+          "keeps mesh automatic gravity disabled and validates the cosine-ramped -Z tip force",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks element, nodes, elements, tip, tip_disp, max_tip_disp, tip_force_z, ramp_formula, gravity_disabled_on_mesh, and length in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000053_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "c849e5ab5ac03f2fc520da842e3826abc4d7299b",
+      "assistant_hash_before": "cf81f506cf59093842a8bf80cd1285d90611c1dd",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual beamsANCF.py APIs: ChSystemSMC, ChMesh, ChMaterialBeamANCF, ChNodeFEAxyzDDD, ChNodeFEAxyzDD, ChElementBeamANCF_3243, ChElementBeamANCF_3333, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the correct node and element pairing for both ANCF beam families",
+          "replaces interactive element selection with an automated --element-type argument in code records and usage sketches",
+          "keeps mesh automatic gravity disabled and validates the cosine-ramped -Z tip force",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks element, nodes, elements, tip, tip_disp, max_tip_disp, tip_force_z, ramp_formula, gravity_disabled_on_mesh, and length in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000053_03_nl2api_weak",
+      "python_hashes_after": [
+        "a539d84e2ee184e4a66da072c37990c2fd496f86"
+      ],
+      "python_hashes_before": [
+        "65539bd2483a6ff51abdb0a8011bfd74c8adc6fd"
+      ]
+    },
+    {
+      "assistant_hash_after": "df3a9cd487e04ce06f9d7d160c1a4ee562fbb505",
+      "assistant_hash_before": "6cbb12ffe992428761d5b82741049e108d9892be",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual beamsANCF.py APIs: ChSystemSMC, ChMesh, ChMaterialBeamANCF, ChNodeFEAxyzDDD, ChNodeFEAxyzDD, ChElementBeamANCF_3243, ChElementBeamANCF_3333, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the correct node and element pairing for both ANCF beam families",
+          "replaces interactive element selection with an automated --element-type argument in code records and usage sketches",
+          "keeps mesh automatic gravity disabled and validates the cosine-ramped -Z tip force",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks element, nodes, elements, tip, tip_disp, max_tip_disp, tip_force_z, ramp_formula, gravity_disabled_on_mesh, and length in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000053_04_nl2api_precise",
+      "python_hashes_after": [
+        "a539d84e2ee184e4a66da072c37990c2fd496f86"
+      ],
+      "python_hashes_before": [
+        "65539bd2483a6ff51abdb0a8011bfd74c8adc6fd"
+      ]
+    },
+    {
+      "assistant_hash_after": "05bbf90b4590801d39b512f04348371c71ebfb33",
+      "assistant_hash_before": "e94ecdb94f3cc9711d8c5f67a5446f339fa73526",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual beamsANCF.py APIs: ChSystemSMC, ChMesh, ChMaterialBeamANCF, ChNodeFEAxyzDDD, ChNodeFEAxyzDD, ChElementBeamANCF_3243, ChElementBeamANCF_3333, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the correct node and element pairing for both ANCF beam families",
+          "replaces interactive element selection with an automated --element-type argument in code records and usage sketches",
+          "keeps mesh automatic gravity disabled and validates the cosine-ramped -Z tip force",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks element, nodes, elements, tip, tip_disp, max_tip_disp, tip_force_z, ramp_formula, gravity_disabled_on_mesh, and length in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000053_05_nl2code_weak",
+      "python_hashes_after": [
+        "80b9629667f927255cba3451762be6cb61ee4daf"
+      ],
+      "python_hashes_before": [
+        "80b9629667f927255cba3451762be6cb61ee4daf"
+      ]
+    },
+    {
+      "assistant_hash_after": "00f3b1692526d746b6d0c2902ab3a1819888df1c",
+      "assistant_hash_before": "f828ad024443521141dd18803446fc9ad171251d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual beamsANCF.py APIs: ChSystemSMC, ChMesh, ChMaterialBeamANCF, ChNodeFEAxyzDDD, ChNodeFEAxyzDD, ChElementBeamANCF_3243, ChElementBeamANCF_3333, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the correct node and element pairing for both ANCF beam families",
+          "replaces interactive element selection with an automated --element-type argument in code records and usage sketches",
+          "keeps mesh automatic gravity disabled and validates the cosine-ramped -Z tip force",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks element, nodes, elements, tip, tip_disp, max_tip_disp, tip_force_z, ramp_formula, gravity_disabled_on_mesh, and length in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000053_06_nl2code_precise",
+      "python_hashes_after": [
+        "d3371f54fd72a4a87d566fc61f1fcf602a3773bb"
+      ],
+      "python_hashes_before": [
+        "d3371f54fd72a4a87d566fc61f1fcf602a3773bb"
+      ]
+    },
+    {
+      "assistant_hash_after": "63600146228a972641cec009ef3c6f067e61e510",
+      "assistant_hash_before": "14d21ce3f2264bd3094d4ab56572a6bc6e7b0cc1",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual beamsANCF.py APIs: ChSystemSMC, ChMesh, ChMaterialBeamANCF, ChNodeFEAxyzDDD, ChNodeFEAxyzDD, ChElementBeamANCF_3243, ChElementBeamANCF_3333, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the correct node and element pairing for both ANCF beam families",
+          "replaces interactive element selection with an automated --element-type argument in code records and usage sketches",
+          "keeps mesh automatic gravity disabled and validates the cosine-ramped -Z tip force",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks element, nodes, elements, tip, tip_disp, max_tip_disp, tip_force_z, ramp_formula, gravity_disabled_on_mesh, and length in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions",
+          "focuses the repair on eliminating input() hangs and exposing element-family diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000053_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000053_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000053_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000053_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000053_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000053_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000053_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000053_07_repair_mixed"
+  ]
+}

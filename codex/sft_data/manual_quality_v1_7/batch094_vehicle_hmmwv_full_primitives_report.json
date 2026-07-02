@@ -1,0 +1,301 @@
+{
+  "batch": "batch094_vehicle_hmmwv_full_primitives",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 709,
+    "driver_input_mentions": 460,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "hmmwv_mentions": 357,
+    "local_source_mentions": 34,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000094_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000094_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch094.jsonl",
+    "primitive_mentions": 192,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 351,
+    "tire_mentions": 280,
+    "unexpected_code_hash_changes": [],
+    "visualization_mentions": 293,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch093.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch093.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 709,
+    "driver_input_mentions": 460,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "hmmwv_mentions": 357,
+    "local_source_mentions": 34,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000094_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000094_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch094.jsonl",
+    "primitive_mentions": 192,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 351,
+    "tire_mentions": 280,
+    "unexpected_code_hash_changes": [],
+    "visualization_mentions": 293,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "314ced0c95fe4a597d3111a8b2913f4940ac3a63",
+      "assistant_hash_before": "bb1c0dd133d60bcd9238fee3d9cc9eec68c86d80",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full vehicle content",
+          "uses the local vehicle/models/HMMWV.py structure: HMMWV_Full, NSC contact, TMeasy tires, primitive visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, primitive visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: primitive HMMWV chassis/suspension/steering/wheel/tire visuals, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, visualization mode, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic path-following text, low-level motor wording, placeholder NL2API body setup, stale external source metadata, and plus-N template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000094_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "c54fd03ce2c9cdc76012fcbf1bb2b2a12c5e85fc",
+      "assistant_hash_before": "73fabf9f638205714a8836b6af0b5ecc5d97c198",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full vehicle content",
+          "uses the local vehicle/models/HMMWV.py structure: HMMWV_Full, NSC contact, TMeasy tires, primitive visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, primitive visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: primitive HMMWV chassis/suspension/steering/wheel/tire visuals, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, visualization mode, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic path-following text, low-level motor wording, placeholder NL2API body setup, stale external source metadata, and plus-N template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000094_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "9aa6d23a66381d37fb8f8c5c7933aa0024df7df9",
+      "assistant_hash_before": "d8af836e8b1139298e9165bb229027023f283db2",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full vehicle content",
+          "uses the local vehicle/models/HMMWV.py structure: HMMWV_Full, NSC contact, TMeasy tires, primitive visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, primitive visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: primitive HMMWV chassis/suspension/steering/wheel/tire visuals, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, visualization mode, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic path-following text, low-level motor wording, placeholder NL2API body setup, stale external source metadata, and plus-N template residue",
+          "includes a runnable HMMWV_Full/RigidTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000094_03_nl2api_weak",
+      "python_hashes_after": [
+        "186866fc2e0ceab8f6ac1bd559039c211d65de45"
+      ],
+      "python_hashes_before": [
+        "a42ad2455df6337a657ef1a7df56721767e7f23f"
+      ]
+    },
+    {
+      "assistant_hash_after": "90850990d85729e132b13e0636dc82f6a0748f83",
+      "assistant_hash_before": "d05b1842c5aaedd4722a088ee22a52c2f873f520",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full vehicle content",
+          "uses the local vehicle/models/HMMWV.py structure: HMMWV_Full, NSC contact, TMeasy tires, primitive visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, primitive visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: primitive HMMWV chassis/suspension/steering/wheel/tire visuals, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, visualization mode, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic path-following text, low-level motor wording, placeholder NL2API body setup, stale external source metadata, and plus-N template residue",
+          "includes a runnable HMMWV_Full/RigidTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000094_04_nl2api_precise",
+      "python_hashes_after": [
+        "186866fc2e0ceab8f6ac1bd559039c211d65de45"
+      ],
+      "python_hashes_before": [
+        "a42ad2455df6337a657ef1a7df56721767e7f23f"
+      ]
+    },
+    {
+      "assistant_hash_after": "a32aee4441a2b1a4c571049eb97adbe0463fd923",
+      "assistant_hash_before": "d8010c44b264e75f34d372c399aeb2f31f61ba66",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full vehicle content",
+          "uses the local vehicle/models/HMMWV.py structure: HMMWV_Full, NSC contact, TMeasy tires, primitive visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, primitive visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: primitive HMMWV chassis/suspension/steering/wheel/tire visuals, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, visualization mode, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic path-following text, low-level motor wording, placeholder NL2API body setup, stale external source metadata, and plus-N template residue",
+          "updates the validated runnable Python code to print the missing restitution diagnostic while preserving the HMMWV mechanism"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000094_05_nl2code_weak",
+      "python_hashes_after": [
+        "9320e4dd00d2331b1d4f3f66de1e5981240cdc46"
+      ],
+      "python_hashes_before": [
+        "dc33f3f0033377e32830a68bfaf749ef79ed9940"
+      ]
+    },
+    {
+      "assistant_hash_after": "01e1651bca1dd414fb395691d564a0e586631fe4",
+      "assistant_hash_before": "b0faac5876fb18350a74989dc4301280b2fc3a6c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full vehicle content",
+          "uses the local vehicle/models/HMMWV.py structure: HMMWV_Full, NSC contact, TMeasy tires, primitive visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, primitive visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: primitive HMMWV chassis/suspension/steering/wheel/tire visuals, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, visualization mode, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic path-following text, low-level motor wording, placeholder NL2API body setup, stale external source metadata, and plus-N template residue",
+          "updates the validated runnable Python code to print the missing restitution diagnostic while preserving the HMMWV mechanism"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000094_06_nl2code_precise",
+      "python_hashes_after": [
+        "7be2d653f62112ac66f794eeeae085862cf6be5d"
+      ],
+      "python_hashes_before": [
+        "931a167c4b365d83ee2932481b8c3716c66ecbe9"
+      ]
+    },
+    {
+      "assistant_hash_after": "70b763b54286aa45120bc3d576234ae141e2ee03",
+      "assistant_hash_before": "a27a0fbb85dbbcdf67ecb7692d00868a41282c9a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Full vehicle content",
+          "uses the local vehicle/models/HMMWV.py structure: HMMWV_Full, NSC contact, TMeasy tires, primitive visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, primitive visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: primitive HMMWV chassis/suspension/steering/wheel/tire visuals, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, visualization mode, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic path-following text, low-level motor wording, placeholder NL2API body setup, stale external source metadata, and plus-N template residue",
+          "focuses the repair on deterministic no-vis DriverInputs, current primitive visualization constants, real HMMWV_Full setup, update order, and diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000094_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

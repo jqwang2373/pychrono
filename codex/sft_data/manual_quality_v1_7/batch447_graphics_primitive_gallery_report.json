@@ -1,0 +1,206 @@
+{
+  "batch": "batch447_graphics_primitive_gallery",
+  "broad": {
+    "api_mentions": 93,
+    "changed_records": 7,
+    "constant_mentions": 561,
+    "cue_mentions": 740,
+    "diagnostic_mentions": 619,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1022,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000467_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000467_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch447.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 74,
+    "visual_mentions": 911,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/graphics_primitive_gallery_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch446.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch446.jsonl",
+  "mix": {
+    "api_mentions": 93,
+    "changed_records": 7,
+    "constant_mentions": 561,
+    "cue_mentions": 740,
+    "diagnostic_mentions": 619,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1022,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000467_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000467_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch447.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 74,
+    "visual_mentions": 911,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/graphics_data_example.py",
+          "Graphics primitive constants, fixed gallery bodies, blue sphere, and local axis segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sphere, omega, primitives, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000467_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/graphics_data_example.py",
+          "Graphics primitive constants, fixed gallery bodies, blue sphere, and local axis segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sphere, omega, primitives, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000467_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/graphics_data_example.py",
+          "Graphics primitive constants, fixed gallery bodies, blue sphere, and local axis segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sphere, omega, primitives, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000467_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "70ee416eb7315b7f776b4fb6c9689e75b40eff82f6175c83d4702274ba1a7a9b"
+      ],
+      "python_hashes_before": [
+        "9c3324b91cf78e9d2eeb14b0a1082972c8e519a81259a0bf81d73cd2dce8b6ad"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/graphics_data_example.py",
+          "Graphics primitive constants, fixed gallery bodies, blue sphere, and local axis segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sphere, omega, primitives, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000467_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "85e4e71b10326aeb93bd56c4a5be98f1bad41220a230481f6492aefa91ace030"
+      ],
+      "python_hashes_before": [
+        "9c3324b91cf78e9d2eeb14b0a1082972c8e519a81259a0bf81d73cd2dce8b6ad"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/graphics_data_example.py",
+          "Graphics primitive constants, fixed gallery bodies, blue sphere, and local axis segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sphere, omega, primitives, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000467_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "3cd8e0e47bbbad4ffc7c9cc90223ccabf5ee496a3d4a704b5b4cdb9625114225"
+      ],
+      "python_hashes_before": [
+        "cf8c727751d4f29b475ff5418c7680aa79c4376849b51216eac7b44a1cf33cb1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/graphics_data_example.py",
+          "Graphics primitive constants, fixed gallery bodies, blue sphere, and local axis segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sphere, omega, primitives, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000467_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b19ea7198f9e7fb9758a7ec6629e554dac91679a6f7b290b9095c716b3fb7050"
+      ],
+      "python_hashes_before": [
+        "e18780cf87a53170a93539bd6b50bc558399d5c853e48f28a371729fe0820500"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/graphics_data_example.py",
+          "Graphics primitive constants, fixed gallery bodies, blue sphere, and local axis segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sphere, omega, primitives, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000467_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/graphics_primitive_gallery_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

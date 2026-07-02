@@ -1,0 +1,23 @@
+{
+  "output_name": "exudyn_true_smoke",
+  "frames": 8,
+  "fps": 4,
+  "step": 0.002,
+  "tile_size": [
+    1816,
+    888
+  ],
+  "ports": [
+    {
+      "name": "bricard_mechanism",
+      "label": "Bricard mechanism",
+      "status": "recorded",
+      "frames": 8,
+      "duration": 0.35,
+      "configured_duration": 0.35,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_true_smoke_tiles/bricard_mechanism"
+    }
+  ],
+  "video": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_true_smoke.avi",
+  "poster": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_true_smoke_poster.png"
+}

@@ -1,0 +1,41 @@
+newmtl modular_factory_facade_trim_01
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/modular_factory_facade_trim_01_diff_1k.jpg
+
+newmtl modular_factory_facade_windows
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/modular_factory_facade_windows_diff_1k.jpg
+
+newmtl modular_factory_facade_windows_glass
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/modular_factory_facade_windows_diff_1k.jpg
+
+newmtl modular_factory_facade_garage
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/modular_factory_facade_garage_diff_1k.jpg
+
+newmtl modular_factory_facade_brick
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/modular_factory_facade_brick_diff_1k.jpg
+
+newmtl modular_factory_facade_brick_doors
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/modular_factory_facade_doors_diff_1k.jpg

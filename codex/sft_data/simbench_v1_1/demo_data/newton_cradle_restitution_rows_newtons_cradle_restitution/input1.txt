@@ -1,0 +1,1 @@
+Can you make a PyChrono Newton-cradle comparison with several restitution values and a no-vis contact/velocity report?

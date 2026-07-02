@@ -1,0 +1,293 @@
+{
+  "batch": "batch125_rigid_revolute_pendulum",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 170,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000125_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000125_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch125.jsonl",
+    "pendulum_mentions": 176,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 147,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch124.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch124.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 170,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000125_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000125_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch125.jsonl",
+    "pendulum_mentions": 176,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 147,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "ede3f83d4a73fd26ecc93fd488d0c05233412545",
+      "assistant_hash_before": "dac43b6f9ed3da8dae695fb4f33256fba337be0e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid rectangular pendulum with a left-end revolute support",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChBodyEasySphere, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint rather than visual-only rotation",
+          "keeps the bar, pivot marker, and floor reference visible",
+          "checks COM, tip, angle, omega, pivot error, max pivot error, inertia, energy delta, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000125_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "23a8c102aba9f1ad3222624ddda05eba01fa8ef8",
+      "assistant_hash_before": "5afc40883ce72d96e2b076e7b870e6965fcd5f5f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid rectangular pendulum with a left-end revolute support",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChBodyEasySphere, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint rather than visual-only rotation",
+          "keeps the bar, pivot marker, and floor reference visible",
+          "checks COM, tip, angle, omega, pivot error, max pivot error, inertia, energy delta, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000125_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "ac09a28b84895a83e3e8661df58584868b58718f",
+      "assistant_hash_before": "b681349b8e785fdb6eccb5373bd7ca34361d7668",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid rectangular pendulum with a left-end revolute support",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChBodyEasySphere, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint rather than visual-only rotation",
+          "keeps the bar, pivot marker, and floor reference visible",
+          "checks COM, tip, angle, omega, pivot error, max pivot error, inertia, energy delta, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000125_03_nl2api_weak",
+      "python_hashes_after": [
+        "67c1f9345eef95653e8d5d719a66d6844e6e2361"
+      ],
+      "python_hashes_before": [
+        "d614bd023ed304505a915cfe2c281de339de199b"
+      ]
+    },
+    {
+      "assistant_hash_after": "2127791410ff5fbdeea3d77a0efc272e636cf84e",
+      "assistant_hash_before": "d0f257757a7b89a17e0985c6deae3d3baf15e3b7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid rectangular pendulum with a left-end revolute support",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChBodyEasySphere, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint rather than visual-only rotation",
+          "keeps the bar, pivot marker, and floor reference visible",
+          "checks COM, tip, angle, omega, pivot error, max pivot error, inertia, energy delta, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000125_04_nl2api_precise",
+      "python_hashes_after": [
+        "67c1f9345eef95653e8d5d719a66d6844e6e2361"
+      ],
+      "python_hashes_before": [
+        "d614bd023ed304505a915cfe2c281de339de199b"
+      ]
+    },
+    {
+      "assistant_hash_after": "c83daeaf71e77dea4d04ffce0e58763939c459fe",
+      "assistant_hash_before": "bde3639afc5b8e82d56550a78d1e6dcc0fe03c75",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid rectangular pendulum with a left-end revolute support",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChBodyEasySphere, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint rather than visual-only rotation",
+          "keeps the bar, pivot marker, and floor reference visible",
+          "checks COM, tip, angle, omega, pivot error, max pivot error, inertia, energy delta, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches",
+          "the runnable code exposes the transformed-root pivot-error diagnostic"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000125_05_nl2code_weak",
+      "python_hashes_after": [
+        "c9adc2879ee53007865f507ac341412c5235a6fa"
+      ],
+      "python_hashes_before": [
+        "0e6e3629e0e152ae11045301d87fe8b78141c6a8"
+      ]
+    },
+    {
+      "assistant_hash_after": "bf712225b234a7aa400e7c0b810613d7a8a8b1df",
+      "assistant_hash_before": "3ee905d8210b2e8025a1fe28ff26bdae002e64a6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid rectangular pendulum with a left-end revolute support",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChBodyEasySphere, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint rather than visual-only rotation",
+          "keeps the bar, pivot marker, and floor reference visible",
+          "checks COM, tip, angle, omega, pivot error, max pivot error, inertia, energy delta, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches",
+          "the runnable code exposes the transformed-root pivot-error diagnostic"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000125_06_nl2code_precise",
+      "python_hashes_after": [
+        "70000e540417a130413341556bab6b888b5df651"
+      ],
+      "python_hashes_before": [
+        "f051dfcf618c2d17f83abfbec1bb9d3df7b419b8"
+      ]
+    },
+    {
+      "assistant_hash_after": "3460c7b78627a161f2db89e0b69017eef18c1516",
+      "assistant_hash_before": "81e05a758f9947e9acbf49410dc6cd60343287c6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid rectangular pendulum with a left-end revolute support",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChBodyEasySphere, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint rather than visual-only rotation",
+          "keeps the bar, pivot marker, and floor reference visible",
+          "checks COM, tip, angle, omega, pivot error, max pivot error, inertia, energy delta, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000125_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

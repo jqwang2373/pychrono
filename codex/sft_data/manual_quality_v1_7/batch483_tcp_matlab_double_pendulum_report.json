@@ -1,0 +1,213 @@
+{
+  "batch": "batch483_tcp_matlab_double_pendulum",
+  "broad": {
+    "api_mentions": 130,
+    "changed_records": 7,
+    "constant_mentions": 3012,
+    "cue_mentions": 217,
+    "diagnostic_mentions": 2566,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 491,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000503_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000503_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch483.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 62,
+    "visual_mentions": 521,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/tcp_matlab_double_pendulum_replay_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch482.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch482.jsonl",
+  "mix": {
+    "api_mentions": 130,
+    "changed_records": 7,
+    "constant_mentions": 3019,
+    "cue_mentions": 217,
+    "diagnostic_mentions": 2566,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 491,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000503_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000503_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch483.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 62,
+    "visual_mentions": 521,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tcpip_pychrono_matlab.py",
+          "TCP MATLAB double-pendulum constants, pendulum link visuals, joint marker, coordinate-damper coil, and protocol diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sendSize, receiveSize, bigEndian, sampleTime, h, L, mass, inertia, damping, tau, phi1, coordinateDamperVisual, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000503_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tcpip_pychrono_matlab.py",
+          "TCP MATLAB double-pendulum constants, pendulum link visuals, joint marker, coordinate-damper coil, and protocol diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sendSize, receiveSize, bigEndian, sampleTime, h, L, mass, inertia, damping, tau, phi1, coordinateDamperVisual, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000503_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tcpip_pychrono_matlab.py",
+          "TCP MATLAB double-pendulum constants, pendulum link visuals, joint marker, coordinate-damper coil, and protocol diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sendSize, receiveSize, bigEndian, sampleTime, h, L, mass, inertia, damping, tau, phi1, coordinateDamperVisual, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000503_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "1e2b2b357a347c9810977a9030b90b9cf5975f09b8e3d14a4df0a58bcfcf5de5"
+      ],
+      "python_hashes_before": [
+        "62aa4e02cef0cb1bb2a3b0960dc24f8a2137b0f07747ec745b0cf3add50aa2b0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tcpip_pychrono_matlab.py",
+          "TCP MATLAB double-pendulum constants, pendulum link visuals, joint marker, coordinate-damper coil, and protocol diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sendSize, receiveSize, bigEndian, sampleTime, h, L, mass, inertia, damping, tau, phi1, coordinateDamperVisual, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000503_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "79dcb51861f9b2f374cef3afc54b5df9c8109a8454bb1d0b43affacd0c33673c"
+      ],
+      "python_hashes_before": [
+        "62aa4e02cef0cb1bb2a3b0960dc24f8a2137b0f07747ec745b0cf3add50aa2b0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tcpip_pychrono_matlab.py",
+          "TCP MATLAB double-pendulum constants, pendulum link visuals, joint marker, coordinate-damper coil, and protocol diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sendSize, receiveSize, bigEndian, sampleTime, h, L, mass, inertia, damping, tau, phi1, coordinateDamperVisual, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000503_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c30bbfeb1dbcb44ac9bf08865b5c2602d2e0dfc6af3406129d4d49824b4c4b96"
+      ],
+      "python_hashes_before": [
+        "172a89f71da29503c9562b744c07a8f110b9a53dd98a9c25d60c0773fdf2aaf0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tcpip_pychrono_matlab.py",
+          "TCP MATLAB double-pendulum constants, pendulum link visuals, joint marker, coordinate-damper coil, and protocol diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sendSize, receiveSize, bigEndian, sampleTime, h, L, mass, inertia, damping, tau, phi1, coordinateDamperVisual, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000503_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "74b95096be7da90f0e0289ae8dbb7163374f9c4fb586d5129a0138317ac2316d"
+      ],
+      "python_hashes_before": [
+        "28280c72c37fdb9e51018645b2b2660bd0e0324df866ee9f3f2180386306cacd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tcpip_pychrono_matlab.py",
+          "TCP MATLAB double-pendulum constants, pendulum link visuals, joint marker, coordinate-damper coil, and protocol diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sendSize, receiveSize, bigEndian, sampleTime, h, L, mass, inertia, damping, tau, phi1, coordinateDamperVisual, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000503_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/tcp_matlab_double_pendulum_replay_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,337 @@
+{
+  "broad": {
+    "auxref_mentions": 72,
+    "bullet_mentions": 31,
+    "changed_records": 7,
+    "collision_tolerance_mentions": 51,
+    "contact_mentions": 63,
+    "convex_hull_mentions": 62,
+    "diagnostic_mentions": 472,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 109,
+    "iteration_mentions": 36,
+    "left_mu_mentions": 56,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "nsc_material_mentions": 38,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch046.jsonl",
+    "records": 3451,
+    "right_mu_mentions": 58,
+    "self_judge_passes": 7,
+    "slider_diagnostic_mentions": 132,
+    "solver_mentions": 46,
+    "system_mentions": 36,
+    "tan_phi_mentions": 97,
+    "template_residue_mentions": 0,
+    "visual_mentions": 103,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "auxref_mentions": 72,
+    "bullet_mentions": 31,
+    "changed_records": 7,
+    "collision_tolerance_mentions": 51,
+    "contact_mentions": 63,
+    "convex_hull_mentions": 62,
+    "diagnostic_mentions": 472,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 109,
+    "iteration_mentions": 36,
+    "left_mu_mentions": 56,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "nsc_material_mentions": 38,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch046.jsonl",
+    "records": 3580,
+    "right_mu_mentions": 58,
+    "self_judge_passes": 7,
+    "slider_diagnostic_mentions": 132,
+    "solver_mentions": 46,
+    "system_mentions": 36,
+    "tan_phi_mentions": 97,
+    "template_residue_mentions": 0,
+    "visual_mentions": 103,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "ccaddb5ba6098f954f056e227e3953a0418648c7",
+      "assistant_hash_before": "dc361807f252a062067753e44673060b33070540",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and Bullet collision as in associated.py",
+          "keeps all three bodies as ChBodyEasyConvexHullAuxRef rather than boxes or spheres",
+          "preserves the asymmetric friction setup: left support mu=0 and slider/right mu=tan(40deg)",
+          "includes the convex-hull point construction from alpha, beta, radius, thickness, and extrusion vectors",
+          "uses ChSolverBB with 500 iterations, warm start, and the penetration/bounce settings",
+          "requires visible body geometry for the slider and both supports",
+          "checks contacts, max_contacts, slider position/speed, min height, friction values, slope angle, and solver settings in no-vis mode",
+          "removes unrelated rebound-speed wording and placeholder API-sketch residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000046_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "e2d61616d9d30bd3c31b8915b2cb7149132d9273",
+      "assistant_hash_before": "0c632ca4f615a96461378b13d656c14d35845755",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and Bullet collision as in associated.py",
+          "keeps all three bodies as ChBodyEasyConvexHullAuxRef rather than boxes or spheres",
+          "preserves the asymmetric friction setup: left support mu=0 and slider/right mu=tan(40deg)",
+          "includes the convex-hull point construction from alpha, beta, radius, thickness, and extrusion vectors",
+          "uses ChSolverBB with 500 iterations, warm start, and the penetration/bounce settings",
+          "requires visible body geometry for the slider and both supports",
+          "checks contacts, max_contacts, slider position/speed, min height, friction values, slope angle, and solver settings in no-vis mode",
+          "removes unrelated rebound-speed wording and placeholder API-sketch residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000046_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "5346db886260679d354d73dd453b24d49950851b",
+      "assistant_hash_before": "c0f1a1d65ab53de099cce260d903f8e5729219c7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and Bullet collision as in associated.py",
+          "keeps all three bodies as ChBodyEasyConvexHullAuxRef rather than boxes or spheres",
+          "preserves the asymmetric friction setup: left support mu=0 and slider/right mu=tan(40deg)",
+          "includes the convex-hull point construction from alpha, beta, radius, thickness, and extrusion vectors",
+          "uses ChSolverBB with 500 iterations, warm start, and the penetration/bounce settings",
+          "requires visible body geometry for the slider and both supports",
+          "checks contacts, max_contacts, slider position/speed, min height, friction values, slope angle, and solver settings in no-vis mode",
+          "removes unrelated rebound-speed wording and placeholder API-sketch residue",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000046_03_nl2api_weak",
+      "python_hashes_after": [
+        "83999e8980e665692a7d9f6048d8860679909f19"
+      ],
+      "python_hashes_before": [
+        "55bb7b01d75b0d65836312ba3db964067641e753"
+      ]
+    },
+    {
+      "assistant_hash_after": "47d99f47861b3569f128ab65ea2b66f44dc32601",
+      "assistant_hash_before": "bfc5b7770e9c525815cc5c39b20be44033fb8093",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and Bullet collision as in associated.py",
+          "keeps all three bodies as ChBodyEasyConvexHullAuxRef rather than boxes or spheres",
+          "preserves the asymmetric friction setup: left support mu=0 and slider/right mu=tan(40deg)",
+          "includes the convex-hull point construction from alpha, beta, radius, thickness, and extrusion vectors",
+          "uses ChSolverBB with 500 iterations, warm start, and the penetration/bounce settings",
+          "requires visible body geometry for the slider and both supports",
+          "checks contacts, max_contacts, slider position/speed, min height, friction values, slope angle, and solver settings in no-vis mode",
+          "removes unrelated rebound-speed wording and placeholder API-sketch residue",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000046_04_nl2api_precise",
+      "python_hashes_after": [
+        "83999e8980e665692a7d9f6048d8860679909f19"
+      ],
+      "python_hashes_before": [
+        "55bb7b01d75b0d65836312ba3db964067641e753"
+      ]
+    },
+    {
+      "assistant_hash_after": "dfc4ca6c568c838f78910b45a8f94ecdcf438575",
+      "assistant_hash_before": "e5398a12b9b5224b4bd0ef027afdd92a87da835a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and Bullet collision as in associated.py",
+          "keeps all three bodies as ChBodyEasyConvexHullAuxRef rather than boxes or spheres",
+          "preserves the asymmetric friction setup: left support mu=0 and slider/right mu=tan(40deg)",
+          "includes the convex-hull point construction from alpha, beta, radius, thickness, and extrusion vectors",
+          "uses ChSolverBB with 500 iterations, warm start, and the penetration/bounce settings",
+          "requires visible body geometry for the slider and both supports",
+          "checks contacts, max_contacts, slider position/speed, min height, friction values, slope angle, and solver settings in no-vis mode",
+          "removes unrelated rebound-speed wording and placeholder API-sketch residue",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000046_05_nl2code_weak",
+      "python_hashes_after": [
+        "96d173d3c40d4bbe87a97b1f8e2a067abf63969b"
+      ],
+      "python_hashes_before": [
+        "96d173d3c40d4bbe87a97b1f8e2a067abf63969b"
+      ]
+    },
+    {
+      "assistant_hash_after": "02f70dda6665d3b28f2e58bfa657ed8914b6dbae",
+      "assistant_hash_before": "9a584f04de5ad33ae270594bf0632e7c355c9e2b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and Bullet collision as in associated.py",
+          "keeps all three bodies as ChBodyEasyConvexHullAuxRef rather than boxes or spheres",
+          "preserves the asymmetric friction setup: left support mu=0 and slider/right mu=tan(40deg)",
+          "includes the convex-hull point construction from alpha, beta, radius, thickness, and extrusion vectors",
+          "uses ChSolverBB with 500 iterations, warm start, and the penetration/bounce settings",
+          "requires visible body geometry for the slider and both supports",
+          "checks contacts, max_contacts, slider position/speed, min height, friction values, slope angle, and solver settings in no-vis mode",
+          "removes unrelated rebound-speed wording and placeholder API-sketch residue",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000046_06_nl2code_precise",
+      "python_hashes_after": [
+        "cc82bdf339628422712eeb77f73f32e883eed882"
+      ],
+      "python_hashes_before": [
+        "cc82bdf339628422712eeb77f73f32e883eed882"
+      ]
+    },
+    {
+      "assistant_hash_after": "828aab275c7dfbebde5779981675aa53fd1f6c0d",
+      "assistant_hash_before": "0acc460ff264841fa4af12c03c6f48bd0b8b530f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and Bullet collision as in associated.py",
+          "keeps all three bodies as ChBodyEasyConvexHullAuxRef rather than boxes or spheres",
+          "preserves the asymmetric friction setup: left support mu=0 and slider/right mu=tan(40deg)",
+          "includes the convex-hull point construction from alpha, beta, radius, thickness, and extrusion vectors",
+          "uses ChSolverBB with 500 iterations, warm start, and the penetration/bounce settings",
+          "requires visible body geometry for the slider and both supports",
+          "checks contacts, max_contacts, slider position/speed, min height, friction values, slope angle, and solver settings in no-vis mode",
+          "removes unrelated rebound-speed wording and placeholder API-sketch residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000046_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000046_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000046_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000046_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000046_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000046_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000046_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000046_07_repair_mixed"
+  ]
+}

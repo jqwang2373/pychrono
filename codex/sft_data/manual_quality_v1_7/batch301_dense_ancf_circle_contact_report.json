@@ -1,0 +1,212 @@
+{
+  "batch": "batch301_dense_ancf_circle_contact",
+  "broad": {
+    "cable_mentions": 386,
+    "changed_records": 7,
+    "circle_mentions": 378,
+    "contact_mentions": 434,
+    "diagnostic_mentions": 154,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gap_mentions": 301,
+    "load_mentions": 244,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 267,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000301_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000301_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch301.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 166,
+    "visual_mentions": 173,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/dense_ancf_circle_contact_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch300.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch300.jsonl",
+  "mix": {
+    "cable_mentions": 386,
+    "changed_records": 7,
+    "circle_mentions": 378,
+    "contact_mentions": 434,
+    "diagnostic_mentions": 154,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gap_mentions": 301,
+    "load_mentions": 244,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 267,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000301_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000301_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch301.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 166,
+    "visual_mentions": 173,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_2.py",
+          "dense ANCF cable-circle replay, node/contact samples, obstacle outlines, gap normals, and nodal load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, tip/polyline, EA/EI/rhoA, load, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000301_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_2.py",
+          "dense ANCF cable-circle replay, node/contact samples, obstacle outlines, gap normals, and nodal load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, tip/polyline, EA/EI/rhoA, load, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000301_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_2.py",
+          "dense ANCF cable-circle replay, node/contact samples, obstacle outlines, gap normals, and nodal load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, tip/polyline, EA/EI/rhoA, load, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000301_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a865d541f0e0f1f24ff16764ea27d6b8b61ab13b11fb87f689e5b4f5d728dbda"
+      ],
+      "python_hashes_before": [
+        "10250ee55006351536ba6adc6ef2dbe77391148de46f4858f579394539214cf7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_2.py",
+          "dense ANCF cable-circle replay, node/contact samples, obstacle outlines, gap normals, and nodal load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, tip/polyline, EA/EI/rhoA, load, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000301_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "641119314e9371b4e8dae53365538ec2b2d2a76159949aa61a1f2d65a08839e8"
+      ],
+      "python_hashes_before": [
+        "10250ee55006351536ba6adc6ef2dbe77391148de46f4858f579394539214cf7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_2.py",
+          "dense ANCF cable-circle replay, node/contact samples, obstacle outlines, gap normals, and nodal load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, tip/polyline, EA/EI/rhoA, load, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000301_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "734b2f8f52abea5017494f15577ce1d2be9cc69946e4f53b7d21a6782c0d5041"
+      ],
+      "python_hashes_before": [
+        "03e435c6f92c1db7811ebd5a3b0b5ad12792b5ea29658899f7b9e5c5d0bdbe77"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_2.py",
+          "dense ANCF cable-circle replay, node/contact samples, obstacle outlines, gap normals, and nodal load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, tip/polyline, EA/EI/rhoA, load, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000301_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "078af6bb33699895602f957252f342b794a6ff4810736315af413fab1794a0fd"
+      ],
+      "python_hashes_before": [
+        "13f2308c630c80e78d3914b542677f0071f1f0a865125b5f26c96c785de951c6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_2.py",
+          "dense ANCF cable-circle replay, node/contact samples, obstacle outlines, gap normals, and nodal load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, tip/polyline, EA/EI/rhoA, load, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000301_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/dense_ancf_circle_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

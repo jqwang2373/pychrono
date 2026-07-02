@@ -1,0 +1,292 @@
+{
+  "batch": "batch113_linear_tsda_spring_mass",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 142,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000113_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000113_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch113.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tsda_mentions": 171,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 166,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch112.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch112.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 142,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000113_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000113_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch113.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tsda_mentions": 171,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 166,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "946926398866b3693dda822964d168cc2646df1a",
+      "assistant_hash_before": "416e89a184a6b1e899cff9b63669c738831bd119",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono linear TSDA spring-mass oscillator",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real TSDA spring-damper instead of a distance constraint, rod, or display-only line",
+          "ensures every created body is visible: fixed anchor and moving mass",
+          "checks x, vx, spring length, extension, TSDA force, analytic force, force error, body/link counts, spring tag, visual tag, and visibility",
+          "removes plus-N residue, hidden ground-reference body patterns, stale source metadata, and unrelated spring wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000113_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "3109df160961c833b88b69cb9919c995f45ba4c7",
+      "assistant_hash_before": "a7e89fc5372ba9760cff98ccc32b94a8cdf9f705",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono linear TSDA spring-mass oscillator",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real TSDA spring-damper instead of a distance constraint, rod, or display-only line",
+          "ensures every created body is visible: fixed anchor and moving mass",
+          "checks x, vx, spring length, extension, TSDA force, analytic force, force error, body/link counts, spring tag, visual tag, and visibility",
+          "removes plus-N residue, hidden ground-reference body patterns, stale source metadata, and unrelated spring wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000113_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "123315f061a5ca807e6323ac8cfdb18a8e1c18ad",
+      "assistant_hash_before": "05da09c0ccd78b0c11591deb344534dcf4d3c3e3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono linear TSDA spring-mass oscillator",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real TSDA spring-damper instead of a distance constraint, rod, or display-only line",
+          "ensures every created body is visible: fixed anchor and moving mass",
+          "checks x, vx, spring length, extension, TSDA force, analytic force, force error, body/link counts, spring tag, visual tag, and visibility",
+          "removes plus-N residue, hidden ground-reference body patterns, stale source metadata, and unrelated spring wording",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000113_03_nl2api_weak",
+      "python_hashes_after": [
+        "8e41e945a60c095eeaef1b701b42f25f6964757d"
+      ],
+      "python_hashes_before": [
+        "b644528935abdc922c41d4fcdaacfe3bd945b09b"
+      ]
+    },
+    {
+      "assistant_hash_after": "af709044dcf687d8664960a4631d177394a7806b",
+      "assistant_hash_before": "32f5e8d8362a7a6f2f025936b2409d0bff96fef6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono linear TSDA spring-mass oscillator",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real TSDA spring-damper instead of a distance constraint, rod, or display-only line",
+          "ensures every created body is visible: fixed anchor and moving mass",
+          "checks x, vx, spring length, extension, TSDA force, analytic force, force error, body/link counts, spring tag, visual tag, and visibility",
+          "removes plus-N residue, hidden ground-reference body patterns, stale source metadata, and unrelated spring wording",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000113_04_nl2api_precise",
+      "python_hashes_after": [
+        "8e41e945a60c095eeaef1b701b42f25f6964757d"
+      ],
+      "python_hashes_before": [
+        "b644528935abdc922c41d4fcdaacfe3bd945b09b"
+      ]
+    },
+    {
+      "assistant_hash_after": "8d7efdcd876a09099bee2c7f663b03edd23c6294",
+      "assistant_hash_before": "bd24f78c88c1a2e67b2d03a8db56af799c1e7c14",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono linear TSDA spring-mass oscillator",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real TSDA spring-damper instead of a distance constraint, rod, or display-only line",
+          "ensures every created body is visible: fixed anchor and moving mass",
+          "checks x, vx, spring length, extension, TSDA force, analytic force, force error, body/link counts, spring tag, visual tag, and visibility",
+          "removes plus-N residue, hidden ground-reference body patterns, stale source metadata, and unrelated spring wording",
+          "the runnable code exposes TSDA force-law diagnostics and visible-body diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000113_05_nl2code_weak",
+      "python_hashes_after": [
+        "a35e3fe6ab54f7afc7f18d5fbf7fb4dd66e9579e"
+      ],
+      "python_hashes_before": [
+        "171e94c1dfc286d32c4eec5558d347d4646e5403"
+      ]
+    },
+    {
+      "assistant_hash_after": "709ad331ac6d5068a5bf2b0bd504d135ceedb050",
+      "assistant_hash_before": "3e96cee0d7d53a9f64553bf16eccfbcc98dac71d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono linear TSDA spring-mass oscillator",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real TSDA spring-damper instead of a distance constraint, rod, or display-only line",
+          "ensures every created body is visible: fixed anchor and moving mass",
+          "checks x, vx, spring length, extension, TSDA force, analytic force, force error, body/link counts, spring tag, visual tag, and visibility",
+          "removes plus-N residue, hidden ground-reference body patterns, stale source metadata, and unrelated spring wording",
+          "the runnable code exposes TSDA force-law diagnostics and visible-body diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000113_06_nl2code_precise",
+      "python_hashes_after": [
+        "616e53b21249392ac402ece2ac4bd1453d4082b8"
+      ],
+      "python_hashes_before": [
+        "a7cca7d5832994852f58102e001a531701075cc0"
+      ]
+    },
+    {
+      "assistant_hash_after": "1b60f16fc7ea3c29edb6da56afdbb4b315c0d731",
+      "assistant_hash_before": "c566a9c17dc24720a33e15145e9eb0cb4eb611e5",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono linear TSDA spring-mass oscillator",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real TSDA spring-damper instead of a distance constraint, rod, or display-only line",
+          "ensures every created body is visible: fixed anchor and moving mass",
+          "checks x, vx, spring length, extension, TSDA force, analytic force, force error, body/link counts, spring tag, visual tag, and visibility",
+          "removes plus-N residue, hidden ground-reference body patterns, stale source metadata, and unrelated spring wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000113_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "batch": "batch329_ancf_belt_drive_measurement_roll",
+  "broad": {
+    "belt_mentions": 284,
+    "body_mentions": 268,
+    "changed_records": 7,
+    "constant_mentions": 141,
+    "contact_mentions": 324,
+    "diagnostic_mentions": 177,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 211,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000329_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000329_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch329.jsonl",
+    "records": 3451,
+    "roll_mentions": 445,
+    "self_judge_passes": 7,
+    "spring_mentions": 311,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 132,
+    "visual_mentions": 403,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_belt_drive_test_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch328.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch328.jsonl",
+  "mix": {
+    "belt_mentions": 284,
+    "body_mentions": 268,
+    "changed_records": 7,
+    "constant_mentions": 141,
+    "contact_mentions": 324,
+    "diagnostic_mentions": 177,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 211,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000329_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000329_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch329.jsonl",
+    "records": 3580,
+    "roll_mentions": 445,
+    "self_judge_passes": 7,
+    "spring_mentions": 311,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 132,
+    "visual_mentions": 403,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_belt_drive_test.py",
+          "belt loop, two pulleys, spring-mounted measurement roll, TSDA coil, belt patches, contact markers, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt/contact counts, drive speed, roll spring constants, material/prestretch constants, wrapper source-reference value, patch/contact marker counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000329_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_belt_drive_test.py",
+          "belt loop, two pulleys, spring-mounted measurement roll, TSDA coil, belt patches, contact markers, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt/contact counts, drive speed, roll spring constants, material/prestretch constants, wrapper source-reference value, patch/contact marker counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000329_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_belt_drive_test.py",
+          "belt loop, two pulleys, spring-mounted measurement roll, TSDA coil, belt patches, contact markers, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt/contact counts, drive speed, roll spring constants, material/prestretch constants, wrapper source-reference value, patch/contact marker counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000329_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "74bf3ee8a9511c61bd81f7ce79c9be0751ca1e252c6052cb3fcec7d96c71c52b"
+      ],
+      "python_hashes_before": [
+        "8981005cb99d25e20bd86486648de4707ff1b486e109f8c1bf3d66b8d9d0d277"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_belt_drive_test.py",
+          "belt loop, two pulleys, spring-mounted measurement roll, TSDA coil, belt patches, contact markers, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt/contact counts, drive speed, roll spring constants, material/prestretch constants, wrapper source-reference value, patch/contact marker counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000329_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "154f565849df91369e41eacbb02b558c8689b5c4d38dc4898531799b3108861c"
+      ],
+      "python_hashes_before": [
+        "8981005cb99d25e20bd86486648de4707ff1b486e109f8c1bf3d66b8d9d0d277"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_belt_drive_test.py",
+          "belt loop, two pulleys, spring-mounted measurement roll, TSDA coil, belt patches, contact markers, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt/contact counts, drive speed, roll spring constants, material/prestretch constants, wrapper source-reference value, patch/contact marker counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000329_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ad742654d4fe90a23958fcdf1b007c9581bfe6103cd6a6ef794b2f7acfea8050"
+      ],
+      "python_hashes_before": [
+        "58e7b3102fdb306e950f42748ad164e5b70dd29c27975325389e3794ab54cbdf"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_belt_drive_test.py",
+          "belt loop, two pulleys, spring-mounted measurement roll, TSDA coil, belt patches, contact markers, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt/contact counts, drive speed, roll spring constants, material/prestretch constants, wrapper source-reference value, patch/contact marker counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000329_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "71f5488024fef4cdd542f9c18b29b014f14f568858472276fa696cac143e0548"
+      ],
+      "python_hashes_before": [
+        "6135941d13c20dc488cfb674b99fe7841d7d20d288d0af104ec8e2c85a0eee93"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_belt_drive_test.py",
+          "belt loop, two pulleys, spring-mounted measurement roll, TSDA coil, belt patches, contact markers, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt/contact counts, drive speed, roll spring constants, material/prestretch constants, wrapper source-reference value, patch/contact marker counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000329_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_belt_drive_roll_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

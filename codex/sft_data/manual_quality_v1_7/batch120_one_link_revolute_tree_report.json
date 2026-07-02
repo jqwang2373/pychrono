@@ -1,0 +1,293 @@
+{
+  "batch": "batch120_one_link_revolute_tree",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 182,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000120_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000120_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch120.jsonl",
+    "records": 3451,
+    "revolute_mentions": 244,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 223,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch119.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch119.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 182,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000120_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000120_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch120.jsonl",
+    "records": 3580,
+    "revolute_mentions": 244,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 223,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "19135599b1352c56e548007b877bae9763006885",
+      "assistant_hash_before": "754475b51417fe870e507579a1d9e65a6d513cf9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono one-link revolute kinematic-tree analogue",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChVisualShapeSphere, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "models a pinned link under -y gravity instead of a free falling box or a visual-only animation",
+          "uses a visible fixed base and visible link markers so every created body is inspectable",
+          "checks q, q_ref, q_error, qd, qd_ref, tip, pivot_error, mass, inertia_pivot_z, joint axis, body/link counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000120_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "b3679258bdb45e189538b9b801d5802436d0139d",
+      "assistant_hash_before": "e7f18c181a4e71cdb34d0c5e88ab8efe2b58b7e4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono one-link revolute kinematic-tree analogue",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChVisualShapeSphere, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "models a pinned link under -y gravity instead of a free falling box or a visual-only animation",
+          "uses a visible fixed base and visible link markers so every created body is inspectable",
+          "checks q, q_ref, q_error, qd, qd_ref, tip, pivot_error, mass, inertia_pivot_z, joint axis, body/link counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000120_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "029e0c92725ad176ffeb9479b3117359308b5493",
+      "assistant_hash_before": "3b36023c08abd1782699c0026e25e5a1b11a2e9d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono one-link revolute kinematic-tree analogue",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChVisualShapeSphere, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "models a pinned link under -y gravity instead of a free falling box or a visual-only animation",
+          "uses a visible fixed base and visible link markers so every created body is inspectable",
+          "checks q, q_ref, q_error, qd, qd_ref, tip, pivot_error, mass, inertia_pivot_z, joint axis, body/link counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000120_03_nl2api_weak",
+      "python_hashes_after": [
+        "7b523030fa8ad38b46d61ec77b2596052085ec50"
+      ],
+      "python_hashes_before": [
+        "a562154190916a769e171f4540b4fb2cdf495768"
+      ]
+    },
+    {
+      "assistant_hash_after": "f26e6658a3770b8e94ea82237fe5be1c6c1b5eca",
+      "assistant_hash_before": "76828d66b5fa269200230adb6966134ccc23c7e6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono one-link revolute kinematic-tree analogue",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChVisualShapeSphere, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "models a pinned link under -y gravity instead of a free falling box or a visual-only animation",
+          "uses a visible fixed base and visible link markers so every created body is inspectable",
+          "checks q, q_ref, q_error, qd, qd_ref, tip, pivot_error, mass, inertia_pivot_z, joint axis, body/link counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000120_04_nl2api_precise",
+      "python_hashes_after": [
+        "7b523030fa8ad38b46d61ec77b2596052085ec50"
+      ],
+      "python_hashes_before": [
+        "a562154190916a769e171f4540b4fb2cdf495768"
+      ]
+    },
+    {
+      "assistant_hash_after": "1f56e6a639d6daff684c802fa966e7f4f2129726",
+      "assistant_hash_before": "1e31dd1e753f3d349e39eabd3d84f5fec32eba21",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono one-link revolute kinematic-tree analogue",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChVisualShapeSphere, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "models a pinned link under -y gravity instead of a free falling box or a visual-only animation",
+          "uses a visible fixed base and visible link markers so every created body is inspectable",
+          "checks q, q_ref, q_error, qd, qd_ref, tip, pivot_error, mass, inertia_pivot_z, joint axis, body/link counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches",
+          "the runnable code exposes both revolute constraint and scalar-reference diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000120_05_nl2code_weak",
+      "python_hashes_after": [
+        "eb98a41b3d7d5e0c292fdabe988448e84fe57476"
+      ],
+      "python_hashes_before": [
+        "7f66d5a1f4f7e5a48eca49dffdd2d8838d2bbc0b"
+      ]
+    },
+    {
+      "assistant_hash_after": "7887a2c870f002eab1033e69d288aa9e343d0152",
+      "assistant_hash_before": "c14ea4de918571b9bb64711e09de5f873472ba1b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono one-link revolute kinematic-tree analogue",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChVisualShapeSphere, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "models a pinned link under -y gravity instead of a free falling box or a visual-only animation",
+          "uses a visible fixed base and visible link markers so every created body is inspectable",
+          "checks q, q_ref, q_error, qd, qd_ref, tip, pivot_error, mass, inertia_pivot_z, joint axis, body/link counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches",
+          "the runnable code exposes both revolute constraint and scalar-reference diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000120_06_nl2code_precise",
+      "python_hashes_after": [
+        "98d5a817fe2ab0d3577257793753926c784b13ed"
+      ],
+      "python_hashes_before": [
+        "c939690abda8d105bf461158844334bdc7fc507e"
+      ]
+    },
+    {
+      "assistant_hash_after": "6e8ce45394fb21eccf100f572ec1bf0d04f65079",
+      "assistant_hash_before": "f49cafc1076edc69ca056905e09c0a8585c64c9a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono one-link revolute kinematic-tree analogue",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChVisualShapeSphere, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "models a pinned link under -y gravity instead of a free falling box or a visual-only animation",
+          "uses a visible fixed base and visible link markers so every created body is inspectable",
+          "checks q, q_ref, q_error, qd, qd_ref, tip, pivot_error, mass, inertia_pivot_z, joint axis, body/link counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000120_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

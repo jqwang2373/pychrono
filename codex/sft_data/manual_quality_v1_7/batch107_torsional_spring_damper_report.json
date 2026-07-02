@@ -1,0 +1,301 @@
+{
+  "batch": "batch107_torsional_spring_damper",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 184,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000107_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000107_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch107.jsonl",
+    "records": 3451,
+    "rsda_mentions": 190,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "torque_mentions": 201,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 379,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch106.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch106.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 184,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000107_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000107_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch107.jsonl",
+    "records": 3580,
+    "rsda_mentions": 190,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "torque_mentions": 201,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 379,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "caaa1ff9fed595243eaf2e41b06a2db649a81afb",
+      "assistant_hash_before": "7f6dfa8fc59fd9f0415650c4aa46f5d4001db177",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono torsional spring-damper arm",
+          "uses ChSystemNSC, visible fixed hub, visible arm ChBody, ChLinkLockRevolute, ForceRz, ChLinkRSDA, and ChVisualShapeRotSpring",
+          "uses the visible hub itself as the fixed reference body, avoiding a hidden ground body",
+          "preserves k=2000, c=20, torque=1, mass=1, inertia=(1,1,1), rest angle=0, zero gravity, and dt=0.001",
+          "keeps the spring rotational; no translational TSDA or rod-style spring visualization is used for the physical spring",
+          "checks sign-adjusted resisting torque against tau=-k*theta-c*omega and reports static_angle=T/k",
+          "removes plus-N template residue, stale source metadata, and unrelated translational spring diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000107_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "9e11d60c055292dbdc75a97e036ea5b40561cbd5",
+      "assistant_hash_before": "de1b8878803cce3b081f04a558e86749a7509572",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono torsional spring-damper arm",
+          "uses ChSystemNSC, visible fixed hub, visible arm ChBody, ChLinkLockRevolute, ForceRz, ChLinkRSDA, and ChVisualShapeRotSpring",
+          "uses the visible hub itself as the fixed reference body, avoiding a hidden ground body",
+          "preserves k=2000, c=20, torque=1, mass=1, inertia=(1,1,1), rest angle=0, zero gravity, and dt=0.001",
+          "keeps the spring rotational; no translational TSDA or rod-style spring visualization is used for the physical spring",
+          "checks sign-adjusted resisting torque against tau=-k*theta-c*omega and reports static_angle=T/k",
+          "removes plus-N template residue, stale source metadata, and unrelated translational spring diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000107_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "0e96a6ce258f3a7e9b3e433c4fd734cfbe84681e",
+      "assistant_hash_before": "755d9e413ee6727f36ff049bb7304b3a2d3868d8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono torsional spring-damper arm",
+          "uses ChSystemNSC, visible fixed hub, visible arm ChBody, ChLinkLockRevolute, ForceRz, ChLinkRSDA, and ChVisualShapeRotSpring",
+          "uses the visible hub itself as the fixed reference body, avoiding a hidden ground body",
+          "preserves k=2000, c=20, torque=1, mass=1, inertia=(1,1,1), rest angle=0, zero gravity, and dt=0.001",
+          "keeps the spring rotational; no translational TSDA or rod-style spring visualization is used for the physical spring",
+          "checks sign-adjusted resisting torque against tau=-k*theta-c*omega and reports static_angle=T/k",
+          "removes plus-N template residue, stale source metadata, and unrelated translational spring diagnostics",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000107_03_nl2api_weak",
+      "python_hashes_after": [
+        "9922513b66afd19fabb5c5fe26eb9e165c6d735f"
+      ],
+      "python_hashes_before": [
+        "9ccf1b15aa43105959639ad419cefdc217b5363e"
+      ]
+    },
+    {
+      "assistant_hash_after": "5a493e6e87304ef01bd37bccc845dfc71adc6991",
+      "assistant_hash_before": "7746c36c18b00f58a5bd9810caab240b949a04cb",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono torsional spring-damper arm",
+          "uses ChSystemNSC, visible fixed hub, visible arm ChBody, ChLinkLockRevolute, ForceRz, ChLinkRSDA, and ChVisualShapeRotSpring",
+          "uses the visible hub itself as the fixed reference body, avoiding a hidden ground body",
+          "preserves k=2000, c=20, torque=1, mass=1, inertia=(1,1,1), rest angle=0, zero gravity, and dt=0.001",
+          "keeps the spring rotational; no translational TSDA or rod-style spring visualization is used for the physical spring",
+          "checks sign-adjusted resisting torque against tau=-k*theta-c*omega and reports static_angle=T/k",
+          "removes plus-N template residue, stale source metadata, and unrelated translational spring diagnostics",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000107_04_nl2api_precise",
+      "python_hashes_after": [
+        "9922513b66afd19fabb5c5fe26eb9e165c6d735f"
+      ],
+      "python_hashes_before": [
+        "9ccf1b15aa43105959639ad419cefdc217b5363e"
+      ]
+    },
+    {
+      "assistant_hash_after": "354ba285faf46ea56705e0b289b7ce70d6565f03",
+      "assistant_hash_before": "a6486ca69bce4304b00510ee058aa078bba87996",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono torsional spring-damper arm",
+          "uses ChSystemNSC, visible fixed hub, visible arm ChBody, ChLinkLockRevolute, ForceRz, ChLinkRSDA, and ChVisualShapeRotSpring",
+          "uses the visible hub itself as the fixed reference body, avoiding a hidden ground body",
+          "preserves k=2000, c=20, torque=1, mass=1, inertia=(1,1,1), rest angle=0, zero gravity, and dt=0.001",
+          "keeps the spring rotational; no translational TSDA or rod-style spring visualization is used for the physical spring",
+          "checks sign-adjusted resisting torque against tau=-k*theta-c*omega and reports static_angle=T/k",
+          "removes plus-N template residue, stale source metadata, and unrelated translational spring diagnostics",
+          "the runnable code exposes rotational torque diagnostics and body visibility diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000107_05_nl2code_weak",
+      "python_hashes_after": [
+        "56e2f03d99d5af2de7f7bb72feb05b053cf767cc"
+      ],
+      "python_hashes_before": [
+        "af6b44afdbdc6b3127104372c068ca70d77e3050"
+      ]
+    },
+    {
+      "assistant_hash_after": "6a440a554572672c9eecbea4d6e86dca984da833",
+      "assistant_hash_before": "71227096a21c8f7d47eb331a1710c78e83846b70",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono torsional spring-damper arm",
+          "uses ChSystemNSC, visible fixed hub, visible arm ChBody, ChLinkLockRevolute, ForceRz, ChLinkRSDA, and ChVisualShapeRotSpring",
+          "uses the visible hub itself as the fixed reference body, avoiding a hidden ground body",
+          "preserves k=2000, c=20, torque=1, mass=1, inertia=(1,1,1), rest angle=0, zero gravity, and dt=0.001",
+          "keeps the spring rotational; no translational TSDA or rod-style spring visualization is used for the physical spring",
+          "checks sign-adjusted resisting torque against tau=-k*theta-c*omega and reports static_angle=T/k",
+          "removes plus-N template residue, stale source metadata, and unrelated translational spring diagnostics",
+          "the runnable code exposes rotational torque diagnostics and body visibility diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000107_06_nl2code_precise",
+      "python_hashes_after": [
+        "68cd4c18b7686daeeaa150d93919866ce4955f73"
+      ],
+      "python_hashes_before": [
+        "4aa08ee397fc17ca3ad7f61d72e86e5519637e5e"
+      ]
+    },
+    {
+      "assistant_hash_after": "946f6d82b2cc77268e3e497e1932dd6cb5d0bb2f",
+      "assistant_hash_before": "133f83b2691c4eecf2087cbdfd21e1f52e0c4b30",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono torsional spring-damper arm",
+          "uses ChSystemNSC, visible fixed hub, visible arm ChBody, ChLinkLockRevolute, ForceRz, ChLinkRSDA, and ChVisualShapeRotSpring",
+          "uses the visible hub itself as the fixed reference body, avoiding a hidden ground body",
+          "preserves k=2000, c=20, torque=1, mass=1, inertia=(1,1,1), rest angle=0, zero gravity, and dt=0.001",
+          "keeps the spring rotational; no translational TSDA or rod-style spring visualization is used for the physical spring",
+          "checks sign-adjusted resisting torque against tau=-k*theta-c*omega and reports static_angle=T/k",
+          "removes plus-N template residue, stale source metadata, and unrelated translational spring diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000107_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

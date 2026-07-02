@@ -1,0 +1,218 @@
+{
+  "batch": "batch315_sparse_spring_lattice",
+  "broad": {
+    "body_mentions": 304,
+    "category_mentions": 195,
+    "changed_records": 7,
+    "constant_mentions": 248,
+    "diagnostic_mentions": 278,
+    "dynamic_mentions": 236,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "guide_mentions": 258,
+    "lattice_mentions": 173,
+    "load_mentions": 213,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "marker_mentions": 282,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000315_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000315_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch315.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 431,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 173,
+    "visual_mentions": 264,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/sparse_spring_lattice_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch314.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch314.jsonl",
+  "mix": {
+    "body_mentions": 304,
+    "category_mentions": 195,
+    "changed_records": 7,
+    "constant_mentions": 248,
+    "diagnostic_mentions": 278,
+    "dynamic_mentions": 236,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "guide_mentions": 258,
+    "lattice_mentions": 173,
+    "load_mentions": 213,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "marker_mentions": 282,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000315_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000315_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch315.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 431,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 173,
+    "visual_mentions": 264,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sparse_matrix_spring_damper_test.py",
+          "72x6 sparse lattice, fixed first column, loaded free markers, horizontal/vertical/diagonal TSDA spring families, prismatic guide, guide rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "marker/load counts, spring-family counts, tip/center motion, average y-shift, max free speed, constants, guide/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000315_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sparse_matrix_spring_damper_test.py",
+          "72x6 sparse lattice, fixed first column, loaded free markers, horizontal/vertical/diagonal TSDA spring families, prismatic guide, guide rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "marker/load counts, spring-family counts, tip/center motion, average y-shift, max free speed, constants, guide/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000315_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sparse_matrix_spring_damper_test.py",
+          "72x6 sparse lattice, fixed first column, loaded free markers, horizontal/vertical/diagonal TSDA spring families, prismatic guide, guide rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "marker/load counts, spring-family counts, tip/center motion, average y-shift, max free speed, constants, guide/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000315_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "23f0affd4c95301a7eeb8c9f1378de2fccd775be79296296e013d91be55cc37b"
+      ],
+      "python_hashes_before": [
+        "97e91546e0e45fd6b3ba3fe8e7df60978b80099d2451e8e2459a60564608c499"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sparse_matrix_spring_damper_test.py",
+          "72x6 sparse lattice, fixed first column, loaded free markers, horizontal/vertical/diagonal TSDA spring families, prismatic guide, guide rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "marker/load counts, spring-family counts, tip/center motion, average y-shift, max free speed, constants, guide/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000315_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "f0ca1f15e3ab3c5dc20b37f0e9ed6498550330582e78ae0f6163631c169569f8"
+      ],
+      "python_hashes_before": [
+        "97e91546e0e45fd6b3ba3fe8e7df60978b80099d2451e8e2459a60564608c499"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sparse_matrix_spring_damper_test.py",
+          "72x6 sparse lattice, fixed first column, loaded free markers, horizontal/vertical/diagonal TSDA spring families, prismatic guide, guide rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "marker/load counts, spring-family counts, tip/center motion, average y-shift, max free speed, constants, guide/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000315_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a36771b2dc3f856dbd90fdbb18e49d23ea7d86d381ae7af362e2f4d3d3550980"
+      ],
+      "python_hashes_before": [
+        "85f9e4aeb8c3e766b01a9721d459e9db31829e7fbd5a56b1e42055c1c59ccec4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sparse_matrix_spring_damper_test.py",
+          "72x6 sparse lattice, fixed first column, loaded free markers, horizontal/vertical/diagonal TSDA spring families, prismatic guide, guide rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "marker/load counts, spring-family counts, tip/center motion, average y-shift, max free speed, constants, guide/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000315_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "222793d23bbac917806a42e63bf4f6898911e9b6e3c50dc19ae377b9cf76c0f7"
+      ],
+      "python_hashes_before": [
+        "0bd0963ae66e96cabc1661137c9e3326fce82b602ac5954ff5bf88b632de61ab"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sparse_matrix_spring_damper_test.py",
+          "72x6 sparse lattice, fixed first column, loaded free markers, horizontal/vertical/diagonal TSDA spring families, prismatic guide, guide rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "marker/load counts, spring-family counts, tip/center motion, average y-shift, max free speed, constants, guide/body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000315_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/sparse_spring_lattice_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

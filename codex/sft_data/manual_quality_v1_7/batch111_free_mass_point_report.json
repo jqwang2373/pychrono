@@ -1,0 +1,285 @@
+{
+  "batch": "batch111_free_mass_point",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 141,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "free_mass_mentions": 100,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000111_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000111_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch111.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 135,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch110.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch110.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 141,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "free_mass_mentions": 100,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000111_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000111_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch111.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 135,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "d62c43b474241002849c5f9f522441489e7eaffa",
+      "assistant_hash_before": "f55cbaeaa1698381df14aa2fd593d3b35640a64c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono free mass point constant-velocity baseline",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, and ChVisualSystemIrrlicht correctly",
+          "preserves zero gravity, no links, no applied loads, p0=(1.5,1,0), and v0=(0.5,0,0)",
+          "checks x_exact(t)=1.5+0.5*t, position errors, speed, body count, link count, and visibility",
+          "removes generic constraint/force/torque wording, spring wording, plus-N residue, and stale source metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000111_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "14d8cef0e9d8bbcf9c2c2542ed8352c3ad8dac8d",
+      "assistant_hash_before": "22f74a3d876f3358a920ff8905ae8bf85230a047",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono free mass point constant-velocity baseline",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, and ChVisualSystemIrrlicht correctly",
+          "preserves zero gravity, no links, no applied loads, p0=(1.5,1,0), and v0=(0.5,0,0)",
+          "checks x_exact(t)=1.5+0.5*t, position errors, speed, body count, link count, and visibility",
+          "removes generic constraint/force/torque wording, spring wording, plus-N residue, and stale source metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000111_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "29f0e778a50baef7769d4792789a345156630b49",
+      "assistant_hash_before": "f9c9382d494af8d5bfe6403c378294135576a775",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono free mass point constant-velocity baseline",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, and ChVisualSystemIrrlicht correctly",
+          "preserves zero gravity, no links, no applied loads, p0=(1.5,1,0), and v0=(0.5,0,0)",
+          "checks x_exact(t)=1.5+0.5*t, position errors, speed, body count, link count, and visibility",
+          "removes generic constraint/force/torque wording, spring wording, plus-N residue, and stale source metadata",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000111_03_nl2api_weak",
+      "python_hashes_after": [
+        "346a47998f459d544359dc4ff3eaaec2bacaf799"
+      ],
+      "python_hashes_before": [
+        "f662653464c67325f6a3b0f2eaf026f981848e5f"
+      ]
+    },
+    {
+      "assistant_hash_after": "e219ff8cd2c80ce2806653f7d5fb74ace1ff6e8e",
+      "assistant_hash_before": "b4e8f3fd4dc2fd7eb6c0d2e509da26b5963b8ce2",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono free mass point constant-velocity baseline",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, and ChVisualSystemIrrlicht correctly",
+          "preserves zero gravity, no links, no applied loads, p0=(1.5,1,0), and v0=(0.5,0,0)",
+          "checks x_exact(t)=1.5+0.5*t, position errors, speed, body count, link count, and visibility",
+          "removes generic constraint/force/torque wording, spring wording, plus-N residue, and stale source metadata",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000111_04_nl2api_precise",
+      "python_hashes_after": [
+        "346a47998f459d544359dc4ff3eaaec2bacaf799"
+      ],
+      "python_hashes_before": [
+        "f662653464c67325f6a3b0f2eaf026f981848e5f"
+      ]
+    },
+    {
+      "assistant_hash_after": "50405e23000ccf826934dab654ad0b674ddd6759",
+      "assistant_hash_before": "1162c76e22ce4c899d9bd59f591e95cc5ee1d787",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono free mass point constant-velocity baseline",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, and ChVisualSystemIrrlicht correctly",
+          "preserves zero gravity, no links, no applied loads, p0=(1.5,1,0), and v0=(0.5,0,0)",
+          "checks x_exact(t)=1.5+0.5*t, position errors, speed, body count, link count, and visibility",
+          "removes generic constraint/force/torque wording, spring wording, plus-N residue, and stale source metadata",
+          "the runnable code exposes exact-solution diagnostics and visible-body diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000111_05_nl2code_weak",
+      "python_hashes_after": [
+        "0ce4acdee7a423b8019e369e356ab08c4f3ec676"
+      ],
+      "python_hashes_before": [
+        "df6d2c2a13043b9f3c4ec5a81bc52f29efb6df83"
+      ]
+    },
+    {
+      "assistant_hash_after": "9aa262fc1f19d6a053ef546d512bb93a6e31272f",
+      "assistant_hash_before": "8bda8d630e6ba1f4d8d6ef917c9e2369006d4917",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono free mass point constant-velocity baseline",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, and ChVisualSystemIrrlicht correctly",
+          "preserves zero gravity, no links, no applied loads, p0=(1.5,1,0), and v0=(0.5,0,0)",
+          "checks x_exact(t)=1.5+0.5*t, position errors, speed, body count, link count, and visibility",
+          "removes generic constraint/force/torque wording, spring wording, plus-N residue, and stale source metadata",
+          "the runnable code exposes exact-solution diagnostics and visible-body diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000111_06_nl2code_precise",
+      "python_hashes_after": [
+        "9f65ab3de76725081e207f54d31c4677107c6269"
+      ],
+      "python_hashes_before": [
+        "5a4c83b3b037a267e375b2db38282342ee947c31"
+      ]
+    },
+    {
+      "assistant_hash_after": "c1eb77c938495301d38dfd749e540efd5538d87d",
+      "assistant_hash_before": "084d48a1fa08867f3f313fb8389b0dc191019ac9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono free mass point constant-velocity baseline",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, and ChVisualSystemIrrlicht correctly",
+          "preserves zero gravity, no links, no applied loads, p0=(1.5,1,0), and v0=(0.5,0,0)",
+          "checks x_exact(t)=1.5+0.5*t, position errors, speed, body count, link count, and visibility",
+          "removes generic constraint/force/torque wording, spring wording, plus-N residue, and stale source metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000111_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

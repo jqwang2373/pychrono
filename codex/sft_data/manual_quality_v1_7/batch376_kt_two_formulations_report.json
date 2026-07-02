@@ -1,0 +1,212 @@
+{
+  "batch": "batch376_kt_two_formulations",
+  "broad": {
+    "api_mentions": 227,
+    "case_mentions": 205,
+    "changed_records": 7,
+    "constant_mentions": 407,
+    "cue_mentions": 49,
+    "diagnostic_mentions": 401,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "joint_mentions": 197,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000396_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000396_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch376.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tree_mentions": 163,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 96,
+    "visual_mentions": 513,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/kt_two_formulations_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch375.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch375.jsonl",
+  "mix": {
+    "api_mentions": 227,
+    "case_mentions": 205,
+    "changed_records": 7,
+    "constant_mentions": 407,
+    "cue_mentions": 49,
+    "diagnostic_mentions": 401,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "joint_mentions": 197,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000396_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000396_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch376.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tree_mentions": 163,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 96,
+    "visual_mentions": 513,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_and_mbs.py",
+          "paired KT T66/KT cpp chain constants, revolute-joint semantics, q-sum, case-angle delta, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_LINKS, length, joint_count, q_sum, case_angle_delta, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000396_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_and_mbs.py",
+          "paired KT T66/KT cpp chain constants, revolute-joint semantics, q-sum, case-angle delta, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_LINKS, length, joint_count, q_sum, case_angle_delta, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000396_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_and_mbs.py",
+          "paired KT T66/KT cpp chain constants, revolute-joint semantics, q-sum, case-angle delta, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_LINKS, length, joint_count, q_sum, case_angle_delta, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000396_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8bb66651d44c5e25005edbfb96c7d1b60d370b5b43fdb877f5b0706ad18780f0"
+      ],
+      "python_hashes_before": [
+        "8926113be5d4fdf64bfa0984adbef755d8b0b4676e002a5eeb5b9e984f15d239"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_and_mbs.py",
+          "paired KT T66/KT cpp chain constants, revolute-joint semantics, q-sum, case-angle delta, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_LINKS, length, joint_count, q_sum, case_angle_delta, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000396_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5c03e90ae83f70f6f811f7411e379739da3292acaf259ff19bf0c261af0f6f51"
+      ],
+      "python_hashes_before": [
+        "8926113be5d4fdf64bfa0984adbef755d8b0b4676e002a5eeb5b9e984f15d239"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_and_mbs.py",
+          "paired KT T66/KT cpp chain constants, revolute-joint semantics, q-sum, case-angle delta, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_LINKS, length, joint_count, q_sum, case_angle_delta, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000396_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0418154d914c4f47b29d50805200f1aef522b5b145383a5d8e2f4559f08ee5d7"
+      ],
+      "python_hashes_before": [
+        "97a30de3a95efbd852e7152a46d980fdde9fe7d6f1569f77a2ae8cd80ec21f3e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_and_mbs.py",
+          "paired KT T66/KT cpp chain constants, revolute-joint semantics, q-sum, case-angle delta, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_LINKS, length, joint_count, q_sum, case_angle_delta, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000396_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8818eaf2074ce26d84ab04f7fc3cb6cccf0d3227b7dfab87acae2f6a2b999097"
+      ],
+      "python_hashes_before": [
+        "b6a392c029d4437bcc62539f921674d11ea5e58ffa03bb67ad99945cb63c348f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_and_mbs.py",
+          "paired KT T66/KT cpp chain constants, revolute-joint semantics, q-sum, case-angle delta, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_LINKS, length, joint_count, q_sum, case_angle_delta, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000396_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/kt_two_formulations_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

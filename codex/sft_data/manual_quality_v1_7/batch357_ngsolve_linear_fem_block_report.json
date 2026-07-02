@@ -1,0 +1,214 @@
+{
+  "batch": "batch357_ngsolve_linear_fem_block",
+  "broad": {
+    "body_mentions": 326,
+    "changed_records": 7,
+    "cms_mentions": 226,
+    "constant_mentions": 686,
+    "diagnostic_mentions": 296,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 378,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 206,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000377_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000377_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch357.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "stress_mentions": 116,
+    "support_mentions": 264,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 388,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ngsolve_linear_fem_block_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch356.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch356.jsonl",
+  "mix": {
+    "body_mentions": 326,
+    "changed_records": 7,
+    "cms_mentions": 226,
+    "constant_mentions": 686,
+    "diagnostic_mentions": 296,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 378,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 206,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000377_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000377_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch357.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "stress_mentions": 116,
+    "support_mentions": 264,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 388,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_linear_fem.py",
+          "linear FEM block replay, left-face support, distributed load, and max-displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nu, force, support, nodes, tip, maxDispY, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000377_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_linear_fem.py",
+          "linear FEM block replay, left-face support, distributed load, and max-displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nu, force, support, nodes, tip, maxDispY, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000377_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_linear_fem.py",
+          "linear FEM block replay, left-face support, distributed load, and max-displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nu, force, support, nodes, tip, maxDispY, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000377_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b8a89d0710463164a29d20f9a1c8d67f31b1f1266b21545e1a942a7e3957cf5d"
+      ],
+      "python_hashes_before": [
+        "acd6cba6c35081233f1b6771940b2dbef9d856b98e4e12232c2f26210e23dd1c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_linear_fem.py",
+          "linear FEM block replay, left-face support, distributed load, and max-displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nu, force, support, nodes, tip, maxDispY, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000377_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c271de614a199eb6fc0f9301fdd50f174e9ed4eb025f6244af1c57f2c1684242"
+      ],
+      "python_hashes_before": [
+        "acd6cba6c35081233f1b6771940b2dbef9d856b98e4e12232c2f26210e23dd1c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_linear_fem.py",
+          "linear FEM block replay, left-face support, distributed load, and max-displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nu, force, support, nodes, tip, maxDispY, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000377_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "48ba0e5d083c0f63b93fbceae0355b4504c97ba9d26ab923e7171b8216c1e497"
+      ],
+      "python_hashes_before": [
+        "3b107b2780275d30df7a47f7b3e065b59658968ca0d6b8ac4c21b6ccd07bfb2a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_linear_fem.py",
+          "linear FEM block replay, left-face support, distributed load, and max-displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nu, force, support, nodes, tip, maxDispY, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000377_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8e08a32e00cb34fd8abedd92d920454dd95bd441dd2ea2c3359635c143a72844"
+      ],
+      "python_hashes_before": [
+        "17a77a3a7352205e7e14b243ef33d43d71f25d2298eda540e75b6b816b497ae3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_linear_fem.py",
+          "linear FEM block replay, left-face support, distributed load, and max-displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nu, force, support, nodes, tip, maxDispY, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000377_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ngsolve_linear_fem_block_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

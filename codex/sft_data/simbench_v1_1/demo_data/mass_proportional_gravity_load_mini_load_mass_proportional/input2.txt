@@ -1,0 +1,1 @@
+Build a PyChrono gravity-load baseline with one visible 2 kg sphere initially at [1, 0, 0] and system acceleration [0, 0, -9.81]. Add a fixed reference marker, support `--no-vis --duration --step`, and print position, velocity, exact_z=0.5*a*t^2, z_error, exact_vz=a*t, vz_error, mass, acceleration_z, force_z=m*a, and body count.

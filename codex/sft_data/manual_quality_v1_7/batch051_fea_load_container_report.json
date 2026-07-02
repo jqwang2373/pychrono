@@ -1,0 +1,333 @@
+{
+  "broad": {
+    "automatic_gravity_mentions": 34,
+    "beam_wrench_mentions": 104,
+    "changed_records": 7,
+    "custom_load_risk_mentions": 27,
+    "deflection_mentions": 68,
+    "diagnostic_mentions": 434,
+    "distributed_mentions": 125,
+    "element_mentions": 39,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gravity_loader_mentions": 96,
+    "load_container_mentions": 92,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "mate_mentions": 35,
+    "mesh_mentions": 36,
+    "nl2api_sketches_rewritten": 2,
+    "node_mentions": 45,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch051.jsonl",
+    "records": 3451,
+    "section_mentions": 23,
+    "self_judge_passes": 7,
+    "solver_mentions": 61,
+    "static_solve_mentions": 70,
+    "system_mentions": 30,
+    "template_residue_mentions": 0,
+    "visual_fea_mentions": 35,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "automatic_gravity_mentions": 34,
+    "beam_wrench_mentions": 104,
+    "changed_records": 7,
+    "custom_load_risk_mentions": 27,
+    "deflection_mentions": 68,
+    "diagnostic_mentions": 434,
+    "distributed_mentions": 125,
+    "element_mentions": 39,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gravity_loader_mentions": 96,
+    "load_container_mentions": 92,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "mate_mentions": 35,
+    "mesh_mentions": 36,
+    "nl2api_sketches_rewritten": 2,
+    "node_mentions": 45,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch051.jsonl",
+    "records": 3580,
+    "section_mentions": 23,
+    "self_judge_passes": 7,
+    "solver_mentions": 61,
+    "static_solve_mentions": 70,
+    "system_mentions": 30,
+    "template_residue_mentions": 0,
+    "visual_fea_mentions": 35,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "2ab6b6d7c545c044f8a5af0c6af87c2892b88f74",
+      "assistant_hash_before": "e9d83aec95db3107720dbf0d86f43729044a6dbf",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual stable loads_static.py subset: ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChLoadContainer, ChLoadBeamWrench, ChLoadBeamWrenchDistributed, and ChLoaderGravity",
+          "keeps nodeA clamped by ChLinkMateGeneric and nodeB as the beam-tip diagnostic point",
+          "adds the load container to the system and adds all three stable loads to that container",
+          "disables automatic mesh gravity when the explicit gravity loader is present",
+          "uses ChVisualShapeFEA beam coloring plus viewer setup for visualization",
+          "checks nodes, elements, loads, beam_tip, tip_deflection_y, end_wrench, distributed, gravity_loader, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, generic beam/cable/shell wording, and vague force/acceleration diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 4
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000051_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "7f5ba5040b9d3f6e82ca5d2d253a3073dfadc11f",
+      "assistant_hash_before": "f807c7dcc83f5fc76f4262076c9c27bf2c60ae2e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual stable loads_static.py subset: ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChLoadContainer, ChLoadBeamWrench, ChLoadBeamWrenchDistributed, and ChLoaderGravity",
+          "keeps nodeA clamped by ChLinkMateGeneric and nodeB as the beam-tip diagnostic point",
+          "adds the load container to the system and adds all three stable loads to that container",
+          "disables automatic mesh gravity when the explicit gravity loader is present",
+          "uses ChVisualShapeFEA beam coloring plus viewer setup for visualization",
+          "checks nodes, elements, loads, beam_tip, tip_deflection_y, end_wrench, distributed, gravity_loader, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, generic beam/cable/shell wording, and vague force/acceleration diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 4
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000051_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "6d1c66ba90fdd7267c3635b6cce77d388ee6ed3a",
+      "assistant_hash_before": "53237d4c88b67afeac930d5ae2596de4dc0c73d0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual stable loads_static.py subset: ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChLoadContainer, ChLoadBeamWrench, ChLoadBeamWrenchDistributed, and ChLoaderGravity",
+          "keeps nodeA clamped by ChLinkMateGeneric and nodeB as the beam-tip diagnostic point",
+          "adds the load container to the system and adds all three stable loads to that container",
+          "disables automatic mesh gravity when the explicit gravity loader is present",
+          "uses ChVisualShapeFEA beam coloring plus viewer setup for visualization",
+          "checks nodes, elements, loads, beam_tip, tip_deflection_y, end_wrench, distributed, gravity_loader, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, generic beam/cable/shell wording, and vague force/acceleration diagnostics",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 4
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000051_03_nl2api_weak",
+      "python_hashes_after": [
+        "cde208d2d834b8937ec5777e7331ef24b9f4baa4"
+      ],
+      "python_hashes_before": [
+        "6b1a46e3d46638ee60ce1ec5d8066a7fd0c6e6e8"
+      ]
+    },
+    {
+      "assistant_hash_after": "5d744868174bd291916f73e26041e53c68b00372",
+      "assistant_hash_before": "d1e789d80682706d615f50fc6819e2bd34849b43",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual stable loads_static.py subset: ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChLoadContainer, ChLoadBeamWrench, ChLoadBeamWrenchDistributed, and ChLoaderGravity",
+          "keeps nodeA clamped by ChLinkMateGeneric and nodeB as the beam-tip diagnostic point",
+          "adds the load container to the system and adds all three stable loads to that container",
+          "disables automatic mesh gravity when the explicit gravity loader is present",
+          "uses ChVisualShapeFEA beam coloring plus viewer setup for visualization",
+          "checks nodes, elements, loads, beam_tip, tip_deflection_y, end_wrench, distributed, gravity_loader, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, generic beam/cable/shell wording, and vague force/acceleration diagnostics",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 4
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000051_04_nl2api_precise",
+      "python_hashes_after": [
+        "cde208d2d834b8937ec5777e7331ef24b9f4baa4"
+      ],
+      "python_hashes_before": [
+        "6b1a46e3d46638ee60ce1ec5d8066a7fd0c6e6e8"
+      ]
+    },
+    {
+      "assistant_hash_after": "3a3d42e9d86c62f440fc64f82d70b71434ae09d0",
+      "assistant_hash_before": "5aaca4f9412a99e3587090d5db9cbfa95fc24a06",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual stable loads_static.py subset: ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChLoadContainer, ChLoadBeamWrench, ChLoadBeamWrenchDistributed, and ChLoaderGravity",
+          "keeps nodeA clamped by ChLinkMateGeneric and nodeB as the beam-tip diagnostic point",
+          "adds the load container to the system and adds all three stable loads to that container",
+          "disables automatic mesh gravity when the explicit gravity loader is present",
+          "uses ChVisualShapeFEA beam coloring plus viewer setup for visualization",
+          "checks nodes, elements, loads, beam_tip, tip_deflection_y, end_wrench, distributed, gravity_loader, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, generic beam/cable/shell wording, and vague force/acceleration diagnostics",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 4
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000051_05_nl2code_weak",
+      "python_hashes_after": [
+        "c1245f5d372047a7653462678672043d660780cb"
+      ],
+      "python_hashes_before": [
+        "c1245f5d372047a7653462678672043d660780cb"
+      ]
+    },
+    {
+      "assistant_hash_after": "ffa98de5c1c32d99f3dbb864e2406b3ed91c13c8",
+      "assistant_hash_before": "b000a3683149b779b448c54a6cab6ee6d1d81654",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual stable loads_static.py subset: ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChLoadContainer, ChLoadBeamWrench, ChLoadBeamWrenchDistributed, and ChLoaderGravity",
+          "keeps nodeA clamped by ChLinkMateGeneric and nodeB as the beam-tip diagnostic point",
+          "adds the load container to the system and adds all three stable loads to that container",
+          "disables automatic mesh gravity when the explicit gravity loader is present",
+          "uses ChVisualShapeFEA beam coloring plus viewer setup for visualization",
+          "checks nodes, elements, loads, beam_tip, tip_deflection_y, end_wrench, distributed, gravity_loader, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, generic beam/cable/shell wording, and vague force/acceleration diagnostics",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 4
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000051_06_nl2code_precise",
+      "python_hashes_after": [
+        "17a62fe91cae4ff5a63ba576654c5625925eebb7"
+      ],
+      "python_hashes_before": [
+        "17a62fe91cae4ff5a63ba576654c5625925eebb7"
+      ]
+    },
+    {
+      "assistant_hash_after": "c25c749d1e15d2c5df292bb70ec39dd9e89cfc46",
+      "assistant_hash_before": "4ce08827a94b5998265f2cd72275f7ff90070710",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual stable loads_static.py subset: ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChLoadContainer, ChLoadBeamWrench, ChLoadBeamWrenchDistributed, and ChLoaderGravity",
+          "keeps nodeA clamped by ChLinkMateGeneric and nodeB as the beam-tip diagnostic point",
+          "adds the load container to the system and adds all three stable loads to that container",
+          "disables automatic mesh gravity when the explicit gravity loader is present",
+          "uses ChVisualShapeFEA beam coloring plus viewer setup for visualization",
+          "checks nodes, elements, loads, beam_tip, tip_deflection_y, end_wrench, distributed, gravity_loader, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, generic beam/cable/shell wording, and vague force/acceleration diagnostics",
+          "records the custom-load crash risk as a repair priority instead of putting unvalidated custom Python loads in the baseline"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 4
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000051_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000051_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000051_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000051_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000051_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000051_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000051_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000051_07_repair_mixed"
+  ]
+}

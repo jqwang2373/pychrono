@@ -1,0 +1,51 @@
+{
+  "bad_source_counts": {},
+  "code_records": 40,
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "expected_sources": 20,
+  "families": {
+    "api2nl": 40,
+    "nl2api": 40,
+    "nl2code": 40,
+    "repair": 20
+  },
+  "missing_no_vis_in_code_records": [],
+  "missing_think": 0,
+  "provenance_hits": 0,
+  "records": 140,
+  "source_counts": {
+    "pychrono_demos/ports/ale_ancf_pipe.py": 7,
+    "pychrono_demos/ports/fixed_fixed_ancf_ale_discrete_masses.py": 7,
+    "pychrono_demos/ports/fixed_fixed_ancf_ale_discrete_masses_postprocessing.py": 7,
+    "pychrono_demos/ports/geometrically_exact_beam_2d_test.py": 7,
+    "pychrono_demos/ports/geometrically_exact_beam_3d_test.py": 7,
+    "pychrono_demos/ports/geometrically_exact_beam_test.py": 7,
+    "pychrono_demos/ports/grid_geom_exact_beam_2d.py": 7,
+    "pychrono_demos/ports/human_robot_interaction.py": 7,
+    "pychrono_demos/ports/inverse_kinematics_numerical_example.py": 7,
+    "pychrono_demos/ports/kinematic_tree_and_mbs.py": 7,
+    "pychrono_demos/ports/kinematic_tree_and_mbs_test.py": 7,
+    "pychrono_demos/ports/kinematic_tree_constraint_test.py": 7,
+    "pychrono_demos/ports/kinematic_tree_test.py": 7,
+    "pychrono_demos/ports/l_shape_geom_exact_beam_2d.py": 7,
+    "pychrono_demos/ports/legged_robot.py": 7,
+    "pychrono_demos/ports/pendulum_geom_exact_beam_2d.py": 7,
+    "pychrono_demos/ports/pendulum_geom_exact_beam_2d_simple.py": 7,
+    "pychrono_demos/ports/serial_robot_kinematic_tree_digging.py": 7,
+    "pychrono_demos/ports/serial_robot_test.py": 7,
+    "pychrono_demos/ports/serial_robot_tsd.py": 7
+  },
+  "sources": 20,
+  "strengths": {
+    "mixed": 20,
+    "precise": 60,
+    "weak": 60
+  },
+  "unique_assistants": 140,
+  "unique_code_blocks": 40,
+  "unique_think_blocks": 140,
+  "unique_user_prompts": 140
+}

@@ -1,0 +1,214 @@
+{
+  "batch": "batch493_ros_hmmwv_vehicle",
+  "broad": {
+    "api_mentions": 106,
+    "changed_records": 7,
+    "constant_mentions": 865,
+    "cue_mentions": 100,
+    "diagnostic_mentions": 1186,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 821,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000513_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000513_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch493.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 62,
+    "visual_mentions": 303,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ros_hmmwv_vehicle_state_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch492.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch492.jsonl",
+  "mix": {
+    "api_mentions": 106,
+    "changed_records": 7,
+    "constant_mentions": 865,
+    "cue_mentions": 100,
+    "diagnostic_mentions": 1186,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 821,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000513_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000513_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch493.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 62,
+    "visual_mentions": 303,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_vehicle.py",
+          "ROS HMMWV constants, chassis, tires, terrain, driver arrow, and vehicle-state diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, vehicle, engine, transmission, drive, steering, tire, terrain_friction, handlers, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000513_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_vehicle.py",
+          "ROS HMMWV constants, chassis, tires, terrain, driver arrow, and vehicle-state diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, vehicle, engine, transmission, drive, steering, tire, terrain_friction, handlers, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000513_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_vehicle.py",
+          "ROS HMMWV constants, chassis, tires, terrain, driver arrow, and vehicle-state diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, vehicle, engine, transmission, drive, steering, tire, terrain_friction, handlers, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000513_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "85b7738de9ab03489254826de4cd82c33aaeb0758de38732d663fda590d92748"
+      ],
+      "python_hashes_before": [
+        "7c38a04fcc66742bbbd1ec2907d847e3fb184e03a5f89242921305a9dbb78501"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_vehicle.py",
+          "ROS HMMWV constants, chassis, tires, terrain, driver arrow, and vehicle-state diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, vehicle, engine, transmission, drive, steering, tire, terrain_friction, handlers, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000513_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "86e34a06108faeffb1ed48afe2fdc274afdf91637d0dfbd8304b1db9573bba72"
+      ],
+      "python_hashes_before": [
+        "7c38a04fcc66742bbbd1ec2907d847e3fb184e03a5f89242921305a9dbb78501"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_vehicle.py",
+          "ROS HMMWV constants, chassis, tires, terrain, driver arrow, and vehicle-state diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, vehicle, engine, transmission, drive, steering, tire, terrain_friction, handlers, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000513_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "dbffe78c7d5e0b09a8f249343b7fa420b4d3126d9c778a5e5abb59281af1a7b0"
+      ],
+      "python_hashes_before": [
+        "6ff424ae625d211d5b4329fe221af2f1e72d5577479bb39e2e19c93d6036af03"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_vehicle.py",
+          "ROS HMMWV constants, chassis, tires, terrain, driver arrow, and vehicle-state diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, vehicle, engine, transmission, drive, steering, tire, terrain_friction, handlers, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000513_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "295d75720b6b23b0e332b9dfa64fada69a4b0843c892fd88a2ba5df44f6ebe25"
+      ],
+      "python_hashes_before": [
+        "38748f66a19cfbf5b1c59724b70e2861e072a8ddbbbbd72ee163a5ca202b7f83"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_vehicle.py",
+          "ROS HMMWV constants, chassis, tires, terrain, driver arrow, and vehicle-state diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, vehicle, engine, transmission, drive, steering, tire, terrain_friction, handlers, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000513_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ros_hmmwv_vehicle_state_records.jsonl",
+  "spot_check": "mode=ros_vehicle t=0.2000 vehicle=HMMWV_Full engine=SHAFTS transmission=AUTOMATIC_SHAFTS drive=AWD steering=PITMAN_ARM tire=TMEASY terrain_friction=0.9 handlers=[clock,driver_inputs,vehicle_state] bodies=10 visible_bodies=10 links=0 all_physical_bodies_visible=True",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

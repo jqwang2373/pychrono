@@ -1,0 +1,25 @@
+{
+  "source": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch493.jsonl",
+  "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch493_singleturn.jsonl",
+  "manifest": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch493_singleturn_manifest.json",
+  "records_in": 3580,
+  "records_out": 3666,
+  "assistant_turns_preserved": true,
+  "assistant_content_multiset_preserved": true,
+  "split_input_records": 43,
+  "split_output_records": 129,
+  "per_record_split_manifest_entries": 43,
+  "strict_single_turn_records": 3666,
+  "system_think_tag_count": 0,
+  "errors": [],
+  "families_out": {
+    "api2nl": 986,
+    "nl2api": 986,
+    "nl2code": 986,
+    "repair": 493,
+    "simbench_code_modify": 43,
+    "simbench_code_repair": 43,
+    "simbench_singleturn_code": 129
+  },
+  "policy": "Each original three-assistant SimBench record is audited into exactly three standalone user/assistant records; assistant answers are byte-for-byte preserved."
+}

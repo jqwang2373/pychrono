@@ -1,0 +1,206 @@
+{
+  "batch": "batch397_symbolic_mass_spring_lattice",
+  "broad": {
+    "api_mentions": 201,
+    "changed_records": 7,
+    "constant_mentions": 5500,
+    "cue_mentions": 38,
+    "diagnostic_mentions": 751,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "lattice_mentions": 1078,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000417_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000417_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch397.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 1117,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/symbolic_mass_spring_lattice_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch396.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch396.jsonl",
+  "mix": {
+    "api_mentions": 201,
+    "changed_records": 7,
+    "constant_mentions": 5507,
+    "cue_mentions": 38,
+    "diagnostic_mentions": 751,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "lattice_mentions": 1078,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000417_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000417_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch397.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 1117,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_masses.py",
+          "lattice dimensions, source spring count, symbolic force gate, active spring diagnostics, all visible nodes, and TSDA coil samples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nodes, source_springs, sample_coils, active_springs, tip_mean_y, mass, k, d, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000417_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_masses.py",
+          "lattice dimensions, source spring count, symbolic force gate, active spring diagnostics, all visible nodes, and TSDA coil samples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nodes, source_springs, sample_coils, active_springs, tip_mean_y, mass, k, d, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000417_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_masses.py",
+          "lattice dimensions, source spring count, symbolic force gate, active spring diagnostics, all visible nodes, and TSDA coil samples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nodes, source_springs, sample_coils, active_springs, tip_mean_y, mass, k, d, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000417_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "2d5f43c97d1b41c81385f555b51b3310d1a7aca6b463bd515331b7246574c9bc"
+      ],
+      "python_hashes_before": [
+        "b540d4e7af8f2854cd51193fd838690c6227b5926ab154f59255eb6827dc8ebc"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_masses.py",
+          "lattice dimensions, source spring count, symbolic force gate, active spring diagnostics, all visible nodes, and TSDA coil samples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nodes, source_springs, sample_coils, active_springs, tip_mean_y, mass, k, d, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000417_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "adffaed77cb125e4679d79fbe9af365c6ca1ceff1ca381da75db5a7c598ab83f"
+      ],
+      "python_hashes_before": [
+        "b540d4e7af8f2854cd51193fd838690c6227b5926ab154f59255eb6827dc8ebc"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_masses.py",
+          "lattice dimensions, source spring count, symbolic force gate, active spring diagnostics, all visible nodes, and TSDA coil samples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nodes, source_springs, sample_coils, active_springs, tip_mean_y, mass, k, d, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000417_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "153a2e3750d9dbadc7532b4d005a6fdfa1fe33da03d87fe7f680f4e6627b1237"
+      ],
+      "python_hashes_before": [
+        "68a73d4b0412c5bc5767a27dbfc363ec51a6d85d848ac1b49486752941294ae1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_masses.py",
+          "lattice dimensions, source spring count, symbolic force gate, active spring diagnostics, all visible nodes, and TSDA coil samples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nodes, source_springs, sample_coils, active_springs, tip_mean_y, mass, k, d, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000417_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9546f2fd39b2195303d3b153b1c42d9b883d85d23b850004c4e395415e5f7488"
+      ],
+      "python_hashes_before": [
+        "ef3b6b43c7b1eef7c5970c95aea898e2524fda90a34ff04a9631edd6222e00d7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_masses.py",
+          "lattice dimensions, source spring count, symbolic force gate, active spring diagnostics, all visible nodes, and TSDA coil samples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nodes, source_springs, sample_coils, active_springs, tip_mean_y, mass, k, d, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000417_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/symbolic_mass_spring_lattice_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

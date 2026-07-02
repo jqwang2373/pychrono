@@ -1,0 +1,204 @@
+{
+  "batch": "batch207_coordinate_vector_distance_pendulum",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 124,
+    "distance_mentions": 143,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000207_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000207_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch207.jsonl",
+    "pendulum_mentions": 165,
+    "records": 3451,
+    "segment_mentions": 78,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 124,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/coordinate_vector_distance_pendulum_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch206.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch206.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 124,
+    "distance_mentions": 143,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000207_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000207_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch207.jsonl",
+    "pendulum_mentions": 165,
+    "records": 3580,
+    "segment_mentions": 78,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 124,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint.py",
+          "two mass spheres, anchor, distance links, mutable segment visuals, and length-error diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length-error, speed, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000207_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint.py",
+          "two mass spheres, anchor, distance links, mutable segment visuals, and length-error diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length-error, speed, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000207_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint.py",
+          "two mass spheres, anchor, distance links, mutable segment visuals, and length-error diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length-error, speed, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000207_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c1477155308859e8beb7f1762836851d20ccbf0abc6cb0f6e399bc8bfc12395b"
+      ],
+      "python_hashes_before": [
+        "2a682c0376173bf8548381cd903114668ed789e5fe30138eeb984b8e00020eca"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint.py",
+          "two mass spheres, anchor, distance links, mutable segment visuals, and length-error diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length-error, speed, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000207_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5d469b5973ca7ffb234cb1517ff6eeffa801ea84bf70e3462bf2b89471706730"
+      ],
+      "python_hashes_before": [
+        "2a682c0376173bf8548381cd903114668ed789e5fe30138eeb984b8e00020eca"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint.py",
+          "two mass spheres, anchor, distance links, mutable segment visuals, and length-error diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length-error, speed, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000207_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e57dde695fce201144ea32edc124d9130faf0912ac169ab5003b1465dc83cf08"
+      ],
+      "python_hashes_before": [
+        "68cda4081371b5ef30e172420da8d4ed411710e5a3804cf6f5788fbaaa6efd26"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint.py",
+          "two mass spheres, anchor, distance links, mutable segment visuals, and length-error diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length-error, speed, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000207_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d87b2e4046a3e9e38a141c8bb568e45fdff8f347d5632f91049ab5fd29ec5fa1"
+      ],
+      "python_hashes_before": [
+        "83ef039f4060a68ff43372bc4e4d4dd1e5f1f180cc56fa679e5175a1608fd14a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint.py",
+          "two mass spheres, anchor, distance links, mutable segment visuals, and length-error diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length-error, speed, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000207_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/coordinate_vector_distance_pendulum_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

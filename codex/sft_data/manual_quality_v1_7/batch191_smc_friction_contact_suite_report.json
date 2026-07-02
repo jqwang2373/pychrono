@@ -1,0 +1,202 @@
+{
+  "batch": "batch191_smc_friction_contact_suite",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 209,
+    "diagnostic_mentions": 155,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "friction_mentions": 246,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000191_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000191_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch191.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 136,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/smc_friction_contact_suite_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch190.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch190.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 209,
+    "diagnostic_mentions": 155,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "friction_mentions": 246,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000191_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000191_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch191.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 136,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_friction_tests.py",
+          "SMC contact material, walls, stairs, moving spheres, loaded sphere, rolling sphere, and sliding cube preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact count, motion, material, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000191_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_friction_tests.py",
+          "SMC contact material, walls, stairs, moving spheres, loaded sphere, rolling sphere, and sliding cube preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact count, motion, material, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000191_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_friction_tests.py",
+          "SMC contact material, walls, stairs, moving spheres, loaded sphere, rolling sphere, and sliding cube preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact count, motion, material, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000191_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "acf0c8dc3b16bb355b540b063ed58f40e7ec0bf765a2811e946b436cb87a2b97"
+      ],
+      "python_hashes_before": [
+        "e5dab86bc10785d603fa9325ae0c6a5e3e4c959b1ffbee0a0c6ab01c4e6f88cc"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_friction_tests.py",
+          "SMC contact material, walls, stairs, moving spheres, loaded sphere, rolling sphere, and sliding cube preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact count, motion, material, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000191_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "f2423cb86ee642b2238ff4f6d10df4c0e32e0284cdaae9c869c19fedc3ac5c24"
+      ],
+      "python_hashes_before": [
+        "e5dab86bc10785d603fa9325ae0c6a5e3e4c959b1ffbee0a0c6ab01c4e6f88cc"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_friction_tests.py",
+          "SMC contact material, walls, stairs, moving spheres, loaded sphere, rolling sphere, and sliding cube preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact count, motion, material, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000191_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "408016d890a06758989f8ee2323e34a4f82eafb45d6f6cba5eda981c9d9a44eb"
+      ],
+      "python_hashes_before": [
+        "3c406860b76a88455873e214feea7e1431abf3aac37a638cf3619df324f90fcd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_friction_tests.py",
+          "SMC contact material, walls, stairs, moving spheres, loaded sphere, rolling sphere, and sliding cube preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact count, motion, material, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000191_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4f50c54da2f2cdb3e6d80403eb29bc76eaf52284f78ac81e03d87594540a3f2a"
+      ],
+      "python_hashes_before": [
+        "7ef93f46063101c6832cb602ae19a8f24f33508c32b0398b0f8f9c6a6f7b4712"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_friction_tests.py",
+          "SMC contact material, walls, stairs, moving spheres, loaded sphere, rolling sphere, and sliding cube preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact count, motion, material, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000191_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/smc_friction_contact_suite_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

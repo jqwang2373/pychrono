@@ -1,0 +1,213 @@
+{
+  "batch": "batch480_symbolic_operation_summary",
+  "broad": {
+    "api_mentions": 83,
+    "changed_records": 7,
+    "constant_mentions": 3127,
+    "cue_mentions": 147,
+    "diagnostic_mentions": 2621,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 485,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000500_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000500_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch480.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 50,
+    "visual_mentions": 414,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/symbolic_operation_summary_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch479.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch479.jsonl",
+  "mix": {
+    "api_mentions": 83,
+    "changed_records": 7,
+    "constant_mentions": 3148,
+    "cue_mentions": 147,
+    "diagnostic_mentions": 2635,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 485,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000500_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000500_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch480.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 50,
+    "visual_mentions": 414,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_module_test.py",
+          "symbolic operation constants, category-bar visuals, reference plate, and pass-marker diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tests, wrong, u, source, delta, new_delete_balance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000500_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_module_test.py",
+          "symbolic operation constants, category-bar visuals, reference plate, and pass-marker diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tests, wrong, u, source, delta, new_delete_balance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000500_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_module_test.py",
+          "symbolic operation constants, category-bar visuals, reference plate, and pass-marker diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tests, wrong, u, source, delta, new_delete_balance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000500_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d96eeb0b3b62b5427f1d343902a704ce80351e789182a2a22f29f0182bcebcc5"
+      ],
+      "python_hashes_before": [
+        "a884a14497e6fa033b4a576a707258a562ba4cf75cb595fa01503f18cc6ffb3a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_module_test.py",
+          "symbolic operation constants, category-bar visuals, reference plate, and pass-marker diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tests, wrong, u, source, delta, new_delete_balance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000500_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "12c854f1e04b31e2d8b318067378cd30318a2455f00dd9b084491a650d1fe7db"
+      ],
+      "python_hashes_before": [
+        "a884a14497e6fa033b4a576a707258a562ba4cf75cb595fa01503f18cc6ffb3a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_module_test.py",
+          "symbolic operation constants, category-bar visuals, reference plate, and pass-marker diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tests, wrong, u, source, delta, new_delete_balance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000500_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "2710a8d024972a0138dcc3f53ad43f80045c5c662eb3c97c6763ee244fb5e57f"
+      ],
+      "python_hashes_before": [
+        "5d207f1e964a46c033f77de220478ef1fc41f5db511a0beb3db79f3ca1a0c2b0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_module_test.py",
+          "symbolic operation constants, category-bar visuals, reference plate, and pass-marker diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tests, wrong, u, source, delta, new_delete_balance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000500_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ad495d0f489d47b01a3087d358d8968da5f98524f71ffe3ea3a7c204d2a28904"
+      ],
+      "python_hashes_before": [
+        "26a5d0500511a44e57d6103869625505aea6a7be2dda41008d271f483d50e807"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_module_test.py",
+          "symbolic operation constants, category-bar visuals, reference plate, and pass-marker diagnostics preserved",
+          "actual visible body count resolved to 6 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tests, wrong, u, source, delta, new_delete_balance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000500_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/symbolic_operation_summary_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

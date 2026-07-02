@@ -1,0 +1,210 @@
+{
+  "batch": "batch369_ge_beam_3d_twist",
+  "broad": {
+    "api_mentions": 171,
+    "beam_mentions": 200,
+    "changed_records": 7,
+    "constant_mentions": 720,
+    "cue_mentions": 61,
+    "diagnostic_mentions": 329,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "load_mentions": 381,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000389_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000389_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch369.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 80,
+    "visual_mentions": 339,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ge_beam_3d_twist_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch368.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch368.jsonl",
+  "mix": {
+    "api_mentions": 171,
+    "beam_mentions": 200,
+    "changed_records": 7,
+    "constant_mentions": 720,
+    "cue_mentions": 61,
+    "diagnostic_mentions": 329,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "load_mentions": 381,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000389_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000389_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch369.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 80,
+    "visual_mentions": 339,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/geometrically_exact_beam_3d_test.py",
+          "GE beam constants, negative torque, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, L, E, radius, torque_z, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000389_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/geometrically_exact_beam_3d_test.py",
+          "GE beam constants, negative torque, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, L, E, radius, torque_z, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000389_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/geometrically_exact_beam_3d_test.py",
+          "GE beam constants, negative torque, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, L, E, radius, torque_z, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000389_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e642497417be0f298fca4bad769e61ec0863ee2936ee5be6a4daeaeb56807c22"
+      ],
+      "python_hashes_before": [
+        "bbcb4c004f7ae1497c9f6bc738c81b9ab2a585bb9204aa77b2bfe2385a3bc003"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/geometrically_exact_beam_3d_test.py",
+          "GE beam constants, negative torque, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, L, E, radius, torque_z, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000389_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "70e0757e67e88f037360b73dceff3507d229fad2df0c5167c10691cda99becb0"
+      ],
+      "python_hashes_before": [
+        "bbcb4c004f7ae1497c9f6bc738c81b9ab2a585bb9204aa77b2bfe2385a3bc003"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/geometrically_exact_beam_3d_test.py",
+          "GE beam constants, negative torque, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, L, E, radius, torque_z, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000389_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "be0d12e8b325917f7c3c1dbd267c01ba91cd69cf13f740d8215a5cd52e712cb0"
+      ],
+      "python_hashes_before": [
+        "d1345fabff0447eaa22f7c74b959d7eed0c7014f9209ddbb94e223b7d0e7cbe5"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/geometrically_exact_beam_3d_test.py",
+          "GE beam constants, negative torque, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, L, E, radius, torque_z, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000389_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "cd6f2c1f7b8a35c767f7c338aaa301c3a6b906c883196c781d6acd2e9f6f4b4c"
+      ],
+      "python_hashes_before": [
+        "9f8636724c59994cc3a27a89e26647d9155c6c6452a2e37662d545f0b239e312"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/geometrically_exact_beam_3d_test.py",
+          "GE beam constants, negative torque, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, L, E, radius, torque_z, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000389_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ge_beam_3d_twist_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

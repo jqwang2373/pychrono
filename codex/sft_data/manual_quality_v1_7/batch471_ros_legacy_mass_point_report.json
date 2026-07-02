@@ -1,0 +1,213 @@
+{
+  "batch": "batch471_ros_legacy_mass_point",
+  "broad": {
+    "api_mentions": 143,
+    "changed_records": 7,
+    "constant_mentions": 4707,
+    "cue_mentions": 110,
+    "diagnostic_mentions": 714,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 971,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000491_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000491_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch471.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 50,
+    "visual_mentions": 1111,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ros_legacy_mass_point_replay_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch470.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch470.jsonl",
+  "mix": {
+    "api_mentions": 143,
+    "changed_records": 7,
+    "constant_mentions": 4714,
+    "cue_mentions": 110,
+    "diagnostic_mentions": 714,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 971,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000491_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000491_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch471.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 50,
+    "visual_mentions": 1111,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_mass_point.py",
+          "ROS mass-point node, topic lists, spring-mass constants, command arrow, topic bars, and springNorm diagnostics preserved",
+          "actual visible body count kept at 10 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, mass, radius, k, d, springNorm, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000491_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_mass_point.py",
+          "ROS mass-point node, topic lists, spring-mass constants, command arrow, topic bars, and springNorm diagnostics preserved",
+          "actual visible body count kept at 10 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, mass, radius, k, d, springNorm, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000491_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_mass_point.py",
+          "ROS mass-point node, topic lists, spring-mass constants, command arrow, topic bars, and springNorm diagnostics preserved",
+          "actual visible body count kept at 10 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, mass, radius, k, d, springNorm, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000491_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "76f7f4e3d5f8f9c5c9c979ac3475aa1125e77c439574e9ea262265fd5d081cd1"
+      ],
+      "python_hashes_before": [
+        "40df32d02a38dd1ec318fab9be1a6af578e014eb2be26865d4cafa79397093c2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_mass_point.py",
+          "ROS mass-point node, topic lists, spring-mass constants, command arrow, topic bars, and springNorm diagnostics preserved",
+          "actual visible body count kept at 10 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, mass, radius, k, d, springNorm, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000491_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a5f60e634bf0b45a48166c80a880b1103e23b1655550d22e3e8a6f5846d4c23a"
+      ],
+      "python_hashes_before": [
+        "40df32d02a38dd1ec318fab9be1a6af578e014eb2be26865d4cafa79397093c2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_mass_point.py",
+          "ROS mass-point node, topic lists, spring-mass constants, command arrow, topic bars, and springNorm diagnostics preserved",
+          "actual visible body count kept at 10 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, mass, radius, k, d, springNorm, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000491_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c24c6007482d81f33fd156aa4337bc1ed06735a55be3515c77765cc536ada956"
+      ],
+      "python_hashes_before": [
+        "67e571811d0e88e80377879915f6d76f94bb0f79fc38984ce25d053705bf7f5b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_mass_point.py",
+          "ROS mass-point node, topic lists, spring-mass constants, command arrow, topic bars, and springNorm diagnostics preserved",
+          "actual visible body count kept at 10 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, mass, radius, k, d, springNorm, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000491_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2ed92d4a6fc925020e55480aeb4f6f6e99a90c2eee31ed06f6dc318f138b4622"
+      ],
+      "python_hashes_before": [
+        "133b6dc03a09c7c4cc6603eae1ceffacc737e315766922471b1f1550db232f67"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_mass_point.py",
+          "ROS mass-point node, topic lists, spring-mass constants, command arrow, topic bars, and springNorm diagnostics preserved",
+          "actual visible body count kept at 10 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, mass, radius, k, d, springNorm, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000491_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ros_legacy_mass_point_replay_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

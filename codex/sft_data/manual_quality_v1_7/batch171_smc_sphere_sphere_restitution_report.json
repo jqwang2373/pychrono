@@ -1,0 +1,206 @@
+{
+  "batch": "batch171_smc_sphere_sphere_restitution",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 268,
+    "diagnostic_mentions": 249,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "motion_mentions": 1087,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000171_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000171_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch171.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "sphere_mentions": 463,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 114,
+    "visual_mentions": 145,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/smc_sphere_sphere_restitution_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch170.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch170.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 268,
+    "diagnostic_mentions": 249,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "motion_mentions": 1087,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000171_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000171_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch171.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "sphere_mentions": 463,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 114,
+    "visual_mentions": 145,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_test.py",
+          "SMC material constants and three colliding sphere bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all physical/contact bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000171_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_test.py",
+          "SMC material constants and three colliding sphere bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all physical/contact bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000171_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_test.py",
+          "SMC material constants and three colliding sphere bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all physical/contact bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000171_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "276e0abf5c58668f975b0ccb125848595a1274ed7180dded6f35aa7d150bcf94"
+      ],
+      "python_hashes_before": [
+        "4b68cb29f3190dd040fe71fb4835a8c11c8b4b4d032f327f54074de8ae37ca92"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_test.py",
+          "SMC material constants and three colliding sphere bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all physical/contact bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000171_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "88439283bba5ac090fcae9e7a149940ec006ce009a3e2900ecc7009690273c8d"
+      ],
+      "python_hashes_before": [
+        "4b68cb29f3190dd040fe71fb4835a8c11c8b4b4d032f327f54074de8ae37ca92"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_test.py",
+          "SMC material constants and three colliding sphere bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all physical/contact bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000171_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e97a54ac63f3e93d8b44276ba0767062c071540d495bcfe98d53f104b608d908"
+      ],
+      "python_hashes_before": [
+        "2b5f7ad87f8e6b9eeba20d0b8282bdfcc820d144cf99353983a374c98c3aaed8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_test.py",
+          "SMC material constants and three colliding sphere bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all physical/contact bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000171_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ba32e12df98221f480048c9ff3b82a6732e9c1d5ce6a55ecaa787174d7473293"
+      ],
+      "python_hashes_before": [
+        "e0920d97c3422e1d84df244619f8086800776426b631d2b3b9f9d2b267ba5870"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_test.py",
+          "SMC material constants and three colliding sphere bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all physical/contact bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000171_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/smc_sphere_sphere_restitution_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

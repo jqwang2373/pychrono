@@ -1,0 +1,212 @@
+{
+  "batch": "batch296_sphere_triangle_solver_compare",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 340,
+    "diagnostic_mentions": 206,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "group_mentions": 301,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 241,
+    "motion_mentions": 174,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000296_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000296_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch296.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "sphere_mentions": 418,
+    "template_residue_mentions": 0,
+    "triangle_mentions": 141,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 143,
+    "visual_mentions": 177,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/sphere_triangle_solver_compare_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch295.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch295.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 340,
+    "diagnostic_mentions": 206,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "group_mentions": 301,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 241,
+    "motion_mentions": 174,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000296_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000296_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch296.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "sphere_mentions": 418,
+    "template_residue_mentions": 0,
+    "triangle_mentions": 141,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 143,
+    "visual_mentions": 177,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sphere_triangle_test2.py",
+          "SMC system, Bullet collision, contact material, two floor groups, triangle mesh overlays, markers, and striped sphere piles preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "left/right height, speed/spin, position norm, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000296_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sphere_triangle_test2.py",
+          "SMC system, Bullet collision, contact material, two floor groups, triangle mesh overlays, markers, and striped sphere piles preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "left/right height, speed/spin, position norm, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000296_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sphere_triangle_test2.py",
+          "SMC system, Bullet collision, contact material, two floor groups, triangle mesh overlays, markers, and striped sphere piles preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "left/right height, speed/spin, position norm, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000296_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0d098999c9e01c54b9e20a53c8b936cc911c1e7257cf581e2db682b860ba3a29"
+      ],
+      "python_hashes_before": [
+        "9e4fa6d768d6ba229705abffe7c5a8a71af3eac2ba817e4c536e83584c82946e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sphere_triangle_test2.py",
+          "SMC system, Bullet collision, contact material, two floor groups, triangle mesh overlays, markers, and striped sphere piles preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "left/right height, speed/spin, position norm, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000296_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d56369e957aa87635bee341a45d07e1e0aa5b850a62eb635ccc7a0cf12cff253"
+      ],
+      "python_hashes_before": [
+        "9e4fa6d768d6ba229705abffe7c5a8a71af3eac2ba817e4c536e83584c82946e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sphere_triangle_test2.py",
+          "SMC system, Bullet collision, contact material, two floor groups, triangle mesh overlays, markers, and striped sphere piles preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "left/right height, speed/spin, position norm, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000296_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "3cd9ac7d4e83f454575a7b89cfb8c2b16142218cafff5e2282f37bded0147946"
+      ],
+      "python_hashes_before": [
+        "fecde00a2b4e528a705c9f06fb481ad4d23cc9bd7e6484cfa76cd64d4b6a03d3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sphere_triangle_test2.py",
+          "SMC system, Bullet collision, contact material, two floor groups, triangle mesh overlays, markers, and striped sphere piles preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "left/right height, speed/spin, position norm, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000296_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "91eed6f028723a1f3780b9cfc253b655970e276f2f75ae546eb49f17d7931f7a"
+      ],
+      "python_hashes_before": [
+        "a5a4e4284befa02edcb5e31d504574e755954062ec27178d106c12d10d06d877"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/sphere_triangle_test2.py",
+          "SMC system, Bullet collision, contact material, two floor groups, triangle mesh overlays, markers, and striped sphere piles preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "left/right height, speed/spin, position norm, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000296_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/sphere_triangle_solver_compare_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

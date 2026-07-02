@@ -1,0 +1,292 @@
+{
+  "batch": "batch114_rigid_body_bushing_launch",
+  "broad": {
+    "bushing_mentions": 142,
+    "changed_records": 7,
+    "diagnostic_mentions": 136,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000114_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000114_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch114.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 139,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch113.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch113.jsonl",
+  "mix": {
+    "bushing_mentions": 142,
+    "changed_records": 7,
+    "diagnostic_mentions": 136,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000114_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000114_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch114.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 139,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "a33404488aa502c810933232f395cb0b56000cd0",
+      "assistant_hash_before": "71a7cae562fc523443007839924dacf5b5a6e68e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid-body bushing launch",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkBushing, ChMatrix66d, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses ChLinkBushing for the physical spring-damper force and keeps TSDA as zero-force coil visualization",
+          "ensures every created body is visible: fixed frame and moving box",
+          "checks y, vy, bushing force sign convention, model body force, force error, energy proxy, maxima, visual spring length/force, body/link counts, tags, and visibility",
+          "removes unrelated vehicle-route residue, plus-N residue, stale source metadata, and display-only spring physics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000114_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "de9051bf8dbd891c4942b797f8fe15e175786e40",
+      "assistant_hash_before": "ff1bb0b79d9e0a695d9c6defec7c849aa5fb5fdd",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid-body bushing launch",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkBushing, ChMatrix66d, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses ChLinkBushing for the physical spring-damper force and keeps TSDA as zero-force coil visualization",
+          "ensures every created body is visible: fixed frame and moving box",
+          "checks y, vy, bushing force sign convention, model body force, force error, energy proxy, maxima, visual spring length/force, body/link counts, tags, and visibility",
+          "removes unrelated vehicle-route residue, plus-N residue, stale source metadata, and display-only spring physics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000114_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "8b2e1ed8da670e02e6f9c6bd01e4f77517db3b74",
+      "assistant_hash_before": "d610b21c73756df8bad22008b465779f7397a5e4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid-body bushing launch",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkBushing, ChMatrix66d, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses ChLinkBushing for the physical spring-damper force and keeps TSDA as zero-force coil visualization",
+          "ensures every created body is visible: fixed frame and moving box",
+          "checks y, vy, bushing force sign convention, model body force, force error, energy proxy, maxima, visual spring length/force, body/link counts, tags, and visibility",
+          "removes unrelated vehicle-route residue, plus-N residue, stale source metadata, and display-only spring physics",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000114_03_nl2api_weak",
+      "python_hashes_after": [
+        "4f99c9ae13071c60708f24185422993920697882"
+      ],
+      "python_hashes_before": [
+        "79378aac98dcbc2f4e4f7c15443646a4ce9a3a46"
+      ]
+    },
+    {
+      "assistant_hash_after": "3cd7da606f316de0afdc407d803b59eed55f7e75",
+      "assistant_hash_before": "3bf5510f30f0605e92d508da81e85dda2820309f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid-body bushing launch",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkBushing, ChMatrix66d, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses ChLinkBushing for the physical spring-damper force and keeps TSDA as zero-force coil visualization",
+          "ensures every created body is visible: fixed frame and moving box",
+          "checks y, vy, bushing force sign convention, model body force, force error, energy proxy, maxima, visual spring length/force, body/link counts, tags, and visibility",
+          "removes unrelated vehicle-route residue, plus-N residue, stale source metadata, and display-only spring physics",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000114_04_nl2api_precise",
+      "python_hashes_after": [
+        "4f99c9ae13071c60708f24185422993920697882"
+      ],
+      "python_hashes_before": [
+        "79378aac98dcbc2f4e4f7c15443646a4ce9a3a46"
+      ]
+    },
+    {
+      "assistant_hash_after": "9cfe5f6e843b45be28af2aca19c56af50d9d426d",
+      "assistant_hash_before": "4b799522f53fb1a94cf4052293d9ddf4b0f2baa0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid-body bushing launch",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkBushing, ChMatrix66d, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses ChLinkBushing for the physical spring-damper force and keeps TSDA as zero-force coil visualization",
+          "ensures every created body is visible: fixed frame and moving box",
+          "checks y, vy, bushing force sign convention, model body force, force error, energy proxy, maxima, visual spring length/force, body/link counts, tags, and visibility",
+          "removes unrelated vehicle-route residue, plus-N residue, stale source metadata, and display-only spring physics",
+          "the runnable code exposes bushing force-law diagnostics and visible-body diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000114_05_nl2code_weak",
+      "python_hashes_after": [
+        "ea8ebfc0488b418008ae358da3f5a87fc3adc570"
+      ],
+      "python_hashes_before": [
+        "e51c98e106668e0e680eeebf7c519646fe429beb"
+      ]
+    },
+    {
+      "assistant_hash_after": "b74afe04fa1740976c0fb3e359f590e76164c4ef",
+      "assistant_hash_before": "683cf2cb6b370dea97a68ffad4378fced58e0fe1",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid-body bushing launch",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkBushing, ChMatrix66d, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses ChLinkBushing for the physical spring-damper force and keeps TSDA as zero-force coil visualization",
+          "ensures every created body is visible: fixed frame and moving box",
+          "checks y, vy, bushing force sign convention, model body force, force error, energy proxy, maxima, visual spring length/force, body/link counts, tags, and visibility",
+          "removes unrelated vehicle-route residue, plus-N residue, stale source metadata, and display-only spring physics",
+          "the runnable code exposes bushing force-law diagnostics and visible-body diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000114_06_nl2code_precise",
+      "python_hashes_after": [
+        "1b73a1c5afe95b836087b1df0c9dfbdbc7deca26"
+      ],
+      "python_hashes_before": [
+        "e671317dd491546836f6ab7b253a8a77a4bbd80d"
+      ]
+    },
+    {
+      "assistant_hash_after": "9bd431fd2c8668cac7fba19962abfc5f3c257fc6",
+      "assistant_hash_before": "3ae9636125f729f4f47683140e69484c2d2f64a2",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono rigid-body bushing launch",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkBushing, ChMatrix66d, ChLinkTSDA, ChVisualShapeSpring, and ChVisualSystemIrrlicht correctly",
+          "uses ChLinkBushing for the physical spring-damper force and keeps TSDA as zero-force coil visualization",
+          "ensures every created body is visible: fixed frame and moving box",
+          "checks y, vy, bushing force sign convention, model body force, force error, energy proxy, maxima, visual spring length/force, body/link counts, tags, and visibility",
+          "removes unrelated vehicle-route residue, plus-N residue, stale source metadata, and display-only spring physics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000114_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

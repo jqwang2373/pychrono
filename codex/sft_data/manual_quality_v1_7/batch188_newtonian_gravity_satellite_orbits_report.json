@@ -1,0 +1,202 @@
+{
+  "batch": "batch188_newtonian_gravity_satellite_orbits",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 90,
+    "energy_mentions": 73,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000188_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000188_06_nl2code_precise"
+    ],
+    "orbit_mentions": 85,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch188.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 140,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/newtonian_gravity_orbits_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch187.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch187.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 90,
+    "energy_mentions": 73,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000188_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000188_06_nl2code_precise"
+    ],
+    "orbit_mentions": 85,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch188.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 140,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/connector_gravity_system.py",
+          "central star, four satellite visuals, zero Chrono gravity, and RK4 Newtonian state update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "orbit radius, exact-position, energy, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000188_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/connector_gravity_system.py",
+          "central star, four satellite visuals, zero Chrono gravity, and RK4 Newtonian state update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "orbit radius, exact-position, energy, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000188_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/connector_gravity_system.py",
+          "central star, four satellite visuals, zero Chrono gravity, and RK4 Newtonian state update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "orbit radius, exact-position, energy, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000188_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ab22ea0cf79d0f6f25f1696ee332f721abf00eecfce8d472302038fb1fa2cf1f"
+      ],
+      "python_hashes_before": [
+        "a733b92a5a60bc68b7479b5c0286fd3c8def1b51688c506a274b1b31d469c282"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/connector_gravity_system.py",
+          "central star, four satellite visuals, zero Chrono gravity, and RK4 Newtonian state update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "orbit radius, exact-position, energy, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000188_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "cd07d7c324d8fc1c5e03c51f33d004eee456620b4de4e5978753d2dfbafb7dc8"
+      ],
+      "python_hashes_before": [
+        "a733b92a5a60bc68b7479b5c0286fd3c8def1b51688c506a274b1b31d469c282"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/connector_gravity_system.py",
+          "central star, four satellite visuals, zero Chrono gravity, and RK4 Newtonian state update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "orbit radius, exact-position, energy, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000188_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d83ea550526e736d50d531e28f889df6e7a09bbae2479a71504a1410d445beb2"
+      ],
+      "python_hashes_before": [
+        "bf16b019ec2ee735aa175b11b085d0f2c1916e479bb25bace0d7b885461bbf70"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/connector_gravity_system.py",
+          "central star, four satellite visuals, zero Chrono gravity, and RK4 Newtonian state update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "orbit radius, exact-position, energy, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000188_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6f674b919f8934f5c0fb5f932dcca654795ac7d2cad4a9eae566be22f7499394"
+      ],
+      "python_hashes_before": [
+        "1471ec107cfc4c8aeb9d4d53b9d3e992a41098f588c0d3312c683fc21689166d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/connector_gravity_system.py",
+          "central star, four satellite visuals, zero Chrono gravity, and RK4 Newtonian state update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "orbit radius, exact-position, energy, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000188_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/newtonian_gravity_orbits_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

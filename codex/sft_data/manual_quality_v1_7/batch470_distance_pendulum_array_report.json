@@ -1,0 +1,213 @@
+{
+  "batch": "batch470_distance_pendulum_array",
+  "broad": {
+    "api_mentions": 139,
+    "changed_records": 7,
+    "constant_mentions": 1243,
+    "cue_mentions": 103,
+    "diagnostic_mentions": 641,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1033,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000490_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000490_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch470.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 46,
+    "visual_mentions": 605,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ten_distance_pendulums_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch469.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch469.jsonl",
+  "mix": {
+    "api_mentions": 139,
+    "changed_records": 7,
+    "constant_mentions": 1243,
+    "cue_mentions": 103,
+    "diagnostic_mentions": 641,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1033,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000490_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000490_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch470.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 46,
+    "visual_mentions": 605,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pytest_example.py",
+          "Distance pendulum constants, anchor/mass row, ChLinkDistance constraints, and range diagnostics preserved",
+          "actual visible body count kept at 31 with links kept at 10",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nPendulums, L, mass, omegaInit, yRange, distanceRange, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000490_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pytest_example.py",
+          "Distance pendulum constants, anchor/mass row, ChLinkDistance constraints, and range diagnostics preserved",
+          "actual visible body count kept at 31 with links kept at 10",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nPendulums, L, mass, omegaInit, yRange, distanceRange, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000490_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pytest_example.py",
+          "Distance pendulum constants, anchor/mass row, ChLinkDistance constraints, and range diagnostics preserved",
+          "actual visible body count kept at 31 with links kept at 10",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nPendulums, L, mass, omegaInit, yRange, distanceRange, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000490_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "acb1ad3ab39bb0a0c567c1605ed7d13c52ea8dd58e4b9ef85899ceedd7ff22a1"
+      ],
+      "python_hashes_before": [
+        "c4c36569774b1938600477a6aef94e12f3b0d172fbd4e9b7acbdb7191090459e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pytest_example.py",
+          "Distance pendulum constants, anchor/mass row, ChLinkDistance constraints, and range diagnostics preserved",
+          "actual visible body count kept at 31 with links kept at 10",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nPendulums, L, mass, omegaInit, yRange, distanceRange, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000490_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d444214b4a3ac7e4799712e55ca5afcffe1f0802512f19450dfb875ff2750a6a"
+      ],
+      "python_hashes_before": [
+        "c4c36569774b1938600477a6aef94e12f3b0d172fbd4e9b7acbdb7191090459e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pytest_example.py",
+          "Distance pendulum constants, anchor/mass row, ChLinkDistance constraints, and range diagnostics preserved",
+          "actual visible body count kept at 31 with links kept at 10",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nPendulums, L, mass, omegaInit, yRange, distanceRange, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000490_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "50027d4e0cf18487c823305afd0fe4efb1942b5bad8637aba10211cc53f28000"
+      ],
+      "python_hashes_before": [
+        "325be58b1b389006ad0b1cf128accf5d8bd0b7de4d441702d49e0822311b6058"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pytest_example.py",
+          "Distance pendulum constants, anchor/mass row, ChLinkDistance constraints, and range diagnostics preserved",
+          "actual visible body count kept at 31 with links kept at 10",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nPendulums, L, mass, omegaInit, yRange, distanceRange, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000490_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1fd9e55e051021f4fc5aa814707a4f12cf2967aa28460e548060f2d43022f161"
+      ],
+      "python_hashes_before": [
+        "dbf256dadb93cffece5ec60407b3a7bf756b3fffe261786f1b48d5f400cf5ede"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pytest_example.py",
+          "Distance pendulum constants, anchor/mass row, ChLinkDistance constraints, and range diagnostics preserved",
+          "actual visible body count kept at 31 with links kept at 10",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nPendulums, L, mass, omegaInit, yRange, distanceRange, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000490_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ten_distance_pendulums_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,52 @@
+{
+  "bad_source_counts": {},
+  "code_records": 40,
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "expected_sources": 20,
+  "families": {
+    "api2nl": 40,
+    "nl2api": 40,
+    "nl2code": 40,
+    "repair": 20
+  },
+  "input_records": 140,
+  "missing_no_vis_in_code_records": [],
+  "missing_think": 0,
+  "output_records": 140,
+  "provenance_hits": 0,
+  "source_counts": {
+    "pychrono_demos/ports/dispy_parameter_variation_example.py": 7,
+    "pychrono_demos/ports/genetic_optimization_example.py": 7,
+    "pychrono_demos/ports/graphics_data_example.py": 7,
+    "pychrono_demos/ports/interactive_tutorial.py": 7,
+    "pychrono_demos/ports/interface_test.py": 7,
+    "pychrono_demos/ports/matrix_container_test.py": 7,
+    "pychrono_demos/ports/minimize_example.py": 7,
+    "pychrono_demos/ports/mouse_interaction_example.py": 7,
+    "pychrono_demos/ports/multiprocessing_test.py": 7,
+    "pychrono_demos/ports/ngsolve_geometry.py": 7,
+    "pychrono_demos/ports/ngsolve_occ_geometry.py": 7,
+    "pychrono_demos/ports/openai_gym_interface_test.py": 7,
+    "pychrono_demos/ports/openai_gym_nlink_advanced.py": 7,
+    "pychrono_demos/ports/openvr_engine.py": 7,
+    "pychrono_demos/ports/parts_ates_moving.py": 7,
+    "pychrono_demos/ports/performance_multithreading_ng.py": 7,
+    "pychrono_demos/ports/plot_sensor_examples.py": 7,
+    "pychrono_demos/ports/plot_sensor_test.py": 7,
+    "pychrono_demos/ports/shape_optimization.py": 7,
+    "pychrono_demos/ports/simulate_interactively.py": 7
+  },
+  "sources": 20,
+  "strengths": {
+    "mixed": 20,
+    "precise": 60,
+    "weak": 60
+  },
+  "unique_assistants": 140,
+  "unique_code_blocks": 40,
+  "unique_think_blocks": 140,
+  "unique_user_prompts": 140
+}

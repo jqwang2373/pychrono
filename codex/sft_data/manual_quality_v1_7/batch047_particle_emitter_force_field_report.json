@@ -1,0 +1,329 @@
+{
+  "broad": {
+    "accumulator_mentions": 139,
+    "bullet_mentions": 25,
+    "callback_mentions": 91,
+    "changed_records": 7,
+    "convex_creator_mentions": 40,
+    "diagnostic_mentions": 337,
+    "emitter_mentions": 54,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_equation_mentions": 131,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch047.jsonl",
+    "pair_loop_mentions": 79,
+    "records": 3451,
+    "reservoir_mentions": 65,
+    "self_judge_passes": 7,
+    "system_mentions": 36,
+    "template_residue_mentions": 0,
+    "visual_mentions": 137,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0,
+    "zero_gravity_mentions": 67
+  },
+  "mix": {
+    "accumulator_mentions": 139,
+    "bullet_mentions": 25,
+    "callback_mentions": 91,
+    "changed_records": 7,
+    "convex_creator_mentions": 40,
+    "diagnostic_mentions": 337,
+    "emitter_mentions": 54,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_equation_mentions": 131,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch047.jsonl",
+    "pair_loop_mentions": 79,
+    "records": 3580,
+    "reservoir_mentions": 65,
+    "self_judge_passes": 7,
+    "system_mentions": 36,
+    "template_residue_mentions": 0,
+    "visual_mentions": 137,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0,
+    "zero_gravity_mentions": 67
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "e90ccf231af138f2089961eeb1ad1086b70746e9",
+      "assistant_hash_before": "7ae390b2adf7bf5142c8bb5b9e7d4d0d0071672a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC, Bullet collision, zero gravity, and PSOR iterations as the emitter-force-field setup",
+          "keeps particle creation through ChParticleEmitter and ChRandomShapeCreatorConvexHulls",
+          "includes a real ChRandomShapeCreator_AddBodyCallback that prepares visual, collision, gyro, accumulator, and callback-count behavior",
+          "uses AddAccumulator, EmptyAccumulator, and AccumulateForce for the custom force field rather than relying on gravity or contact alone",
+          "states the softened pairwise force equation and equal/opposite force application",
+          "requires visible seed and emitted convex-hull bodies",
+          "checks body_count, created_particles, callback_created, reservoir, pair_count, min_pair_distance, max_attraction_force, kinetic_energy, avg_speed, and zero gravity in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000047_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "46d1e9fd10fc6f2fa2ae842f64baa4c006a01b2f",
+      "assistant_hash_before": "aaabc74531993a74d7e738289d9cd9aa23bd3317",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC, Bullet collision, zero gravity, and PSOR iterations as the emitter-force-field setup",
+          "keeps particle creation through ChParticleEmitter and ChRandomShapeCreatorConvexHulls",
+          "includes a real ChRandomShapeCreator_AddBodyCallback that prepares visual, collision, gyro, accumulator, and callback-count behavior",
+          "uses AddAccumulator, EmptyAccumulator, and AccumulateForce for the custom force field rather than relying on gravity or contact alone",
+          "states the softened pairwise force equation and equal/opposite force application",
+          "requires visible seed and emitted convex-hull bodies",
+          "checks body_count, created_particles, callback_created, reservoir, pair_count, min_pair_distance, max_attraction_force, kinetic_energy, avg_speed, and zero gravity in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000047_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "6e9cbfc770de7877db0baf1129f147aa8e4e46b0",
+      "assistant_hash_before": "0026ee0cdc02fb8ce464a03916851dd08cade0ac",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC, Bullet collision, zero gravity, and PSOR iterations as the emitter-force-field setup",
+          "keeps particle creation through ChParticleEmitter and ChRandomShapeCreatorConvexHulls",
+          "includes a real ChRandomShapeCreator_AddBodyCallback that prepares visual, collision, gyro, accumulator, and callback-count behavior",
+          "uses AddAccumulator, EmptyAccumulator, and AccumulateForce for the custom force field rather than relying on gravity or contact alone",
+          "states the softened pairwise force equation and equal/opposite force application",
+          "requires visible seed and emitted convex-hull bodies",
+          "checks body_count, created_particles, callback_created, reservoir, pair_count, min_pair_distance, max_attraction_force, kinetic_energy, avg_speed, and zero gravity in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000047_03_nl2api_weak",
+      "python_hashes_after": [
+        "cc68ed493f715e7400482bb8d6b76d019364373d"
+      ],
+      "python_hashes_before": [
+        "29f9fe87b71f3a05cce998a492e4c429b1dcbbf3"
+      ]
+    },
+    {
+      "assistant_hash_after": "abc3318eb5886811091a92afc00c909fdcb7bfa2",
+      "assistant_hash_before": "c201c309f92fe96a0e6f2e72b8972a62540b7104",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC, Bullet collision, zero gravity, and PSOR iterations as the emitter-force-field setup",
+          "keeps particle creation through ChParticleEmitter and ChRandomShapeCreatorConvexHulls",
+          "includes a real ChRandomShapeCreator_AddBodyCallback that prepares visual, collision, gyro, accumulator, and callback-count behavior",
+          "uses AddAccumulator, EmptyAccumulator, and AccumulateForce for the custom force field rather than relying on gravity or contact alone",
+          "states the softened pairwise force equation and equal/opposite force application",
+          "requires visible seed and emitted convex-hull bodies",
+          "checks body_count, created_particles, callback_created, reservoir, pair_count, min_pair_distance, max_attraction_force, kinetic_energy, avg_speed, and zero gravity in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000047_04_nl2api_precise",
+      "python_hashes_after": [
+        "cc68ed493f715e7400482bb8d6b76d019364373d"
+      ],
+      "python_hashes_before": [
+        "29f9fe87b71f3a05cce998a492e4c429b1dcbbf3"
+      ]
+    },
+    {
+      "assistant_hash_after": "e12e7653680ddf4cb293cd2200c23418103815c4",
+      "assistant_hash_before": "82fb780e2a15b0b54469eff80d4ee8de3f20f421",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC, Bullet collision, zero gravity, and PSOR iterations as the emitter-force-field setup",
+          "keeps particle creation through ChParticleEmitter and ChRandomShapeCreatorConvexHulls",
+          "includes a real ChRandomShapeCreator_AddBodyCallback that prepares visual, collision, gyro, accumulator, and callback-count behavior",
+          "uses AddAccumulator, EmptyAccumulator, and AccumulateForce for the custom force field rather than relying on gravity or contact alone",
+          "states the softened pairwise force equation and equal/opposite force application",
+          "requires visible seed and emitted convex-hull bodies",
+          "checks body_count, created_particles, callback_created, reservoir, pair_count, min_pair_distance, max_attraction_force, kinetic_energy, avg_speed, and zero gravity in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000047_05_nl2code_weak",
+      "python_hashes_after": [
+        "ed975d171d865ed474c0109f2489776dc579900c"
+      ],
+      "python_hashes_before": [
+        "ed975d171d865ed474c0109f2489776dc579900c"
+      ]
+    },
+    {
+      "assistant_hash_after": "50fcf86cff6519d07590d87a030a835c4419407a",
+      "assistant_hash_before": "8a4aa0299a3fd83b9a63ef1678b4675d7da4af22",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC, Bullet collision, zero gravity, and PSOR iterations as the emitter-force-field setup",
+          "keeps particle creation through ChParticleEmitter and ChRandomShapeCreatorConvexHulls",
+          "includes a real ChRandomShapeCreator_AddBodyCallback that prepares visual, collision, gyro, accumulator, and callback-count behavior",
+          "uses AddAccumulator, EmptyAccumulator, and AccumulateForce for the custom force field rather than relying on gravity or contact alone",
+          "states the softened pairwise force equation and equal/opposite force application",
+          "requires visible seed and emitted convex-hull bodies",
+          "checks body_count, created_particles, callback_created, reservoir, pair_count, min_pair_distance, max_attraction_force, kinetic_energy, avg_speed, and zero gravity in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000047_06_nl2code_precise",
+      "python_hashes_after": [
+        "f612649dd8e46ac2855c9ffbaa3f2918eefb1889"
+      ],
+      "python_hashes_before": [
+        "f612649dd8e46ac2855c9ffbaa3f2918eefb1889"
+      ]
+    },
+    {
+      "assistant_hash_after": "875bfbb7cedc044bb2b03511d424c15918d109fa",
+      "assistant_hash_before": "de43cc7716328cda85fe51bd0dfa2f6a93f918c1",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC, Bullet collision, zero gravity, and PSOR iterations as the emitter-force-field setup",
+          "keeps particle creation through ChParticleEmitter and ChRandomShapeCreatorConvexHulls",
+          "includes a real ChRandomShapeCreator_AddBodyCallback that prepares visual, collision, gyro, accumulator, and callback-count behavior",
+          "uses AddAccumulator, EmptyAccumulator, and AccumulateForce for the custom force field rather than relying on gravity or contact alone",
+          "states the softened pairwise force equation and equal/opposite force application",
+          "requires visible seed and emitted convex-hull bodies",
+          "checks body_count, created_particles, callback_created, reservoir, pair_count, min_pair_distance, max_attraction_force, kinetic_energy, avg_speed, and zero gravity in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000047_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000047_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000047_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000047_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000047_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000047_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000047_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000047_07_repair_mixed"
+  ]
+}

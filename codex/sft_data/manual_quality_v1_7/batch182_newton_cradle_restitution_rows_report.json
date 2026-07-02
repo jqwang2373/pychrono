@@ -1,0 +1,206 @@
+{
+  "batch": "batch182_newton_cradle_restitution_rows",
+  "broad": {
+    "body_mentions": 160,
+    "changed_records": 7,
+    "contact_mentions": 138,
+    "diagnostic_mentions": 81,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 25,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000182_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000182_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch182.jsonl",
+    "records": 3451,
+    "row_mentions": 411,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 97,
+    "visual_mentions": 117,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/newtons_cradle_restitution_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch181.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch181.jsonl",
+  "mix": {
+    "body_mentions": 160,
+    "changed_records": 7,
+    "contact_mentions": 138,
+    "diagnostic_mentions": 81,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 28,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000182_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000182_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch182.jsonl",
+    "records": 3580,
+    "row_mentions": 411,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 97,
+    "visual_mentions": 117,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/newtons_cradle_restitution.py",
+          "row-specific restitution materials and contact-enabled visible spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added with all created physical bodies visible"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000182_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/newtons_cradle_restitution.py",
+          "row-specific restitution materials and contact-enabled visible spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added with all created physical bodies visible"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000182_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/newtons_cradle_restitution.py",
+          "row-specific restitution materials and contact-enabled visible spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added with all created physical bodies visible"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000182_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5c6d4f03d13081333dac651992be0931fc1b4d4c686b3c5ea15a95c9b7195430"
+      ],
+      "python_hashes_before": [
+        "b884f8cc32768c25b0aaec370500e227a8cccbed675c28ddf125ba102be41864"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/newtons_cradle_restitution.py",
+          "row-specific restitution materials and contact-enabled visible spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added with all created physical bodies visible"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000182_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "58079aa594a240b6a4f99e563480344ba77603a8b8facd425630b9a0827cd545"
+      ],
+      "python_hashes_before": [
+        "b884f8cc32768c25b0aaec370500e227a8cccbed675c28ddf125ba102be41864"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/newtons_cradle_restitution.py",
+          "row-specific restitution materials and contact-enabled visible spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added with all created physical bodies visible"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000182_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "6108272c829805dd6324ec6137366e8c464d89cb5755964a9dd6b5fcd5b71bf4"
+      ],
+      "python_hashes_before": [
+        "6c0f5df53ecdf514f95c22b758f002348aa7dca7949cacaa9d1d81a020c00647"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/newtons_cradle_restitution.py",
+          "row-specific restitution materials and contact-enabled visible spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added with all created physical bodies visible"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000182_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4a98ddce15a287743fbb38217fa379265b89c9d8d19ca3821cfb3d4ec9be0ce0"
+      ],
+      "python_hashes_before": [
+        "25677cfb3165b02ae1c15a276641f182e1571b6ae008e46215457f7d50dcd305"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/newtons_cradle_restitution.py",
+          "row-specific restitution materials and contact-enabled visible spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added with all created physical bodies visible"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000182_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/newtons_cradle_restitution_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,293 @@
+{
+  "batch": "batch091_vehicle_hmmwv_scm_deformable_patch",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 408,
+    "driver_input_mentions": 426,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "hmmwv_mentions": 297,
+    "local_source_mentions": 27,
+    "manual_batch_records": 7,
+    "moving_patch_mentions": 166,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch091.jsonl",
+    "records": 3451,
+    "scm_mentions": 405,
+    "self_judge_passes": 7,
+    "soil_mentions": 284,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 270,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch090.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch090.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 408,
+    "driver_input_mentions": 426,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "hmmwv_mentions": 297,
+    "local_source_mentions": 27,
+    "manual_batch_records": 7,
+    "moving_patch_mentions": 166,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch091.jsonl",
+    "records": 3580,
+    "scm_mentions": 405,
+    "self_judge_passes": 7,
+    "soil_mentions": 284,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 270,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "dd146cec4a77921c27da7c7557a2d33175877895",
+      "assistant_hash_before": "c2755f4a3de31e34593960e06e812d951186ee1e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV plus SCMTerrain content",
+          "uses the local vehicle/terrains/scm.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, guarded AddMovingPatch, SetPlotType, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves the source vehicle pose, tire type, SCM grid, Bekker/Mohr/Janosi soil constants, sinkage plot range, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: HMMWV mesh parts, SCM sinkage terrain, chase camera, skybox, and directional light",
+          "checks mass, pose, speed, maximum speed, minimum chassis z, throttle, steering, braking, SCM grid, soil constants, plot mode, moving-patch support, and moving-patch error",
+          "removes generic vehicle-control residue, placeholder NL2API sketches, stale external source metadata, and the broad vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000091_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "a2d2453173613e87437b9e10d1362f4e1f619a6d",
+      "assistant_hash_before": "c205b8a001c33b9daffaf1ce8863a5f24c34999f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV plus SCMTerrain content",
+          "uses the local vehicle/terrains/scm.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, guarded AddMovingPatch, SetPlotType, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves the source vehicle pose, tire type, SCM grid, Bekker/Mohr/Janosi soil constants, sinkage plot range, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: HMMWV mesh parts, SCM sinkage terrain, chase camera, skybox, and directional light",
+          "checks mass, pose, speed, maximum speed, minimum chassis z, throttle, steering, braking, SCM grid, soil constants, plot mode, moving-patch support, and moving-patch error",
+          "removes generic vehicle-control residue, placeholder NL2API sketches, stale external source metadata, and the broad vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000091_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "1de0f69199f88bfe8e46f8bb6bbfc26b14da9e1b",
+      "assistant_hash_before": "19b2aec9d7a361b339ced2216abfb1dfe0c79f64",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV plus SCMTerrain content",
+          "uses the local vehicle/terrains/scm.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, guarded AddMovingPatch, SetPlotType, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves the source vehicle pose, tire type, SCM grid, Bekker/Mohr/Janosi soil constants, sinkage plot range, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: HMMWV mesh parts, SCM sinkage terrain, chase camera, skybox, and directional light",
+          "checks mass, pose, speed, maximum speed, minimum chassis z, throttle, steering, braking, SCM grid, soil constants, plot mode, moving-patch support, and moving-patch error",
+          "removes generic vehicle-control residue, placeholder NL2API sketches, stale external source metadata, and the broad vehicle bucket",
+          "includes a runnable HMMWV/SCMTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000091_03_nl2api_weak",
+      "python_hashes_after": [
+        "532ce26cc72fe109afd9725f6619c953576065bd"
+      ],
+      "python_hashes_before": [
+        "2ee46a874c94b62b1a196257e833bfef06912f97"
+      ]
+    },
+    {
+      "assistant_hash_after": "8d4f6739b535a19bfa1db5b907ebf6702e716998",
+      "assistant_hash_before": "5ba5c3069bc1c3d0a29b9db83de085bbdbdd6624",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV plus SCMTerrain content",
+          "uses the local vehicle/terrains/scm.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, guarded AddMovingPatch, SetPlotType, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves the source vehicle pose, tire type, SCM grid, Bekker/Mohr/Janosi soil constants, sinkage plot range, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: HMMWV mesh parts, SCM sinkage terrain, chase camera, skybox, and directional light",
+          "checks mass, pose, speed, maximum speed, minimum chassis z, throttle, steering, braking, SCM grid, soil constants, plot mode, moving-patch support, and moving-patch error",
+          "removes generic vehicle-control residue, placeholder NL2API sketches, stale external source metadata, and the broad vehicle bucket",
+          "includes a runnable HMMWV/SCMTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000091_04_nl2api_precise",
+      "python_hashes_after": [
+        "532ce26cc72fe109afd9725f6619c953576065bd"
+      ],
+      "python_hashes_before": [
+        "2ee46a874c94b62b1a196257e833bfef06912f97"
+      ]
+    },
+    {
+      "assistant_hash_after": "868f07ab185204945d8495f820a152fceaa73c43",
+      "assistant_hash_before": "fe5f75ea8993dcd87eae83b9fee12e9889caaa08",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV plus SCMTerrain content",
+          "uses the local vehicle/terrains/scm.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, guarded AddMovingPatch, SetPlotType, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves the source vehicle pose, tire type, SCM grid, Bekker/Mohr/Janosi soil constants, sinkage plot range, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: HMMWV mesh parts, SCM sinkage terrain, chase camera, skybox, and directional light",
+          "checks mass, pose, speed, maximum speed, minimum chassis z, throttle, steering, braking, SCM grid, soil constants, plot mode, moving-patch support, and moving-patch error",
+          "removes generic vehicle-control residue, placeholder NL2API sketches, stale external source metadata, and the broad vehicle bucket",
+          "preserves the validated runnable Python code hash while improving reasoning, explanation, and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000091_05_nl2code_weak",
+      "python_hashes_after": [
+        "d811ad51cb090a906ce6ccf74f69ee87cc97e0da"
+      ],
+      "python_hashes_before": [
+        "d811ad51cb090a906ce6ccf74f69ee87cc97e0da"
+      ]
+    },
+    {
+      "assistant_hash_after": "75312712eeb7bec705419a663e496b91119bb4bd",
+      "assistant_hash_before": "16769d97ba209f28fb0234fab897b2538a0fedc0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV plus SCMTerrain content",
+          "uses the local vehicle/terrains/scm.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, guarded AddMovingPatch, SetPlotType, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves the source vehicle pose, tire type, SCM grid, Bekker/Mohr/Janosi soil constants, sinkage plot range, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: HMMWV mesh parts, SCM sinkage terrain, chase camera, skybox, and directional light",
+          "checks mass, pose, speed, maximum speed, minimum chassis z, throttle, steering, braking, SCM grid, soil constants, plot mode, moving-patch support, and moving-patch error",
+          "removes generic vehicle-control residue, placeholder NL2API sketches, stale external source metadata, and the broad vehicle bucket",
+          "preserves the validated runnable Python code hash while improving reasoning, explanation, and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000091_06_nl2code_precise",
+      "python_hashes_after": [
+        "cc64661c0338ca7728a5f08c82e14890a8150390"
+      ],
+      "python_hashes_before": [
+        "cc64661c0338ca7728a5f08c82e14890a8150390"
+      ]
+    },
+    {
+      "assistant_hash_after": "2c26b0b3f69ed5a9218cdd1332e4c8c0ae8b9aa6",
+      "assistant_hash_before": "901488e28b9b6e934eaf1b5309a04f7e373f2053",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV plus SCMTerrain content",
+          "uses the local vehicle/terrains/scm.py structure: HMMWV_Full, SMC contact, rigid tires, SCMTerrain, SetSoilParameters, guarded AddMovingPatch, SetPlotType, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves the source vehicle pose, tire type, SCM grid, Bekker/Mohr/Janosi soil constants, sinkage plot range, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: HMMWV mesh parts, SCM sinkage terrain, chase camera, skybox, and directional light",
+          "checks mass, pose, speed, maximum speed, minimum chassis z, throttle, steering, braking, SCM grid, soil constants, plot mode, moving-patch support, and moving-patch error",
+          "removes generic vehicle-control residue, placeholder NL2API sketches, stale external source metadata, and the broad vehicle bucket",
+          "focuses the repair on guarded moving-patch support, deterministic no-vis DriverInputs, full soil constants, SCM visualization, and motion/sinkage diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000091_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

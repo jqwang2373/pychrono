@@ -1,0 +1,204 @@
+{
+  "batch": "batch200_piston_engine_boxer",
+  "broad": {
+    "balance_mentions": 239,
+    "changed_records": 7,
+    "diagnostic_mentions": 141,
+    "engine_mentions": 728,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "kinematic_mentions": 165,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000200_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000200_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch200.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 108,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/piston_engine_boxer_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch199.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch199.jsonl",
+  "mix": {
+    "balance_mentions": 239,
+    "changed_records": 7,
+    "diagnostic_mentions": 141,
+    "engine_mentions": 728,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "kinematic_mentions": 165,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000200_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000200_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch200.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 108,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/piston_engine.py",
+          "boxer crankshaft, four crank throws, conrods, pistons, transparent housing, and slider-crank equations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "piston balance, conrod-angle, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000200_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/piston_engine.py",
+          "boxer crankshaft, four crank throws, conrods, pistons, transparent housing, and slider-crank equations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "piston balance, conrod-angle, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000200_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/piston_engine.py",
+          "boxer crankshaft, four crank throws, conrods, pistons, transparent housing, and slider-crank equations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "piston balance, conrod-angle, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000200_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c57860da21aa2e0daa10ad4091785ccc38c32824cd3ad8bd09ad42dc5304af2e"
+      ],
+      "python_hashes_before": [
+        "da25f4da9bcbe8444ac787d1438c3f9aa49d0ce46654c379568d5c39fabef499"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/piston_engine.py",
+          "boxer crankshaft, four crank throws, conrods, pistons, transparent housing, and slider-crank equations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "piston balance, conrod-angle, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000200_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fac155a5c9c89f458ab875086aaddb02d0a8d7e92cfdc74e4981239264c6313f"
+      ],
+      "python_hashes_before": [
+        "da25f4da9bcbe8444ac787d1438c3f9aa49d0ce46654c379568d5c39fabef499"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/piston_engine.py",
+          "boxer crankshaft, four crank throws, conrods, pistons, transparent housing, and slider-crank equations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "piston balance, conrod-angle, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000200_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "eac6f0b60fbb35aaac2708301b1e3a3107e98e5809a878474f63b1b38c21efc3"
+      ],
+      "python_hashes_before": [
+        "bfef2caae4e1a01d03471d7e21bb13caa9fd50b86a8400b4a3402617b2d8923a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/piston_engine.py",
+          "boxer crankshaft, four crank throws, conrods, pistons, transparent housing, and slider-crank equations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "piston balance, conrod-angle, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000200_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "30bf50c4daed1e63f3e609f1a0445fa04464c5bc828f37023c2f8122e0f3446a"
+      ],
+      "python_hashes_before": [
+        "808434691364e76f32385a14e0e8bc078a3116657a78a07f0acd6f42e586960b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/piston_engine.py",
+          "boxer crankshaft, four crank throws, conrods, pistons, transparent housing, and slider-crank equations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "piston balance, conrod-angle, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000200_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/piston_engine_boxer_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,47 @@
+{
+  "dataset": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch416.jsonl",
+  "extract": "/tmp/pychrono_batch416_target_code.jsonl",
+  "failed": 0,
+  "outputs": [
+    {
+      "id": "pychrono_manual_gold_v2_000436_03_nl2api_weak",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch416_03_nl2api_weak.py",
+      "stderr": "",
+      "stdout": "demo=lie_group_solver_comparison_curated  t=0.200  mode=lie_solver_compare  methods=[ExplicitMidpoint,RK44,RK67,DOPRI5]  MASS=+15  GRAVITY=+9.81  STEP=+0.001  source_style_result=+0.159924  SOURCE_REFERENCE=+0.16164  reference_delta=-0.00171635  bodies=32  visible_bodies=32  links=0  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000436_04_nl2api_precise",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch416_04_nl2api_precise.py",
+      "stderr": "",
+      "stdout": "demo=lie_group_solver_comparison_curated  t=0.200  mode=lie_solver_compare  methods=[ExplicitMidpoint,RK44,RK67,DOPRI5]  MASS=+15  GRAVITY=+9.81  STEP=+0.001  source_style_result=+0.159924  SOURCE_REFERENCE=+0.16164  reference_delta=-0.00171635  bodies=32  visible_bodies=32  links=0  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000436_05_nl2code_weak",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch416_05_nl2code_weak.py",
+      "stderr": "",
+      "stdout": "demo=lie_group_solver_comparison_curated  t=0.200  mode=lie_solver_compare  methods=[ExplicitMidpoint,RK44,RK67,DOPRI5]  MASS=+15  GRAVITY=+9.81  STEP=+0.001  source_style_result=+0.159924  SOURCE_REFERENCE=+0.16164  reference_delta=-0.00171635  bodies=32  visible_bodies=32  links=0  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000436_06_nl2code_precise",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch416_06_nl2code_precise.py",
+      "stderr": "",
+      "stdout": "demo=lie_group_solver_comparison_curated  t=0.200  mode=lie_solver_compare  methods=[ExplicitMidpoint,RK44,RK67,DOPRI5]  MASS=+15  GRAVITY=+9.81  STEP=+0.001  source_style_result=+0.159924  SOURCE_REFERENCE=+0.16164  reference_delta=-0.00171635  bodies=32  visible_bodies=32  links=0  all_physical_bodies_visible=True"
+    }
+  ],
+  "run_attempted": 4,
+  "run_ok": 4,
+  "target_ids": [
+    "pychrono_manual_gold_v2_000436_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000436_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000436_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000436_06_nl2code_precise"
+  ]
+}

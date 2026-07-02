@@ -1,0 +1,43 @@
+{
+  "domains": {
+    "cartesian_bushing_spring_damper": 1,
+    "coordinate_motor_offset": 1,
+    "distance_constraint_pendulum": 1,
+    "nonlinear_coordinate_spring_damper": 1,
+    "planar_joint_with_tsda_spring": 1,
+    "rigid_body_bushing_launch": 1,
+    "rolling_disc_contact": 1,
+    "spring_damper": 1,
+    "tiny_constant_force_mass_point": 1,
+    "torsional_spring_damper": 1
+  },
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "families": {
+    "nl2code": 10
+  },
+  "missing_code": 0,
+  "missing_duration": [],
+  "missing_no_vis": [],
+  "missing_step": [],
+  "missing_think": 0,
+  "prompt_strengths": {
+    "precise": 10
+  },
+  "records": 10,
+  "source_files": [
+    "pychrono_demos/ports/mini_coordinate_constraint.py",
+    "pychrono_demos/ports/mini_torsional_spring_damper.py",
+    "pychrono_demos/ports/mini_cartesian_spring_damper.py",
+    "pychrono_demos/ports/mini_coordinate_spring_damper.py",
+    "pychrono_demos/ports/mini_rigid_body_spring_damper.py",
+    "pychrono_demos/ports/mass_point_force.py",
+    "pychrono_demos/ports/rolling_disc.py",
+    "pychrono_demos/mbs/misc/planar.py",
+    "pychrono_demos/ports/distance_constraint_pendulum.py",
+    "pychrono_demos/ports/stiff_spring_pendulum.py"
+  ],
+  "task_family": "nl2code"
+}

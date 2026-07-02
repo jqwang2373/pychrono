@@ -1,0 +1,216 @@
+{
+  "batch": "batch343_bicycle_iftomm_marker_frame_joints",
+  "broad": {
+    "bicycle_mentions": 191,
+    "body_mentions": 522,
+    "changed_records": 7,
+    "constant_mentions": 345,
+    "contact_mentions": 59,
+    "diagnostic_mentions": 525,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "marker_frame_mentions": 212,
+    "motion_mentions": 80,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000343_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000343_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch343.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "steer_mentions": 253,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 125,
+    "visual_mentions": 615,
+    "wheel_mentions": 683,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/bicycle_iftomm_marker_based_joints_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch342.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch342.jsonl",
+  "mix": {
+    "bicycle_mentions": 191,
+    "body_mentions": 522,
+    "changed_records": 7,
+    "constant_mentions": 345,
+    "contact_mentions": 59,
+    "diagnostic_mentions": 525,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "marker_frame_mentions": 212,
+    "motion_mentions": 80,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000343_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000343_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch343.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "steer_mentions": 253,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 125,
+    "visual_mentions": 615,
+    "wheel_mentions": 683,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bicycle_iftomm_marker_based_joints.py",
+          "IFToMM marker-frame bicycle benchmark, rear frame, fork/handlebar, rear/front wheel bodies, explicit body-local revolute marker frames, steering/trail/roll cues, and rolling contact markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheelbase, trail, lambda, marker-frame count, wheel radii, rear/front positions, wheel angular speeds, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000343_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bicycle_iftomm_marker_based_joints.py",
+          "IFToMM marker-frame bicycle benchmark, rear frame, fork/handlebar, rear/front wheel bodies, explicit body-local revolute marker frames, steering/trail/roll cues, and rolling contact markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheelbase, trail, lambda, marker-frame count, wheel radii, rear/front positions, wheel angular speeds, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000343_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bicycle_iftomm_marker_based_joints.py",
+          "IFToMM marker-frame bicycle benchmark, rear frame, fork/handlebar, rear/front wheel bodies, explicit body-local revolute marker frames, steering/trail/roll cues, and rolling contact markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheelbase, trail, lambda, marker-frame count, wheel radii, rear/front positions, wheel angular speeds, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000343_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9b115425f43bb45304b5b316de4aea029aed3708e7a17ace43189ed97ceee2b7"
+      ],
+      "python_hashes_before": [
+        "4bcfe6156255b8f50bb77d026490c78b18afd2c73d557eaee8d031290a6de46a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bicycle_iftomm_marker_based_joints.py",
+          "IFToMM marker-frame bicycle benchmark, rear frame, fork/handlebar, rear/front wheel bodies, explicit body-local revolute marker frames, steering/trail/roll cues, and rolling contact markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheelbase, trail, lambda, marker-frame count, wheel radii, rear/front positions, wheel angular speeds, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000343_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0697db4e3689fa323b41884b246bd05910ee5700d88688b79437f636d94eadfe"
+      ],
+      "python_hashes_before": [
+        "4bcfe6156255b8f50bb77d026490c78b18afd2c73d557eaee8d031290a6de46a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bicycle_iftomm_marker_based_joints.py",
+          "IFToMM marker-frame bicycle benchmark, rear frame, fork/handlebar, rear/front wheel bodies, explicit body-local revolute marker frames, steering/trail/roll cues, and rolling contact markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheelbase, trail, lambda, marker-frame count, wheel radii, rear/front positions, wheel angular speeds, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000343_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a2d801ac3048d4432ec1ec0fa1df4dc088561ae1b078ec23db6296b3d7b958e8"
+      ],
+      "python_hashes_before": [
+        "cd01bef1b73f258900d9b2f559245693c570232ed49e8d2805dfcd7b31156935"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bicycle_iftomm_marker_based_joints.py",
+          "IFToMM marker-frame bicycle benchmark, rear frame, fork/handlebar, rear/front wheel bodies, explicit body-local revolute marker frames, steering/trail/roll cues, and rolling contact markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheelbase, trail, lambda, marker-frame count, wheel radii, rear/front positions, wheel angular speeds, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000343_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0c209af00fa188bdf7d02d3d13ebf18dd85b17acef1f0be320ef659604fb8026"
+      ],
+      "python_hashes_before": [
+        "5808f183bea206213287cdd76348d71d1b34e615c655be652fd688018067f27d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bicycle_iftomm_marker_based_joints.py",
+          "IFToMM marker-frame bicycle benchmark, rear frame, fork/handlebar, rear/front wheel bodies, explicit body-local revolute marker frames, steering/trail/roll cues, and rolling contact markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheelbase, trail, lambda, marker-frame count, wheel radii, rear/front positions, wheel angular speeds, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000343_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/bicycle_iftomm_marker_based_joints_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

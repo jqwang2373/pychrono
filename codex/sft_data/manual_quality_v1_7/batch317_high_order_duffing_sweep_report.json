@@ -1,0 +1,214 @@
+{
+  "batch": "batch317_high_order_duffing_sweep",
+  "broad": {
+    "body_mentions": 324,
+    "changed_records": 7,
+    "constant_mentions": 149,
+    "diagnostic_mentions": 381,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000317_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000317_06_nl2code_precise"
+    ],
+    "oscillator_mentions": 152,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch317.jsonl",
+    "polynomial_mentions": 160,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "solver_mentions": 129,
+    "spring_mentions": 303,
+    "sweep_mentions": 290,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 111,
+    "visual_mentions": 256,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/high_order_duffing_sweep_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch316.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch316.jsonl",
+  "mix": {
+    "body_mentions": 324,
+    "changed_records": 7,
+    "constant_mentions": 149,
+    "diagnostic_mentions": 381,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000317_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000317_06_nl2code_precise"
+    ],
+    "oscillator_mentions": 152,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch317.jsonl",
+    "polynomial_mentions": 160,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "solver_mentions": 129,
+    "spring_mentions": 303,
+    "sweep_mentions": 290,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 111,
+    "visual_mentions": 256,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_numba_jit.py",
+          "high-order swept-load oscillator, scalar RK4 replay, polynomial q/q^3/q^5/q^7 force, TSDA coil visual, load arrow, and force bar preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "x/displacement/velocity, swept load, spring force, reference error, path delta, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000317_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_numba_jit.py",
+          "high-order swept-load oscillator, scalar RK4 replay, polynomial q/q^3/q^5/q^7 force, TSDA coil visual, load arrow, and force bar preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "x/displacement/velocity, swept load, spring force, reference error, path delta, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000317_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_numba_jit.py",
+          "high-order swept-load oscillator, scalar RK4 replay, polynomial q/q^3/q^5/q^7 force, TSDA coil visual, load arrow, and force bar preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "x/displacement/velocity, swept load, spring force, reference error, path delta, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000317_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c962b05d37b157c2ecfcb0182739088d0fae3f209493edebbf8f05663071683c"
+      ],
+      "python_hashes_before": [
+        "5979c4da9f9ce0ab2d4426aebd91283e61c75535feb3ac67d6159c161ea59386"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_numba_jit.py",
+          "high-order swept-load oscillator, scalar RK4 replay, polynomial q/q^3/q^5/q^7 force, TSDA coil visual, load arrow, and force bar preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "x/displacement/velocity, swept load, spring force, reference error, path delta, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000317_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "96a38e44bd496eb035f9b501948941adf95a0f63537808cf31719acbe4bd613c"
+      ],
+      "python_hashes_before": [
+        "5979c4da9f9ce0ab2d4426aebd91283e61c75535feb3ac67d6159c161ea59386"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_numba_jit.py",
+          "high-order swept-load oscillator, scalar RK4 replay, polynomial q/q^3/q^5/q^7 force, TSDA coil visual, load arrow, and force bar preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "x/displacement/velocity, swept load, spring force, reference error, path delta, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000317_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a9aa263aea54ae4dcb0b234dc6e9a539c8123b7533c0ae67f4db1d294e3010ea"
+      ],
+      "python_hashes_before": [
+        "da91a0d1d5b0cd29c2409defe9650ece952e653a77b5057bb1d78922099384c5"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_numba_jit.py",
+          "high-order swept-load oscillator, scalar RK4 replay, polynomial q/q^3/q^5/q^7 force, TSDA coil visual, load arrow, and force bar preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "x/displacement/velocity, swept load, spring force, reference error, path delta, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000317_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9c03023dfc3b87aa445d9b65c32efce59c449259dda7626e86d7295a91fa33f8"
+      ],
+      "python_hashes_before": [
+        "5d49a4c1df75b53ab1787823608198f870113c6643f3d8e75b733a97499c53cc"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_numba_jit.py",
+          "high-order swept-load oscillator, scalar RK4 replay, polynomial q/q^3/q^5/q^7 force, TSDA coil visual, load arrow, and force bar preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "x/displacement/velocity, swept load, spring force, reference error, path delta, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000317_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/high_order_duffing_sweep_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

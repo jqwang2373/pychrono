@@ -1,0 +1,210 @@
+{
+  "batch": "batch146_rotating_table_rolling_disc",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 112,
+    "diagnostic_mentions": 164,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "load_mentions": 48,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000146_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000146_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch146.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tether_mentions": 125,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch145.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch145.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 112,
+    "diagnostic_mentions": 164,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "load_mentions": 48,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000146_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000146_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch146.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tether_mentions": 125,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rotating_table_rolling_disc.py",
+          "table is dynamic on a revolute bearing, not fixed",
+          "contact material and distance tether diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000146_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rotating_table_rolling_disc.py",
+          "table is dynamic on a revolute bearing, not fixed",
+          "contact material and distance tether diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000146_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rotating_table_rolling_disc.py",
+          "table is dynamic on a revolute bearing, not fixed",
+          "contact material and distance tether diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000146_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "3ef02d24a134284550b74bd3a8ef7e9b5715197da15bd8e42a961558203422ec"
+      ],
+      "python_hashes_before": [
+        "732b5cfd6b3cb172ab27cc15e32167df0b0cd8f9a0e47bc4c4bd7014442c96a9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rotating_table_rolling_disc.py",
+          "table is dynamic on a revolute bearing, not fixed",
+          "contact material and distance tether diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000146_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3df1a5b4d0dfc45474ef2423b6466ea90f165dd51ec4310bc33f44b2a30dcaaf"
+      ],
+      "python_hashes_before": [
+        "732b5cfd6b3cb172ab27cc15e32167df0b0cd8f9a0e47bc4c4bd7014442c96a9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rotating_table_rolling_disc.py",
+          "table is dynamic on a revolute bearing, not fixed",
+          "contact material and distance tether diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000146_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0300e25eb62a9cf799fdcfa0eb82708cc33509505671328233c06eb9fd9a69fe"
+      ],
+      "python_hashes_before": [
+        "4dc62dee0e6b5006e0d2f7e8db5d0098ee1b896ff7db7433756cdc10a34deda8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rotating_table_rolling_disc.py",
+          "table is dynamic on a revolute bearing, not fixed",
+          "contact material and distance tether diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000146_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "09d98c84df54f7584fdc00293944a55b34c52ab5e03abae8bb4d04edca08b5c6"
+      ],
+      "python_hashes_before": [
+        "e7fcbd36addf9635ee17b0c4a56b36f1c1ad035d57554851967e05bb784142e6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rotating_table_rolling_disc.py",
+          "table is dynamic on a revolute bearing, not fixed",
+          "contact material and distance tether diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000146_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/rotating_table_rolling_disc_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

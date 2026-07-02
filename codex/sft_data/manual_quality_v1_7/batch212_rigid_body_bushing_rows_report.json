@@ -1,0 +1,204 @@
+{
+  "batch": "batch212_rigid_body_bushing_rows",
+  "broad": {
+    "bushing_mentions": 195,
+    "changed_records": 7,
+    "diagnostic_mentions": 86,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000212_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000212_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch212.jsonl",
+    "records": 3451,
+    "row_mentions": 172,
+    "self_judge_passes": 7,
+    "spring_mentions": 332,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 120,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/rigid_body_bushing_rows_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch211.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch211.jsonl",
+  "mix": {
+    "bushing_mentions": 195,
+    "changed_records": 7,
+    "diagnostic_mentions": 86,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000212_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000212_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch212.jsonl",
+    "records": 3580,
+    "row_mentions": 172,
+    "self_judge_passes": 7,
+    "spring_mentions": 332,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 120,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_2d_test.py",
+          "three rigid rows, support anchors, explicit gravity loads, bushing supports, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "yaw, COM, spring-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000212_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_2d_test.py",
+          "three rigid rows, support anchors, explicit gravity loads, bushing supports, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "yaw, COM, spring-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000212_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_2d_test.py",
+          "three rigid rows, support anchors, explicit gravity loads, bushing supports, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "yaw, COM, spring-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000212_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b4a6c92b092eefe31e1bdee2f6215d48ca946fb4b574a529c79b09a720e12b89"
+      ],
+      "python_hashes_before": [
+        "b5f524fe2fb7d0faa7868e223f644758bbd02ee823eea0d460f5d132d2f31c5a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_2d_test.py",
+          "three rigid rows, support anchors, explicit gravity loads, bushing supports, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "yaw, COM, spring-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000212_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "23c663c6480af3357e90517f7de77ea208cdb8198d4406e7622892861bf4ac31"
+      ],
+      "python_hashes_before": [
+        "b5f524fe2fb7d0faa7868e223f644758bbd02ee823eea0d460f5d132d2f31c5a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_2d_test.py",
+          "three rigid rows, support anchors, explicit gravity loads, bushing supports, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "yaw, COM, spring-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000212_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "2d01f68ac2b031e72b4017d17b2ada318004a97aeb99f9499fc18dc001ab6904"
+      ],
+      "python_hashes_before": [
+        "afb19cf9687819bfd7d0b617f106ebecd367a48ccd5c3e3d4946ead87acb5c67"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_2d_test.py",
+          "three rigid rows, support anchors, explicit gravity loads, bushing supports, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "yaw, COM, spring-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000212_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "851415f552b8810ccfc4c0fa226a8b67baf267e319d604cf26f42957168ccf3c"
+      ],
+      "python_hashes_before": [
+        "9fd48c594764b36a881a13f0dfe76048902f6ab408bb98dc0108d5aa6060013c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_2d_test.py",
+          "three rigid rows, support anchors, explicit gravity loads, bushing supports, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "yaw, COM, spring-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000212_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/rigid_body_bushing_rows_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,30 @@
+{
+  "batch_index": 0,
+  "batch_size": 24,
+  "sources": [
+    "codex/exudyn_ports/ports/pytest_example.py",
+    "codex/exudyn_ports/ports/mass_point_force.py",
+    "codex/exudyn_ports/ports/spring_pendulum.py",
+    "codex/exudyn_ports/ports/newtons_cradle_restitution.py",
+    "codex/exudyn_ports/ports/n_mass_oscillator.py",
+    "codex/exudyn_ports/ports/slider_crank.py",
+    "codex/exudyn_ports/ports/double_pendulum_2d.py",
+    "codex/exudyn_ports/ports/revolute_joint_chain.py",
+    "codex/exudyn_ports/ports/prismatic_joint_chain.py",
+    "codex/exudyn_ports/ports/cartesian_spring_damper.py",
+    "codex/exudyn_ports/ports/coordinate_spring_damper.py",
+    "codex/exudyn_ports/ports/three_springs_distance.py",
+    "codex/exudyn_ports/ports/spring_with_constraints.py",
+    "codex/exudyn_ports/ports/spring_damper_masspoint_grid.py",
+    "codex/exudyn_ports/ports/symbolic_user_function_masses.py",
+    "codex/exudyn_ports/ports/sparse_matrix_spring_damper_test.py",
+    "codex/exudyn_ports/ports/rigid_pendulum.py",
+    "codex/exudyn_ports/ports/distance_constraint_pendulum.py",
+    "codex/exudyn_ports/ports/four_bar_mechanism_3d.py",
+    "codex/exudyn_ports/ports/four_bar_kinematic_tree_gravity.py",
+    "codex/exudyn_ports/ports/four_bar_kinematic_tree_joint_control.py",
+    "codex/exudyn_ports/ports/four_bar_kinematic_tree_load_dep.py",
+    "codex/exudyn_ports/ports/four_bar_kinematic_tree_robot.py",
+    "codex/exudyn_ports/ports/four_bar_kinematic_tree_uf.py"
+  ]
+}

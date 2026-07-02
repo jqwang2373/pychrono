@@ -1,0 +1,204 @@
+{
+  "batch": "batch198_mecanum_wheel_chassis",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 131,
+    "controller_mentions": 134,
+    "diagnostic_mentions": 122,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "mecanum_mentions": 816,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000198_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000198_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch198.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 103,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/mecanum_wheel_chassis_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch197.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch197.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 131,
+    "controller_mentions": 134,
+    "diagnostic_mentions": 122,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "mecanum_mentions": 816,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000198_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000198_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch198.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 103,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mecanum_wheel_rolling_disc_test.py",
+          "SMC chassis, high-friction ground, four revolute wheels, diagonal roller visuals, torque loads, and chassis drive force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheel target/error, speed, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000198_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mecanum_wheel_rolling_disc_test.py",
+          "SMC chassis, high-friction ground, four revolute wheels, diagonal roller visuals, torque loads, and chassis drive force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheel target/error, speed, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000198_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mecanum_wheel_rolling_disc_test.py",
+          "SMC chassis, high-friction ground, four revolute wheels, diagonal roller visuals, torque loads, and chassis drive force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheel target/error, speed, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000198_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "12860fa3477959b121a0d0a87608ef0460ce252c8ab5fd5e5cb521fb942ba8dc"
+      ],
+      "python_hashes_before": [
+        "5760edd454d6aa5bd2c4ecf23000c9052cdd4e572afe4695636f0bf116670a10"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mecanum_wheel_rolling_disc_test.py",
+          "SMC chassis, high-friction ground, four revolute wheels, diagonal roller visuals, torque loads, and chassis drive force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheel target/error, speed, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000198_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1dd4eebf4aaaa992abef97d735499824b6cad5d8966adcb276b642d8a1c5a9e1"
+      ],
+      "python_hashes_before": [
+        "5760edd454d6aa5bd2c4ecf23000c9052cdd4e572afe4695636f0bf116670a10"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mecanum_wheel_rolling_disc_test.py",
+          "SMC chassis, high-friction ground, four revolute wheels, diagonal roller visuals, torque loads, and chassis drive force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheel target/error, speed, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000198_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "215d706749771222d5a76cc6227db46208a3c09e35cd76ed7388df831e61ea8c"
+      ],
+      "python_hashes_before": [
+        "98a91a5804f8b9fdf3654f641763fa1006ad5b25f2ffef29af230d1254dcb39e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mecanum_wheel_rolling_disc_test.py",
+          "SMC chassis, high-friction ground, four revolute wheels, diagonal roller visuals, torque loads, and chassis drive force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheel target/error, speed, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000198_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "121f9a49f119a5c33538bea5a7f82c5d94b3712524bf796194edec62a75dd648"
+      ],
+      "python_hashes_before": [
+        "ade9a4664e565bcdfc042d917c1b232a2591edcf76d81f8755fefc815a87dd4a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mecanum_wheel_rolling_disc_test.py",
+          "SMC chassis, high-friction ground, four revolute wheels, diagonal roller visuals, torque loads, and chassis drive force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "wheel target/error, speed, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000198_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/mecanum_wheel_chassis_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

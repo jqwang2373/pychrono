@@ -1,0 +1,9 @@
+{
+  "dataset": "codex/sft_data/reasoning_training_mix_v1_5/pychrono_reasoning_training_mix_v1_5.jsonl",
+  "judge_report": "codex/sft_data/llm_judge_v1_smoke/judge_report.jsonl",
+  "note": "OPENAI_API_KEY/model not used; queue written for later optimization.",
+  "optimized": 0,
+  "queue": "codex/sft_data/llm_judge_v1_smoke/optimized/needs_optimization_queue.jsonl",
+  "skip_llm": true,
+  "targets": 8
+}

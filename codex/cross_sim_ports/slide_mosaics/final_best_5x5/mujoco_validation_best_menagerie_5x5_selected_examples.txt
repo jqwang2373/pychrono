@@ -1,0 +1,28 @@
+MuJoCo-to-PyChrono Validation Gallery: 25 selected cases
+Selection avoids PyBullet/URDF-only screenshots and prioritizes MuJoCo/Menagerie coverage.
+
+01. MuJoCo asset import	codex/cross_sim_ports/visual_captures/mujoco_asset_import_demo.png
+02. Cart-pole swing-up	codex/cross_sim_ports/visual_captures/mujoco_cartpole_swingup.png
+03. Hopper balance	codex/cross_sim_ports/visual_captures/mujoco_hopper_balance.png
+04. MuJoCo robot dog asset	codex/cross_sim_ports/visual_captures/robot_zoo/mujoco_robot_dog_asset_demo.png
+05. Menagerie Spot asset	codex/cross_sim_ports/visual_captures/menagerie/menagerie_spot.png
+06. Menagerie Go1 asset	codex/cross_sim_ports/visual_captures/menagerie/menagerie_go1.png
+07. Menagerie Go2 asset	codex/cross_sim_ports/visual_captures/menagerie/menagerie_go2.png
+08. Menagerie Panda asset	codex/cross_sim_ports/visual_captures/menagerie/menagerie_panda.png
+09. Spot quadruped	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/boston_dynamics_spot_spot.png
+10. Spot arm	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/boston_dynamics_spot_spot_arm.png
+11. ANYmal C quadruped	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/anybotics_anymal_c_anymal_c.png
+12. Cassie biped	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/agility_cassie_cassie.png
+13. Berkeley humanoid	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/berkeley_humanoid_berkeley_humanoid.png
+14. Apptronik Apollo	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/apptronik_apollo_apptronik_apollo.png
+15. Booster T1 humanoid	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/booster_t1_t1.png
+16. Unitree G1 humanoid	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots_kinematic_smoke/unitree_g1_g1.png
+17. Unitree Go2 quadruped	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots_kinematic_smoke/unitree_go2_go2.png
+18. Agilex Piper arm	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/agilex_piper_piper.png
+19. Franka Panda arm	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/franka_emika_panda_panda.png
+20. Franka Panda hand	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/franka_emika_panda_hand.png
+21. Flexiv Rizon4 arm	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/flexiv_rizon4_flexiv_rizon4.png
+22. Dynamixel 2R arm	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/dynamixel_2r_dynamixel_2r.png
+23. ARX L5 arm	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/arx_l5_arx_l5.png
+24. Fourier N1 humanoid	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/fourier_n1_n1.png
+25. Google Barkour	codex/cross_sim_ports/mujoco_menagerie_pychrono_demos/screenshots/google_barkour_v0_barkour_v0.png

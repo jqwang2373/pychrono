@@ -1,0 +1,214 @@
+{
+  "batch": "batch309_single_ball_bearing",
+  "broad": {
+    "ball_mentions": 539,
+    "bearing_mentions": 438,
+    "body_mentions": 249,
+    "changed_records": 7,
+    "constant_mentions": 143,
+    "diagnostic_mentions": 189,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 228,
+    "kinematic_mentions": 273,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000309_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000309_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch309.jsonl",
+    "records": 3451,
+    "ring_mentions": 409,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 115,
+    "visual_mentions": 215,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/single_ball_bearing_test_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch308.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch308.jsonl",
+  "mix": {
+    "ball_mentions": 539,
+    "bearing_mentions": 438,
+    "body_mentions": 249,
+    "changed_records": 7,
+    "constant_mentions": 143,
+    "diagnostic_mentions": 189,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 228,
+    "kinematic_mentions": 273,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000309_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000309_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch309.jsonl",
+    "records": 3580,
+    "ring_mentions": 409,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 115,
+    "visual_mentions": 215,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ball_bearing_test.py",
+          "single bearing geometry, outer ring, inner shaft, cage, 14 balls, force marker, ball spin, and kinematic replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "shaft/cage angles, ball spin, sample position/speed, force/torque ramps, ring radii, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000309_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ball_bearing_test.py",
+          "single bearing geometry, outer ring, inner shaft, cage, 14 balls, force marker, ball spin, and kinematic replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "shaft/cage angles, ball spin, sample position/speed, force/torque ramps, ring radii, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000309_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ball_bearing_test.py",
+          "single bearing geometry, outer ring, inner shaft, cage, 14 balls, force marker, ball spin, and kinematic replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "shaft/cage angles, ball spin, sample position/speed, force/torque ramps, ring radii, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000309_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0c4e0ecb21243777cb50a4d2657fc816d1fffa3cee02d0cb577e454fa79cf0a6"
+      ],
+      "python_hashes_before": [
+        "c25386832a22dfe86537cec656d2ccc8e35a88525b99a46998ba3e019f52db15"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ball_bearing_test.py",
+          "single bearing geometry, outer ring, inner shaft, cage, 14 balls, force marker, ball spin, and kinematic replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "shaft/cage angles, ball spin, sample position/speed, force/torque ramps, ring radii, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000309_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "04236e6e997beaa733fc7454f5551296730c88823d4fa37cc69ea8fdfd772e70"
+      ],
+      "python_hashes_before": [
+        "c25386832a22dfe86537cec656d2ccc8e35a88525b99a46998ba3e019f52db15"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ball_bearing_test.py",
+          "single bearing geometry, outer ring, inner shaft, cage, 14 balls, force marker, ball spin, and kinematic replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "shaft/cage angles, ball spin, sample position/speed, force/torque ramps, ring radii, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000309_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "128097d241bc488bc97943804d244f78ec9b0cd1d22e42585448cf3dc350677d"
+      ],
+      "python_hashes_before": [
+        "47469cc7f2fe8db5925a5de0eb049bd6b7ae4a9e38eed9c5100973bf29e57ece"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ball_bearing_test.py",
+          "single bearing geometry, outer ring, inner shaft, cage, 14 balls, force marker, ball spin, and kinematic replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "shaft/cage angles, ball spin, sample position/speed, force/torque ramps, ring radii, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000309_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "43b8e2df1d96850d7737d3e9b605f26eead0eee24a8d334e6dd5573b8cf49507"
+      ],
+      "python_hashes_before": [
+        "d60f8ceeed9165149282652d87d92be0eec041a8f3eedb31643d2e6d8e267924"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ball_bearing_test.py",
+          "single bearing geometry, outer ring, inner shaft, cage, 14 balls, force marker, ball spin, and kinematic replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "shaft/cage angles, ball spin, sample position/speed, force/torque ramps, ring radii, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000309_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/single_ball_bearing_test_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

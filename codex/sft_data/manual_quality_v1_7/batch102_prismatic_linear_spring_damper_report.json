@@ -1,0 +1,292 @@
+{
+  "batch": "batch102_prismatic_linear_spring_damper",
+  "broad": {
+    "body_visual_mentions": 302,
+    "changed_records": 7,
+    "diagnostic_mentions": 271,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 11,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000102_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000102_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch102.jsonl",
+    "prismatic_mentions": 145,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 237,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch101.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch101.jsonl",
+  "mix": {
+    "body_visual_mentions": 302,
+    "changed_records": 7,
+    "diagnostic_mentions": 271,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 11,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000102_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000102_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch102.jsonl",
+    "prismatic_mentions": 145,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 237,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "57081fffd976deccca79c960b6b7fdf379bba24e",
+      "assistant_hash_before": "a43c4f376dc09292462d78358b51615a52590b63",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono prismatic spring-damper content",
+          "uses ChSystemNSC, visible ChBodyEasyBox ground/rail/slider bodies, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, and ChForce",
+          "preserves m=1 kg, k=2000 N/m, c=20 Ns/m, L0=0, F=1 N, zero gravity, and dt=0.001",
+          "keeps the spring visible as a coil rather than a rod and ensures every created body has visualization",
+          "checks x, vx, spring length, stretch, spring force, static_x=F/k, body count, physical link count, visual link count, and total link count",
+          "removes stale source metadata, plus-N template residue, and ambiguous link-count diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000102_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "848472e3a22989840a1db4f3457aa757ad6cb9ce",
+      "assistant_hash_before": "dee2f1694cf85216073afab32d2f2699a96a67e2",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono prismatic spring-damper content",
+          "uses ChSystemNSC, visible ChBodyEasyBox ground/rail/slider bodies, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, and ChForce",
+          "preserves m=1 kg, k=2000 N/m, c=20 Ns/m, L0=0, F=1 N, zero gravity, and dt=0.001",
+          "keeps the spring visible as a coil rather than a rod and ensures every created body has visualization",
+          "checks x, vx, spring length, stretch, spring force, static_x=F/k, body count, physical link count, visual link count, and total link count",
+          "removes stale source metadata, plus-N template residue, and ambiguous link-count diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000102_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "61ba85c5a0a06832a834ef99c1211440ee563f57",
+      "assistant_hash_before": "f299dab2d4984e7272deba97f9ea17db55b97fc8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono prismatic spring-damper content",
+          "uses ChSystemNSC, visible ChBodyEasyBox ground/rail/slider bodies, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, and ChForce",
+          "preserves m=1 kg, k=2000 N/m, c=20 Ns/m, L0=0, F=1 N, zero gravity, and dt=0.001",
+          "keeps the spring visible as a coil rather than a rod and ensures every created body has visualization",
+          "checks x, vx, spring length, stretch, spring force, static_x=F/k, body count, physical link count, visual link count, and total link count",
+          "removes stale source metadata, plus-N template residue, and ambiguous link-count diagnostics",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000102_03_nl2api_weak",
+      "python_hashes_after": [
+        "bd378cd56b90ededac1b064ed5f3ecfa922341f0"
+      ],
+      "python_hashes_before": [
+        "c0070e198dd2fc76600209c42508b766b1577dc5"
+      ]
+    },
+    {
+      "assistant_hash_after": "f0528d6362dc638dfcf5bc30c0886547f34d2558",
+      "assistant_hash_before": "fa378356262410c3885d81acde20b7e4e8593956",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono prismatic spring-damper content",
+          "uses ChSystemNSC, visible ChBodyEasyBox ground/rail/slider bodies, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, and ChForce",
+          "preserves m=1 kg, k=2000 N/m, c=20 Ns/m, L0=0, F=1 N, zero gravity, and dt=0.001",
+          "keeps the spring visible as a coil rather than a rod and ensures every created body has visualization",
+          "checks x, vx, spring length, stretch, spring force, static_x=F/k, body count, physical link count, visual link count, and total link count",
+          "removes stale source metadata, plus-N template residue, and ambiguous link-count diagnostics",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000102_04_nl2api_precise",
+      "python_hashes_after": [
+        "bd378cd56b90ededac1b064ed5f3ecfa922341f0"
+      ],
+      "python_hashes_before": [
+        "c0070e198dd2fc76600209c42508b766b1577dc5"
+      ]
+    },
+    {
+      "assistant_hash_after": "36c42bfd249c9cea37a90b0cc3bebb3867e2684a",
+      "assistant_hash_before": "74b40ee8e64dd8ee30a6cee94f9d35063d8593e1",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono prismatic spring-damper content",
+          "uses ChSystemNSC, visible ChBodyEasyBox ground/rail/slider bodies, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, and ChForce",
+          "preserves m=1 kg, k=2000 N/m, c=20 Ns/m, L0=0, F=1 N, zero gravity, and dt=0.001",
+          "keeps the spring visible as a coil rather than a rod and ensures every created body has visualization",
+          "checks x, vx, spring length, stretch, spring force, static_x=F/k, body count, physical link count, visual link count, and total link count",
+          "removes stale source metadata, plus-N template residue, and ambiguous link-count diagnostics",
+          "updates the runnable Python code so the fixed ground anchor is visible and link counts are explicit"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000102_05_nl2code_weak",
+      "python_hashes_after": [
+        "47104ab612d4112aeea36ef10b648d52aa9a9c4c"
+      ],
+      "python_hashes_before": [
+        "bafcc14c2ff73f6ca9d76834b2f0ce82327160e9"
+      ]
+    },
+    {
+      "assistant_hash_after": "a1a1aef75ffd6a1289586e03ca931d21ce14bced",
+      "assistant_hash_before": "a8290c903a9d58d19e619f3d70b7579d794d4914",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono prismatic spring-damper content",
+          "uses ChSystemNSC, visible ChBodyEasyBox ground/rail/slider bodies, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, and ChForce",
+          "preserves m=1 kg, k=2000 N/m, c=20 Ns/m, L0=0, F=1 N, zero gravity, and dt=0.001",
+          "keeps the spring visible as a coil rather than a rod and ensures every created body has visualization",
+          "checks x, vx, spring length, stretch, spring force, static_x=F/k, body count, physical link count, visual link count, and total link count",
+          "removes stale source metadata, plus-N template residue, and ambiguous link-count diagnostics",
+          "updates the runnable Python code so the fixed ground anchor is visible and link counts are explicit"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000102_06_nl2code_precise",
+      "python_hashes_after": [
+        "0140075cf59e86166d953dd0b5d7ab87f595af0e"
+      ],
+      "python_hashes_before": [
+        "fe2217f34cbd051ecbfbf84393e5dccd16accf21"
+      ]
+    },
+    {
+      "assistant_hash_after": "d5fe8f099bac493d07462fcd74f95b8317b015f6",
+      "assistant_hash_before": "f4edba9dd79f6096ac4bc303f92bc19afea5bc66",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono prismatic spring-damper content",
+          "uses ChSystemNSC, visible ChBodyEasyBox ground/rail/slider bodies, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, and ChForce",
+          "preserves m=1 kg, k=2000 N/m, c=20 Ns/m, L0=0, F=1 N, zero gravity, and dt=0.001",
+          "keeps the spring visible as a coil rather than a rod and ensures every created body has visualization",
+          "checks x, vx, spring length, stretch, spring force, static_x=F/k, body count, physical link count, visual link count, and total link count",
+          "removes stale source metadata, plus-N template residue, and ambiguous link-count diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000102_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

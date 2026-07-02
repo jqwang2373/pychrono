@@ -1,0 +1,212 @@
+{
+  "batch": "batch295_long_curve_contact_chain",
+  "broad": {
+    "ball_mentions": 540,
+    "changed_records": 7,
+    "constant_mentions": 142,
+    "contact_mentions": 311,
+    "curve_mentions": 329,
+    "diagnostic_mentions": 215,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000295_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000295_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch295.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spacing_mentions": 151,
+    "spring_mentions": 448,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 174,
+    "visual_mentions": 284,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/long_curve_contact_chain_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch294.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch294.jsonl",
+  "mix": {
+    "ball_mentions": 540,
+    "changed_records": 7,
+    "constant_mentions": 142,
+    "contact_mentions": 311,
+    "curve_mentions": 329,
+    "diagnostic_mentions": 215,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000295_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000295_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch295.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spacing_mentions": 151,
+    "spring_mentions": 448,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 174,
+    "visual_mentions": 284,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_with_long_curve.py",
+          "NSC system, closed guide, offset rails, driven balls, contact markers, normal segments, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lead pose, spring lengths, max spring error, path, coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000295_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_with_long_curve.py",
+          "NSC system, closed guide, offset rails, driven balls, contact markers, normal segments, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lead pose, spring lengths, max spring error, path, coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000295_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_with_long_curve.py",
+          "NSC system, closed guide, offset rails, driven balls, contact markers, normal segments, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lead pose, spring lengths, max spring error, path, coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000295_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ab25af6d8d1d48e93954cf08a2f7a6afd44334bc4e2c4b59bdf2c1e9d5031337"
+      ],
+      "python_hashes_before": [
+        "16e7d0fa12e55b7560f35d95457f006d6f989955f3de6a6a505b6b8a1d2fd672"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_with_long_curve.py",
+          "NSC system, closed guide, offset rails, driven balls, contact markers, normal segments, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lead pose, spring lengths, max spring error, path, coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000295_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "74908f250a5b03e86e3963fd5fd9eb00e89cef847627b486ee7bb58acc865232"
+      ],
+      "python_hashes_before": [
+        "16e7d0fa12e55b7560f35d95457f006d6f989955f3de6a6a505b6b8a1d2fd672"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_with_long_curve.py",
+          "NSC system, closed guide, offset rails, driven balls, contact markers, normal segments, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lead pose, spring lengths, max spring error, path, coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000295_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c713faca99080266f37a11bdbcd0e71efbeb4673dfd64cc1b8fd37487f63b3f1"
+      ],
+      "python_hashes_before": [
+        "cb303de6a6dd37001ca6b6df6534864835c3e1a6909426d7e1d9bb1ab5c09cc6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_with_long_curve.py",
+          "NSC system, closed guide, offset rails, driven balls, contact markers, normal segments, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lead pose, spring lengths, max spring error, path, coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000295_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3cca607f9fbb03368b5f6c1af783b8a97de33f909c7870a1a313c90267744e8d"
+      ],
+      "python_hashes_before": [
+        "f34fb07daed4a356e3b87f6f9c9c143878c37d159f0b252cd27dec6e9a1963d2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_with_long_curve.py",
+          "NSC system, closed guide, offset rails, driven balls, contact markers, normal segments, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lead pose, spring lengths, max spring error, path, coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000295_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/long_curve_contact_chain_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

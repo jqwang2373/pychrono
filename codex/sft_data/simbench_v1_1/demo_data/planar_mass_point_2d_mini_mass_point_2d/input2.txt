@@ -1,0 +1,1 @@
+Create a zero-gravity PyChrono planar mass-point baseline: a visible 1 kg sphere starts at [1.5, 1.0, 0] with velocity [0.5, 0, 0] and is constrained to the xy plane by `ChLinkLockPlanar`. Add a thin plane visual, support `--no-vis --duration --step`, and print position, velocity, exact x, x error, z-plane error, xy speed, mass, body count, and link count.

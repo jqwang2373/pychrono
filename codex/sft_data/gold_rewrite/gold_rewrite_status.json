@@ -1,0 +1,193 @@
+{
+  "current_focus": "high-quality PyChrono gold rewrite v1.1",
+  "records_total": 258,
+  "current_export": "pychrono_sft_gold_rewrite_v1_1_all.jsonl",
+  "current_code_export": "pychrono_sft_gold_rewrite_v1_1.jsonl",
+  "previous_export": "pychrono_sft_gold_rewrite_v1_all.jsonl",
+  "previous_code_export": "pychrono_sft_gold_rewrite_v1.jsonl",
+  "current_export_validation": {
+    "jsonl_ok": 258,
+    "missing_think": 0,
+    "nl2api_json_errors": 0,
+    "nl2api_python_errors": 0,
+    "nl2api_python_usage_sketches": 86,
+    "old_api2nl_template_hits": 0,
+    "old_nl2api_template_hits": 0,
+    "local_demo_mentions": 0,
+    "nl2api_visual_comment_hits": 0,
+    "api2nl_prefix_buckets": 25,
+    "api2nl_max_prefix_reuse": 9,
+    "nl2api_prefix_buckets": 84,
+    "nl2api_max_prefix_reuse": 2
+  },
+  "quality_audit": {
+    "records": 258,
+    "pass": 258,
+    "fail": 0,
+    "warn": 0,
+    "global_issues": 0,
+    "strict_v1_1": true,
+    "report": "quality_audit_v1_1_report.jsonl",
+    "summary": "quality_audit_v1_1_summary.json"
+  },
+  "current_code_export_validation": {
+    "compile_ok": 86,
+    "failed": 0,
+    "report": "validation_gold_rewrite_v1_1/validation_report.jsonl",
+    "run_ok": 86
+  },
+  "task_family_counts": {
+    "api2nl": 86,
+    "nl2api": 86,
+    "nl2code": 86
+  },
+  "precise_nl2code_progress": {
+    "code_sources": 43,
+    "precise_records_added": 43,
+    "remaining_sources": 0
+  },
+  "api_nl_source_coverage": {
+    "code_sources": 43,
+    "covered_sources": 43,
+    "remaining_sources": 0
+  },
+  "batches": [
+    {
+      "batch": "001",
+      "records": 3,
+      "validation": {
+        "compile_ok": 3,
+        "failed": 0,
+        "run_ok": 3
+      },
+      "review": "batch_001_review.md"
+    },
+    {
+      "batch": "002",
+      "records": 20,
+      "validation": {
+        "compile_ok": 20,
+        "failed": 0,
+        "run_ok": 20
+      },
+      "review": "batch_002_review.md"
+    },
+    {
+      "batch": "003",
+      "records": 20,
+      "validation": {
+        "compile_ok": 20,
+        "failed": 0,
+        "run_ok": 20
+      },
+      "review": "batch_003_review.md"
+    },
+    {
+      "batch": "004",
+      "records": 20,
+      "validation": {
+        "jsonl_ok": 20,
+        "nl2api_json_errors": 0,
+        "nl2api_python_errors": 0
+      },
+      "review": "batch_004_review.md"
+    },
+    {
+      "batch": "005",
+      "records": 40,
+      "validation": {
+        "jsonl_ok": 40,
+        "nl2api_json_errors": 0,
+        "nl2api_python_errors": 0
+      },
+      "review": "batch_005_review.md"
+    },
+    {
+      "batch": "006",
+      "records": 40,
+      "validation": {
+        "jsonl_ok": 40,
+        "nl2api_json_errors": 0,
+        "nl2api_python_errors": 0
+      },
+      "review": "batch_006_review.md"
+    },
+    {
+      "batch": "007",
+      "records": 36,
+      "validation": {
+        "jsonl_ok": 36,
+        "nl2api_json_errors": 0,
+        "nl2api_python_errors": 0
+      },
+      "review": "batch_007_review.md"
+    },
+    {
+      "batch": "008",
+      "records": 36,
+      "validation": {
+        "jsonl_ok": 36,
+        "nl2api_json_errors": 0,
+        "nl2api_python_errors": 0
+      },
+      "review": "batch_008_review.md"
+    },
+    {
+      "batch": "009",
+      "records": 10,
+      "validation": {
+        "compile_ok": 10,
+        "failed": 0,
+        "run_ok": 10
+      },
+      "review": "batch_009_review.md"
+    },
+    {
+      "batch": "010",
+      "records": 10,
+      "validation": {
+        "compile_ok": 10,
+        "failed": 0,
+        "run_ok": 10
+      },
+      "review": "batch_010_review.md"
+    },
+    {
+      "batch": "011",
+      "records": 10,
+      "validation": {
+        "compile_ok": 10,
+        "failed": 0,
+        "run_ok": 10
+      },
+      "review": "batch_011_review.md"
+    },
+    {
+      "batch": "012",
+      "records": 13,
+      "validation": {
+        "compile_ok": 13,
+        "failed": 0,
+        "run_ok": 13
+      },
+      "review": "batch_012_review.md"
+    }
+  ],
+  "quality_rules": {
+    "complete_python_code_for_nl2code": true,
+    "compact_think_plan": true,
+    "same_prompt_teacher_reference_pass": true,
+    "teacher_reference_must_be_corrected_against_local_pychrono": true,
+    "nl2api_requires_object_graph_and_python_usage_sketch": true,
+    "nl2api_python_usage_sketch_must_compile": true,
+    "precise_record_variant_required": true,
+    "no_vis_required": true,
+    "duration_and_step_flags_required": true,
+    "validated_no_vis_duration": 0.2,
+    "body_visualization_required": true,
+    "spring_visualization_uses_coils": true,
+    "v1_1_diverse_api_nl_prompts": true,
+    "v1_1_nl2api_sketch_sets_visual_colors": true,
+    "v1_1_no_old_api_nl_wrapper_templates": true
+  }
+}

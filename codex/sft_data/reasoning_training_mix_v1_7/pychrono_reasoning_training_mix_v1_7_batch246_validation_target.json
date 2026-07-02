@@ -1,0 +1,22 @@
+{
+  "assistant_python_blocks": 4,
+  "assistant_python_compile_ok": 4,
+  "assistant_reasoning_ok": 4,
+  "assistant_turns": 4,
+  "dataset": "/tmp/pychrono_batch246_target_code.jsonl",
+  "duplicate_user_prompt_buckets": 0,
+  "failed": 0,
+  "families": {
+    "nl2api": 2,
+    "nl2code": 2
+  },
+  "issues": [],
+  "python_code_hashes_preserved": true,
+  "records": 4,
+  "run_attempted": 4,
+  "run_ok": 4,
+  "source": "codex/sft_data/pychrono_sft_final_quality.jsonl",
+  "source_python_blocks": 0,
+  "think_blocks": 4,
+  "unique_scripts": 4
+}

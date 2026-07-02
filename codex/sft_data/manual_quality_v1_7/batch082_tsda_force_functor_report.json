@@ -1,0 +1,304 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 390,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "functor_mentions": 356,
+    "law_mentions": 159,
+    "local_source_mentions": 9,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch082.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 544,
+    "template_residue_mentions": 0,
+    "tsda_mentions": 329,
+    "visualization_mentions": 435,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 390,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "functor_mentions": 356,
+    "law_mentions": 159,
+    "local_source_mentions": 9,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch082.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 544,
+    "template_residue_mentions": 0,
+    "tsda_mentions": 329,
+    "visualization_mentions": 435,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "b486eca0a43ef95ea2217fcd506dc41bd8278ffe",
+      "assistant_hash_before": "b1e8906907862fe8859d93060aa96ee66924593f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ChLinkTSDA coefficient-versus-ForceFunctor content",
+          "uses the local spring.py structure: ChSystemNSC, zero gravity, fixed ground anchors, red and blue bodies, ChLinkTSDA, ForceFunctor, RegisterForceFunctor, ChVisualShapeSpring, ChVisualShapeBox, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "represents both springs as physical TSDA links with coil visuals",
+          "preserves rest length, stiffness, damping, mass, body positions, ground anchors, step size, and callback lifetime requirement",
+          "keeps visualization tied to the comparison: two anchor spheres, red coefficient body, blue functor body, two coil springs, camera, logo, skybox, and typical lights",
+          "checks both body positions, spring lengths, velocities, forces, force delta, max force delta, length delta, max length delta, constants, law, and spring visual count",
+          "removes FEA/load placeholder wording, old provenance, stale domain bucket, and generic object-graph placeholders"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000082_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "69dbb87df6799c201ba8a805921cd60a97ce7c8b",
+      "assistant_hash_before": "548d23179138abeed0e209de94b6c9dc14371b81",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ChLinkTSDA coefficient-versus-ForceFunctor content",
+          "uses the local spring.py structure: ChSystemNSC, zero gravity, fixed ground anchors, red and blue bodies, ChLinkTSDA, ForceFunctor, RegisterForceFunctor, ChVisualShapeSpring, ChVisualShapeBox, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "represents both springs as physical TSDA links with coil visuals",
+          "preserves rest length, stiffness, damping, mass, body positions, ground anchors, step size, and callback lifetime requirement",
+          "keeps visualization tied to the comparison: two anchor spheres, red coefficient body, blue functor body, two coil springs, camera, logo, skybox, and typical lights",
+          "checks both body positions, spring lengths, velocities, forces, force delta, max force delta, length delta, max length delta, constants, law, and spring visual count",
+          "removes FEA/load placeholder wording, old provenance, stale domain bucket, and generic object-graph placeholders"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000082_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "113d3e78e2fea710cb5bfd9016cd2970b1ad4d43",
+      "assistant_hash_before": "baa51fbc6f37efc15e597cc21d1a0510af310728",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ChLinkTSDA coefficient-versus-ForceFunctor content",
+          "uses the local spring.py structure: ChSystemNSC, zero gravity, fixed ground anchors, red and blue bodies, ChLinkTSDA, ForceFunctor, RegisterForceFunctor, ChVisualShapeSpring, ChVisualShapeBox, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "represents both springs as physical TSDA links with coil visuals",
+          "preserves rest length, stiffness, damping, mass, body positions, ground anchors, step size, and callback lifetime requirement",
+          "keeps visualization tied to the comparison: two anchor spheres, red coefficient body, blue functor body, two coil springs, camera, logo, skybox, and typical lights",
+          "checks both body positions, spring lengths, velocities, forces, force delta, max force delta, length delta, max length delta, constants, law, and spring visual count",
+          "removes FEA/load placeholder wording, old provenance, stale domain bucket, and generic object-graph placeholders",
+          "includes a runnable PyChrono TSDA ForceFunctor usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000082_03_nl2api_weak",
+      "python_hashes_after": [
+        "f1118630793613cc36566a36e6baed9e8f3998a2"
+      ],
+      "python_hashes_before": [
+        "187cf65f564080f7c9f6eccc4e5c1380c6dac61c"
+      ]
+    },
+    {
+      "assistant_hash_after": "fdbb5662f60d624389da540c774689952e491708",
+      "assistant_hash_before": "e94a7560d9283a7da9c7cff922170350d9b31954",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ChLinkTSDA coefficient-versus-ForceFunctor content",
+          "uses the local spring.py structure: ChSystemNSC, zero gravity, fixed ground anchors, red and blue bodies, ChLinkTSDA, ForceFunctor, RegisterForceFunctor, ChVisualShapeSpring, ChVisualShapeBox, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "represents both springs as physical TSDA links with coil visuals",
+          "preserves rest length, stiffness, damping, mass, body positions, ground anchors, step size, and callback lifetime requirement",
+          "keeps visualization tied to the comparison: two anchor spheres, red coefficient body, blue functor body, two coil springs, camera, logo, skybox, and typical lights",
+          "checks both body positions, spring lengths, velocities, forces, force delta, max force delta, length delta, max length delta, constants, law, and spring visual count",
+          "removes FEA/load placeholder wording, old provenance, stale domain bucket, and generic object-graph placeholders",
+          "includes a runnable PyChrono TSDA ForceFunctor usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000082_04_nl2api_precise",
+      "python_hashes_after": [
+        "f1118630793613cc36566a36e6baed9e8f3998a2"
+      ],
+      "python_hashes_before": [
+        "187cf65f564080f7c9f6eccc4e5c1380c6dac61c"
+      ]
+    },
+    {
+      "assistant_hash_after": "1cac59baa4a11678b16817727c1b623a1e808c5d",
+      "assistant_hash_before": "102ac958a688aa03a119c43acf7ec93dfa7bc32f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ChLinkTSDA coefficient-versus-ForceFunctor content",
+          "uses the local spring.py structure: ChSystemNSC, zero gravity, fixed ground anchors, red and blue bodies, ChLinkTSDA, ForceFunctor, RegisterForceFunctor, ChVisualShapeSpring, ChVisualShapeBox, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "represents both springs as physical TSDA links with coil visuals",
+          "preserves rest length, stiffness, damping, mass, body positions, ground anchors, step size, and callback lifetime requirement",
+          "keeps visualization tied to the comparison: two anchor spheres, red coefficient body, blue functor body, two coil springs, camera, logo, skybox, and typical lights",
+          "checks both body positions, spring lengths, velocities, forces, force delta, max force delta, length delta, max length delta, constants, law, and spring visual count",
+          "removes FEA/load placeholder wording, old provenance, stale domain bucket, and generic object-graph placeholders",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000082_05_nl2code_weak",
+      "python_hashes_after": [
+        "ddac642912b7e6d44b4ec0a2107221a2c662621f"
+      ],
+      "python_hashes_before": [
+        "ddac642912b7e6d44b4ec0a2107221a2c662621f"
+      ]
+    },
+    {
+      "assistant_hash_after": "479ebd6524a9b48535c1a143998fbebe2bf7dec6",
+      "assistant_hash_before": "77da06fc6b152f7633a2aeffa9056683207dc351",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ChLinkTSDA coefficient-versus-ForceFunctor content",
+          "uses the local spring.py structure: ChSystemNSC, zero gravity, fixed ground anchors, red and blue bodies, ChLinkTSDA, ForceFunctor, RegisterForceFunctor, ChVisualShapeSpring, ChVisualShapeBox, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "represents both springs as physical TSDA links with coil visuals",
+          "preserves rest length, stiffness, damping, mass, body positions, ground anchors, step size, and callback lifetime requirement",
+          "keeps visualization tied to the comparison: two anchor spheres, red coefficient body, blue functor body, two coil springs, camera, logo, skybox, and typical lights",
+          "checks both body positions, spring lengths, velocities, forces, force delta, max force delta, length delta, max length delta, constants, law, and spring visual count",
+          "removes FEA/load placeholder wording, old provenance, stale domain bucket, and generic object-graph placeholders",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000082_06_nl2code_precise",
+      "python_hashes_after": [
+        "22ca62257af286157247a43df91734210d58605e"
+      ],
+      "python_hashes_before": [
+        "22ca62257af286157247a43df91734210d58605e"
+      ]
+    },
+    {
+      "assistant_hash_after": "1ab29ce4bf2c2d3955d37bebfdbba9f518662d05",
+      "assistant_hash_before": "0de7abc877d221bc2fc7d2c1861e7678edea19e6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ChLinkTSDA coefficient-versus-ForceFunctor content",
+          "uses the local spring.py structure: ChSystemNSC, zero gravity, fixed ground anchors, red and blue bodies, ChLinkTSDA, ForceFunctor, RegisterForceFunctor, ChVisualShapeSpring, ChVisualShapeBox, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "represents both springs as physical TSDA links with coil visuals",
+          "preserves rest length, stiffness, damping, mass, body positions, ground anchors, step size, and callback lifetime requirement",
+          "keeps visualization tied to the comparison: two anchor spheres, red coefficient body, blue functor body, two coil springs, camera, logo, skybox, and typical lights",
+          "checks both body positions, spring lengths, velocities, forces, force delta, max force delta, length delta, max length delta, constants, law, and spring visual count",
+          "removes FEA/load placeholder wording, old provenance, stale domain bucket, and generic object-graph placeholders",
+          "focuses the repair on callback lifetime, RegisterForceFunctor, two coil visuals, and force/length delta diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000082_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000082_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000082_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000082_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000082_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000082_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000082_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000082_07_repair_mixed"
+  ]
+}

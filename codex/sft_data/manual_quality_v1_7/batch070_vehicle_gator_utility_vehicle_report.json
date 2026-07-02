@@ -1,0 +1,306 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 464,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 343,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "material_mentions": 134,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch070.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "subsystem_mentions": 216,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 136,
+    "vehicle_mentions": 239,
+    "visual_mentions": 157,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 464,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 343,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "material_mentions": 134,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch070.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "subsystem_mentions": 216,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 136,
+    "vehicle_mentions": 239,
+    "visual_mentions": 157,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "632de80c0510af535b5a77ffbb675b0db9aaa844",
+      "assistant_hash_before": "744b0a4ec4b95761cb37391d25b12913a358859e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local demo_VEH_Gator.py APIs and structure: Gator, SetContactMethod, SetChassisFixed, SetInitPosition, SetBrakeType, SetTireType, SetTireStepSize, SetInitFwdVel, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Gator identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real Gator components: chassis mesh, suspension and steering primitives, hidden wheels, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, brake template, tire template, and driveline template",
+          "uses current `vehicle.GetSpeed()` for speed diagnostics and avoids the unavailable `GetPosDt()` call",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated generic wording, old source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000070_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "72d1570ddf4b07c8da9caec3b81e8fe0ab02e244",
+      "assistant_hash_before": "72c3bff492fdc3ee68d1d41620080c141f74c3ee",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local demo_VEH_Gator.py APIs and structure: Gator, SetContactMethod, SetChassisFixed, SetInitPosition, SetBrakeType, SetTireType, SetTireStepSize, SetInitFwdVel, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Gator identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real Gator components: chassis mesh, suspension and steering primitives, hidden wheels, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, brake template, tire template, and driveline template",
+          "uses current `vehicle.GetSpeed()` for speed diagnostics and avoids the unavailable `GetPosDt()` call",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated generic wording, old source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000070_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "088af851109bf93b9315710ddae7f1f16a6ee3b5",
+      "assistant_hash_before": "c15dfdf5a9c2a54b876809a918b66ffdece3cf62",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local demo_VEH_Gator.py APIs and structure: Gator, SetContactMethod, SetChassisFixed, SetInitPosition, SetBrakeType, SetTireType, SetTireStepSize, SetInitFwdVel, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Gator identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real Gator components: chassis mesh, suspension and steering primitives, hidden wheels, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, brake template, tire template, and driveline template",
+          "uses current `vehicle.GetSpeed()` for speed diagnostics and avoids the unavailable `GetPosDt()` call",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated generic wording, old source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono Gator usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000070_03_nl2api_weak",
+      "python_hashes_after": [
+        "52efa8d4895a24f967da36cae9ad67baf8190bdf"
+      ],
+      "python_hashes_before": [
+        "0a29247305c6997ebe9314a7984dedeb68c427fe"
+      ]
+    },
+    {
+      "assistant_hash_after": "25d64012034b5de45ab18982b8eda483c9ead7e5",
+      "assistant_hash_before": "c15dfdf5a9c2a54b876809a918b66ffdece3cf62",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local demo_VEH_Gator.py APIs and structure: Gator, SetContactMethod, SetChassisFixed, SetInitPosition, SetBrakeType, SetTireType, SetTireStepSize, SetInitFwdVel, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Gator identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real Gator components: chassis mesh, suspension and steering primitives, hidden wheels, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, brake template, tire template, and driveline template",
+          "uses current `vehicle.GetSpeed()` for speed diagnostics and avoids the unavailable `GetPosDt()` call",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated generic wording, old source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono Gator usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000070_04_nl2api_precise",
+      "python_hashes_after": [
+        "52efa8d4895a24f967da36cae9ad67baf8190bdf"
+      ],
+      "python_hashes_before": [
+        "0a29247305c6997ebe9314a7984dedeb68c427fe"
+      ]
+    },
+    {
+      "assistant_hash_after": "3d9d9f91d29b0f4359bccf42c93ec83ed585d3d8",
+      "assistant_hash_before": "aa0ec5b6526961d1c6cd0d063ca2033ddb4e2010",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local demo_VEH_Gator.py APIs and structure: Gator, SetContactMethod, SetChassisFixed, SetInitPosition, SetBrakeType, SetTireType, SetTireStepSize, SetInitFwdVel, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Gator identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real Gator components: chassis mesh, suspension and steering primitives, hidden wheels, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, brake template, tire template, and driveline template",
+          "uses current `vehicle.GetSpeed()` for speed diagnostics and avoids the unavailable `GetPosDt()` call",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated generic wording, old source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000070_05_nl2code_weak",
+      "python_hashes_after": [
+        "50e0d9970b45e441895aa2642f8340b03ae83ea7"
+      ],
+      "python_hashes_before": [
+        "50e0d9970b45e441895aa2642f8340b03ae83ea7"
+      ]
+    },
+    {
+      "assistant_hash_after": "dde198942f8b2be303c2b9dd1c348cd267b0089d",
+      "assistant_hash_before": "7c457cad58cdb95a574e041168df9d6e6003c628",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local demo_VEH_Gator.py APIs and structure: Gator, SetContactMethod, SetChassisFixed, SetInitPosition, SetBrakeType, SetTireType, SetTireStepSize, SetInitFwdVel, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Gator identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real Gator components: chassis mesh, suspension and steering primitives, hidden wheels, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, brake template, tire template, and driveline template",
+          "uses current `vehicle.GetSpeed()` for speed diagnostics and avoids the unavailable `GetPosDt()` call",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated generic wording, old source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000070_06_nl2code_precise",
+      "python_hashes_after": [
+        "528f5427902355e09f3331360f5e249b934d9c75"
+      ],
+      "python_hashes_before": [
+        "528f5427902355e09f3331360f5e249b934d9c75"
+      ]
+    },
+    {
+      "assistant_hash_after": "56ae4adfb690b8a90968d1dab99edb23fea35be9",
+      "assistant_hash_before": "aec4d7ec6cd56e857b811db108f015c9df9e9cd0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local demo_VEH_Gator.py APIs and structure: Gator, SetContactMethod, SetChassisFixed, SetInitPosition, SetBrakeType, SetTireType, SetTireStepSize, SetInitFwdVel, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Gator identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real Gator components: chassis mesh, suspension and steering primitives, hidden wheels, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, brake template, tire template, and driveline template",
+          "uses current `vehicle.GetSpeed()` for speed diagnostics and avoids the unavailable `GetPosDt()` call",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated generic wording, old source paths, and the generic vehicle bucket",
+          "focuses the repair on preserving Gator APIs, current speed getters, fixed no-vis inputs, and template-name diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000070_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000070_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000070_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000070_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000070_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000070_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000070_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000070_07_repair_mixed"
+  ]
+}

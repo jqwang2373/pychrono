@@ -1,0 +1,291 @@
+{
+  "batch": "batch096_vehicle_man10t_heavy_wheeled",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 645,
+    "driver_input_mentions": 452,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 27,
+    "man_mentions": 183,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch096.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 355,
+    "tire_mentions": 269,
+    "visualization_mentions": 305,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch095.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch095.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 645,
+    "driver_input_mentions": 452,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 27,
+    "man_mentions": 183,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch096.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 355,
+    "tire_mentions": 269,
+    "visualization_mentions": 305,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "cf2a459ff5d18f7ba21e89379ab7e4921593edb6",
+      "assistant_hash_before": "1cea7e4bc005ebdfd0e8ccd099ab177eec8c4369",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono MAN_10t heavy wheeled-vehicle content",
+          "uses the local vehicle/models/MAN10t.py structure: MAN_10t, NSC contact, no chassis collision, TMeasy tires, mesh vehicle visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: MAN 10t mesh parts, tire meshes, rigid terrain patch, long chase camera distance, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes FEA/deformation wording, generic low-level motor text, path-reference text, placeholder NL2API body setup, stale external source metadata, wrong FEA bucket, and plus-N template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000096_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "9d97dde023d7dcd7f8eda2f9255eac52e0be4d95",
+      "assistant_hash_before": "3c84274410f51b1771dfde0ff108b3277ccebd46",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono MAN_10t heavy wheeled-vehicle content",
+          "uses the local vehicle/models/MAN10t.py structure: MAN_10t, NSC contact, no chassis collision, TMeasy tires, mesh vehicle visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: MAN 10t mesh parts, tire meshes, rigid terrain patch, long chase camera distance, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes FEA/deformation wording, generic low-level motor text, path-reference text, placeholder NL2API body setup, stale external source metadata, wrong FEA bucket, and plus-N template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000096_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "f32384c6ac14b9fbd7f73374426ed9439f7e17b2",
+      "assistant_hash_before": "52f34c69fb2dec86ccaa5365b1f265dd39dc7895",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono MAN_10t heavy wheeled-vehicle content",
+          "uses the local vehicle/models/MAN10t.py structure: MAN_10t, NSC contact, no chassis collision, TMeasy tires, mesh vehicle visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: MAN 10t mesh parts, tire meshes, rigid terrain patch, long chase camera distance, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes FEA/deformation wording, generic low-level motor text, path-reference text, placeholder NL2API body setup, stale external source metadata, wrong FEA bucket, and plus-N template residue",
+          "includes a runnable MAN_10t/RigidTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000096_03_nl2api_weak",
+      "python_hashes_after": [
+        "e1dcca8564f8f7f6c283902887231f2f5a5dadd8"
+      ],
+      "python_hashes_before": [
+        "d36e9e39cce195934b917fe40e702f26d94bf9bd"
+      ]
+    },
+    {
+      "assistant_hash_after": "f32915b3bb78463e585fefad723d143c9526847f",
+      "assistant_hash_before": "52f34c69fb2dec86ccaa5365b1f265dd39dc7895",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono MAN_10t heavy wheeled-vehicle content",
+          "uses the local vehicle/models/MAN10t.py structure: MAN_10t, NSC contact, no chassis collision, TMeasy tires, mesh vehicle visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: MAN 10t mesh parts, tire meshes, rigid terrain patch, long chase camera distance, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes FEA/deformation wording, generic low-level motor text, path-reference text, placeholder NL2API body setup, stale external source metadata, wrong FEA bucket, and plus-N template residue",
+          "includes a runnable MAN_10t/RigidTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000096_04_nl2api_precise",
+      "python_hashes_after": [
+        "e1dcca8564f8f7f6c283902887231f2f5a5dadd8"
+      ],
+      "python_hashes_before": [
+        "d36e9e39cce195934b917fe40e702f26d94bf9bd"
+      ]
+    },
+    {
+      "assistant_hash_after": "1a5c58898af1856df50868467c0f247ad425c0f0",
+      "assistant_hash_before": "4e017ee916d146dd4acec4f6961e703c2ed4616f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono MAN_10t heavy wheeled-vehicle content",
+          "uses the local vehicle/models/MAN10t.py structure: MAN_10t, NSC contact, no chassis collision, TMeasy tires, mesh vehicle visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: MAN 10t mesh parts, tire meshes, rigid terrain patch, long chase camera distance, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes FEA/deformation wording, generic low-level motor text, path-reference text, placeholder NL2API body setup, stale external source metadata, wrong FEA bucket, and plus-N template residue",
+          "preserves the validated runnable Python code hash while improving reasoning, explanation, and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000096_05_nl2code_weak",
+      "python_hashes_after": [
+        "efd72cd416f73224373fcb5b2cf65d8fdcdb322e"
+      ],
+      "python_hashes_before": [
+        "efd72cd416f73224373fcb5b2cf65d8fdcdb322e"
+      ]
+    },
+    {
+      "assistant_hash_after": "7901abdcf121772ab82903b4b3d75055b3f1b49b",
+      "assistant_hash_before": "5991f62219a015fc5c05d05cd458ca76cdff1a92",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono MAN_10t heavy wheeled-vehicle content",
+          "uses the local vehicle/models/MAN10t.py structure: MAN_10t, NSC contact, no chassis collision, TMeasy tires, mesh vehicle visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: MAN 10t mesh parts, tire meshes, rigid terrain patch, long chase camera distance, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes FEA/deformation wording, generic low-level motor text, path-reference text, placeholder NL2API body setup, stale external source metadata, wrong FEA bucket, and plus-N template residue",
+          "preserves the validated runnable Python code hash while improving reasoning, explanation, and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000096_06_nl2code_precise",
+      "python_hashes_after": [
+        "87b447cca8c9b2c649eb7063373407de9964a361"
+      ],
+      "python_hashes_before": [
+        "87b447cca8c9b2c649eb7063373407de9964a361"
+      ]
+    },
+    {
+      "assistant_hash_after": "9851ef0d3cf17d14e902e07865e0a34e1a46eeb7",
+      "assistant_hash_before": "56a5dfc0c7210f2fd96df2abe84f66f63442ddac",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono MAN_10t heavy wheeled-vehicle content",
+          "uses the local vehicle/models/MAN10t.py structure: MAN_10t, NSC contact, no chassis collision, TMeasy tires, mesh vehicle visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: MAN 10t mesh parts, tire meshes, rigid terrain patch, long chase camera distance, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes FEA/deformation wording, generic low-level motor text, path-reference text, placeholder NL2API body setup, stale external source metadata, wrong FEA bucket, and plus-N template residue",
+          "focuses the repair on deterministic no-vis DriverInputs, real MAN_10t setup, current mesh visualization constants, update order, and diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000096_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "code_records": 864,
+  "dataset": "pychrono_sft_high_quality.jsonl",
+  "domains": {
+    "beam": 210,
+    "contact": 1106,
+    "joint_mechanism": 35,
+    "pendulum": 210,
+    "rigid_body": 301,
+    "robotics": 70,
+    "sensor": 14,
+    "slider_crank": 133,
+    "spring_damper": 707,
+    "test_board": 238
+  },
+  "families": {
+    "api2nl": 864,
+    "nl2api": 864,
+    "nl2code": 864,
+    "repair": 432
+  },
+  "provenance_mentions_exudyn": 0,
+  "quality_tiers": {
+    "high_quality_v1": 3024
+  },
+  "records": 3024,
+  "records_per_source": [
+    7
+  ],
+  "skeleton": "pychrono_sft_skeleton.jsonl",
+  "source_groups": {
+    "codex": 2436,
+    "fea": 91,
+    "mbs": 196,
+    "robotics": 28,
+    "ros": 21,
+    "sensor": 28,
+    "vehicle": 224
+  },
+  "unique_sources": 432,
+  "validation": {
+    "compile_ok": 864,
+    "failed": 0,
+    "has_code": 864,
+    "ok": 3024,
+    "records": 3024,
+    "report": "codex/sft_data/validation_high_quality/validation_report.jsonl",
+    "run_attempted": 864,
+    "run_ok": 864,
+    "skipped_run": 0
+  }
+}

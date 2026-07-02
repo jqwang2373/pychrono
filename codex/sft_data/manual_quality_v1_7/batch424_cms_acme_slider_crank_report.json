@@ -1,0 +1,206 @@
+{
+  "batch": "batch424_cms_acme_slider_crank",
+  "broad": {
+    "api_mentions": 186,
+    "changed_records": 7,
+    "constant_mentions": 426,
+    "cue_mentions": 597,
+    "diagnostic_mentions": 631,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1078,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000444_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000444_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch424.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 92,
+    "visual_mentions": 751,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/cms_acme_slider_crank_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch423.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch423.jsonl",
+  "mix": {
+    "api_mentions": 186,
+    "changed_records": 7,
+    "constant_mentions": 426,
+    "cue_mentions": 597,
+    "diagnostic_mentions": 631,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1078,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000444_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000444_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch424.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 92,
+    "visual_mentions": 751,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_cms_acme.py",
+          "CMS constants, crank-angle relation, slider constraint relation, crank, conrod, piston, rails, joint markers, modal line, and torque cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, crank/slider state, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000444_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_cms_acme.py",
+          "CMS constants, crank-angle relation, slider constraint relation, crank, conrod, piston, rails, joint markers, modal line, and torque cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, crank/slider state, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000444_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_cms_acme.py",
+          "CMS constants, crank-angle relation, slider constraint relation, crank, conrod, piston, rails, joint markers, modal line, and torque cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, crank/slider state, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000444_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "4ab3c056800ce6b154a198d944dbad953d6024c59d20f0d64b099967e5d6ff52"
+      ],
+      "python_hashes_before": [
+        "1ec4017ddfd6ac2dbd88e5987bbd7c5eecc7fc70a40b94d3d3bfa0534a73ecb1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_cms_acme.py",
+          "CMS constants, crank-angle relation, slider constraint relation, crank, conrod, piston, rails, joint markers, modal line, and torque cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, crank/slider state, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000444_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d0b4873cdf6cbaee5f77209c6076a10d3899380ca47e6f35570fc6dfc28d02f7"
+      ],
+      "python_hashes_before": [
+        "1ec4017ddfd6ac2dbd88e5987bbd7c5eecc7fc70a40b94d3d3bfa0534a73ecb1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_cms_acme.py",
+          "CMS constants, crank-angle relation, slider constraint relation, crank, conrod, piston, rails, joint markers, modal line, and torque cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, crank/slider state, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000444_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b3bd7020ccf9474017723b38b755e00918e5d7461156df65fdf5789db108d9bb"
+      ],
+      "python_hashes_before": [
+        "4a0acdc503b362ae4eb86ad46b22f82b75236183c3b98aad077e7b5498ef750f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_cms_acme.py",
+          "CMS constants, crank-angle relation, slider constraint relation, crank, conrod, piston, rails, joint markers, modal line, and torque cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, crank/slider state, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000444_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fac3b988c43c253f877b03aa17e60920a3c52d667c5bd08e65bbda37cebcaa21"
+      ],
+      "python_hashes_before": [
+        "79436255669bd05cd686b809032644c4103405555e694567dc7c0980a3458d94"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_cms_acme.py",
+          "CMS constants, crank-angle relation, slider constraint relation, crank, conrod, piston, rails, joint markers, modal line, and torque cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, crank/slider state, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000444_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/cms_acme_slider_crank_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

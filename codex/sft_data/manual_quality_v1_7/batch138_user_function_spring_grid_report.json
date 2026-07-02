@@ -1,0 +1,295 @@
+{
+  "batch": "batch138_user_function_spring_grid",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 297,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "grid_mentions": 155,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000138_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000138_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch138.jsonl",
+    "records": 3451,
+    "residual_mentions": 243,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 124,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch137.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch137.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 297,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "grid_mentions": 155,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000138_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000138_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch138.jsonl",
+    "records": 3580,
+    "residual_mentions": 243,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 124,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "8aedad5d2deaf357cfcac7450d4d4c5ba5fada9c",
+      "assistant_hash_before": "98fb34ab0776587ed26da142a59486e2178cb425",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono user-function spring grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualShapeBox correctly",
+          "separates the residual-based spring-grid solve from the PyChrono coil-link visualization",
+          "keeps all grid points, guide visuals, and spring coils visible",
+          "checks residual, iterations, tip y error, displacement, spring stretch, force, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, mesh/node-element wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000138_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "38f440306f07b3013d69468f8aed54111ba82d1f",
+      "assistant_hash_before": "b878170be69f1436535ba60a93b498b037361257",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono user-function spring grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualShapeBox correctly",
+          "separates the residual-based spring-grid solve from the PyChrono coil-link visualization",
+          "keeps all grid points, guide visuals, and spring coils visible",
+          "checks residual, iterations, tip y error, displacement, spring stretch, force, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, mesh/node-element wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000138_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "c393fd13cbf8749891163c5683fa5aa0f22d1a5c",
+      "assistant_hash_before": "bf656a608c28115d8033601f631fe48c9b231b3c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono user-function spring grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualShapeBox correctly",
+          "separates the residual-based spring-grid solve from the PyChrono coil-link visualization",
+          "keeps all grid points, guide visuals, and spring coils visible",
+          "checks residual, iterations, tip y error, displacement, spring stretch, force, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, mesh/node-element wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000138_03_nl2api_weak",
+      "python_hashes_after": [
+        "df9bbaa87fe70bb71eb58554db64fa6b7f155344"
+      ],
+      "python_hashes_before": [
+        "12e799c849c1c6009e1fcb505db49d5a3f21d090"
+      ]
+    },
+    {
+      "assistant_hash_after": "71a08a128942e861310e9aecc82157755b77410b",
+      "assistant_hash_before": "abc94d38af1da161d5551f16fb938b47abfac1e0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono user-function spring grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualShapeBox correctly",
+          "separates the residual-based spring-grid solve from the PyChrono coil-link visualization",
+          "keeps all grid points, guide visuals, and spring coils visible",
+          "checks residual, iterations, tip y error, displacement, spring stretch, force, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, mesh/node-element wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000138_04_nl2api_precise",
+      "python_hashes_after": [
+        "df9bbaa87fe70bb71eb58554db64fa6b7f155344"
+      ],
+      "python_hashes_before": [
+        "12e799c849c1c6009e1fcb505db49d5a3f21d090"
+      ]
+    },
+    {
+      "assistant_hash_after": "726bad4141982ee5d45482e2bc767291df970d49",
+      "assistant_hash_before": "b714a03d4f34835336352e64c145dda6e0473c04",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono user-function spring grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualShapeBox correctly",
+          "separates the residual-based spring-grid solve from the PyChrono coil-link visualization",
+          "keeps all grid points, guide visuals, and spring coils visible",
+          "checks residual, iterations, tip y error, displacement, spring stretch, force, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, mesh/node-element wording, and placeholder NL2API sketches",
+          "the runnable code exposes static residual and grid-force diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000138_05_nl2code_weak",
+      "python_hashes_after": [
+        "79e86a65f95322c231d23dc1d7d2b465d7770333"
+      ],
+      "python_hashes_before": [
+        "d233de600fc6df99b8d6d0b26e47230ecc0f2bc3"
+      ]
+    },
+    {
+      "assistant_hash_after": "7cf3d44d725cbde2b5dc622ea8cf53a8bec3640e",
+      "assistant_hash_before": "228652a8e5f17e4cd5f5ab951779d6c91c48fb54",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono user-function spring grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualShapeBox correctly",
+          "separates the residual-based spring-grid solve from the PyChrono coil-link visualization",
+          "keeps all grid points, guide visuals, and spring coils visible",
+          "checks residual, iterations, tip y error, displacement, spring stretch, force, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, mesh/node-element wording, and placeholder NL2API sketches",
+          "the runnable code exposes static residual and grid-force diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000138_06_nl2code_precise",
+      "python_hashes_after": [
+        "541d370fa930afe941b94785c01e2cc55c443023"
+      ],
+      "python_hashes_before": [
+        "3f9c2f3ee7919b7e4f56aadc962b3ae67131f8b0"
+      ]
+    },
+    {
+      "assistant_hash_after": "1d7e76053ff618ef0b42523349903844db50fe01",
+      "assistant_hash_before": "398878c3c317c84e3d5bf6b8a907b63a595c52f5",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono user-function spring grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkTSDA, ChVisualShapeSpring, and ChVisualShapeBox correctly",
+          "separates the residual-based spring-grid solve from the PyChrono coil-link visualization",
+          "keeps all grid points, guide visuals, and spring coils visible",
+          "checks residual, iterations, tip y error, displacement, spring stretch, force, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, mesh/node-element wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000138_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,204 @@
+{
+  "batch": "batch226_prismatic_force_pair",
+  "broad": {
+    "analytic_mentions": 123,
+    "changed_records": 7,
+    "diagnostic_mentions": 113,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 234,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000226_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000226_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch226.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "slider_mentions": 340,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 100,
+    "visual_mentions": 70,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/prismatic_force_pair_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch225.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch225.jsonl",
+  "mix": {
+    "analytic_mentions": 123,
+    "changed_records": 7,
+    "diagnostic_mentions": 113,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 234,
+    "local_source_mentions": 17,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000226_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000226_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch226.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "slider_mentions": 340,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 100,
+    "visual_mentions": 70,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/prismatic_force.py",
+          "ForceZ actuator, direct ChForce actuator, parallel rails, and analytic sine-force checks preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "force, slider, analytic error, pair-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000226_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/prismatic_force.py",
+          "ForceZ actuator, direct ChForce actuator, parallel rails, and analytic sine-force checks preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "force, slider, analytic error, pair-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000226_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/prismatic_force.py",
+          "ForceZ actuator, direct ChForce actuator, parallel rails, and analytic sine-force checks preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "force, slider, analytic error, pair-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000226_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "741328f23366cce19df0ff5c6d00fb0be1ddf545cc45f8a86a5cf6dc8ac1739e"
+      ],
+      "python_hashes_before": [
+        "10c3c6f6fade37dc5a616733ad2813afb516972423f2706d2bfceba7114cf2f3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/prismatic_force.py",
+          "ForceZ actuator, direct ChForce actuator, parallel rails, and analytic sine-force checks preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "force, slider, analytic error, pair-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000226_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1bcaa9cf696792bde1080fec9f35e257be79ff91e25e5250edf47418579a397d"
+      ],
+      "python_hashes_before": [
+        "10c3c6f6fade37dc5a616733ad2813afb516972423f2706d2bfceba7114cf2f3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/prismatic_force.py",
+          "ForceZ actuator, direct ChForce actuator, parallel rails, and analytic sine-force checks preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "force, slider, analytic error, pair-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000226_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "65ebd6f063ce681bc5d0905879fe341f2cdfbe42440d6b1154b99fb226e91997"
+      ],
+      "python_hashes_before": [
+        "4196ae1cf774ec87243c5a27f3eb726f2241b9a2e5b3c8740294b5a2a3e6c0df"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/prismatic_force.py",
+          "ForceZ actuator, direct ChForce actuator, parallel rails, and analytic sine-force checks preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "force, slider, analytic error, pair-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000226_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5a4e9153974a545ae80901b164db0f091a70a47bd2ecb91563cdeb5356f73b07"
+      ],
+      "python_hashes_before": [
+        "9170e6bcdfa5d3ad3a527fc27c31a2fc1bb479126da62c14da4bb03ede9cf000"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/prismatic_force.py",
+          "ForceZ actuator, direct ChForce actuator, parallel rails, and analytic sine-force checks preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "force, slider, analytic error, pair-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000226_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/prismatic_force_pair_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

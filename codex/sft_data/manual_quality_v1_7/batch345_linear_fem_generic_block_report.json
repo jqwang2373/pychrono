@@ -1,0 +1,212 @@
+{
+  "batch": "batch345_linear_fem_generic_block",
+  "broad": {
+    "body_mentions": 307,
+    "changed_records": 7,
+    "constant_mentions": 191,
+    "diagnostic_mentions": 354,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 296,
+    "linear_mentions": 245,
+    "load_mentions": 196,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000365_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000365_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch345.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "support_mentions": 113,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 144,
+    "visual_mentions": 373,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/linear_fem_generic_block_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch344.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch344.jsonl",
+  "mix": {
+    "body_mentions": 307,
+    "changed_records": 7,
+    "constant_mentions": 191,
+    "diagnostic_mentions": 354,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 296,
+    "linear_mentions": 245,
+    "load_mentions": 196,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000365_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000365_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch345.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "support_mentions": 113,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 144,
+    "visual_mentions": 373,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/linear_fem_generic_ode2.py",
+          "linear FEM GenericODE2 block, matrix K/M/D support, right-plane load cue, deformation path, and visible sensor markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "source, family, support, source_tip, source_norm, load, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000365_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/linear_fem_generic_ode2.py",
+          "linear FEM GenericODE2 block, matrix K/M/D support, right-plane load cue, deformation path, and visible sensor markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "source, family, support, source_tip, source_norm, load, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000365_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/linear_fem_generic_ode2.py",
+          "linear FEM GenericODE2 block, matrix K/M/D support, right-plane load cue, deformation path, and visible sensor markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "source, family, support, source_tip, source_norm, load, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000365_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b660a802fce53f6458755d5c65da187a46d93184781ab91abede1c7353642d6e"
+      ],
+      "python_hashes_before": [
+        "86dae630401bc7c418cebea07708d7d6f56a6dd5b84402f2f8667e89d9156c87"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/linear_fem_generic_ode2.py",
+          "linear FEM GenericODE2 block, matrix K/M/D support, right-plane load cue, deformation path, and visible sensor markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "source, family, support, source_tip, source_norm, load, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000365_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1ac1e1ffc67f8099a4eb68ad45bf0e6b6a5bbdf36de567a103e05bcf0690991b"
+      ],
+      "python_hashes_before": [
+        "86dae630401bc7c418cebea07708d7d6f56a6dd5b84402f2f8667e89d9156c87"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/linear_fem_generic_ode2.py",
+          "linear FEM GenericODE2 block, matrix K/M/D support, right-plane load cue, deformation path, and visible sensor markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "source, family, support, source_tip, source_norm, load, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000365_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "506b111abef752aa552d6524eeee0f8517e8f0c01f9f386205c927d1538077c4"
+      ],
+      "python_hashes_before": [
+        "6cd36a68430b43409b1e9864ddddb53b55e81a553b23660b1967ee95b3f115ff"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/linear_fem_generic_ode2.py",
+          "linear FEM GenericODE2 block, matrix K/M/D support, right-plane load cue, deformation path, and visible sensor markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "source, family, support, source_tip, source_norm, load, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000365_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "260f53890d3d48dd574f7722823d6c9750542c9a6aebc527913dccc91b8819c9"
+      ],
+      "python_hashes_before": [
+        "524b4e91148c727fc10d2d67b973b6b92ee0e933b5eb4060817b2a9c92872292"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/linear_fem_generic_ode2.py",
+          "linear FEM GenericODE2 block, matrix K/M/D support, right-plane load cue, deformation path, and visible sensor markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "source, family, support, source_tip, source_norm, load, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000365_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/linear_fem_generic_block_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

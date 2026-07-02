@@ -1,0 +1,318 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "copy_tip_mentions": 64,
+    "diagnostic_mentions": 815,
+    "displacement_mentions": 180,
+    "element_mentions": 59,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "fixed_face_mentions": 86,
+    "gravity_mentions": 111,
+    "hht_mentions": 126,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 43,
+    "mesh_mentions": 36,
+    "nl2api_sketches_rewritten": 2,
+    "node_mentions": 48,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch052.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "solver_mentions": 94,
+    "system_mentions": 36,
+    "template_residue_mentions": 0,
+    "visual_fea_mentions": 73,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "copy_tip_mentions": 64,
+    "diagnostic_mentions": 815,
+    "displacement_mentions": 180,
+    "element_mentions": 59,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "fixed_face_mentions": 86,
+    "gravity_mentions": 111,
+    "hht_mentions": 126,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 43,
+    "mesh_mentions": 36,
+    "nl2api_sketches_rewritten": 2,
+    "node_mentions": 48,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch052.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "solver_mentions": 94,
+    "system_mentions": 36,
+    "template_residue_mentions": 0,
+    "visual_fea_mentions": 73,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "394b20750d39cad98d31c5ca47673b2290f04f72",
+      "assistant_hash_before": "92c2e8b05816834a1b0887a7fb3d1aa123dcce98",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual compact brick.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChContinuumElastic, ChElementHexaANCF_3813, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the x=0 face fixed and the free corner node as the displacement diagnostic",
+          "preserves material constants, dimensions, gravity, MINRES solver, and HHT alpha setting",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, gravity, and dimensions in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000052_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "ca4229365082b35ca08db4a4f471e46d967d9d22",
+      "assistant_hash_before": "1791ea9ad6aa676bfb13911b5ead1d167dd86eea",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual compact brick.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChContinuumElastic, ChElementHexaANCF_3813, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the x=0 face fixed and the free corner node as the displacement diagnostic",
+          "preserves material constants, dimensions, gravity, MINRES solver, and HHT alpha setting",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, gravity, and dimensions in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000052_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "ec4fb2d5c72f52d7763b4ba7a7254f5f00fe232f",
+      "assistant_hash_before": "0c7a34bac1086b7730c42bf3f8fd4e85eadefe56",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual compact brick.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChContinuumElastic, ChElementHexaANCF_3813, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the x=0 face fixed and the free corner node as the displacement diagnostic",
+          "preserves material constants, dimensions, gravity, MINRES solver, and HHT alpha setting",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, gravity, and dimensions in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000052_03_nl2api_weak",
+      "python_hashes_after": [
+        "13e588d47d3c09dd9fef5c04df39c023af312825"
+      ],
+      "python_hashes_before": [
+        "6a2500e2bb5550785e1a6110b43344e20a26c830"
+      ]
+    },
+    {
+      "assistant_hash_after": "357a523d9e7b20d335b1f6d9a2c7c4ddbe44d4cb",
+      "assistant_hash_before": "7ee6ef8d9486cba087a3d271ac143bf245ffca2a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual compact brick.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChContinuumElastic, ChElementHexaANCF_3813, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the x=0 face fixed and the free corner node as the displacement diagnostic",
+          "preserves material constants, dimensions, gravity, MINRES solver, and HHT alpha setting",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, gravity, and dimensions in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000052_04_nl2api_precise",
+      "python_hashes_after": [
+        "13e588d47d3c09dd9fef5c04df39c023af312825"
+      ],
+      "python_hashes_before": [
+        "6a2500e2bb5550785e1a6110b43344e20a26c830"
+      ]
+    },
+    {
+      "assistant_hash_after": "750a16a747fc8c5cadfc71292c87e65b62507fe0",
+      "assistant_hash_before": "91f9d20cc56b009d8f61d535a5d536fddedc24df",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual compact brick.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChContinuumElastic, ChElementHexaANCF_3813, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the x=0 face fixed and the free corner node as the displacement diagnostic",
+          "preserves material constants, dimensions, gravity, MINRES solver, and HHT alpha setting",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, gravity, and dimensions in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000052_05_nl2code_weak",
+      "python_hashes_after": [
+        "cbb0f2abdd0f86c8dafc13abb8563fd86161dbf7"
+      ],
+      "python_hashes_before": [
+        "cbb0f2abdd0f86c8dafc13abb8563fd86161dbf7"
+      ]
+    },
+    {
+      "assistant_hash_after": "957fdef966d0f1ac5b37f6a3f15fd568832395b4",
+      "assistant_hash_before": "4619386698b3b55378ab2c003e01bb33debd221b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual compact brick.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChContinuumElastic, ChElementHexaANCF_3813, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the x=0 face fixed and the free corner node as the displacement diagnostic",
+          "preserves material constants, dimensions, gravity, MINRES solver, and HHT alpha setting",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, gravity, and dimensions in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000052_06_nl2code_precise",
+      "python_hashes_after": [
+        "2fda109c634845b562eaa89039c47959c1a3e5ac"
+      ],
+      "python_hashes_before": [
+        "2fda109c634845b562eaa89039c47959c1a3e5ac"
+      ]
+    },
+    {
+      "assistant_hash_after": "860cddb3bfec101ce245d64f988f9595215bec11",
+      "assistant_hash_before": "c6298b9f907a16b9c4615237883683fde93b4b3d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual compact brick.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChContinuumElastic, ChElementHexaANCF_3813, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the x=0 face fixed and the free corner node as the displacement diagnostic",
+          "preserves material constants, dimensions, gravity, MINRES solver, and HHT alpha setting",
+          "uses FEA surface and node-dot visualization rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, gravity, and dimensions in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, and vague displacement instructions",
+          "focuses the repair on copying the initial tip vector so displacement diagnostics cannot alias the live node position"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000052_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000052_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000052_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000052_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000052_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000052_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000052_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000052_07_repair_mixed"
+  ]
+}

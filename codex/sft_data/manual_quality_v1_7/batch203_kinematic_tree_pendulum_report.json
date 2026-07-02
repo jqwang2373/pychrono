@@ -1,0 +1,204 @@
+{
+  "batch": "batch203_kinematic_tree_pendulum",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 170,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000203_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000203_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch203.jsonl",
+    "pendulum_mentions": 128,
+    "pivot_mentions": 310,
+    "records": 3451,
+    "scalar_mentions": 92,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 111,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/kinematic_tree_pendulum_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch202.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch202.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 170,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000203_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000203_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch203.jsonl",
+    "pendulum_mentions": 128,
+    "pivot_mentions": 310,
+    "records": 3580,
+    "scalar_mentions": 92,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 111,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_pendulum.py",
+          "one-link pendulum length, width, density, gravity, initial q, revolute support, and scalar integrator comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, pivot-error, RK4/Euler, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000203_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_pendulum.py",
+          "one-link pendulum length, width, density, gravity, initial q, revolute support, and scalar integrator comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, pivot-error, RK4/Euler, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000203_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_pendulum.py",
+          "one-link pendulum length, width, density, gravity, initial q, revolute support, and scalar integrator comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, pivot-error, RK4/Euler, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000203_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "1cf1e8262744dab1154111cd6f9a8c175959a02cf358f05127e9c08b07dbab68"
+      ],
+      "python_hashes_before": [
+        "6d21ab7c535c0eb8a3ce6116fbd55a990c4c38cb43a4aa39a182d175edad44c0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_pendulum.py",
+          "one-link pendulum length, width, density, gravity, initial q, revolute support, and scalar integrator comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, pivot-error, RK4/Euler, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000203_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ecb068bca20dc211026c095fd248301e7d10f80e060bbdd970b2d426f80c4708"
+      ],
+      "python_hashes_before": [
+        "6d21ab7c535c0eb8a3ce6116fbd55a990c4c38cb43a4aa39a182d175edad44c0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_pendulum.py",
+          "one-link pendulum length, width, density, gravity, initial q, revolute support, and scalar integrator comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, pivot-error, RK4/Euler, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000203_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "4c73785c086c06202c60ed099a85cc10e6be4dcbc6e4e636a309f7175f047d5d"
+      ],
+      "python_hashes_before": [
+        "5397d3ad9f9e15a9ce544ce7ef961495369d89a9291e591c5feea1767b3efdf4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_pendulum.py",
+          "one-link pendulum length, width, density, gravity, initial q, revolute support, and scalar integrator comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, pivot-error, RK4/Euler, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000203_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "94eb44760a586864a8fff295cd5091e3f3561c75ac7d4027bd916ebc5f61baf2"
+      ],
+      "python_hashes_before": [
+        "926a8a5c3d857455b04208f18bc409ada98d5f4452e47cae905f3d0495af8ea0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_pendulum.py",
+          "one-link pendulum length, width, density, gravity, initial q, revolute support, and scalar integrator comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, pivot-error, RK4/Euler, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000203_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/kinematic_tree_pendulum_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

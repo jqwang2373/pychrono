@@ -1,0 +1,1679 @@
+[
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000001_multiturn_fea_euler_beam",
+    "source_line": 3452,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000001_multiturn_fea_euler_beam_turn01",
+      "pychrono_simbench_reasoning_v1_3_000001_multiturn_fea_euler_beam_turn02",
+      "pychrono_simbench_reasoning_v1_3_000001_multiturn_fea_euler_beam_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000001_multiturn_fea_euler_beam_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "4e0904b6859b9f955bc41181b2f36587da184e883ea1c6d818bbbfcd6ce6d1a3",
+        "assistant_sha256": "63910cc8aefbcf9cb26ccc5411b6127e2579c9a3bc08f58ee03476b84f5e618a",
+        "user_preview": "Can you build a compact PyChrono FEA beam demo with Euler beam elements, mixed supports, and a no-vis deflection check?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000001_multiturn_fea_euler_beam_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "a47d13b4e2e728ffaaf11407136ee9d1cfcd2106f5dd18d0196718c3359aa9a2",
+        "assistant_sha256": "acad21b7cf0c8ac72510277405854df9730e4b27cd32a533b75b83f8918eea93",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000001_multiturn_fea_euler_beam_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "23c3708e0162494ff88f2b52e452d7d921db5c9229225062ebe22cbc099a16ab",
+        "assistant_sha256": "461c023bc868a62f171bf97d5d3f26f880df584eb332420734af4c8b7beabf80",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000004_multiturn_fea_ancf_beam",
+    "source_line": 3455,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000004_multiturn_fea_ancf_beam_turn01",
+      "pychrono_simbench_reasoning_v1_3_000004_multiturn_fea_ancf_beam_turn02",
+      "pychrono_simbench_reasoning_v1_3_000004_multiturn_fea_ancf_beam_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000004_multiturn_fea_ancf_beam_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "df7db80c1fa6f8977ae3ecf975e6da42a3c4030754f1450299a928906db66936",
+        "assistant_sha256": "6edac8f657293788de0458aba35c089bd6627d78f30627730fb0310a11938f95",
+        "user_preview": "Can you make a PyChrono ANCF cantilever beam demo with a ramped load at the free end and a headless tip-deflection check?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000004_multiturn_fea_ancf_beam_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "cbfa735916b2a3403907de27cdb0ab7986030448bdd9d19edffc4b4f8b545c83",
+        "assistant_sha256": "8d16b254a01e1570b8ce53a6fff3c550b1df234f435b0871249b1f06f98c851f",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000004_multiturn_fea_ancf_beam_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "7bae77cc8c6e65ee7ca53384932c388ccab6553c0ee13fbe6d00e34847f75183",
+        "assistant_sha256": "b97fe49d5f7336ca1b2e9298feaa161a6c1a5c0040a718a4b595624858ab9860",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000007_multiturn_fea_ancf_cable",
+    "source_line": 3458,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000007_multiturn_fea_ancf_cable_turn01",
+      "pychrono_simbench_reasoning_v1_3_000007_multiturn_fea_ancf_cable_turn02",
+      "pychrono_simbench_reasoning_v1_3_000007_multiturn_fea_ancf_cable_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000007_multiturn_fea_ancf_cable_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "bf57703baf9697eca4284ec6526dab821312a38d04439d5f3bd3d43e2184a798",
+        "assistant_sha256": "34fcc6f45172840b3d56289c8152638a83d05018f405c839550cc0203dd5fd3b",
+        "user_preview": "Can you make a small PyChrono FEA example with an ANCF cable, a load at the free end, and a rigid body attached to the cable tip?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000007_multiturn_fea_ancf_cable_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "a153c7e6701cf0cb45b0fa106d2a9a0fecc8ee2f4641664667e6cc1de7567f4b",
+        "assistant_sha256": "56c1fb445b214ac9bf945cc710403d16aac502bb541554b406fda00feb46011e",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000007_multiturn_fea_ancf_cable_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "51d20d0465679f15097d141ee0062dbffc4ee606d745c5f11d64a17c4a6995f5",
+        "assistant_sha256": "d2b4009fe62438ed57ce2d2dc3644335a3f2bea7bfe816cc2df081711fe19eb8",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000010_multiturn_multi_link_pendulum",
+    "source_line": 3461,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000010_multiturn_multi_link_pendulum_turn01",
+      "pychrono_simbench_reasoning_v1_3_000010_multiturn_multi_link_pendulum_turn02",
+      "pychrono_simbench_reasoning_v1_3_000010_multiturn_multi_link_pendulum_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000010_multiturn_multi_link_pendulum_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "704fe104bfcfe857e7d68c3d7931206bca6d278430d138b6bf70b56d1656350e",
+        "assistant_sha256": "c8cb1819356e3de5d02afa1c97c3c16fce5801e2adf8eed578dc94608b866e42",
+        "user_preview": "Can you make a PyChrono double-pendulum demo with two visible rods and a no-vis check for both revolute joints?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000010_multiturn_multi_link_pendulum_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "1e08374d16ba90669c15e2fcb4705593fd297bc9d72511cc7a6532cd7a520eec",
+        "assistant_sha256": "64629637795e472fdebbaa51abbc575752da665a9dae46754db960803a5b4f00",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000010_multiturn_multi_link_pendulum_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "9a1dc354dc311ed5f53b017d7f3541f0c560bab4e33c941ac2313655b3fa6d80",
+        "assistant_sha256": "43307682aaaa19814a7535f6881839ed587cb7df0b2353e4f121c2532b4933ca",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000013_multiturn_gear_constraints",
+    "source_line": 3464,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000013_multiturn_gear_constraints_turn01",
+      "pychrono_simbench_reasoning_v1_3_000013_multiturn_gear_constraints_turn02",
+      "pychrono_simbench_reasoning_v1_3_000013_multiturn_gear_constraints_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000013_multiturn_gear_constraints_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "eba7f70c1bd9207987c9965b0ef0ca44ac447d37fc413c8db11bfe99ebaaba8b",
+        "assistant_sha256": "733bfff4d531c58bc2c3ef243b306e39e2e87c0739a575d3cf6756be29e77cc4",
+        "user_preview": "Can you make a PyChrono demo where a motorized gear drives an epicyclic gear train and a side bevel gear without using tooth collision?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000013_multiturn_gear_constraints_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "632594d4ba71da336c0e8193976d17a1c70355b669c8d661200879e0621cae74",
+        "assistant_sha256": "f643c283e7b587bd1d98f96b0eeeae1902084e7739ea60fb4162979112977361",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000013_multiturn_gear_constraints_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "a4002ee2fff9b9023bb3af085702de05eac40b5d3dc39f3af8c97853dde47c36",
+        "assistant_sha256": "3185207614097e306f51f09aec866bb7310db3e5362d5175b59a1f49b0aeb509",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000016_multiturn_bushing_flexible_joint",
+    "source_line": 3467,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000016_multiturn_bushing_flexible_joint_turn01",
+      "pychrono_simbench_reasoning_v1_3_000016_multiturn_bushing_flexible_joint_turn02",
+      "pychrono_simbench_reasoning_v1_3_000016_multiturn_bushing_flexible_joint_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000016_multiturn_bushing_flexible_joint_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "8cd644434dd3b2962aef4e54449b01afb8d58550efd83eb1c80da6c789a67e08",
+        "assistant_sha256": "8604c7de5fdf010f43dbce612e65d1979661ba15277119b1f65cd6397ff47b9b",
+        "user_preview": "Can you make a PyChrono bushing demo where a cylinder is flexibly mounted to a fixed cube and a small hanging block loads it through a distance link?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000016_multiturn_bushing_flexible_joint_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "a8c3db0f435ae67e6842d46802e12a9b7021c06011005f1d63f0f0ddee8616f5",
+        "assistant_sha256": "a8ebc4a90fadca1b186a61aca72b0f4cfb833db6bc101cee1d20655f7c61aa38",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000016_multiturn_bushing_flexible_joint_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "64a22e51a67e20cdb423c28cf38e771e57e9754bfe1744a6800eb6feeeee5cb2",
+        "assistant_sha256": "94e53208602fc7855b3d2025c3647051c578595db7e5bd7b0d941cc513958573",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000019_multiturn_planar_joint_with_tsda_spring",
+    "source_line": 3470,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000019_multiturn_planar_joint_with_tsda_spring_turn01",
+      "pychrono_simbench_reasoning_v1_3_000019_multiturn_planar_joint_with_tsda_spring_turn02",
+      "pychrono_simbench_reasoning_v1_3_000019_multiturn_planar_joint_with_tsda_spring_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000019_multiturn_planar_joint_with_tsda_spring_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "9d9314ede2e0e2a1bd2d1a6d380302d294285c8e1203a08c141d132a4747b67a",
+        "assistant_sha256": "47954b9df8d57e8be71287705c9c38ca2aa78bccc7cce24e80eeb43dbdf9c16e",
+        "user_preview": "Can you make a PyChrono demo where a box is constrained to a plane and pulled by a visible coil spring?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000019_multiturn_planar_joint_with_tsda_spring_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "1ef5ad745b1b3679d2dda97baa681735e86ea8cd0cd0bceecac90aca66d13e56",
+        "assistant_sha256": "24011b4b0165f3c16f012d5a45a5a63d6b6f538f74c94df00436fec0ef461df6",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000019_multiturn_planar_joint_with_tsda_spring_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "b902a2b5ae150dc3a54ae5ca172bca415ff895315de071856716027bce015495",
+        "assistant_sha256": "7f1c9a7e4250be7a1409057cc27e8ca3d66a9f286433529dae3fa2f5f4eacc49",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000022_multiturn_actuated_prismatic_joint",
+    "source_line": 3473,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000022_multiturn_actuated_prismatic_joint_turn01",
+      "pychrono_simbench_reasoning_v1_3_000022_multiturn_actuated_prismatic_joint_turn02",
+      "pychrono_simbench_reasoning_v1_3_000022_multiturn_actuated_prismatic_joint_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000022_multiturn_actuated_prismatic_joint_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "7593e71aa24e7a3e6fbf4dfb8dee181c9f9dca71123e17964c8d88d3fe2758e6",
+        "assistant_sha256": "b11ae852f5414509cd3b146c024154af94e753baced435f87414070ead1a8816",
+        "user_preview": "Can you make a PyChrono demo that compares pushing a prismatic slider with a joint force versus pushing a second slider with an equivalent body force?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000022_multiturn_actuated_prismatic_joint_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "8769605b391c6546cf4281496618face7ca25d7b7c9810b6e705345048e9c3ed",
+        "assistant_sha256": "2cf3006b03d533dcc8789dba9677489c1a4794829df90a2fe2a4693d207056ec",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000022_multiturn_actuated_prismatic_joint_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "5feac5b8e5154a0a086f37b33e67a6e16677abac3d0293c964c14b3a8a38ba45",
+        "assistant_sha256": "a95f41316c485c8175cf0fa185cb8fe30096c4a1f4638934c5da8a0d94076ec3",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000025_multiturn_joint_limits",
+    "source_line": 3476,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000025_multiturn_joint_limits_turn01",
+      "pychrono_simbench_reasoning_v1_3_000025_multiturn_joint_limits_turn02",
+      "pychrono_simbench_reasoning_v1_3_000025_multiturn_joint_limits_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000025_multiturn_joint_limits_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "14d4b3722c1cd7826d008ad9840cf56e844865774bb7e8cf36baca17e2b4065a",
+        "assistant_sha256": "0999a6e7a042e10e2e2938b15e33e26145c6f5693f721dacf359b02656c4062d",
+        "user_preview": "Can you make a PyChrono pendulum demo that uses a revolute joint with hard rotation limits, and print a headless check that the angle stays inside the stop rang"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000025_multiturn_joint_limits_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "1ad2ff2ce004b547f672019f660a4dfe07242bc62e4ced6fc72b76a6d87a54cb",
+        "assistant_sha256": "c491670b2579bb1cac663cf94d6dd284d77f1d809dd7626cd7f5798cfc108551",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000025_multiturn_joint_limits_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "f7a8528d49492aa0c7bfa20283db8b0f14f4c9964b3ceef81100f52ffef985e8",
+        "assistant_sha256": "c8856d4d16b6fbe42ad9c65de5acc91a3c90c3062263221f01520a3fc8bb44c9",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000028_multiturn_rotational_spring_damper",
+    "source_line": 3479,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000028_multiturn_rotational_spring_damper_turn01",
+      "pychrono_simbench_reasoning_v1_3_000028_multiturn_rotational_spring_damper_turn02",
+      "pychrono_simbench_reasoning_v1_3_000028_multiturn_rotational_spring_damper_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000028_multiturn_rotational_spring_damper_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "2d9d503441ccbced69005874f4ddaa0014ab007a4ea58815bf7309335aedc27e",
+        "assistant_sha256": "e0246c65fe8df786cb67f741c569e217b2c713f293eb0339bbb6505408e9a5c1",
+        "user_preview": "Can you make a PyChrono rotational spring-damper demo where a body swings about a tilted revolute joint and the spring torque comes from a custom torque functor"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000028_multiturn_rotational_spring_damper_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "a5dda6ec93e37d766b3e0e70dab74829a7997f9a690f91ecb490d013f3e2bfaa",
+        "assistant_sha256": "858ef71715cdb9b5a6d13069b2ddd9abddd677fc7adc7eff6dffa035bc01220e",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000028_multiturn_rotational_spring_damper_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "06f71293450de5f6da63558e340ba51712fd6216e8c3e270045c8124ae03a1d5",
+        "assistant_sha256": "0725cbc340fd39011bf18a2fc9857df321a93e2c3d50f2b293ab265e921510ed",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000031_multiturn_spring_damper",
+    "source_line": 3482,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000031_multiturn_spring_damper_turn01",
+      "pychrono_simbench_reasoning_v1_3_000031_multiturn_spring_damper_turn02",
+      "pychrono_simbench_reasoning_v1_3_000031_multiturn_spring_damper_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000031_multiturn_spring_damper_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "8d4f407f965f2ea2b84787f255385b5e7c45064254dad18e819d3552952876f8",
+        "assistant_sha256": "17d0b180bc30a4e795d6b863bcfd5d5ea8825dad0c38a45c9749d17a0226d2a6",
+        "user_preview": "Can you make a PyChrono demo comparing a normal linear TSDA spring-damper against the same law implemented with a custom ForceFunctor?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000031_multiturn_spring_damper_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "b33fc7d9cdad92765a9a9d783cbbc2b23285636ae215f7f085be77024a40aa3f",
+        "assistant_sha256": "9e3e1e81b2d9ec9172124367edaf88600249d1f16362b0c4afeae8cdf0081816",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000031_multiturn_spring_damper_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "0cc5609fc026b7765fed8665d6cbc98d534ddf3df0d25150376aa7e785749703",
+        "assistant_sha256": "64d8d73e4dffd0b02ab8478d051504fb7f0fc6305f2b81e5be52804ea84041e9",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000034_multiturn_pendulum_revolute",
+    "source_line": 3485,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000034_multiturn_pendulum_revolute_turn01",
+      "pychrono_simbench_reasoning_v1_3_000034_multiturn_pendulum_revolute_turn02",
+      "pychrono_simbench_reasoning_v1_3_000034_multiturn_pendulum_revolute_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000034_multiturn_pendulum_revolute_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "d815f8ab79630718b401a84af1c9dd92b77cb06083584fa54aeee0b854ff7c5d",
+        "assistant_sha256": "0ef341d7c7bc8c959dde8ad190f37cf21d985e989b1d04f6e3d3dce94f3156ff",
+        "user_preview": "Can you make a simple PyChrono single-pendulum demo with a visible red rod pinned to ground, and a headless check that the pivot constraint is holding?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000034_multiturn_pendulum_revolute_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "9cd18652cc341990a5d127d271dd86a39db8ff67e9c406565c78502d7a0a827b",
+        "assistant_sha256": "849fa0377f867853edc1500bb48a7bcd49f774bbca4562a324e4d9bdf2846003",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000034_multiturn_pendulum_revolute_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "13634eca6a65396a8e9f80d7b1c4837d56b51d78d95a4310eb7c670feccc2c28",
+        "assistant_sha256": "1112f939b03e822842e1dfcef1607d5ddcaf17957583ac113eb9a2dfb514b60b",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000037_multiturn_kinematic_linkage",
+    "source_line": 3488,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000037_multiturn_kinematic_linkage_turn01",
+      "pychrono_simbench_reasoning_v1_3_000037_multiturn_kinematic_linkage_turn02",
+      "pychrono_simbench_reasoning_v1_3_000037_multiturn_kinematic_linkage_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000037_multiturn_kinematic_linkage_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "826b52e0dc836dc74bb9321f9e8197d3d680c13dc66812e8e91b77b7dc593560",
+        "assistant_sha256": "8e04e15b532e318f17aee7a6d11c3a628776552184ebc354e21ca5b87afc1096",
+        "user_preview": "Can you build a small PyChrono slider-crank engine demo with a visible crank, rod, and piston, plus a headless check of piston travel?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000037_multiturn_kinematic_linkage_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "f33396857d2adbc86aecf89e412a14c2a85f35b7bb944f5afb18c45c322d87dc",
+        "assistant_sha256": "97b320159eef5ee759506952267af87ed2da2263b307fd8d78829fe95eef50bc",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000037_multiturn_kinematic_linkage_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "d0326ffc9ba730942176b877ba7bf30274198ae9bfa4fc459bf2679d929e4766",
+        "assistant_sha256": "6bb63199eaaddb8df50f161e04cce4b5c9c8ba5df01032531fd184fd5f7f53e8",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000040_multiturn_shaft_coupling",
+    "source_line": 3491,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000040_multiturn_shaft_coupling_turn01",
+      "pychrono_simbench_reasoning_v1_3_000040_multiturn_shaft_coupling_turn02",
+      "pychrono_simbench_reasoning_v1_3_000040_multiturn_shaft_coupling_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000040_multiturn_shaft_coupling_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "e8f9dbcc57b3f81c19d3d74ae91305f4187ed35529fa8842e4f62792dfabddb1",
+        "assistant_sha256": "bff12774a2f8dfb92f1ab08aba3114c280edd05d1f37047e86c108e00ec344e9",
+        "user_preview": "Can you make a PyChrono universal-joint demo where a driven input shaft turns a bent output shaft, and print a no-vis speed-ratio check?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000040_multiturn_shaft_coupling_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "f2d42ecd25854e0d6edb29efa9970641846806961528f326050a2480fc99e81a",
+        "assistant_sha256": "3bcafbcb51924cc67b0b50ee985eeff7cff5ef6d9dd3bf7baaf1a1036ad100e4",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000040_multiturn_shaft_coupling_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "aacf607e7d61f109aea2f636328e88d76ac401cacec3455a027e5daedea2c99e",
+        "assistant_sha256": "e714038772eaaf3596bc3e7206be58965432d0b937fcd30005c08145c17f2464",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000043_multiturn_contact",
+    "source_line": 3494,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000043_multiturn_contact_turn01",
+      "pychrono_simbench_reasoning_v1_3_000043_multiturn_contact_turn02",
+      "pychrono_simbench_reasoning_v1_3_000043_multiturn_contact_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000043_multiturn_contact_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "1d08517986d5bc2ea5a5f9819cc62852e429e7846e51c595b36e4adb35e7975a",
+        "assistant_sha256": "cccfe8dcb4d3fd00783a5d695feecba469ab95e989d535e0eece7c6a9f7cf795",
+        "user_preview": "Can you make a PyChrono contact demo where one moving sphere transfers momentum through a row of nearly elastic spheres?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000043_multiturn_contact_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "80d8d6d2243b08e8c5b986db854c5a28bb35e121c00bbd87509c09c5165dc95f",
+        "assistant_sha256": "72662f770e59998b03ab494d3a1f33b5550d184db7b281262fee79558aac0af4",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000043_multiturn_contact_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "18b4e13a746ddf6f80bbdfd8350aa6e5d35cb021b02f234e47358f0d3e84e68a",
+        "assistant_sha256": "caadc7b9f701e75fcc6b2e986e0e61c21b899d7e4479e27b5e42979411a2b7c8",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000046_multiturn_vibration_isolation",
+    "source_line": 3497,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000046_multiturn_vibration_isolation_turn01",
+      "pychrono_simbench_reasoning_v1_3_000046_multiturn_vibration_isolation_turn02",
+      "pychrono_simbench_reasoning_v1_3_000046_multiturn_vibration_isolation_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000046_multiturn_vibration_isolation_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "655d141bea3f94e57c13c2c90b6f5641785379cd37c26177b54d691eb71f72e7",
+        "assistant_sha256": "2497a24281dd117c670a3a2450abccf9a56431f64b4e8a9541995eefc61e9b43",
+        "user_preview": "Can you make a PyChrono seismic-isolation comparison with one stiff structure and one softer isolated structure on the same shaking base input?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000046_multiturn_vibration_isolation_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "a66b6ce14a14f867bf9f1adb9e7e36b65a5c711d08ee1f1a776e9966e5236583",
+        "assistant_sha256": "cd86f4b7117e451a7b288ff4f429797beeb9e664730e0f0181aa34f2d4f4d0a1",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000046_multiturn_vibration_isolation_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "0f4d90cf55f0f610c290b1fb63e93691f8de143532dde2aad86126522fda96b3",
+        "assistant_sha256": "27c8f081ecce056985f207f752e93f747492a2333ae0855645394a48c1e18a12",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000049_multiturn_vibration_control",
+    "source_line": 3500,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000049_multiturn_vibration_control_turn01",
+      "pychrono_simbench_reasoning_v1_3_000049_multiturn_vibration_control_turn02",
+      "pychrono_simbench_reasoning_v1_3_000049_multiturn_vibration_control_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000049_multiturn_vibration_control_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "c5a3cf400a6a9f0a915f281d44dd1b26208461a9c9d20484c38d92bd5d79d751",
+        "assistant_sha256": "51bb646dce8921ed22c84756e60c4a2aed944e2fec81fc2563c34153e10b0c20",
+        "user_preview": "Can you build a PyChrono tuned-mass-damper demo with two towers, where one tower has a small yellow absorber mass on top?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000049_multiturn_vibration_control_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "75500c315c8ab6880db88234df2404d1baeb37128591838042a1cabb6780ddfb",
+        "assistant_sha256": "0990265a13a28108cd684e914e8cb5c9172d11d35c19610aea41769457246115",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000049_multiturn_vibration_control_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "c2f3702a52c7e8323938d477c2ce2c634de79154b684c69878a4d6e47c77946e",
+        "assistant_sha256": "318a832f18f5d073b26204c7fab2157edc1f2bf9bf18b9cc0015a2453eb529d4",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000052_multiturn_spring_damper",
+    "source_line": 3503,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000052_multiturn_spring_damper_turn01",
+      "pychrono_simbench_reasoning_v1_3_000052_multiturn_spring_damper_turn02",
+      "pychrono_simbench_reasoning_v1_3_000052_multiturn_spring_damper_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000052_multiturn_spring_damper_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "3a1a485ddfd41bf5311560ad4564a4c76285e2ed758f4e73d5824437890b0984",
+        "assistant_sha256": "93becf5e0a900c1b175bc504629230a921f3a37e51c5ccf4dced547fabff8742",
+        "user_preview": "Can you make a PyChrono demo of a mass on a prismatic guide, pulled by a constant x-force and attached to ground by a visible coil spring-damper? I need a no-vi"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000052_multiturn_spring_damper_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "04db000cc363c942c0347fc12b48c70111b92c3332c3ce758255a25305af8771",
+        "assistant_sha256": "a6e4bf386e2939e5f16cbf7c5fffdcdc6f034d6c4fea8b1d1f7672ffb41d7f24",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000052_multiturn_spring_damper_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "5018199a17fc27fde7c327dfdab664507be8bf4faac226a9bd271416bbe6e5da",
+        "assistant_sha256": "f3386cf103de3e3c79fe15188561fa276e53c136c6e36fa4166b9b39b784c224",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000055_multiturn_distance_constraint_pendulum",
+    "source_line": 3506,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000055_multiturn_distance_constraint_pendulum_turn01",
+      "pychrono_simbench_reasoning_v1_3_000055_multiturn_distance_constraint_pendulum_turn02",
+      "pychrono_simbench_reasoning_v1_3_000055_multiturn_distance_constraint_pendulum_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000055_multiturn_distance_constraint_pendulum_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "e90f250cfcbc30b602f51078d203936878f8302c51294a850a8b60efe16c060f",
+        "assistant_sha256": "746de86aff28979b7a08638734c016524e0225debdf38631d3ecea78918f2380",
+        "user_preview": "Can you make a PyChrono distance-constraint pendulum with a visible point mass and a headless check that tells me whether the fixed length is being maintained?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000055_multiturn_distance_constraint_pendulum_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "ef739cb94567389c62eb9294002bdd393f95a59efaf50e8d941f6a903783474f",
+        "assistant_sha256": "dcecc36cee1115d81bb01326071bd6c9fdc4f9bc8b3e28ac797348011ac108e1",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000055_multiturn_distance_constraint_pendulum_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "681bf050e045c8953f4cc11751523b628f16f10a60be9e2dc8a46a2a1686d2bc",
+        "assistant_sha256": "d38ada18260b1b369c9a3b729449664ca956aadeae0167d9d080369f854da2a0",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000058_multiturn_tiny_constant_force_mass_point",
+    "source_line": 3509,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000058_multiturn_tiny_constant_force_mass_point_turn01",
+      "pychrono_simbench_reasoning_v1_3_000058_multiturn_tiny_constant_force_mass_point_turn02",
+      "pychrono_simbench_reasoning_v1_3_000058_multiturn_tiny_constant_force_mass_point_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000058_multiturn_tiny_constant_force_mass_point_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "98e43ee855121a1f3cbff628077bb40907749d5ef6a9a09c3aab4371314d801f",
+        "assistant_sha256": "f764b8ca158af2dca7aaca89663b19216425363deeb4df3874832c3560cc3b20",
+        "user_preview": "Can you make a tiny-force PyChrono mass-point demo and print a no-vis check against the exact constant-acceleration solution?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000058_multiturn_tiny_constant_force_mass_point_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "cb8bebb08d9cc648a78f9849ffa37bbc933cacdef3e7b071e16f3fbe3398865e",
+        "assistant_sha256": "37586eecc38922cd5cd8fab83ad1dfad8febe5213134aea79634b2e70748ffb3",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000058_multiturn_tiny_constant_force_mass_point_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "0bfe7e61ab1a419a9dbd9d0552d2a4f1df909c029be30667adffefcc5b18c374",
+        "assistant_sha256": "30198bc1f2778921f155db3bd244c8ef7d8469ccf91200de5b064cee1a58443a",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000061_multiturn_cartesian_bushing_spring_damper",
+    "source_line": 3512,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000061_multiturn_cartesian_bushing_spring_damper_turn01",
+      "pychrono_simbench_reasoning_v1_3_000061_multiturn_cartesian_bushing_spring_damper_turn02",
+      "pychrono_simbench_reasoning_v1_3_000061_multiturn_cartesian_bushing_spring_damper_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000061_multiturn_cartesian_bushing_spring_damper_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "9c6924e45473c7ce73c76d1fc2da80b03b71fa08a0e9fa369f82c02a5eedd2df",
+        "assistant_sha256": "e99aef12ace4427c35d942ec40ee172fdb4e613a8a3ca52aa12d599467c4f407",
+        "user_preview": "Can you make a PyChrono Cartesian spring-damper demo where a mass is held by a 3D bushing and pulled down by a small force, with a coil visual and headless forc"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000061_multiturn_cartesian_bushing_spring_damper_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "2bf19f4af892181f90abb4cb6e0cd38c34fecfe6285da7139e4c0b77fb822e5b",
+        "assistant_sha256": "fd4c1bc2a9229aad66821bd9c41bad5717649d5bae8f0c083ae68b4b66e0c28f",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000061_multiturn_cartesian_bushing_spring_damper_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "a261b7a4d90b1f58c7a84978852293b2f83bf1eea7acda917dd1b8b7d26f9388",
+        "assistant_sha256": "a3f60759e7708f9561e8afb445d1c2a69f319284a462c802176d761ab5accab4",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000064_multiturn_coordinate_motor_offset",
+    "source_line": 3515,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000064_multiturn_coordinate_motor_offset_turn01",
+      "pychrono_simbench_reasoning_v1_3_000064_multiturn_coordinate_motor_offset_turn02",
+      "pychrono_simbench_reasoning_v1_3_000064_multiturn_coordinate_motor_offset_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000064_multiturn_coordinate_motor_offset_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "599430701b0d6bdd370993403b507bad26d0bbc307a516d64d5dbdb01aff4826",
+        "assistant_sha256": "d627716532632ae405ad77fdbfe4af73fee84723bd59bd0e798731c0ccad27b8",
+        "user_preview": "Can you build a small PyChrono demo where a mass is prescribed along x by a smooth coordinate command, and print the tracking error headlessly?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000064_multiturn_coordinate_motor_offset_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "64b2026d43f2356377f3019b0eabcfdb5e961f0ab1f626cf5608dec540f6e78c",
+        "assistant_sha256": "cc0dcdec918506ca381038baf5cc5b8a60de9d576b46158b6b3abc68b247da3f",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000064_multiturn_coordinate_motor_offset_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "ee742811223340168bf6a0bf989ca5dd3dec59d09b0ac6aa2693f2d2c2b42a97",
+        "assistant_sha256": "9b8cd985580802de33645f55cfa202cee61b6cb8115fce8cd945a2bf3a9528e9",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000067_multiturn_nonlinear_coordinate_spring_damper",
+    "source_line": 3518,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000067_multiturn_nonlinear_coordinate_spring_damper_turn01",
+      "pychrono_simbench_reasoning_v1_3_000067_multiturn_nonlinear_coordinate_spring_damper_turn02",
+      "pychrono_simbench_reasoning_v1_3_000067_multiturn_nonlinear_coordinate_spring_damper_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000067_multiturn_nonlinear_coordinate_spring_damper_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "80c30a5cb2047f5c5675d538701f5f52d0c2581f24d8a88616683357b352eb07",
+        "assistant_sha256": "a93b4edfe472fb8d56bb2be9ad464a2b6791b4d85adb2d61851eeb4a2285f725",
+        "user_preview": "Can you build a PyChrono one-axis mass with a nonlinear coordinate spring force and a coil visualization, then print the force check headlessly?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000067_multiturn_nonlinear_coordinate_spring_damper_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "1e86468b151c3f990450c189408f3423351c0e48b66402cbc86a864b571c321a",
+        "assistant_sha256": "393fd47c603afa0dedb6df2fc89f2772a49ed30fa637a387aaec5cb911522e83",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000067_multiturn_nonlinear_coordinate_spring_damper_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "8c36777b5ddfdcdc286ff87c0438fb86946b33f203f8d35b4adfbe08009d1eda",
+        "assistant_sha256": "9cfecce0021bb33aa95620031c6707f61359190b1cd079974a333ede022dcb80",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000070_multiturn_distance_constraint_mass",
+    "source_line": 3521,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000070_multiturn_distance_constraint_mass_turn01",
+      "pychrono_simbench_reasoning_v1_3_000070_multiturn_distance_constraint_mass_turn02",
+      "pychrono_simbench_reasoning_v1_3_000070_multiturn_distance_constraint_mass_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000070_multiturn_distance_constraint_mass_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "f15c7f6dd7ba6bca217ed5cd55474553ee615e1e8c95ae196ef11b3ca0520da4",
+        "assistant_sha256": "96dbd6f3913e50582a214dca9f13ad5a502c56f1a417c7d759e3c6ce3d6cdde1",
+        "user_preview": "Can you make a PyChrono demo of a heavy point mass held exactly one meter from a fixed anchor, with a quick headless check that the distance constraint is stayi"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000070_multiturn_distance_constraint_mass_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "e9b6a30fcf52d10e43b86ab90377b383c7164c8e50ac30d1e002c24f5db43338",
+        "assistant_sha256": "63ad679cab5e49d748e84ebf7636f8fa48370e329a8c60608942e6580a5e2815",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000070_multiturn_distance_constraint_mass_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "4e8a32a8e7ae70f155cb2dc73a3455bcdb8ac09a349857aad28bd0c24e28d7b8",
+        "assistant_sha256": "1fba0e48841e8f00a73e89d024e79d84bac593ac64a672486421c50d38866452",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000073_multiturn_prismatic_linear_spring_damper",
+    "source_line": 3524,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000073_multiturn_prismatic_linear_spring_damper_turn01",
+      "pychrono_simbench_reasoning_v1_3_000073_multiturn_prismatic_linear_spring_damper_turn02",
+      "pychrono_simbench_reasoning_v1_3_000073_multiturn_prismatic_linear_spring_damper_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000073_multiturn_prismatic_linear_spring_damper_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "e49bb59e436fcf329b7b8d58551bbdfbf990e8ea083c60b66acc8acdf9a7dc11",
+        "assistant_sha256": "098c6cbce1bc713411df9f028122a9fb12273b58bcd3587dcf53c1ccdedc22b1",
+        "user_preview": "Can you build a tiny PyChrono slider with a real prismatic joint, a coil spring-damper, and a 1 N load so I can check the displacement headlessly?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000073_multiturn_prismatic_linear_spring_damper_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "23867debff5b81f5a4d6c06b4736b77df882d5363afa96420dc987cce05d88c7",
+        "assistant_sha256": "3316756479e38c0a8eeb6047f11aed6692958c48843d2bcb54b6e00c61625cd2",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000073_multiturn_prismatic_linear_spring_damper_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "18490d5b407bdcfaadc9b5c50572ebfad22a36ab15831be8239166646c351299",
+        "assistant_sha256": "51f71bc9ec172adb31bedbad9afb493ae960b2379b617571f9a95379864176a4",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000076_multiturn_mass_proportional_gravity_load",
+    "source_line": 3527,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000076_multiturn_mass_proportional_gravity_load_turn01",
+      "pychrono_simbench_reasoning_v1_3_000076_multiturn_mass_proportional_gravity_load_turn02",
+      "pychrono_simbench_reasoning_v1_3_000076_multiturn_mass_proportional_gravity_load_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000076_multiturn_mass_proportional_gravity_load_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "002ae8d119a0126a07461bcfb44418831bb0065bcdb9b91ebe7de1e91290c636",
+        "assistant_sha256": "b04f0c96666e254c0839496df8aadb312d84bc116ac2374a984c4f68269fa892",
+        "user_preview": "Can you make a PyChrono demo where a 2 kg mass gets a mass-proportional downward acceleration and the headless output checks the exact z motion?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000076_multiturn_mass_proportional_gravity_load_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "1cfecedcdcce2d1921bbdc9d2bc06ba06f90752afc081af833ba54958d9fdd84",
+        "assistant_sha256": "f04e592e0f2dba302a63e6b6a7b4ae8eb476c06fe6358df1f472f82ac71d3eac",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000076_multiturn_mass_proportional_gravity_load_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "1475a609c9e79edeefa5566905ec27606da9bd6a145d0798f1672008a2d190d5",
+        "assistant_sha256": "1e58c40ae90bbefe1f1a38e4a310ea1beb54700d9d189795ff355269c68ac8af",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000079_multiturn_prismatic_mass_1d",
+    "source_line": 3530,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000079_multiturn_prismatic_mass_1d_turn01",
+      "pychrono_simbench_reasoning_v1_3_000079_multiturn_prismatic_mass_1d_turn02",
+      "pychrono_simbench_reasoning_v1_3_000079_multiturn_prismatic_mass_1d_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000079_multiturn_prismatic_mass_1d_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "4e164755f45bbc82e74abe0320fd340353a8bf2d33d5fe8de02d9acbb468a2e3",
+        "assistant_sha256": "e1df938480e039599d980433acbf0959bcea679f9e33e0719e3a9248520e3e26",
+        "user_preview": "Can you make a PyChrono one-dimensional mass baseline with a prismatic guide and an exact constant-velocity check?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000079_multiturn_prismatic_mass_1d_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "4146ccef2b29d926ce9877095d15601d0125bc0bc42914776b54d9dcfa4b7c96",
+        "assistant_sha256": "46a7a1a81a9be3c7f94de9280ac0f76b7d1ec06214abee8d9390c06bbb6454b7",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000079_multiturn_prismatic_mass_1d_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "d5994998f3209d7ffc861fdea9e523905841c90ea2233a185c2ec3c79b26745f",
+        "assistant_sha256": "444af1605c791d75777614fb498253f07bd51b58990bf9a7aee223f2153358be",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000082_multiturn_free_mass_point_constant_velocity",
+    "source_line": 3533,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000082_multiturn_free_mass_point_constant_velocity_turn01",
+      "pychrono_simbench_reasoning_v1_3_000082_multiturn_free_mass_point_constant_velocity_turn02",
+      "pychrono_simbench_reasoning_v1_3_000082_multiturn_free_mass_point_constant_velocity_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000082_multiturn_free_mass_point_constant_velocity_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "eac8d7829c09dff1576ceb93f381c3fb3b46e85733639799d6e531517f1983a6",
+        "assistant_sha256": "3aa264a2e1264450c68ddcdb9770243ed83ad63def62fa03b35e98778124f7a4",
+        "user_preview": "Can you make a tiny PyChrono free-mass demo that checks constant-velocity motion without any constraints or gravity?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000082_multiturn_free_mass_point_constant_velocity_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "1cf1945fdaa8f5d4b448008c022604ec4748ac7d6da88ea16ff76399fad04a00",
+        "assistant_sha256": "f04e11fa3a90bac767044fd7a4b6baddda9ef8d6cd46c83a1cdb1e922d41a467",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000082_multiturn_free_mass_point_constant_velocity_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "7158cd9202d88fe4dba7d4bb0552dba55f87053a8a46b8e89f55f1505c44a3d6",
+        "assistant_sha256": "41080e90d0ba34a38f3771d1a8a52d1888ca4ecc6fab196d32c881da21e008e1",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000085_multiturn_planar_mass_point_2d",
+    "source_line": 3536,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000085_multiturn_planar_mass_point_2d_turn01",
+      "pychrono_simbench_reasoning_v1_3_000085_multiturn_planar_mass_point_2d_turn02",
+      "pychrono_simbench_reasoning_v1_3_000085_multiturn_planar_mass_point_2d_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000085_multiturn_planar_mass_point_2d_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "469b3914a73c31e8ed534cc5e5d5780c898e2ba19df8e507aa9d2230257d72e3",
+        "assistant_sha256": "17bc1defb47420680beb4812ccf3ec9d2876c35fd99b3263c72b130b59dafb5b",
+        "user_preview": "Can you make a PyChrono 2D mass-point baseline that stays in the xy plane and prints the exact x-motion error?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000085_multiturn_planar_mass_point_2d_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "f3116de8f77b92f7195c17c3d73456fa2d8e791ed67b48b56068bde3b8ce424a",
+        "assistant_sha256": "5c7f510f3cc206749baf04e6de5bd165afda2d1c66367b6559f7c811687cd9a6",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000085_multiturn_planar_mass_point_2d_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "99b8e5310c08f31a9795cce122e5a39d07bb8eccdf449ea51a50224933b8c5f5",
+        "assistant_sha256": "5b058b13ebfc0f18fef1011d098432fb097f51734734d9e444e500bb1a835de2",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000088_multiturn_revolute_z_torque",
+    "source_line": 3539,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000088_multiturn_revolute_z_torque_turn01",
+      "pychrono_simbench_reasoning_v1_3_000088_multiturn_revolute_z_torque_turn02",
+      "pychrono_simbench_reasoning_v1_3_000088_multiturn_revolute_z_torque_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000088_multiturn_revolute_z_torque_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "13d28f5f159d98d58561731e2b20703964bc7ed298342f9825744668fe00fe85",
+        "assistant_sha256": "fe91a61a6953a5885840ef45673f57ea21d0675566ab6c3d8e17027d0d1929c9",
+        "user_preview": "Can you make a PyChrono revolute-Z demo where a visible arm is driven by a constant torque, and print angle/omega checks headlessly?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000088_multiturn_revolute_z_torque_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "1b5d0ca6099fb2695b551be01a3ed944259dc6237ace74adf8c1cc016ac9af10",
+        "assistant_sha256": "31f54dac07c8c2d9d73ce5b19c2b2cab61eb9cb00463c6721b703d99b521e9d7",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000088_multiturn_revolute_z_torque_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "3d3a8046cda381f71fab445e3129b36266db01ea149fcc076e25f17bd8a18ff4",
+        "assistant_sha256": "96eb155cf31b3689d38019bb1cd92ed98bf81e4d9b27242939cf690c168cad80",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000091_multiturn_planar_rigid_body_2d",
+    "source_line": 3542,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000091_multiturn_planar_rigid_body_2d_turn01",
+      "pychrono_simbench_reasoning_v1_3_000091_multiturn_planar_rigid_body_2d_turn02",
+      "pychrono_simbench_reasoning_v1_3_000091_multiturn_planar_rigid_body_2d_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000091_multiturn_planar_rigid_body_2d_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "e15bab778a03471229f495d0d2dc06e6fec330cdb044052e7abd8b287005d155",
+        "assistant_sha256": "4b241c67545e305984ab7e4df883291a7dd66532e45dd8448048357599b3c299",
+        "user_preview": "Can you make a PyChrono planar rigid-body baseline that translates and spins with constant velocity, with a headless exact-state check?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000091_multiturn_planar_rigid_body_2d_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "a1de55e430d985bbf7099c76ba47b9b52a3ba956c1bfea3c87cc3f0568ee1946",
+        "assistant_sha256": "32814f6dbbcf907ee27c7c83baf8d968ae70368f1122d2369a648544e9a3a8e1",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000091_multiturn_planar_rigid_body_2d_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "5659a5f74aae2291b8b0ea1dd9d404f1e5bbffabc9e462615e366bcc56bb7ab1",
+        "assistant_sha256": "8a44f4df5bc31b014f35d139db9967e48b8056fda838ffcbe5b1ca83ac6923b5",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000094_multiturn_rigid_body_bushing_launch",
+    "source_line": 3545,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000094_multiturn_rigid_body_bushing_launch_turn01",
+      "pychrono_simbench_reasoning_v1_3_000094_multiturn_rigid_body_bushing_launch_turn02",
+      "pychrono_simbench_reasoning_v1_3_000094_multiturn_rigid_body_bushing_launch_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000094_multiturn_rigid_body_bushing_launch_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "450abe34e1c174b086bef31aef947c764133a581df720e956a2f29dbc5b2e18f",
+        "assistant_sha256": "d2bda6d4c1f1f40bc103e8fbf90243ba17774ff94ec5c49fde960e4da6419422",
+        "user_preview": "Can you make a PyChrono rigid-body bushing demo where a box is launched fast in y and the bushing force is checked headlessly?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000094_multiturn_rigid_body_bushing_launch_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "9dd9df614847512d4d0c0b9c63f60769af3250e46c729c233d961c5f688fe035",
+        "assistant_sha256": "cce0f158e62f25e2e0f1631aa1a0837d7c87b3e437e2176fd7c799eac405d69f",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000094_multiturn_rigid_body_bushing_launch_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "01aa3c17b2adb0b9d59a90a23131999c5facc1d31b54ca19e27d4c376a58d728",
+        "assistant_sha256": "9985200f99e8aabc73a5551d0c7b6e1dbc3778fc8714b6eb2d26d2692c69ec6a",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000097_multiturn_shaft_rotational_mass_1d",
+    "source_line": 3548,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000097_multiturn_shaft_rotational_mass_1d_turn01",
+      "pychrono_simbench_reasoning_v1_3_000097_multiturn_shaft_rotational_mass_1d_turn02",
+      "pychrono_simbench_reasoning_v1_3_000097_multiturn_shaft_rotational_mass_1d_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000097_multiturn_shaft_rotational_mass_1d_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "3798b39ddee5cae0d3c6da2466e1ff48a183be69a4549d385c0e3037fc3499db",
+        "assistant_sha256": "793949b35019169c638418851b4aa3339aa2724fc5018b04d834f5e6f51e7d3a",
+        "user_preview": "Can you make a PyChrono shaft-inertia baseline with a rotor visual and a headless exact-angle check?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000097_multiturn_shaft_rotational_mass_1d_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "3851620f9d149aa9b44fe69c90962a04357094635828a9dbd44bf34225ddfd95",
+        "assistant_sha256": "733c0d1cff712394a1b7dd910b1a188fad8d8df30f04224b25210670abf9bb53",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000097_multiturn_shaft_rotational_mass_1d_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "e69bc229f96e1b2a9ee4394995befa7e79e252285c7ac788bfeea695e0b98471",
+        "assistant_sha256": "44807b988c9a945ef2a9e6199179dbf5eb40dcee951e9a7ad30e60d5bf4ec0fd",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000100_multiturn_linear_tsda_spring_mass",
+    "source_line": 3551,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000100_multiturn_linear_tsda_spring_mass_turn01",
+      "pychrono_simbench_reasoning_v1_3_000100_multiturn_linear_tsda_spring_mass_turn02",
+      "pychrono_simbench_reasoning_v1_3_000100_multiturn_linear_tsda_spring_mass_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000100_multiturn_linear_tsda_spring_mass_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "0fcfe63c38c71e6f6771ea1af82d40c5deb2fb3a2af1ca8013fbdb3f8477edb3",
+        "assistant_sha256": "1e68bd4e3be4995c7d8c4c05579a27ae621ef80360612de8d3b3b0423552be58",
+        "user_preview": "Can you make a clean PyChrono spring-mass demo with a real coil spring, starting slightly stretched, and print the spring force check headlessly?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000100_multiturn_linear_tsda_spring_mass_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "171a44a6340b83f5e9435a42d0780861ab172846f3f106efe7d33d3cfc52e7bf",
+        "assistant_sha256": "6cfbdbd3d74cf244c85df9c69372bd2b9e662c6feb99650e72704fdf0219781d",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000100_multiturn_linear_tsda_spring_mass_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "9f52925e376e6346158d80eac82988ddf23abaa47abbac115d00ed567adcd1b9",
+        "assistant_sha256": "6d42bf6c70508b6b89f7d5ffe64af51bdf2a9a72114d95b28d10680580114027",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000103_multiturn_torsional_spring_damper",
+    "source_line": 3554,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000103_multiturn_torsional_spring_damper_turn01",
+      "pychrono_simbench_reasoning_v1_3_000103_multiturn_torsional_spring_damper_turn02",
+      "pychrono_simbench_reasoning_v1_3_000103_multiturn_torsional_spring_damper_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000103_multiturn_torsional_spring_damper_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "7aebc69cd833d5e3a0fb1ce56d41356369c66ab5ab7ffc67c14a83c29782c31f",
+        "assistant_sha256": "2c15bb8adf2e356303f692b676fab27cd04f446e6511654be2a75a454e748ed7",
+        "user_preview": "Can you make a PyChrono torsional spring-damper demo with a rotating arm, visible coil, and a headless check for angle and torque?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000103_multiturn_torsional_spring_damper_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "8c3d76d5fc1d0838ed90a0df31ae21b5d11d8fbb6524fa0558844a99ba572b67",
+        "assistant_sha256": "88c457713de4f47d581fbd8b15bfe6e833cb81226163c4f78a824a4ccb3778a6",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000103_multiturn_torsional_spring_damper_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "98d1a4d7d53fb790243ff13ab88a43d832acdaef24dbe8fa963a98e1a16423d9",
+        "assistant_sha256": "815138ae1398a376ab7080772afd32da4d722deccc134cb735652fbcccf6cf2a",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000106_multiturn_newton_cradle_restitution_rows",
+    "source_line": 3557,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000106_multiturn_newton_cradle_restitution_rows_turn01",
+      "pychrono_simbench_reasoning_v1_3_000106_multiturn_newton_cradle_restitution_rows_turn02",
+      "pychrono_simbench_reasoning_v1_3_000106_multiturn_newton_cradle_restitution_rows_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000106_multiturn_newton_cradle_restitution_rows_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "20194fa136fa6d44824e40704fb7b47a8cf0057b97c5c902f41663ed94262133",
+        "assistant_sha256": "5a05cf905f1d23772dfa98e284694160ddc65cd9f3d306be2931e2f7a86731b9",
+        "user_preview": "Can you make a PyChrono Newton-cradle comparison with several restitution values and a no-vis contact/velocity report?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000106_multiturn_newton_cradle_restitution_rows_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "f130e6adb033370516b3a113d7703cc3a4f6eb6a8d7513f1110c88dd64097eed",
+        "assistant_sha256": "8dcf644084e019d5ed01817f5e05ae2a2a41b656c2ff2c9e8d9d3a3ee93ff86b",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000106_multiturn_newton_cradle_restitution_rows_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "77765132f1549fc8470b90ada07458195aef165ada6d780a06dc16805449beed",
+        "assistant_sha256": "d695e0b20631ed4500e2b2d234b08cf28a6943b47af1a2941c8d844a4f204c6a",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000109_multiturn_rolling_disc_contact",
+    "source_line": 3560,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000109_multiturn_rolling_disc_contact_turn01",
+      "pychrono_simbench_reasoning_v1_3_000109_multiturn_rolling_disc_contact_turn02",
+      "pychrono_simbench_reasoning_v1_3_000109_multiturn_rolling_disc_contact_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000109_multiturn_rolling_disc_contact_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "cace0b08c71fbbcdd894393252dd1e7a1f37c3cf632a11316addb9f735d0ff06",
+        "assistant_sha256": "c52ce42e7b86156cb29da170f4dd1d009d6b534e606d8587adaa46c56d3c276e",
+        "user_preview": "Can you make a PyChrono rolling-disc contact demo with a thin wheel on a plane and print a headless slip check?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000109_multiturn_rolling_disc_contact_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "e5267d8d6e7f675d8bde743ece2ad9a78d7177e62e8fc48099bfe6a88e584262",
+        "assistant_sha256": "a87823fa18e6956b0e74b2fc66986714624afd880499ae2df7146d67bb6a618f",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000109_multiturn_rolling_disc_contact_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "b9d00ad890be204850e98d45842ae3ca7bd97f075930cd555696b16a1e505706",
+        "assistant_sha256": "54679705b3e97f8805e6d48beb1a4ca3f1337e8db9ecc8df5a1c829e8a696bed",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000112_multiturn_spring_damper",
+    "source_line": 3563,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000112_multiturn_spring_damper_turn01",
+      "pychrono_simbench_reasoning_v1_3_000112_multiturn_spring_damper_turn02",
+      "pychrono_simbench_reasoning_v1_3_000112_multiturn_spring_damper_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000112_multiturn_spring_damper_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "0a277558ffc87373af9830cf922ad7d6be1fda4e151a29c94ff798f7c8ca0b9b",
+        "assistant_sha256": "11e1b45a2843dfe0287bd685a210aa28b4e9a9afb993249beb18fe6b16189563",
+        "user_preview": "Write a runnable PyChrono spring pendulum with a visible coil spring, a fixed anchor, and a bob under gravity. Include a viewer and a no-vis spring diagnostic."
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000112_multiturn_spring_damper_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "9205ab4cde80f254427016f1d9b5dfbe3b8fde30bcfdd454b54ba2ce58b1b86c",
+        "assistant_sha256": "e0c7349b63189599497e869cf6a7286c560034791944b0d10c7e1739f553a7ec",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000112_multiturn_spring_damper_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "749952effae571479bf8ad5ad5ab44f0791bef840281358eab5fcf56b9956723",
+        "assistant_sha256": "8fd6b1861da750a756b0aa9faf58f9d77ec600a304cb7374948135838e02e0c4",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000115_multiturn_robot_turtlebot_differential_drive",
+    "source_line": 3566,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000115_multiturn_robot_turtlebot_differential_drive_turn01",
+      "pychrono_simbench_reasoning_v1_3_000115_multiturn_robot_turtlebot_differential_drive_turn02",
+      "pychrono_simbench_reasoning_v1_3_000115_multiturn_robot_turtlebot_differential_drive_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000115_multiturn_robot_turtlebot_differential_drive_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "e94d3db2428eb0a5a77d1b4b61d91e7d61cfab6dc19b4cdab08c66f489cdd93a",
+        "assistant_sha256": "0ce2c4ab5efb5dbdc274251d118903072e7e3c80ad723df123eadb3512bfc26e",
+        "user_preview": "Can you make a small PyChrono TurtleBot demo that switches the two drive wheel speeds and prints a headless wheel-speed check?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000115_multiturn_robot_turtlebot_differential_drive_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "0ee11c16ac4243e86d75dceded3e90e2b8434a0930d4e621dfc6cc158f2f4230",
+        "assistant_sha256": "47458b59f9fdb8b2826f335764618b9730c9abb395b4d7b789a9f743827dcbd5",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000115_multiturn_robot_turtlebot_differential_drive_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "67b618b6ff44960eae1ff7df033b99dca3f525e8556a6922cf75dd6443173b02",
+        "assistant_sha256": "7105c1b54050adb493e3267df6b358aa9f74d15ad2fa858bb6b80373e29c7d15",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000118_multiturn_robot_viper_rover_steering",
+    "source_line": 3569,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000118_multiturn_robot_viper_rover_steering_turn01",
+      "pychrono_simbench_reasoning_v1_3_000118_multiturn_robot_viper_rover_steering_turn02",
+      "pychrono_simbench_reasoning_v1_3_000118_multiturn_robot_viper_rover_steering_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000118_multiturn_robot_viper_rover_steering_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "6323e029b1fa4d3de3866e588b81cd3bb24fccbd00c18aaea77c77d1aae2fddd",
+        "assistant_sha256": "b376a15517066f6288edaaad2485bc1bee79759dc05f6f939c0956ee71552ed0",
+        "user_preview": "Can you make a PyChrono Viper rover demo with a steering ramp and a no-vis check of chassis and wheel motion?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000118_multiturn_robot_viper_rover_steering_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "3bfb82b599fcce6c455cae95dcdc495b17194c9ac8758b3eb637038ef73ed46a",
+        "assistant_sha256": "e059755e3f0ce76cedff04d41dbfa4807a951ea443305a9920dc3b415b87bb2c",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000118_multiturn_robot_viper_rover_steering_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "212e1a7a658a8d3bc3faffd795486d528ac22211f7e5a5f49af5e3c7b92c2b56",
+        "assistant_sha256": "5e4fe8695ba3a48c91835331ebada1fe07e53b42b9c1c19339259eff11eaa032",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000121_multiturn_orbiting_camera_sensor_filter_chain",
+    "source_line": 3572,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000121_multiturn_orbiting_camera_sensor_filter_chain_turn01",
+      "pychrono_simbench_reasoning_v1_3_000121_multiturn_orbiting_camera_sensor_filter_chain_turn02",
+      "pychrono_simbench_reasoning_v1_3_000121_multiturn_orbiting_camera_sensor_filter_chain_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000121_multiturn_orbiting_camera_sensor_filter_chain_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "e4fd25ce6fe655612b3afc6112127bb9ee5b1c39bb73e7405d32da52c19dcac7",
+        "assistant_sha256": "ed8b97144e6fd79abb96c359f099f1f73f169e708b1ff076d31b45748f6f6b06",
+        "user_preview": "Can you make a PyChrono camera-sensor demo that orbits a vehicle mesh and still has a headless check for the camera pose and filter chain?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000121_multiturn_orbiting_camera_sensor_filter_chain_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "63d9db73dd228bd1213ec3e2d4ebf3c77877b12a95948f5fc0854de602413e9f",
+        "assistant_sha256": "46986952865fd8f66fac30a1f3f5361b1f79d9167361c3698da936e3a85f3dc8",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000121_multiturn_orbiting_camera_sensor_filter_chain_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "65114b620e949b9fc1c89b7f650b94feac49bfd010dde74feb1c6fbcc4c672d0",
+        "assistant_sha256": "368d25226f3242355250d6589daab331b9ecab3b99ce8f86ed7c47e1f05ec073",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000124_multiturn_vehicle_hmmwv_path_follower",
+    "source_line": 3575,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000124_multiturn_vehicle_hmmwv_path_follower_turn01",
+      "pychrono_simbench_reasoning_v1_3_000124_multiturn_vehicle_hmmwv_path_follower_turn02",
+      "pychrono_simbench_reasoning_v1_3_000124_multiturn_vehicle_hmmwv_path_follower_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000124_multiturn_vehicle_hmmwv_path_follower_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "89401d02911d4568ed92a750f947503ba02c032729a72c671a7437665512c62f",
+        "assistant_sha256": "82921ad30e7fc4fd0f9121e708de7311eccd28ada0b22d677eab9c8e3ac7b7db",
+        "user_preview": "Can you make a headless-friendly PyChrono HMMWV path-following demo for a double lane change?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000124_multiturn_vehicle_hmmwv_path_follower_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "f0510962c4cc992b42d07907ccfb1ccde64d600f0bfff017856ad7af5ccbaaa8",
+        "assistant_sha256": "c7c3fed904abc6be8a3711f3452609a7fc9b78a6254e144b347eadeca8461f07",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000124_multiturn_vehicle_hmmwv_path_follower_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "4fdb05b9a135fcac536fdecbfe9ae16062d6ae1c5905d10fb7c9c6d1f9a19023",
+        "assistant_sha256": "293ba7a483ec9ce4fe0d3e1420181581f00d5f5c7130d158b28b4f595049a3d3",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  },
+  {
+    "from_id": "pychrono_simbench_reasoning_v1_3_000127_multiturn_vehicle_hmmwv_tire_model_choice",
+    "source_line": 3578,
+    "turn_count": 3,
+    "split_ids": [
+      "pychrono_simbench_reasoning_v1_3_000127_multiturn_vehicle_hmmwv_tire_model_choice_turn01",
+      "pychrono_simbench_reasoning_v1_3_000127_multiturn_vehicle_hmmwv_tire_model_choice_turn02",
+      "pychrono_simbench_reasoning_v1_3_000127_multiturn_vehicle_hmmwv_tire_model_choice_turn03"
+    ],
+    "turns": [
+      {
+        "turn_index": 1,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000127_multiturn_vehicle_hmmwv_tire_model_choice_turn01",
+        "source_user_index": 1,
+        "source_assistant_index": 2,
+        "user_sha256": "54de3f71cae519e35565ca712eba1f3dbb3c92924936e1b2d6f96a5f30e7b2bc",
+        "assistant_sha256": "ae3eaaa16d49e195a610fa5f2a92fd8c08b852f6df1a5cf44910b645cc5ed8d9",
+        "user_preview": "Can you make a PyChrono HMMWV demo where I can switch between TMeasy and rigid tires, then run a quick no-vis check?"
+      },
+      {
+        "turn_index": 2,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000127_multiturn_vehicle_hmmwv_tire_model_choice_turn02",
+        "source_user_index": 3,
+        "source_assistant_index": 4,
+        "user_sha256": "d45aee3f9a616a311fa611c2ddaaafcc50ed95e253f4a5fb00101f82dd8e3878",
+        "assistant_sha256": "37c163030992a0cd302f2efaff718d85b088613abfc4588144bc00ce97f5e31f",
+        "user_preview": "Modify the existing PyChrono script below to satisfy the new requirements. Treat the previous script as working baseline code: preserve its working features, up"
+      },
+      {
+        "turn_index": 3,
+        "split_id": "pychrono_simbench_reasoning_v1_3_000127_multiturn_vehicle_hmmwv_tire_model_choice_turn03",
+        "source_user_index": 5,
+        "source_assistant_index": 6,
+        "user_sha256": "e5360f308d7ce7d37989935a6117fb18e5bc4e295914e2ba6f06ef49653110a7",
+        "assistant_sha256": "ee5157a22f3065927f9938129d09251a508b99691d0d2b237adeedc37ebd9b72",
+        "user_preview": "This PyChrono script is close, but it contains a SimBench-style regression. Review the code, identify the issue, and return a corrected complete runnable Python"
+      }
+    ]
+  }
+]

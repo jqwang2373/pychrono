@@ -1,0 +1,135 @@
+{
+  "broad": {
+    "analytic_reference_mentions": 80,
+    "box_body_mentions": 40,
+    "changed_records": 7,
+    "coil_visual_mentions": 30,
+    "commented_spring_setup_mentions": 0,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch011.jsonl",
+    "placeholder_sphere_mentions": 0,
+    "records": 3451,
+    "template_residue_mentions": 0
+  },
+  "mix": {
+    "analytic_reference_mentions": 80,
+    "box_body_mentions": 40,
+    "changed_records": 7,
+    "coil_visual_mentions": 30,
+    "commented_spring_setup_mentions": 0,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch011.jsonl",
+    "placeholder_sphere_mentions": 0,
+    "records": 3580,
+    "template_residue_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "508d2ab3c55b3919b760f1c3e4eb3afefb4bf242",
+      "assistant_hash_before": "437204b45c1a2393cbc7eb614e4c694b1110073f",
+      "changed": true,
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000011_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "a2d8aadb620906905b006e0418d9ad91204f0ca4",
+      "assistant_hash_before": "b751cee30996d2dbf6082833aee1c9fdde5ae5a0",
+      "changed": true,
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000011_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "c2de2b7a1c679cb73434b1dba8d59fcd62135796",
+      "assistant_hash_before": "2184286dacefb949ef1af8f8ccda2ccc23483c44",
+      "changed": true,
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000011_03_nl2api_weak",
+      "python_hashes_after": [
+        "b52befe683d1eda0eb51e7467db312d54a474097"
+      ],
+      "python_hashes_before": [
+        "ac10633063ab5e946229df02183ac0d537c13fc2"
+      ]
+    },
+    {
+      "assistant_hash_after": "584ca2f8f7a7ce8b1cca8c1e5b2ff01577152ce2",
+      "assistant_hash_before": "698f869d9fb9d37332b9a8a2d218c5e12fda2cb6",
+      "changed": true,
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000011_04_nl2api_precise",
+      "python_hashes_after": [
+        "b52befe683d1eda0eb51e7467db312d54a474097"
+      ],
+      "python_hashes_before": [
+        "ac10633063ab5e946229df02183ac0d537c13fc2"
+      ]
+    },
+    {
+      "assistant_hash_after": "1a3b009fa2376fc8f3cc29fc2b5d231c0b9387cd",
+      "assistant_hash_before": "e44a024c40bdf15278845660da0955980f3d8931",
+      "changed": true,
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000011_05_nl2code_weak",
+      "python_hashes_after": [
+        "0686f2f1caa8f16c602d2e31354727a1d1884b46"
+      ],
+      "python_hashes_before": [
+        "0686f2f1caa8f16c602d2e31354727a1d1884b46"
+      ]
+    },
+    {
+      "assistant_hash_after": "5c553d90f89fc27ba0eea83e60370ded6138967a",
+      "assistant_hash_before": "8355dc0d79786f8402a7749b64b1b18f81411a0a",
+      "changed": true,
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000011_06_nl2code_precise",
+      "python_hashes_after": [
+        "0db1fe821c559e2dc61d338cee7a6be5b33cd1bc"
+      ],
+      "python_hashes_before": [
+        "0db1fe821c559e2dc61d338cee7a6be5b33cd1bc"
+      ]
+    },
+    {
+      "assistant_hash_after": "c69b9fc4fca95c4f27ddf3bbc6eeb93a2458d571",
+      "assistant_hash_before": "f0be814a67114e8376ac0afc9af71c01c4783f76",
+      "changed": true,
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000011_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000011_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000011_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000011_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000011_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000011_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000011_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000011_07_repair_mixed"
+  ]
+}

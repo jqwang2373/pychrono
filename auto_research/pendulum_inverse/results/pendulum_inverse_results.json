@@ -1,0 +1,58 @@
+{
+  "config": {
+    "length": 1.0,
+    "mass": 1.0,
+    "gravity": 9.81,
+    "radius": 0.045,
+    "duration": 8.0,
+    "step": 0.001,
+    "top_y_tol": 0.001,
+    "clear_angle_margin": 0.02,
+    "bisection_tol": 0.0002,
+    "bisection_iters": 28
+  },
+  "results": [
+    {
+      "target": "Reach horizontal",
+      "predicate": "max_y >= 0",
+      "pychrono_threshold": 4.429615888060486,
+      "analytic_reference": 4.4294469180700204,
+      "abs_error": 0.00016896999046522865,
+      "rel_error_percent": 0.0038146972656092136,
+      "witness_below": 4.429460435669258,
+      "witness_above": 4.429615888060486,
+      "max_y_at_threshold": 6.522254499278294e-05,
+      "max_theta_at_threshold": 1.570861549339935,
+      "max_length_error": 9.81070033301279e-06,
+      "energy_drift": -0.013039798935115421
+    },
+    {
+      "target": "Reach top neighborhood",
+      "predicate": "max_y >= L - 0.001",
+      "pychrono_threshold": 6.262754926626467,
+      "analytic_reference": 6.262617663565293,
+      "abs_error": 0.00013726306117423093,
+      "rel_error_percent": 0.0021917841475905682,
+      "witness_below": 6.262654563572564,
+      "witness_above": 6.262754926626467,
+      "max_y_at_threshold": 0.999038528528499,
+      "max_theta_at_threshold": 3.0977377660097396,
+      "max_length_error": 1.9610857342478027e-05,
+      "energy_drift": -0.0004342272652326784
+    },
+    {
+      "target": "Clear top in finite time",
+      "predicate": "max_theta >= pi + 0.02",
+      "pychrono_threshold": 6.264340662878142,
+      "analytic_reference": 6.26418390534633,
+      "abs_error": 0.0001567575318119907,
+      "rel_error_percent": 0.0025024414062652586,
+      "witness_below": 6.264237432308414,
+      "witness_above": 6.264340662878142,
+      "max_y_at_threshold": 1.000000000474002,
+      "max_theta_at_threshold": 10.185245271118841,
+      "max_length_error": 1.9620789482699408e-05,
+      "energy_drift": -0.00831600630181839
+    }
+  ]
+}

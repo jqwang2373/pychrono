@@ -1,0 +1,30 @@
+PyChrono Robot Gallery 3x3
+DYN = integrated PyChrono dynamics; REPLAY = scripted motion replay in PyChrono; MJCF = MuJoCo/Menagerie asset import into PyChrono.
+
+01. [DYN] 2R torque arm
+    image: codex/cross_sim_ports/visual_captures/robot_dynamics/robot_2r_arm_dynamics.png
+    source: codex/cross_sim_ports/ports/robot_2r_arm_dynamics.py
+02. [DYN] Skid-steer contact
+    image: codex/cross_sim_ports/visual_captures/robot_dynamics/robot_skid_steer_dynamics.png
+    source: codex/cross_sim_ports/ports/robot_skid_steer_dynamics.py
+03. [DYN] Quadruped stance
+    image: codex/cross_sim_ports/visual_captures/robot_dynamics/robot_quadruped_leg_dynamics.png
+    source: codex/cross_sim_ports/ports/robot_quadruped_leg_dynamics.py
+04. [DYN] Compliant quadruped
+    image: codex/cross_sim_ports/visual_captures/robot_dynamics/robot_quadruped_compliant_dynamics.png
+    source: codex/cross_sim_ports/ports/robot_quadruped_compliant_dynamics.py
+05. [REPLAY] Robot dog trot
+    image: codex/cross_sim_ports/visual_captures/robot_zoo/robot_dog_trot_replay.png
+    source: codex/cross_sim_ports/ports/robot_dog_trot_replay.py
+06. [REPLAY] Humanoid balance
+    image: codex/cross_sim_ports/visual_captures/robot_zoo/humanoid_balance_walk.png
+    source: codex/cross_sim_ports/ports/humanoid_balance_walk.py
+07. [REPLAY] Quadrotor inspection
+    image: codex/cross_sim_ports/visual_captures/robot_zoo/quadrotor_inspection_replay.png
+    source: codex/cross_sim_ports/ports/quadrotor_inspection_replay.py
+08. [MJCF] Menagerie Spot
+    image: codex/cross_sim_ports/visual_captures/menagerie/menagerie_spot.png
+    source: codex/cross_sim_ports/ports/mujoco_menagerie_import_demo.py --model spot
+09. [MJCF] Menagerie Panda
+    image: codex/cross_sim_ports/visual_captures/menagerie/menagerie_panda.png
+    source: codex/cross_sim_ports/ports/mujoco_menagerie_import_demo.py --model panda

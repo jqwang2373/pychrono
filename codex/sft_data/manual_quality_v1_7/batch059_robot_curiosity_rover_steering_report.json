@@ -1,0 +1,312 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "collision_mentions": 56,
+    "diagnostic_mentions": 361,
+    "driver_mentions": 76,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch059.jsonl",
+    "profile_mentions": 242,
+    "records": 3451,
+    "robot_mentions": 216,
+    "self_judge_passes": 7,
+    "steering_mentions": 146,
+    "system_mentions": 39,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 101,
+    "update_mentions": 50,
+    "visual_mentions": 89,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "collision_mentions": 56,
+    "diagnostic_mentions": 361,
+    "driver_mentions": 76,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch059.jsonl",
+    "profile_mentions": 242,
+    "records": 3580,
+    "robot_mentions": 216,
+    "self_judge_passes": 7,
+    "steering_mentions": 146,
+    "system_mentions": 39,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 101,
+    "update_mentions": 50,
+    "visual_mentions": 89,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "709220e621efaacc1430261bd203cae8b7aa5268",
+      "assistant_hash_before": "92daed55018ac31cbb77c52483ea4831b4600649",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local curiosity_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Curiosity, CuriosityDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short delayed-steering schedule so a 0.2 second no-vis run produces nonzero steering and finite rover diagnostics",
+          "uses the real Curiosity rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering law",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000059_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "84872563f172b4517835abd7470589c3ca05a878",
+      "assistant_hash_before": "3dc870d40f9713f1415d764821df068806e5b80d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local curiosity_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Curiosity, CuriosityDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short delayed-steering schedule so a 0.2 second no-vis run produces nonzero steering and finite rover diagnostics",
+          "uses the real Curiosity rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering law",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000059_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "a502111f773895d88661146f6f8052a718e8c695",
+      "assistant_hash_before": "be38e7f1c36bbbddd8685db84a2a59c7d5b2f64c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local curiosity_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Curiosity, CuriosityDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short delayed-steering schedule so a 0.2 second no-vis run produces nonzero steering and finite rover diagnostics",
+          "uses the real Curiosity rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering law",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket",
+          "includes a runnable PyChrono Curiosity usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000059_03_nl2api_weak",
+      "python_hashes_after": [
+        "8205db2319e9a45f323233399b4232638e089e96"
+      ],
+      "python_hashes_before": [
+        "1d754f922e00dd6b9667015b63baa8240346d254"
+      ]
+    },
+    {
+      "assistant_hash_after": "b2c258331edefe05b4bec6ccb4149b3cc8aa7dee",
+      "assistant_hash_before": "4f8724fcb3e2905e097c7891202c4b8fb28e2307",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local curiosity_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Curiosity, CuriosityDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short delayed-steering schedule so a 0.2 second no-vis run produces nonzero steering and finite rover diagnostics",
+          "uses the real Curiosity rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering law",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket",
+          "includes a runnable PyChrono Curiosity usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000059_04_nl2api_precise",
+      "python_hashes_after": [
+        "8205db2319e9a45f323233399b4232638e089e96"
+      ],
+      "python_hashes_before": [
+        "1d754f922e00dd6b9667015b63baa8240346d254"
+      ]
+    },
+    {
+      "assistant_hash_after": "f9a2c56b61cdd357b2e16145b573c443fc3e2dd0",
+      "assistant_hash_before": "deb2ed329ffdf9796eed3a4a6778b1bc48645aaa",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local curiosity_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Curiosity, CuriosityDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short delayed-steering schedule so a 0.2 second no-vis run produces nonzero steering and finite rover diagnostics",
+          "uses the real Curiosity rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering law",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000059_05_nl2code_weak",
+      "python_hashes_after": [
+        "eda5524817c8d0c0a127f97ea3f0e3a5577d3b46"
+      ],
+      "python_hashes_before": [
+        "eda5524817c8d0c0a127f97ea3f0e3a5577d3b46"
+      ]
+    },
+    {
+      "assistant_hash_after": "398efd1b413058704ecd1abee95a4125301095da",
+      "assistant_hash_before": "76b9e8795c3198789392b4b08d13b1d50a37881a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local curiosity_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Curiosity, CuriosityDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short delayed-steering schedule so a 0.2 second no-vis run produces nonzero steering and finite rover diagnostics",
+          "uses the real Curiosity rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering law",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000059_06_nl2code_precise",
+      "python_hashes_after": [
+        "e0d85f9b23c9f029e1c79bb7146cc79fb129df31"
+      ],
+      "python_hashes_before": [
+        "e0d85f9b23c9f029e1c79bb7146cc79fb129df31"
+      ]
+    },
+    {
+      "assistant_hash_after": "b34b45e1889bb581a95f71494ebc2de508fd8cb6",
+      "assistant_hash_before": "505d2cc3f3fd9ef5e7dc842fd2e695d64102b7d0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local curiosity_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Curiosity, CuriosityDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short delayed-steering schedule so a 0.2 second no-vis run produces nonzero steering and finite rover diagnostics",
+          "uses the real Curiosity rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering law",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket",
+          "focuses the repair on named steering_profile logic, control/update order, shared terrain, and measurable no-vis diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000059_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000059_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000059_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000059_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000059_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000059_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000059_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000059_07_repair_mixed"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "batch": "batch416_lie_group_solver_comparison",
+  "broad": {
+    "api_mentions": 177,
+    "changed_records": 7,
+    "constant_mentions": 344,
+    "cue_mentions": 369,
+    "diagnostic_mentions": 461,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "lie_mentions": 226,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000436_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000436_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch416.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 88,
+    "visual_mentions": 440,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/lie_group_solver_comparison_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch415.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch415.jsonl",
+  "mix": {
+    "api_mentions": 177,
+    "changed_records": 7,
+    "constant_mentions": 344,
+    "cue_mentions": 369,
+    "diagnostic_mentions": 461,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "lie_mentions": 226,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000436_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000436_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch416.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 88,
+    "visual_mentions": 440,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_test.py",
+          "solver methods, heavy-top constants, aggregate/reference relation, side-by-side bodies, pivots, arrows, and method cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000436_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_test.py",
+          "solver methods, heavy-top constants, aggregate/reference relation, side-by-side bodies, pivots, arrows, and method cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000436_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_test.py",
+          "solver methods, heavy-top constants, aggregate/reference relation, side-by-side bodies, pivots, arrows, and method cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000436_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "6a4b19050a2e578cec98145f4227e8487b1437abcf6fbcd8e8f08cd5a7b98951"
+      ],
+      "python_hashes_before": [
+        "a719f75022f615d424191d970245223358193dd3d013fd8a5a009686d3b7322f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_test.py",
+          "solver methods, heavy-top constants, aggregate/reference relation, side-by-side bodies, pivots, arrows, and method cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000436_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "29b5af380273fc8f9944e0b499910c38ded4c3ca337c52cd791631f3c86d7328"
+      ],
+      "python_hashes_before": [
+        "a719f75022f615d424191d970245223358193dd3d013fd8a5a009686d3b7322f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_test.py",
+          "solver methods, heavy-top constants, aggregate/reference relation, side-by-side bodies, pivots, arrows, and method cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000436_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a8503ded4474166436af4428c7982f8cf3cba9ac9e027f5fd297b1d95c9615c1"
+      ],
+      "python_hashes_before": [
+        "2a9b4e89c5213a9913e379dd44de7306b32aa95e9a75ca6953449a40734b5e6c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_test.py",
+          "solver methods, heavy-top constants, aggregate/reference relation, side-by-side bodies, pivots, arrows, and method cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000436_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6667081ffabfa9642503b6ebec6cc7d58d174b69825fd14aceb989f314365349"
+      ],
+      "python_hashes_before": [
+        "7162ac831fb367d816b6451e47bd973847fcb223b29e3a8c810806bd42f41eb5"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_test.py",
+          "solver methods, heavy-top constants, aggregate/reference relation, side-by-side bodies, pivots, arrows, and method cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000436_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/lie_group_solver_comparison_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

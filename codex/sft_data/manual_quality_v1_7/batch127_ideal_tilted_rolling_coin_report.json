@@ -1,0 +1,293 @@
+{
+  "batch": "batch127_ideal_tilted_rolling_coin",
+  "broad": {
+    "changed_records": 7,
+    "coin_mentions": 267,
+    "diagnostic_mentions": 276,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000127_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000127_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch127.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 230,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch126.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch126.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "coin_mentions": 267,
+    "diagnostic_mentions": 276,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000127_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000127_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch127.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 230,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "51a742303fd5df813740549e57908b3ac03fbd81",
+      "assistant_hash_before": "a7e6e70d2763416d9b923c19041274f6b3798fea",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono ideal tilted rolling-coin trajectory",
+          "uses ChSystemNSC, ChBodyEasyCylinder, ChBodyEasyBox, ChVisualShapeBox, QuatFromAngleZ, QuatFromAngleY, and ChVisualSystemIrrlicht correctly",
+          "describes an analytical kinematic rolling path rather than an unsupported contact-only rolling joint",
+          "keeps the coin, ground plate, and spoke visuals visible",
+          "checks position, vy, omega_z, rolling speed, height error, path error, max path error, counts, spoke count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, external-source wording, contact-model wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000127_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "025c87c4c7e3d3239d2300843fd727fc99993128",
+      "assistant_hash_before": "606e908ba08469e12f6a839ce03a00818608f188",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono ideal tilted rolling-coin trajectory",
+          "uses ChSystemNSC, ChBodyEasyCylinder, ChBodyEasyBox, ChVisualShapeBox, QuatFromAngleZ, QuatFromAngleY, and ChVisualSystemIrrlicht correctly",
+          "describes an analytical kinematic rolling path rather than an unsupported contact-only rolling joint",
+          "keeps the coin, ground plate, and spoke visuals visible",
+          "checks position, vy, omega_z, rolling speed, height error, path error, max path error, counts, spoke count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, external-source wording, contact-model wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000127_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "a25791dc0ac0531105a9ea16039cdc179211278a",
+      "assistant_hash_before": "f62f44d4780705e7db76dbcc5e331ca97436e129",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono ideal tilted rolling-coin trajectory",
+          "uses ChSystemNSC, ChBodyEasyCylinder, ChBodyEasyBox, ChVisualShapeBox, QuatFromAngleZ, QuatFromAngleY, and ChVisualSystemIrrlicht correctly",
+          "describes an analytical kinematic rolling path rather than an unsupported contact-only rolling joint",
+          "keeps the coin, ground plate, and spoke visuals visible",
+          "checks position, vy, omega_z, rolling speed, height error, path error, max path error, counts, spoke count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, external-source wording, contact-model wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000127_03_nl2api_weak",
+      "python_hashes_after": [
+        "15142ed49897c4ca465c1aa8a60b657cdfd24150"
+      ],
+      "python_hashes_before": [
+        "7ee21d75ab996a369da8792e39420bf47189d228"
+      ]
+    },
+    {
+      "assistant_hash_after": "c347f64fa667bda7647548a74aabcb3de2ec8874",
+      "assistant_hash_before": "6af66827599e3190a4dce8a154d7878869bd74a7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono ideal tilted rolling-coin trajectory",
+          "uses ChSystemNSC, ChBodyEasyCylinder, ChBodyEasyBox, ChVisualShapeBox, QuatFromAngleZ, QuatFromAngleY, and ChVisualSystemIrrlicht correctly",
+          "describes an analytical kinematic rolling path rather than an unsupported contact-only rolling joint",
+          "keeps the coin, ground plate, and spoke visuals visible",
+          "checks position, vy, omega_z, rolling speed, height error, path error, max path error, counts, spoke count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, external-source wording, contact-model wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000127_04_nl2api_precise",
+      "python_hashes_after": [
+        "15142ed49897c4ca465c1aa8a60b657cdfd24150"
+      ],
+      "python_hashes_before": [
+        "7ee21d75ab996a369da8792e39420bf47189d228"
+      ]
+    },
+    {
+      "assistant_hash_after": "e91592f10deebfe237f176f83774f7b9b9bf6636",
+      "assistant_hash_before": "65d1592df91e758a762b1f8d49852340d04483fa",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono ideal tilted rolling-coin trajectory",
+          "uses ChSystemNSC, ChBodyEasyCylinder, ChBodyEasyBox, ChVisualShapeBox, QuatFromAngleZ, QuatFromAngleY, and ChVisualSystemIrrlicht correctly",
+          "describes an analytical kinematic rolling path rather than an unsupported contact-only rolling joint",
+          "keeps the coin, ground plate, and spoke visuals visible",
+          "checks position, vy, omega_z, rolling speed, height error, path error, max path error, counts, spoke count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, external-source wording, contact-model wording, and placeholder NL2API sketches",
+          "the runnable code exposes the analytical path residual and visible spoke markers"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000127_05_nl2code_weak",
+      "python_hashes_after": [
+        "7e032d650deae8b3bcebcddc882bc00be4bb546e"
+      ],
+      "python_hashes_before": [
+        "1887ff336522868905d591ec2ae47945533fe2d2"
+      ]
+    },
+    {
+      "assistant_hash_after": "1c21cb93f4e13970628bb3bd9f85e2a8d53fb186",
+      "assistant_hash_before": "79b0a0f6122807854484c5f0fc7ee95a18f6ddf3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono ideal tilted rolling-coin trajectory",
+          "uses ChSystemNSC, ChBodyEasyCylinder, ChBodyEasyBox, ChVisualShapeBox, QuatFromAngleZ, QuatFromAngleY, and ChVisualSystemIrrlicht correctly",
+          "describes an analytical kinematic rolling path rather than an unsupported contact-only rolling joint",
+          "keeps the coin, ground plate, and spoke visuals visible",
+          "checks position, vy, omega_z, rolling speed, height error, path error, max path error, counts, spoke count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, external-source wording, contact-model wording, and placeholder NL2API sketches",
+          "the runnable code exposes the analytical path residual and visible spoke markers"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000127_06_nl2code_precise",
+      "python_hashes_after": [
+        "1ef05ff413590b6a12a0ccf312ca83bfa62fe9d6"
+      ],
+      "python_hashes_before": [
+        "973bc940de84c442be1fc607c7266472345fec81"
+      ]
+    },
+    {
+      "assistant_hash_after": "391c78b880d0db894073522e396bd3cd89cc0379",
+      "assistant_hash_before": "8e06ca081164876db1a6998c5b9fd27fa345f2fd",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono ideal tilted rolling-coin trajectory",
+          "uses ChSystemNSC, ChBodyEasyCylinder, ChBodyEasyBox, ChVisualShapeBox, QuatFromAngleZ, QuatFromAngleY, and ChVisualSystemIrrlicht correctly",
+          "describes an analytical kinematic rolling path rather than an unsupported contact-only rolling joint",
+          "keeps the coin, ground plate, and spoke visuals visible",
+          "checks position, vy, omega_z, rolling speed, height error, path error, max path error, counts, spoke count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, external-source wording, contact-model wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000127_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

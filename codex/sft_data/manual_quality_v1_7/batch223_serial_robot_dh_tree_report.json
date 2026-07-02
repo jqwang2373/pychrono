@@ -1,0 +1,204 @@
+{
+  "batch": "batch223_serial_robot_dh_tree",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 130,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000223_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000223_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch223.jsonl",
+    "records": 3451,
+    "robot_mentions": 384,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "trajectory_mentions": 159,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 112,
+    "visual_mentions": 175,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/serial_robot_dh_tree_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch222.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch222.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 130,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000223_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000223_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch223.jsonl",
+    "records": 3580,
+    "robot_mentions": 384,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "trajectory_mentions": 159,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 112,
+    "visual_mentions": 175,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_kinematic_tree.py",
+          "six DH links, waypoint trajectory, joint axes, COM markers, and TCP marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "joint, TCP, trajectory, mass, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000223_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_kinematic_tree.py",
+          "six DH links, waypoint trajectory, joint axes, COM markers, and TCP marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "joint, TCP, trajectory, mass, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000223_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_kinematic_tree.py",
+          "six DH links, waypoint trajectory, joint axes, COM markers, and TCP marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "joint, TCP, trajectory, mass, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000223_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c4d1318eeef5ff9ad06d4beeaaeb234b4955a147d34f164f7cfa1780e929eaf2"
+      ],
+      "python_hashes_before": [
+        "bf072c889d8d513b4feb9a329c36721b43f91bff89e178d10ea7c1d888d0af3a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_kinematic_tree.py",
+          "six DH links, waypoint trajectory, joint axes, COM markers, and TCP marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "joint, TCP, trajectory, mass, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000223_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ecb818b37bac3a5a5a064092e5661cc110157fcf26bb3e7834fe593cf6a6b51b"
+      ],
+      "python_hashes_before": [
+        "bf072c889d8d513b4feb9a329c36721b43f91bff89e178d10ea7c1d888d0af3a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_kinematic_tree.py",
+          "six DH links, waypoint trajectory, joint axes, COM markers, and TCP marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "joint, TCP, trajectory, mass, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000223_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "befd005ebee7c26529d0ae53c551bedd7fd74546f37d44493d17e6892cba309c"
+      ],
+      "python_hashes_before": [
+        "96144f13eca1f150f77da70e4c7952b55ac34cf1dbb0c51c7bf4798080af5553"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_kinematic_tree.py",
+          "six DH links, waypoint trajectory, joint axes, COM markers, and TCP marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "joint, TCP, trajectory, mass, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000223_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0a490e9297890fa758fd56c4368f7840b46994cb4ff646d09905c0e286291649"
+      ],
+      "python_hashes_before": [
+        "223f30bf3fdfc371120ce80385e9d6985318bfc860a98a161d86ab4fa59f839b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_kinematic_tree.py",
+          "six DH links, waypoint trajectory, joint axes, COM markers, and TCP marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "joint, TCP, trajectory, mass, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000223_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/serial_robot_dh_tree_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

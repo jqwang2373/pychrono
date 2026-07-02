@@ -1,0 +1,295 @@
+{
+  "batch": "batch135_thin_rolling_coin_contact",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 167,
+    "diagnostic_mentions": 219,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000135_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000135_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch135.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "slip_mentions": 179,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 92,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch134.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch134.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 167,
+    "diagnostic_mentions": 219,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000135_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000135_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch135.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "slip_mentions": 179,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 92,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "e55f5b9d4046da96c749ec9bd6a11564fdabb7b9",
+      "assistant_hash_before": "09900062ac50c27a36f9a5c76f5762f6f272a27a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono thin rolling coin contact demo",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasyCylinder, ChBodyEasyBox, SetRollingFriction, SetSpinningFriction, Bullet collision, and ChVisualSystemIrrlicht correctly",
+          "uses collision-enabled coin and ground bodies rather than visual-only geometry",
+          "keeps the ground, coin, and spoke visual visible",
+          "checks pose, velocity, angular velocity, slip, height margin, contacts, material coefficients, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic restitution-row wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000135_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "5e50d5ea274bb5b8874e08b92f5b752db8b51d04",
+      "assistant_hash_before": "bc86087f24551b1a18290ae48cdd25e5a0156d27",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono thin rolling coin contact demo",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasyCylinder, ChBodyEasyBox, SetRollingFriction, SetSpinningFriction, Bullet collision, and ChVisualSystemIrrlicht correctly",
+          "uses collision-enabled coin and ground bodies rather than visual-only geometry",
+          "keeps the ground, coin, and spoke visual visible",
+          "checks pose, velocity, angular velocity, slip, height margin, contacts, material coefficients, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic restitution-row wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000135_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "d142c9c014f33184ecf1abcaba9d172fe536fea7",
+      "assistant_hash_before": "c5588d15c53e7099e2f69828fc61f0203aa5cdbf",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono thin rolling coin contact demo",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasyCylinder, ChBodyEasyBox, SetRollingFriction, SetSpinningFriction, Bullet collision, and ChVisualSystemIrrlicht correctly",
+          "uses collision-enabled coin and ground bodies rather than visual-only geometry",
+          "keeps the ground, coin, and spoke visual visible",
+          "checks pose, velocity, angular velocity, slip, height margin, contacts, material coefficients, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic restitution-row wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000135_03_nl2api_weak",
+      "python_hashes_after": [
+        "d812fa3fffe85bc8a74b4b43ee1e59069972303b"
+      ],
+      "python_hashes_before": [
+        "3e9d1062bf01c5b5699cb69936d1150ff887588b"
+      ]
+    },
+    {
+      "assistant_hash_after": "0030ebcbbf9caa0c2ceeea3dac76b46722cd94f8",
+      "assistant_hash_before": "8757de74ce641d7774ac67b3c8d5df69cafc2846",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono thin rolling coin contact demo",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasyCylinder, ChBodyEasyBox, SetRollingFriction, SetSpinningFriction, Bullet collision, and ChVisualSystemIrrlicht correctly",
+          "uses collision-enabled coin and ground bodies rather than visual-only geometry",
+          "keeps the ground, coin, and spoke visual visible",
+          "checks pose, velocity, angular velocity, slip, height margin, contacts, material coefficients, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic restitution-row wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000135_04_nl2api_precise",
+      "python_hashes_after": [
+        "d812fa3fffe85bc8a74b4b43ee1e59069972303b"
+      ],
+      "python_hashes_before": [
+        "3e9d1062bf01c5b5699cb69936d1150ff887588b"
+      ]
+    },
+    {
+      "assistant_hash_after": "d8f39178861dbda417ff1272933d3d73fec60d3f",
+      "assistant_hash_before": "4901ceaf19f76dc591db20911704de0aded53e0b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono thin rolling coin contact demo",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasyCylinder, ChBodyEasyBox, SetRollingFriction, SetSpinningFriction, Bullet collision, and ChVisualSystemIrrlicht correctly",
+          "uses collision-enabled coin and ground bodies rather than visual-only geometry",
+          "keeps the ground, coin, and spoke visual visible",
+          "checks pose, velocity, angular velocity, slip, height margin, contacts, material coefficients, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic restitution-row wording, and placeholder NL2API sketches",
+          "the runnable code exposes rolling/sliding contact diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000135_05_nl2code_weak",
+      "python_hashes_after": [
+        "22f6b83807e01fc2e0f5afa7b55a85498129bb2d"
+      ],
+      "python_hashes_before": [
+        "89074a527168424d007404f57ac293510f9f0e3e"
+      ]
+    },
+    {
+      "assistant_hash_after": "4c027630a9ecba8e57edd53c56fb2f08adf9aea8",
+      "assistant_hash_before": "c3c96bc9e0929b95e9454dfdc9abbeca207264a8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono thin rolling coin contact demo",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasyCylinder, ChBodyEasyBox, SetRollingFriction, SetSpinningFriction, Bullet collision, and ChVisualSystemIrrlicht correctly",
+          "uses collision-enabled coin and ground bodies rather than visual-only geometry",
+          "keeps the ground, coin, and spoke visual visible",
+          "checks pose, velocity, angular velocity, slip, height margin, contacts, material coefficients, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic restitution-row wording, and placeholder NL2API sketches",
+          "the runnable code exposes rolling/sliding contact diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000135_06_nl2code_precise",
+      "python_hashes_after": [
+        "b3388d77169b0ea2cf44a1be84dd408928b01963"
+      ],
+      "python_hashes_before": [
+        "9093fad9e2cbbf22a44cb1da7ecb1bc408d6c604"
+      ]
+    },
+    {
+      "assistant_hash_after": "c3fa2048c5316ea44912c2ae59cb98ca92e094b3",
+      "assistant_hash_before": "fa81c07eaab2b9a1adb2a62c9a83a08279dc9a35",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono thin rolling coin contact demo",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasyCylinder, ChBodyEasyBox, SetRollingFriction, SetSpinningFriction, Bullet collision, and ChVisualSystemIrrlicht correctly",
+          "uses collision-enabled coin and ground bodies rather than visual-only geometry",
+          "keeps the ground, coin, and spoke visual visible",
+          "checks pose, velocity, angular velocity, slip, height margin, contacts, material coefficients, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic restitution-row wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000135_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

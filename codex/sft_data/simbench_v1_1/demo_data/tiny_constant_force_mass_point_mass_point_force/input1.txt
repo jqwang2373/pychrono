@@ -1,0 +1,1 @@
+Can you make a tiny-force PyChrono mass-point demo and print a no-vis check against the exact constant-acceleration solution?

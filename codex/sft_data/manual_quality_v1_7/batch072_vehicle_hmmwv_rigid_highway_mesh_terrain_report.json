@@ -1,0 +1,306 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 412,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 308,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 133,
+    "mesh_mentions": 168,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch072.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 420,
+    "vehicle_mentions": 170,
+    "visual_mentions": 146,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 412,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 308,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 133,
+    "mesh_mentions": 168,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch072.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 420,
+    "vehicle_mentions": 170,
+    "visual_mentions": 146,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "9b2c0dc1a01d71452bb37fce546b11828242af3b",
+      "assistant_hash_before": "c51c2855a2009527807daffc7cc8e1449fbcd3a5",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local rigid_highway.py structure: HMMWV_Full, NSC contact, disabled chassis collision, TMEASY tires, RigidTerrain, AddPatch, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the collision OBJ and visual OBJ roles distinct",
+          "keeps the HMMWV identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real components: vehicle meshes, highway visual triangle mesh, attached vehicle viewer, lights, skybox, and chase camera",
+          "checks terrain name, mesh names, mass, pose, speed, max speed, min z, XY travel, contacts, max contacts, fixed inputs, contact type, tire, and yaw",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000072_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "11b4829185e2187ced071a0e403ba8f0093cb91c",
+      "assistant_hash_before": "11ba9d19cde9bfc6860f2f4abd35650431b33678",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local rigid_highway.py structure: HMMWV_Full, NSC contact, disabled chassis collision, TMEASY tires, RigidTerrain, AddPatch, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the collision OBJ and visual OBJ roles distinct",
+          "keeps the HMMWV identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real components: vehicle meshes, highway visual triangle mesh, attached vehicle viewer, lights, skybox, and chase camera",
+          "checks terrain name, mesh names, mass, pose, speed, max speed, min z, XY travel, contacts, max contacts, fixed inputs, contact type, tire, and yaw",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000072_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "7f386bfc0cb204c05e50b5188371cb3d79b46d1f",
+      "assistant_hash_before": "894f8d74279d0437bdd4745f0f2af7e2c15c24e1",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local rigid_highway.py structure: HMMWV_Full, NSC contact, disabled chassis collision, TMEASY tires, RigidTerrain, AddPatch, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the collision OBJ and visual OBJ roles distinct",
+          "keeps the HMMWV identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real components: vehicle meshes, highway visual triangle mesh, attached vehicle viewer, lights, skybox, and chase camera",
+          "checks terrain name, mesh names, mass, pose, speed, max speed, min z, XY travel, contacts, max contacts, fixed inputs, contact type, tire, and yaw",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording",
+          "includes a runnable PyChrono HMMWV/highway usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000072_03_nl2api_weak",
+      "python_hashes_after": [
+        "08d8d22f567624c45f14e289875dae776328ddaf"
+      ],
+      "python_hashes_before": [
+        "6c6544a9d8b813bc3e81a527efca1adc500bc783"
+      ]
+    },
+    {
+      "assistant_hash_after": "ae68c33e2ac785086ca530e2630db3b6803daf83",
+      "assistant_hash_before": "894f8d74279d0437bdd4745f0f2af7e2c15c24e1",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local rigid_highway.py structure: HMMWV_Full, NSC contact, disabled chassis collision, TMEASY tires, RigidTerrain, AddPatch, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the collision OBJ and visual OBJ roles distinct",
+          "keeps the HMMWV identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real components: vehicle meshes, highway visual triangle mesh, attached vehicle viewer, lights, skybox, and chase camera",
+          "checks terrain name, mesh names, mass, pose, speed, max speed, min z, XY travel, contacts, max contacts, fixed inputs, contact type, tire, and yaw",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording",
+          "includes a runnable PyChrono HMMWV/highway usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000072_04_nl2api_precise",
+      "python_hashes_after": [
+        "08d8d22f567624c45f14e289875dae776328ddaf"
+      ],
+      "python_hashes_before": [
+        "6c6544a9d8b813bc3e81a527efca1adc500bc783"
+      ]
+    },
+    {
+      "assistant_hash_after": "6cf276db12498e85ee6ffb229b4005bc02e69a7e",
+      "assistant_hash_before": "b379f039d69455186dd19258f801db83ed962ab0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local rigid_highway.py structure: HMMWV_Full, NSC contact, disabled chassis collision, TMEASY tires, RigidTerrain, AddPatch, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the collision OBJ and visual OBJ roles distinct",
+          "keeps the HMMWV identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real components: vehicle meshes, highway visual triangle mesh, attached vehicle viewer, lights, skybox, and chase camera",
+          "checks terrain name, mesh names, mass, pose, speed, max speed, min z, XY travel, contacts, max contacts, fixed inputs, contact type, tire, and yaw",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000072_05_nl2code_weak",
+      "python_hashes_after": [
+        "3f4eb2da959f35f33cab47697d71bda3f02a8dbd"
+      ],
+      "python_hashes_before": [
+        "3f4eb2da959f35f33cab47697d71bda3f02a8dbd"
+      ]
+    },
+    {
+      "assistant_hash_after": "a3560af98c7bb76513dfd18b8e475adfb3e88502",
+      "assistant_hash_before": "45cd6f8e4c592a6ef149c13b44a6dc7c45d52085",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local rigid_highway.py structure: HMMWV_Full, NSC contact, disabled chassis collision, TMEASY tires, RigidTerrain, AddPatch, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the collision OBJ and visual OBJ roles distinct",
+          "keeps the HMMWV identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real components: vehicle meshes, highway visual triangle mesh, attached vehicle viewer, lights, skybox, and chase camera",
+          "checks terrain name, mesh names, mass, pose, speed, max speed, min z, XY travel, contacts, max contacts, fixed inputs, contact type, tire, and yaw",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000072_06_nl2code_precise",
+      "python_hashes_after": [
+        "0eee5095960b5b2da1b191dc6e31f0a3506ef4f2"
+      ],
+      "python_hashes_before": [
+        "0eee5095960b5b2da1b191dc6e31f0a3506ef4f2"
+      ]
+    },
+    {
+      "assistant_hash_after": "4b7c2499cb0b7fc4a1df8b24dce50775b99e6a9a",
+      "assistant_hash_before": "2ab459b6706674644de9e3cff88df2d3938ecdee",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local rigid_highway.py structure: HMMWV_Full, NSC contact, disabled chassis collision, TMEASY tires, RigidTerrain, AddPatch, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the collision OBJ and visual OBJ roles distinct",
+          "keeps the HMMWV identity explicit instead of reducing the scene to a generic vehicle body",
+          "keeps visualization tied to real components: vehicle meshes, highway visual triangle mesh, attached vehicle viewer, lights, skybox, and chase camera",
+          "checks terrain name, mesh names, mass, pose, speed, max speed, min z, XY travel, contacts, max contacts, fixed inputs, contact type, tire, and yaw",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording",
+          "focuses the repair on local mesh lookup, collision patch setup, visual mesh attachment, and no-vis diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000072_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000072_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000072_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000072_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000072_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000072_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000072_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000072_07_repair_mixed"
+  ]
+}

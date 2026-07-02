@@ -1,0 +1,204 @@
+{
+  "batch": "batch179_duffing_spring_swept_load",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 146,
+    "duffing_mentions": 178,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 272,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000179_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000179_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch179.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 130,
+    "visual_mentions": 197,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/duffing_swept_load_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch178.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch178.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 146,
+    "duffing_mentions": 178,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 272,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000179_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000179_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch179.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 130,
+    "visual_mentions": 197,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_test.py",
+          "Duffing force law, swept sinusoidal load, and RK4 integration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for anchor, mass, rail, and coil analogue"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000179_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_test.py",
+          "Duffing force law, swept sinusoidal load, and RK4 integration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for anchor, mass, rail, and coil analogue"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000179_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_test.py",
+          "Duffing force law, swept sinusoidal load, and RK4 integration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for anchor, mass, rail, and coil analogue"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000179_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9656b29a94c5c0f065c1891ce92f8fe4fd9c7be3ec19437a808e8e8b4ae0a7b2"
+      ],
+      "python_hashes_before": [
+        "7113777b1693cad2f29302c8e50992f3d20b83c01e4679d744772958e0d83ee4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_test.py",
+          "Duffing force law, swept sinusoidal load, and RK4 integration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for anchor, mass, rail, and coil analogue"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000179_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "160bb2cec9b6b1ea2ec9c0fd35abec95a8f2bfbaf92bd07db4b2dea542c9d201"
+      ],
+      "python_hashes_before": [
+        "7113777b1693cad2f29302c8e50992f3d20b83c01e4679d744772958e0d83ee4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_test.py",
+          "Duffing force law, swept sinusoidal load, and RK4 integration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for anchor, mass, rail, and coil analogue"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000179_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ab079998507cf1294b30d583582849e6d4ca1fa2cfc5fb03ad1cef7c21d05492"
+      ],
+      "python_hashes_before": [
+        "93a4c8a44b7c9ac4fcc1d4a0b1da3b26d094825b1d2b32e2c90d136238a41fcd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_test.py",
+          "Duffing force law, swept sinusoidal load, and RK4 integration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for anchor, mass, rail, and coil analogue"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000179_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3ab353e0aa70c131887bf87cf6786b85779cc4f39febdbfb5edabce30d96f2ad"
+      ],
+      "python_hashes_before": [
+        "4dc29f05eacf58c2900b194357903d7ababe0bdd24223c730690ec436fa931e7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_user_function_test.py",
+          "Duffing force law, swept sinusoidal load, and RK4 integration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for anchor, mass, rail, and coil analogue"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000179_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/duffing_swept_load_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

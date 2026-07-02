@@ -1,0 +1,1 @@
+Write a runnable PyChrono spring pendulum with a visible coil spring, a fixed anchor, and a bob under gravity. Include a viewer and a no-vis spring diagnostic.

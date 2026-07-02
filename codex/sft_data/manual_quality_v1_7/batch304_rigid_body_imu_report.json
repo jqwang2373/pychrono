@@ -1,0 +1,210 @@
+{
+  "batch": "batch304_rigid_body_imu",
+  "broad": {
+    "body_mentions": 225,
+    "changed_records": 7,
+    "constant_mentions": 151,
+    "diagnostic_mentions": 189,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "imu_mentions": 458,
+    "load_mentions": 166,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000304_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000304_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch304.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "torque_mentions": 300,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 146,
+    "visual_mentions": 372,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/rigid_body_imu_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch303.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch303.jsonl",
+  "mix": {
+    "body_mentions": 225,
+    "changed_records": 7,
+    "constant_mentions": 151,
+    "diagnostic_mentions": 189,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "imu_mentions": 458,
+    "load_mentions": 166,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000304_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000304_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch304.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "torque_mentions": 300,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 146,
+    "visual_mentions": 372,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_imu_test.py",
+          "free rigid body, local IMU point, scheduled local torque, optional global force, body axes, torque cue, and sensor trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular velocity, rotation, sensor point, local acceleration, torque/force, object-count, load-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000304_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_imu_test.py",
+          "free rigid body, local IMU point, scheduled local torque, optional global force, body axes, torque cue, and sensor trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular velocity, rotation, sensor point, local acceleration, torque/force, object-count, load-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000304_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_imu_test.py",
+          "free rigid body, local IMU point, scheduled local torque, optional global force, body axes, torque cue, and sensor trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular velocity, rotation, sensor point, local acceleration, torque/force, object-count, load-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000304_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9750f5736e2f1b67cd541be16833dfdd1d708bcf47db98e60864f739a000c81e"
+      ],
+      "python_hashes_before": [
+        "f1a418dabca00ae1cbc16f4f4493cefdf58c11eeba357fd0b10efd509734b40a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_imu_test.py",
+          "free rigid body, local IMU point, scheduled local torque, optional global force, body axes, torque cue, and sensor trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular velocity, rotation, sensor point, local acceleration, torque/force, object-count, load-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000304_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "da4c4fee078cb81565b88a606385ce129e4560a601555887189e9a0d1a08a88c"
+      ],
+      "python_hashes_before": [
+        "f1a418dabca00ae1cbc16f4f4493cefdf58c11eeba357fd0b10efd509734b40a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_imu_test.py",
+          "free rigid body, local IMU point, scheduled local torque, optional global force, body axes, torque cue, and sensor trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular velocity, rotation, sensor point, local acceleration, torque/force, object-count, load-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000304_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "15d49a2508e12d31c9f995914ec3ef1b78614d6b039c974f615da13c90f33d34"
+      ],
+      "python_hashes_before": [
+        "4375e48b1872c68a201a25ca53034f57614983984f33871af0c3841300a38f94"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_imu_test.py",
+          "free rigid body, local IMU point, scheduled local torque, optional global force, body axes, torque cue, and sensor trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular velocity, rotation, sensor point, local acceleration, torque/force, object-count, load-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000304_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a256b83071ed9998d37e5094edc627bd5ae7b0d5c1cca5a30193e7a4a00ac2ca"
+      ],
+      "python_hashes_before": [
+        "d33b272bc6fc8df1b7220ab87a4aead960f4e3246843a5039ecaf546378421ad"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_imu_test.py",
+          "free rigid body, local IMU point, scheduled local torque, optional global force, body axes, torque cue, and sensor trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular velocity, rotation, sensor point, local acceleration, torque/force, object-count, load-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000304_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/rigid_body_imu_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

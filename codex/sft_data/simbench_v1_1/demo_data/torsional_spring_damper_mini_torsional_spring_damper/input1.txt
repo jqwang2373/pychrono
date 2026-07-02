@@ -1,0 +1,1 @@
+Can you make a PyChrono torsional spring-damper demo with a rotating arm, visible coil, and a headless check for angle and torque?

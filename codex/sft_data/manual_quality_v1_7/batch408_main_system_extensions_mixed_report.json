@@ -1,0 +1,206 @@
+{
+  "batch": "batch408_main_system_extensions_mixed",
+  "broad": {
+    "api_mentions": 241,
+    "changed_records": 7,
+    "constant_mentions": 269,
+    "cue_mentions": 64,
+    "diagnostic_mentions": 586,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "fem_mentions": 765,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000428_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000428_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch408.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 110,
+    "visual_mentions": 872,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/main_system_extensions_mixed_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch407.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch407.jsonl",
+  "mix": {
+    "api_mentions": 241,
+    "changed_records": 7,
+    "constant_mentions": 269,
+    "cue_mentions": 64,
+    "diagnostic_mentions": 586,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "fem_mentions": 765,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000428_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000428_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch408.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 110,
+    "visual_mentions": 872,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chatgpt_update.py",
+          "main-system extension constants, distance constraints, prismatic/revolute joints, TSDA coil, Cartesian spring visuals, and force cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, b0, m1, b1_x, m2, spring_L, spring_k, spring_c, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000428_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chatgpt_update.py",
+          "main-system extension constants, distance constraints, prismatic/revolute joints, TSDA coil, Cartesian spring visuals, and force cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, b0, m1, b1_x, m2, spring_L, spring_k, spring_c, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000428_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chatgpt_update.py",
+          "main-system extension constants, distance constraints, prismatic/revolute joints, TSDA coil, Cartesian spring visuals, and force cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, b0, m1, b1_x, m2, spring_L, spring_k, spring_c, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000428_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "75fb8275eae0285b637cedd3b8e1b5b821fd59b2d553b3d96ea05ebfb45f021f"
+      ],
+      "python_hashes_before": [
+        "90fa3c7294a8f9ff3f1c415ff119faf308e58177be46ddf2bf2b8242a73a12f0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chatgpt_update.py",
+          "main-system extension constants, distance constraints, prismatic/revolute joints, TSDA coil, Cartesian spring visuals, and force cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, b0, m1, b1_x, m2, spring_L, spring_k, spring_c, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000428_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3a17fa669f555d565d453e2eb8be273f3a3930c470cb28b6a9c16d0d82fb94a1"
+      ],
+      "python_hashes_before": [
+        "90fa3c7294a8f9ff3f1c415ff119faf308e58177be46ddf2bf2b8242a73a12f0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chatgpt_update.py",
+          "main-system extension constants, distance constraints, prismatic/revolute joints, TSDA coil, Cartesian spring visuals, and force cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, b0, m1, b1_x, m2, spring_L, spring_k, spring_c, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000428_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ec5d9346fc21dad05b5029a413018607a49402f279cd618abb048b3cc31e6ed5"
+      ],
+      "python_hashes_before": [
+        "ab968eb8b58c4c1410669092f98f19b74e3ece33c87729fdf1ded0255dd50e6b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chatgpt_update.py",
+          "main-system extension constants, distance constraints, prismatic/revolute joints, TSDA coil, Cartesian spring visuals, and force cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, b0, m1, b1_x, m2, spring_L, spring_k, spring_c, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000428_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "31d6302837b018b4e842be065a1bdb2300dc3bada6d67950895a3f3ddb817ebe"
+      ],
+      "python_hashes_before": [
+        "ce81744b21e380e30b31ae865fa2e36879b168a2554037d425876797457e4c4b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chatgpt_update.py",
+          "main-system extension constants, distance constraints, prismatic/revolute joints, TSDA coil, Cartesian spring visuals, and force cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, b0, m1, b1_x, m2, spring_L, spring_k, spring_c, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000428_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/main_system_extensions_mixed_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

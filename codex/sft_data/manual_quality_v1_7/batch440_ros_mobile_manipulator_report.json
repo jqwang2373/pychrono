@@ -1,0 +1,206 @@
+{
+  "batch": "batch440_ros_mobile_manipulator",
+  "broad": {
+    "api_mentions": 189,
+    "changed_records": 7,
+    "constant_mentions": 397,
+    "cue_mentions": 1437,
+    "diagnostic_mentions": 713,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1302,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000460_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000460_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch440.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 76,
+    "visual_mentions": 1198,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ros_mobile_manipulator_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch439.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch439.jsonl",
+  "mix": {
+    "api_mentions": 189,
+    "changed_records": 7,
+    "constant_mentions": 397,
+    "cue_mentions": 1437,
+    "diagnostic_mentions": 713,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1302,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000460_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000460_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch440.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 76,
+    "visual_mentions": 1198,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_mobile_manipulator.py",
+          "KAIROS mobile manipulator constants, platform, four mecanum wheels, six UR5 link segments, target, path, ChLinkTSDA, and ChVisualShapeSpring grasp coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, wheelOmega, ur5Qsum, target, wheelR, wheelTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000460_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_mobile_manipulator.py",
+          "KAIROS mobile manipulator constants, platform, four mecanum wheels, six UR5 link segments, target, path, ChLinkTSDA, and ChVisualShapeSpring grasp coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, wheelOmega, ur5Qsum, target, wheelR, wheelTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000460_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_mobile_manipulator.py",
+          "KAIROS mobile manipulator constants, platform, four mecanum wheels, six UR5 link segments, target, path, ChLinkTSDA, and ChVisualShapeSpring grasp coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, wheelOmega, ur5Qsum, target, wheelR, wheelTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000460_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "070d87f733dac6f5471fac9935be58495804e835cd6d452f95cf43fd21ccd340"
+      ],
+      "python_hashes_before": [
+        "22c509e49b7a382cb5124899e9c55457b143fb3fbc4f000a03ec1232d4ed206f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_mobile_manipulator.py",
+          "KAIROS mobile manipulator constants, platform, four mecanum wheels, six UR5 link segments, target, path, ChLinkTSDA, and ChVisualShapeSpring grasp coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, wheelOmega, ur5Qsum, target, wheelR, wheelTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000460_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4895b68509c2fbdb151efb7085e2730973fb99b9870c9b8462e9bb364ec6eecf"
+      ],
+      "python_hashes_before": [
+        "22c509e49b7a382cb5124899e9c55457b143fb3fbc4f000a03ec1232d4ed206f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_mobile_manipulator.py",
+          "KAIROS mobile manipulator constants, platform, four mecanum wheels, six UR5 link segments, target, path, ChLinkTSDA, and ChVisualShapeSpring grasp coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, wheelOmega, ur5Qsum, target, wheelR, wheelTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000460_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "56510fe83fc349162d7d4a0e5b8ce87f859f5b640b86cd4dd7dfb21a6e761a01"
+      ],
+      "python_hashes_before": [
+        "f7f9af2b1c14bfca33d45b22c68407dc8f152acf4e5aeb8a7e269d4e1450a981"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_mobile_manipulator.py",
+          "KAIROS mobile manipulator constants, platform, four mecanum wheels, six UR5 link segments, target, path, ChLinkTSDA, and ChVisualShapeSpring grasp coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, wheelOmega, ur5Qsum, target, wheelR, wheelTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000460_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "898bd8f472955e05e934cca6f9fe46faf708e0c5a77d7fa80480ed7ec1f0b7b8"
+      ],
+      "python_hashes_before": [
+        "0c2f403a80c6bd256a832fefa32e69be876d2f873d3727dfacd72d0b27f9f8d1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_mobile_manipulator.py",
+          "KAIROS mobile manipulator constants, platform, four mecanum wheels, six UR5 link segments, target, path, ChLinkTSDA, and ChVisualShapeSpring grasp coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, wheelOmega, ur5Qsum, target, wheelR, wheelTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000460_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ros_mobile_manipulator_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

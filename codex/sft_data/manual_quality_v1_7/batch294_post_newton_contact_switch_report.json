@@ -1,0 +1,210 @@
+{
+  "batch": "batch294_post_newton_contact_switch",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 394,
+    "diagnostic_mentions": 414,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "floor_mentions": 116,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 277,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000294_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000294_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch294.jsonl",
+    "penetration_mentions": 322,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "sphere_mentions": 173,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 136,
+    "visual_mentions": 148,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/post_newton_contact_switch_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch293.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch293.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 394,
+    "diagnostic_mentions": 414,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "floor_mentions": 116,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 277,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000294_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000294_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch294.jsonl",
+    "penetration_mentions": 322,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "sphere_mentions": 173,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 136,
+    "visual_mentions": 148,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/post_newton_step_contact_test.py",
+          "SMC system, Bullet collision, contact material, fixed floor, falling sphere, gauge, and zero-height marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, velocity, penetration, normal-force, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000294_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/post_newton_step_contact_test.py",
+          "SMC system, Bullet collision, contact material, fixed floor, falling sphere, gauge, and zero-height marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, velocity, penetration, normal-force, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000294_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/post_newton_step_contact_test.py",
+          "SMC system, Bullet collision, contact material, fixed floor, falling sphere, gauge, and zero-height marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, velocity, penetration, normal-force, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000294_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9870b067bc28467f244509e571dfd712c6d57c844613771da5336bfdcb3d5059"
+      ],
+      "python_hashes_before": [
+        "0c5b721806a230f685d3215c0cf351ae3ab28eb7def8578a8820d47ddc12963a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/post_newton_step_contact_test.py",
+          "SMC system, Bullet collision, contact material, fixed floor, falling sphere, gauge, and zero-height marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, velocity, penetration, normal-force, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000294_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "72f637987062a0ba3de18a0994ea7b6dd2444e9b0aaa4d3f4d253229e26fa1df"
+      ],
+      "python_hashes_before": [
+        "0c5b721806a230f685d3215c0cf351ae3ab28eb7def8578a8820d47ddc12963a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/post_newton_step_contact_test.py",
+          "SMC system, Bullet collision, contact material, fixed floor, falling sphere, gauge, and zero-height marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, velocity, penetration, normal-force, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000294_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ede3abc5aa2526998da4d0f6bfc3fbce2fc14d1400acdf7e30952363e94a0425"
+      ],
+      "python_hashes_before": [
+        "9c7cf6b7a3a550ba826cef3f149c9a6917f40c6f13cd52f3965d92aec6dd124e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/post_newton_step_contact_test.py",
+          "SMC system, Bullet collision, contact material, fixed floor, falling sphere, gauge, and zero-height marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, velocity, penetration, normal-force, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000294_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "07a644da3765f6e6085b60fd553bc968025362428f857808a54886fd6db1743e"
+      ],
+      "python_hashes_before": [
+        "c76c532a2460f91fa47db1077dcb25b87004d10ab4c51e756a3b18d8d0a6a98a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/post_newton_step_contact_test.py",
+          "SMC system, Bullet collision, contact material, fixed floor, falling sphere, gauge, and zero-height marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, velocity, penetration, normal-force, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000294_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/post_newton_contact_switch_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

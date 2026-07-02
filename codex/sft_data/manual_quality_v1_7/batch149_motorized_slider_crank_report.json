@@ -1,0 +1,210 @@
+{
+  "batch": "batch149_motorized_slider_crank",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 97,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "joint_mentions": 75,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motor_mentions": 52,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000149_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000149_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch149.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "slider_mentions": 138,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 79,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch148.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch148.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 97,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "joint_mentions": 75,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motor_mentions": 52,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000149_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000149_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch149.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "slider_mentions": 138,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 79,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank.py",
+          "crank motor, revolute joints, and prismatic guide preserved",
+          "analytic piston-x and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000149_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank.py",
+          "crank motor, revolute joints, and prismatic guide preserved",
+          "analytic piston-x and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000149_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank.py",
+          "crank motor, revolute joints, and prismatic guide preserved",
+          "analytic piston-x and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000149_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0a023f3e537f26c5e397703ad2f1942f972132427918c4a459240a6b53b083ce"
+      ],
+      "python_hashes_before": [
+        "3ef8ca73eafc1105e37a273aba6e80937204ee10fe34e3c79f1d422b64e8e533"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank.py",
+          "crank motor, revolute joints, and prismatic guide preserved",
+          "analytic piston-x and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000149_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1a166fa7c374ce7f56af55cfe33d57b2d6aaff050d5d7caae3360453dcec29fa"
+      ],
+      "python_hashes_before": [
+        "3ef8ca73eafc1105e37a273aba6e80937204ee10fe34e3c79f1d422b64e8e533"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank.py",
+          "crank motor, revolute joints, and prismatic guide preserved",
+          "analytic piston-x and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000149_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a3c7eec14537787f10e90ff5f05554a0713f854937094799a109938c9a69aa01"
+      ],
+      "python_hashes_before": [
+        "6162696850ffc3c1c93cd69562c55c76f15c63d60d2feabce52429c59b141194"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank.py",
+          "crank motor, revolute joints, and prismatic guide preserved",
+          "analytic piston-x and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000149_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "becb8b57ad18fbba591b823f1f0dc748c03ae27d1c2a3c3fb209147c734103de"
+      ],
+      "python_hashes_before": [
+        "6bba215af6f8abe5be3195df91f1400f1d8279882e042792d9db341ec6894c09"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank.py",
+          "crank motor, revolute joints, and prismatic guide preserved",
+          "analytic piston-x and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000149_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/motorized_slider_crank_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

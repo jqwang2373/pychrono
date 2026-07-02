@@ -1,0 +1,1 @@
+Can you make a PyChrono distance-constraint pendulum with a visible point mass and a headless check that tells me whether the fixed length is being maintained?

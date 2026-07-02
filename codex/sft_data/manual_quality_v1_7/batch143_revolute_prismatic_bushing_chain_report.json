@@ -1,0 +1,200 @@
+{
+  "batch": "batch143_revolute_prismatic_bushing_chain",
+  "broad": {
+    "bushing_mentions": 64,
+    "changed_records": 7,
+    "diagnostic_mentions": 102,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000143_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000143_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch143.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "slider_mentions": 114,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 122,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch142.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch142.jsonl",
+  "mix": {
+    "bushing_mentions": 64,
+    "changed_records": 7,
+    "diagnostic_mentions": 102,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000143_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000143_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch143.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "slider_mentions": 114,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 122,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/revolute_prismatic_joint_test.py",
+          "slider and bushing diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility and spring-visual diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000143_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/revolute_prismatic_joint_test.py",
+          "slider and bushing diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility and spring-visual diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000143_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/revolute_prismatic_joint_test.py",
+          "slider and bushing diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility and spring-visual diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000143_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9b9327d6ef5516956bebcca29f03b6541ec89eefcb18e5a39baa4249914f37a2"
+      ],
+      "python_hashes_before": [
+        "a8f873535c4a675dcf98b405c51ada9ebcd2b4fa239e42ec92dbf4a1e16a6657"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/revolute_prismatic_joint_test.py",
+          "slider and bushing diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility and spring-visual diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000143_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ccd15b63e92794991f2bbd753dc51195ed5342ca55eb3668591d06abfc2ef40f"
+      ],
+      "python_hashes_before": [
+        "a8f873535c4a675dcf98b405c51ada9ebcd2b4fa239e42ec92dbf4a1e16a6657"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/revolute_prismatic_joint_test.py",
+          "slider and bushing diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility and spring-visual diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000143_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "af3dd017362378d52fab16acd2a3b00de82740165592c1572f1f57b829375432"
+      ],
+      "python_hashes_before": [
+        "8121267ab4484b2d4a5f7a7fb2cdbdddd0133b6cdd866b58b8338363bb95121b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/revolute_prismatic_joint_test.py",
+          "slider and bushing diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility and spring-visual diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000143_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8f687738bde683bef3f7ccc1c09c9febf4e6dcc956736b0220c5b77a5d91d79e"
+      ],
+      "python_hashes_before": [
+        "34ec2d5d16ffd060559fc1f8d98c50676ddd10eecc84f5df614ece8fd659cc25"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/revolute_prismatic_joint_test.py",
+          "slider and bushing diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility and spring-visual diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000143_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,1 @@
+Can you make a PyChrono revolute-Z demo where a visible arm is driven by a constant torque, and print angle/omega checks headlessly?

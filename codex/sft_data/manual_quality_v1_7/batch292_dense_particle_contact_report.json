@@ -1,0 +1,208 @@
+{
+  "batch": "batch292_dense_particle_contact",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 406,
+    "diagnostic_mentions": 280,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 174,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000292_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000292_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch292.jsonl",
+    "particle_mentions": 457,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spread_mentions": 294,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 135,
+    "visual_mentions": 324,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/dense_particle_contact_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch291.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch291.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 406,
+    "diagnostic_mentions": 280,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 174,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000292_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000292_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch292.jsonl",
+    "particle_mentions": 457,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spread_mentions": 294,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 135,
+    "visual_mentions": 324,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_3d_dense.py",
+          "NSC system, Bullet collision, particle/wall contact materials, fixed five-wall container, and layered visible particle spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, spread, speed, contact-count, particle-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000292_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_3d_dense.py",
+          "NSC system, Bullet collision, particle/wall contact materials, fixed five-wall container, and layered visible particle spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, spread, speed, contact-count, particle-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000292_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_3d_dense.py",
+          "NSC system, Bullet collision, particle/wall contact materials, fixed five-wall container, and layered visible particle spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, spread, speed, contact-count, particle-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000292_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ea1a0912cea4c3c03dfd0881428e6cc66475a075e1265d274e71f69f918085cf"
+      ],
+      "python_hashes_before": [
+        "66f0a6f9c98cab82d086435955d28193f4b4562a66415a1ae22d17276d37056b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_3d_dense.py",
+          "NSC system, Bullet collision, particle/wall contact materials, fixed five-wall container, and layered visible particle spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, spread, speed, contact-count, particle-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000292_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0b92f7cae9550d23b13857e29a4417cebc79858dc446b69ffcdcc0c0c7046b0e"
+      ],
+      "python_hashes_before": [
+        "66f0a6f9c98cab82d086435955d28193f4b4562a66415a1ae22d17276d37056b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_3d_dense.py",
+          "NSC system, Bullet collision, particle/wall contact materials, fixed five-wall container, and layered visible particle spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, spread, speed, contact-count, particle-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000292_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "2fa51400da7b865364a3e31e2dc597804c7518d8a028516a582b242546e20a2c"
+      ],
+      "python_hashes_before": [
+        "4aa066846b8eddcc41b4c0056a2e7f22ee11e3921fa3c119d8be6e79a9278571"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_3d_dense.py",
+          "NSC system, Bullet collision, particle/wall contact materials, fixed five-wall container, and layered visible particle spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, spread, speed, contact-count, particle-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000292_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "db483f0d96b17c0c7c239cb58730f2893658f6832d8586cc3624f35052f552ae"
+      ],
+      "python_hashes_before": [
+        "bce5db306bdb40b4c0b67963c27449c21fd9cd9dc18dd98866c30376a7093fb1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_3d_dense.py",
+          "NSC system, Bullet collision, particle/wall contact materials, fixed five-wall container, and layered visible particle spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, spread, speed, contact-count, particle-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000292_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/dense_particle_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

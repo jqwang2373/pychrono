@@ -1,0 +1,206 @@
+{
+  "batch": "batch173_spherical_joint_heavy_top",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 248,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "joint_mentions": 203,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000173_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000173_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch173.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spin_mentions": 285,
+    "template_residue_mentions": 0,
+    "top_mentions": 462,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 109,
+    "visual_mentions": 128,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/heavy_top_spherical_joint_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch172.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch172.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 248,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "joint_mentions": 203,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000173_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000173_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch173.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spin_mentions": 285,
+    "template_residue_mentions": 0,
+    "top_mentions": 462,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 109,
+    "visual_mentions": 128,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/heavy_top.py",
+          "real spherical joint, gyro torque, and pivot-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for heavy top visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000173_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/heavy_top.py",
+          "real spherical joint, gyro torque, and pivot-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for heavy top visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000173_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/heavy_top.py",
+          "real spherical joint, gyro torque, and pivot-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for heavy top visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000173_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "13f0b1d9ddbcd6e77a06d59e517cfdac27dd6310ab471e782b24bc3820ab7fa9"
+      ],
+      "python_hashes_before": [
+        "759f0523ff152313d45eb14b249aa13ddef1ddb47f8f1878ea5de63df683eaac"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/heavy_top.py",
+          "real spherical joint, gyro torque, and pivot-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for heavy top visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000173_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1a1ddd38cdcb6eb194e2ee8351e8711d02c38ff364aba0951185312593b7ea40"
+      ],
+      "python_hashes_before": [
+        "759f0523ff152313d45eb14b249aa13ddef1ddb47f8f1878ea5de63df683eaac"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/heavy_top.py",
+          "real spherical joint, gyro torque, and pivot-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for heavy top visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000173_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0c1fac674bce84066a29279c434d737633cc667a5cdfccdb89f2075cec2c29f7"
+      ],
+      "python_hashes_before": [
+        "a9d36963d0f2c8dcce1f4a9b4d5f73a72437fd53f8f51fda403c16a35d33c49a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/heavy_top.py",
+          "real spherical joint, gyro torque, and pivot-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for heavy top visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000173_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "cd9d5d342be8ca4a2c7c9222c11f0a041237af2943d68e3c6b1dc997df929143"
+      ],
+      "python_hashes_before": [
+        "6f64d8cd1d8e4b7d59912fdb14dfac56f49d5ab25ef6986274002076907eb569"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/heavy_top.py",
+          "real spherical joint, gyro torque, and pivot-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for heavy top visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000173_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/heavy_top_spherical_joint_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

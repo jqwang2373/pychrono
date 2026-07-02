@@ -1,0 +1,204 @@
+{
+  "batch": "batch186_official_motorized_slider_crank",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 188,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "joint_mentions": 125,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "motor_mentions": 81,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000186_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000186_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch186.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "slider_mentions": 180,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 132,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/official_slider_crank_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch185.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch185.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 188,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "joint_mentions": 125,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "motor_mentions": 81,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000186_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000186_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch186.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "slider_mentions": 180,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 132,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/slider_crank/SliderCrank.py",
+          "official motorized flywheel, rod, piston, revolute pins, and prismatic guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic piston-x, joint-gap, speed, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000186_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/slider_crank/SliderCrank.py",
+          "official motorized flywheel, rod, piston, revolute pins, and prismatic guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic piston-x, joint-gap, speed, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000186_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/slider_crank/SliderCrank.py",
+          "official motorized flywheel, rod, piston, revolute pins, and prismatic guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic piston-x, joint-gap, speed, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000186_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0c1d29fc7464627741efaf2d35c683f57e0479fc1d4a7d4964d7c295881ca67b"
+      ],
+      "python_hashes_before": [
+        "67c8ed48732bcb1e0a1d6258ff3ceb4226a602e49bf26a091d1bb264c9e4904f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/slider_crank/SliderCrank.py",
+          "official motorized flywheel, rod, piston, revolute pins, and prismatic guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic piston-x, joint-gap, speed, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000186_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9afeda806452d31ae973da0988065fbfd5af993c6ef154f7d82c7331ee96f396"
+      ],
+      "python_hashes_before": [
+        "67c8ed48732bcb1e0a1d6258ff3ceb4226a602e49bf26a091d1bb264c9e4904f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/slider_crank/SliderCrank.py",
+          "official motorized flywheel, rod, piston, revolute pins, and prismatic guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic piston-x, joint-gap, speed, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000186_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "449cc93d84926a3d984cc90b1edb475171fa0d56461c2c43b75bbd51ef871796"
+      ],
+      "python_hashes_before": [
+        "f4d358ef78b5a6e2772debe2e5e2f82f63721767bb4e92141fe1b24d95c9524d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/slider_crank/SliderCrank.py",
+          "official motorized flywheel, rod, piston, revolute pins, and prismatic guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic piston-x, joint-gap, speed, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000186_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "eaba775759bcd7df07f342a15ba66e5caec0f05185061a5ed2562126bcc3e7bf"
+      ],
+      "python_hashes_before": [
+        "69c14fc1140fd0c7ce0e8777dacd2f6e9cb984ec0b4d627962d0e9f35c1c021d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/slider_crank/SliderCrank.py",
+          "official motorized flywheel, rod, piston, revolute pins, and prismatic guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic piston-x, joint-gap, speed, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000186_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/official_slider_crank_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

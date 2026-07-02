@@ -1,0 +1,214 @@
+{
+  "batch": "batch490_config_special_forced_mass",
+  "broad": {
+    "api_mentions": 105,
+    "changed_records": 7,
+    "constant_mentions": 98,
+    "cue_mentions": 141,
+    "diagnostic_mentions": 705,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 321,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000510_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000510_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch490.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 58,
+    "visual_mentions": 308,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/config_special_forced_mass_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch489.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch489.jsonl",
+  "mix": {
+    "api_mentions": 105,
+    "changed_records": 7,
+    "constant_mentions": 98,
+    "cue_mentions": 141,
+    "diagnostic_mentions": 705,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 321,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000510_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000510_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch490.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 58,
+    "visual_mentions": 308,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/x_pychrono_config_special.py",
+          "forced mass, force arrow, module check, force constant, and expected displacement diagnostics preserved",
+          "actual visible body count resolved to 5 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, chrono_module, mass_x, expected_x, force_x, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000510_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/x_pychrono_config_special.py",
+          "forced mass, force arrow, module check, force constant, and expected displacement diagnostics preserved",
+          "actual visible body count resolved to 5 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, chrono_module, mass_x, expected_x, force_x, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000510_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/x_pychrono_config_special.py",
+          "forced mass, force arrow, module check, force constant, and expected displacement diagnostics preserved",
+          "actual visible body count resolved to 5 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, chrono_module, mass_x, expected_x, force_x, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000510_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "29241e066e97ea3a6c4fe8c945f0a968dae62fa11e13ea4d73d8b0238c94ffaa"
+      ],
+      "python_hashes_before": [
+        "5350a22e838193baa510715ea1ac7cfcaaeedd9abbf29278de6a8067140cffea"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/x_pychrono_config_special.py",
+          "forced mass, force arrow, module check, force constant, and expected displacement diagnostics preserved",
+          "actual visible body count resolved to 5 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, chrono_module, mass_x, expected_x, force_x, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000510_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9336fb59534d55589acb27a69495582127b338b5fd731c8f303e1a3a5cb615b9"
+      ],
+      "python_hashes_before": [
+        "5350a22e838193baa510715ea1ac7cfcaaeedd9abbf29278de6a8067140cffea"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/x_pychrono_config_special.py",
+          "forced mass, force arrow, module check, force constant, and expected displacement diagnostics preserved",
+          "actual visible body count resolved to 5 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, chrono_module, mass_x, expected_x, force_x, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000510_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d05db88aa7dd9a7191e3534de1751985cd97d132c079750243143c68cc70c743"
+      ],
+      "python_hashes_before": [
+        "e381db71cb779c7b0ecf8599bb137897d9c0fea3a1e051171de9dd7a60b8b548"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/x_pychrono_config_special.py",
+          "forced mass, force arrow, module check, force constant, and expected displacement diagnostics preserved",
+          "actual visible body count resolved to 5 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, chrono_module, mass_x, expected_x, force_x, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000510_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fb9e29e6717f07aec984cabb73d2b2b0a9564ca44b5dc3443f6cc70e4b125ee4"
+      ],
+      "python_hashes_before": [
+        "3feefd723c321499b658cfe7d259947ffe30a62db49d2c3d33c6a54615110c52"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/x_pychrono_config_special.py",
+          "forced mass, force arrow, module check, force constant, and expected displacement diagnostics preserved",
+          "actual visible body count resolved to 5 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, chrono_module, mass_x, expected_x, force_x, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000510_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/config_special_forced_mass_records.jsonl",
+  "spot_check": "mode=force_mass t=0.2000 chrono_module=pychrono.core mass_x=+2.0000000000e-05 expected_x=+2.0000000000e-05 force_x=1.0e-03 bodies=5 visible_bodies=5 links=0 all_physical_bodies_visible=True",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

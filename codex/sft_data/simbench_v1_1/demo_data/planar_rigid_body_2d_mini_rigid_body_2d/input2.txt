@@ -1,0 +1,1 @@
+Build a zero-gravity PyChrono planar rigid-body baseline with a visible 1 kg box at x=1.5, y=1.0, vx=0.5, initial yaw pi/4, and initial omega_z=0.75*pi. Add an asymmetric marker so the spin is visible, support `--no-vis --duration --step`, and print position, velocity, exact x, x error, unwrapped theta, wrapped rotation z, omega_z, and wrapped angle error.

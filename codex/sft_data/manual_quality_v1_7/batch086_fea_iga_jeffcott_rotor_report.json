@@ -1,0 +1,307 @@
+{
+  "broad": {
+    "bearing_mentions": 240,
+    "changed_records": 7,
+    "diagnostic_mentions": 284,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "flywheel_mentions": 407,
+    "iga_mentions": 292,
+    "lifetime_mentions": 121,
+    "local_source_mentions": 10,
+    "manual_batch_records": 7,
+    "motor_mentions": 77,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [
+      "pychrono_manual_gold_v2_000086_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000086_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch086.jsonl",
+    "records": 3451,
+    "rotor_mentions": 305,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 283,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "bearing_mentions": 240,
+    "changed_records": 7,
+    "diagnostic_mentions": 284,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "flywheel_mentions": 407,
+    "iga_mentions": 292,
+    "lifetime_mentions": 121,
+    "local_source_mentions": 10,
+    "manual_batch_records": 7,
+    "motor_mentions": 77,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [
+      "pychrono_manual_gold_v2_000086_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000086_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch086.jsonl",
+    "records": 3580,
+    "rotor_mentions": 305,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 283,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "7243c0ded32a4c3d5a8a4dc47856d5e76e301f71",
+      "assistant_hash_before": "e76e8a31fd638c5d1534c98cbd966d582a0711c9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA Jeffcott rotor content",
+          "uses the local beamsIGA.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBodyEasyCylinder, ChLinkMateFix, ChLinkMateGeneric, ChLinkMotorRotationSpeed, custom ChFunction speed ramp, and ChVisualShapeFEA",
+          "preserves the shaft length, hollow radii, material constants, IGA span/order, midpoint flywheel dimensions, y-offset, bearing constraint mask, motor frame, speed law, mesh gravity setting, and diagnostics",
+          "keeps visualization tied to the real scene: FEA surface, node coordinate glyphs, visible flywheel disk, fixed support block, camera, skybox, logo/lights, and readable rotor framing",
+          "checks nodes/elements, shaft dimensions, motor speed against command speed, midpoint motion, flywheel attachment gap, and bearing residual norm",
+          "removes generic FEA wording, driver-follow leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000086_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "707637d3a60d3d6468114af441c3ee3ecc09ede4",
+      "assistant_hash_before": "4f49157a94a76035c517e459db4b6dd8de9692f9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA Jeffcott rotor content",
+          "uses the local beamsIGA.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBodyEasyCylinder, ChLinkMateFix, ChLinkMateGeneric, ChLinkMotorRotationSpeed, custom ChFunction speed ramp, and ChVisualShapeFEA",
+          "preserves the shaft length, hollow radii, material constants, IGA span/order, midpoint flywheel dimensions, y-offset, bearing constraint mask, motor frame, speed law, mesh gravity setting, and diagnostics",
+          "keeps visualization tied to the real scene: FEA surface, node coordinate glyphs, visible flywheel disk, fixed support block, camera, skybox, logo/lights, and readable rotor framing",
+          "checks nodes/elements, shaft dimensions, motor speed against command speed, midpoint motion, flywheel attachment gap, and bearing residual norm",
+          "removes generic FEA wording, driver-follow leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000086_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "886f3a51b56827d2e4e02382ab8a366e63422275",
+      "assistant_hash_before": "b925d10469d0de8ac4dfb799bc515c7ef5869a63",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA Jeffcott rotor content",
+          "uses the local beamsIGA.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBodyEasyCylinder, ChLinkMateFix, ChLinkMateGeneric, ChLinkMotorRotationSpeed, custom ChFunction speed ramp, and ChVisualShapeFEA",
+          "preserves the shaft length, hollow radii, material constants, IGA span/order, midpoint flywheel dimensions, y-offset, bearing constraint mask, motor frame, speed law, mesh gravity setting, and diagnostics",
+          "keeps visualization tied to the real scene: FEA surface, node coordinate glyphs, visible flywheel disk, fixed support block, camera, skybox, logo/lights, and readable rotor framing",
+          "checks nodes/elements, shaft dimensions, motor speed against command speed, midpoint motion, flywheel attachment gap, and bearing residual norm",
+          "removes generic FEA wording, driver-follow leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket",
+          "includes a runnable PyChrono Jeffcott rotor usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000086_03_nl2api_weak",
+      "python_hashes_after": [
+        "fa9d1490ddae67a56201051f0bfc3c11f7e13fdb"
+      ],
+      "python_hashes_before": [
+        "d66043a36856c49fc4286b39fee967724682efcc"
+      ]
+    },
+    {
+      "assistant_hash_after": "545cfc160b101088df4fc782efaa79185bcd9d80",
+      "assistant_hash_before": "eaf30221cc06b30836de9be9e1924e1163436454",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA Jeffcott rotor content",
+          "uses the local beamsIGA.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBodyEasyCylinder, ChLinkMateFix, ChLinkMateGeneric, ChLinkMotorRotationSpeed, custom ChFunction speed ramp, and ChVisualShapeFEA",
+          "preserves the shaft length, hollow radii, material constants, IGA span/order, midpoint flywheel dimensions, y-offset, bearing constraint mask, motor frame, speed law, mesh gravity setting, and diagnostics",
+          "keeps visualization tied to the real scene: FEA surface, node coordinate glyphs, visible flywheel disk, fixed support block, camera, skybox, logo/lights, and readable rotor framing",
+          "checks nodes/elements, shaft dimensions, motor speed against command speed, midpoint motion, flywheel attachment gap, and bearing residual norm",
+          "removes generic FEA wording, driver-follow leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket",
+          "includes a runnable PyChrono Jeffcott rotor usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000086_04_nl2api_precise",
+      "python_hashes_after": [
+        "fa9d1490ddae67a56201051f0bfc3c11f7e13fdb"
+      ],
+      "python_hashes_before": [
+        "d66043a36856c49fc4286b39fee967724682efcc"
+      ]
+    },
+    {
+      "assistant_hash_after": "66791c34f5c32d10608f4fdb48c9fac2eaff504d",
+      "assistant_hash_before": "594f85fa0c181f38ae04e8eed984fedb46bd371f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA Jeffcott rotor content",
+          "uses the local beamsIGA.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBodyEasyCylinder, ChLinkMateFix, ChLinkMateGeneric, ChLinkMotorRotationSpeed, custom ChFunction speed ramp, and ChVisualShapeFEA",
+          "preserves the shaft length, hollow radii, material constants, IGA span/order, midpoint flywheel dimensions, y-offset, bearing constraint mask, motor frame, speed law, mesh gravity setting, and diagnostics",
+          "keeps visualization tied to the real scene: FEA surface, node coordinate glyphs, visible flywheel disk, fixed support block, camera, skybox, logo/lights, and readable rotor framing",
+          "checks nodes/elements, shaft dimensions, motor speed against command speed, midpoint motion, flywheel attachment gap, and bearing residual norm",
+          "removes generic FEA wording, driver-follow leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket",
+          "repairs the validated runnable Python diagnostics so midpoint displacement uses a position snapshot and flywheel gap uses the node-local offset"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000086_05_nl2code_weak",
+      "python_hashes_after": [
+        "8fcf33f386751e4bb28cc793b9ecb4b72e88947f"
+      ],
+      "python_hashes_before": [
+        "a5e51d73c9e82db3f8b277e71f0af68d80f111be"
+      ]
+    },
+    {
+      "assistant_hash_after": "1b78364e59e5692208964a44b9a6aa91263be9c2",
+      "assistant_hash_before": "614f3b9d9629c3d3214ef56ac1dba2d28db481d8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA Jeffcott rotor content",
+          "uses the local beamsIGA.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBodyEasyCylinder, ChLinkMateFix, ChLinkMateGeneric, ChLinkMotorRotationSpeed, custom ChFunction speed ramp, and ChVisualShapeFEA",
+          "preserves the shaft length, hollow radii, material constants, IGA span/order, midpoint flywheel dimensions, y-offset, bearing constraint mask, motor frame, speed law, mesh gravity setting, and diagnostics",
+          "keeps visualization tied to the real scene: FEA surface, node coordinate glyphs, visible flywheel disk, fixed support block, camera, skybox, logo/lights, and readable rotor framing",
+          "checks nodes/elements, shaft dimensions, motor speed against command speed, midpoint motion, flywheel attachment gap, and bearing residual norm",
+          "removes generic FEA wording, driver-follow leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket",
+          "repairs the validated runnable Python diagnostics so midpoint displacement uses a position snapshot and flywheel gap uses the node-local offset"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000086_06_nl2code_precise",
+      "python_hashes_after": [
+        "1a5d837de48d14ea91301e4d2909105f361e2120"
+      ],
+      "python_hashes_before": [
+        "2c8e5a6887312470d793addf4abda8b19d397ec8"
+      ]
+    },
+    {
+      "assistant_hash_after": "a56baeb34268395686a3279263a4f60e94ccf993",
+      "assistant_hash_before": "6f15bc90455543a75655b5b5ee6fe2e8a95cbbcc",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA Jeffcott rotor content",
+          "uses the local beamsIGA.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBodyEasyCylinder, ChLinkMateFix, ChLinkMateGeneric, ChLinkMotorRotationSpeed, custom ChFunction speed ramp, and ChVisualShapeFEA",
+          "preserves the shaft length, hollow radii, material constants, IGA span/order, midpoint flywheel dimensions, y-offset, bearing constraint mask, motor frame, speed law, mesh gravity setting, and diagnostics",
+          "keeps visualization tied to the real scene: FEA surface, node coordinate glyphs, visible flywheel disk, fixed support block, camera, skybox, logo/lights, and readable rotor framing",
+          "checks nodes/elements, shaft dimensions, motor speed against command speed, midpoint motion, flywheel attachment gap, and bearing residual norm",
+          "removes generic FEA wording, driver-follow leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket",
+          "focuses the repair on flywheel attachment proof, bearing residuals, motor-function lifetime, and FEA visualization"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000086_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000086_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000086_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000086_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000086_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000086_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000086_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000086_07_repair_mixed"
+  ]
+}

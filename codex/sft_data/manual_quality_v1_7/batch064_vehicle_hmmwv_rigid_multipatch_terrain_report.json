@@ -1,0 +1,308 @@
+{
+  "broad": {
+    "asset_mentions": 76,
+    "changed_records": 7,
+    "diagnostic_mentions": 348,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 339,
+    "local_source_mentions": 7,
+    "loop_mentions": 40,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch064.jsonl",
+    "patch_mentions": 336,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 167,
+    "vehicle_mentions": 201,
+    "visual_mentions": 48,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "asset_mentions": 76,
+    "changed_records": 7,
+    "diagnostic_mentions": 348,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 339,
+    "local_source_mentions": 7,
+    "loop_mentions": 40,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch064.jsonl",
+    "patch_mentions": 336,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 167,
+    "vehicle_mentions": 201,
+    "visual_mentions": 48,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "62f26a4ae47824c2cb1e95c0a4915ea1dd75264c",
+      "assistant_hash_before": "49b13377a2ac6197e69112200921b709afeab74b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local rigid_multipatches.py APIs and structure: HMMWV_Full, RigidTerrain, AddPatch, ChContactMaterialNSC, mesh and height-map vehicle data files, TireModelType_TMEASY, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps all four terrain patch types explicit: flat box, raised box, mesh bump, and height-map bump",
+          "uses real vehicle and terrain module APIs rather than placeholder bodies or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks patch count, patch types, mass, pose, speed, max speed, min chassis z, driver inputs, contact method, and tire model",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, path/reference residue, wrong source paths, and the wrong terrain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000064_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "e5888d4ad132a05ba9776d1a9189e4a3271327fc",
+      "assistant_hash_before": "1b7688406900f5d1f7f5f83489c631606f51200a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local rigid_multipatches.py APIs and structure: HMMWV_Full, RigidTerrain, AddPatch, ChContactMaterialNSC, mesh and height-map vehicle data files, TireModelType_TMEASY, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps all four terrain patch types explicit: flat box, raised box, mesh bump, and height-map bump",
+          "uses real vehicle and terrain module APIs rather than placeholder bodies or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks patch count, patch types, mass, pose, speed, max speed, min chassis z, driver inputs, contact method, and tire model",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, path/reference residue, wrong source paths, and the wrong terrain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000064_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "075e044617853137f517346a27807dbcf6fa86a5",
+      "assistant_hash_before": "d6940e19d521867e698081f654d2837e40b27f4b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local rigid_multipatches.py APIs and structure: HMMWV_Full, RigidTerrain, AddPatch, ChContactMaterialNSC, mesh and height-map vehicle data files, TireModelType_TMEASY, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps all four terrain patch types explicit: flat box, raised box, mesh bump, and height-map bump",
+          "uses real vehicle and terrain module APIs rather than placeholder bodies or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks patch count, patch types, mass, pose, speed, max speed, min chassis z, driver inputs, contact method, and tire model",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, path/reference residue, wrong source paths, and the wrong terrain bucket",
+          "includes a runnable PyChrono HMMWV multipatch terrain usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000064_03_nl2api_weak",
+      "python_hashes_after": [
+        "145ba179e8b6898150a416f7a09ba7987a0d435b"
+      ],
+      "python_hashes_before": [
+        "b66cda1f685352fd50a0cff5295c5f51e22dc068"
+      ]
+    },
+    {
+      "assistant_hash_after": "7655081930f94c963d2cc2f97a35a9d35a0e1e16",
+      "assistant_hash_before": "d6940e19d521867e698081f654d2837e40b27f4b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local rigid_multipatches.py APIs and structure: HMMWV_Full, RigidTerrain, AddPatch, ChContactMaterialNSC, mesh and height-map vehicle data files, TireModelType_TMEASY, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps all four terrain patch types explicit: flat box, raised box, mesh bump, and height-map bump",
+          "uses real vehicle and terrain module APIs rather than placeholder bodies or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks patch count, patch types, mass, pose, speed, max speed, min chassis z, driver inputs, contact method, and tire model",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, path/reference residue, wrong source paths, and the wrong terrain bucket",
+          "includes a runnable PyChrono HMMWV multipatch terrain usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000064_04_nl2api_precise",
+      "python_hashes_after": [
+        "145ba179e8b6898150a416f7a09ba7987a0d435b"
+      ],
+      "python_hashes_before": [
+        "b66cda1f685352fd50a0cff5295c5f51e22dc068"
+      ]
+    },
+    {
+      "assistant_hash_after": "4b5ce73845f695d5952c062cca11c105ee02e8f8",
+      "assistant_hash_before": "b811372944716d084853d0299c8803d97df3a710",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local rigid_multipatches.py APIs and structure: HMMWV_Full, RigidTerrain, AddPatch, ChContactMaterialNSC, mesh and height-map vehicle data files, TireModelType_TMEASY, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps all four terrain patch types explicit: flat box, raised box, mesh bump, and height-map bump",
+          "uses real vehicle and terrain module APIs rather than placeholder bodies or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks patch count, patch types, mass, pose, speed, max speed, min chassis z, driver inputs, contact method, and tire model",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, path/reference residue, wrong source paths, and the wrong terrain bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000064_05_nl2code_weak",
+      "python_hashes_after": [
+        "53177b67becd5ba86648d277c7f26833c7228368"
+      ],
+      "python_hashes_before": [
+        "53177b67becd5ba86648d277c7f26833c7228368"
+      ]
+    },
+    {
+      "assistant_hash_after": "c242afbcf4efae850206776974c417c3144a88f2",
+      "assistant_hash_before": "a76c321d9a2e641638d52eef7c069541b3b5b5f9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local rigid_multipatches.py APIs and structure: HMMWV_Full, RigidTerrain, AddPatch, ChContactMaterialNSC, mesh and height-map vehicle data files, TireModelType_TMEASY, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps all four terrain patch types explicit: flat box, raised box, mesh bump, and height-map bump",
+          "uses real vehicle and terrain module APIs rather than placeholder bodies or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks patch count, patch types, mass, pose, speed, max speed, min chassis z, driver inputs, contact method, and tire model",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, path/reference residue, wrong source paths, and the wrong terrain bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000064_06_nl2code_precise",
+      "python_hashes_after": [
+        "f2fb2dd4081e53061cbfc4ad177998ad7b5708c0"
+      ],
+      "python_hashes_before": [
+        "f2fb2dd4081e53061cbfc4ad177998ad7b5708c0"
+      ]
+    },
+    {
+      "assistant_hash_after": "ab6a63d084b0786d4d075f39ff949faae8cfbdf9",
+      "assistant_hash_before": "82e6ab2912e8345d242445fad6b098a71cef3f13",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local rigid_multipatches.py APIs and structure: HMMWV_Full, RigidTerrain, AddPatch, ChContactMaterialNSC, mesh and height-map vehicle data files, TireModelType_TMEASY, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps all four terrain patch types explicit: flat box, raised box, mesh bump, and height-map bump",
+          "uses real vehicle and terrain module APIs rather than placeholder bodies or generic contact sketches",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks patch count, patch types, mass, pose, speed, max speed, min chassis z, driver inputs, contact method, and tire model",
+          "removes placeholder API-sketch objects, plus-count residue, truncated wording, generic contact wording, path/reference residue, wrong source paths, and the wrong terrain bucket",
+          "focuses the repair on proving mesh and height-map patches were added, not only the HMMWV vehicle setup"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000064_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000064_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000064_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000064_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000064_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000064_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000064_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000064_07_repair_mixed"
+  ]
+}

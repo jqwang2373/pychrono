@@ -1,0 +1,206 @@
+{
+  "batch": "batch251_distance_constraint_pendulum",
+  "broad": {
+    "changed_records": 7,
+    "constraint_mentions": 97,
+    "diagnostic_mentions": 150,
+    "distance_mentions": 235,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 25,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000251_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000251_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch251.jsonl",
+    "pendulum_mentions": 170,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 105,
+    "visual_mentions": 137,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/distance_constraint_pendulum_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch250.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch250.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "constraint_mentions": 97,
+    "diagnostic_mentions": 150,
+    "distance_mentions": 235,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 28,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000251_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000251_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch251.jsonl",
+    "pendulum_mentions": 170,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 105,
+    "visual_mentions": 137,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_distance_constraint.py",
+          "distance-constraint pendulum and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, length-error, angle, speed, drop, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000251_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_distance_constraint.py",
+          "distance-constraint pendulum and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, length-error, angle, speed, drop, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000251_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_distance_constraint.py",
+          "distance-constraint pendulum and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, length-error, angle, speed, drop, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000251_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "eeb76b766a1383c1dc1322f1142ba3c15d5e2d7bfba0b3b9093533aa5370ae02"
+      ],
+      "python_hashes_before": [
+        "42d3df1ca657ce7c1ca5f95079b80e80452cee9d7a038703b5c106b9be635a5e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_distance_constraint.py",
+          "distance-constraint pendulum and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, length-error, angle, speed, drop, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000251_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "46feda977d4b545e23780f1dc8c300c85c0ec65ce8278b1a7a5328a7189435d8"
+      ],
+      "python_hashes_before": [
+        "42d3df1ca657ce7c1ca5f95079b80e80452cee9d7a038703b5c106b9be635a5e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_distance_constraint.py",
+          "distance-constraint pendulum and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, length-error, angle, speed, drop, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000251_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c0e53c9b14d1d4f595e6dd996f88113a6c910f90baeefce545a1264b23ff5ac7"
+      ],
+      "python_hashes_before": [
+        "4e0167c022057dc2f6d1ce1998dfc603f3de8c40dab1477b1e49f53a704c7e1c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_distance_constraint.py",
+          "distance-constraint pendulum and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, length-error, angle, speed, drop, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000251_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5b6ff96c4b9302bc09a710af77a26c4a2c140288367845835867b75dfee832fe"
+      ],
+      "python_hashes_before": [
+        "f534ca05604748a9894af1335569f4219477b7eb32355f06b29665195f9aee7e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_distance_constraint.py",
+          "distance-constraint pendulum and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, length-error, angle, speed, drop, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000251_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/distance_constraint_pendulum_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

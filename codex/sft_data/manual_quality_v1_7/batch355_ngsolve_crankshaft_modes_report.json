@@ -1,0 +1,214 @@
+{
+  "batch": "batch355_ngsolve_crankshaft_modes",
+  "broad": {
+    "body_mentions": 305,
+    "changed_records": 7,
+    "cms_mentions": 674,
+    "constant_mentions": 480,
+    "diagnostic_mentions": 242,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 289,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 348,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000375_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000375_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch355.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "stress_mentions": 156,
+    "support_mentions": 254,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 168,
+    "visual_mentions": 305,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ngsolve_crankshaft_modes_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch354.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch354.jsonl",
+  "mix": {
+    "body_mentions": 305,
+    "changed_records": 7,
+    "cms_mentions": 674,
+    "constant_mentions": 480,
+    "diagnostic_mentions": 242,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 289,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 348,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000375_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000375_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch355.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "stress_mentions": 156,
+    "support_mentions": 254,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 168,
+    "visual_mentions": 305,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_crankshaft_test.py",
+          "NGsolve crankshaft eigenmode replay, six phase-shifted crank pins, and max-pin-radius diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, meshH, rho, E, fRotorStart, nModes, totalLength, maxPinRadius, crankConfig, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000375_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_crankshaft_test.py",
+          "NGsolve crankshaft eigenmode replay, six phase-shifted crank pins, and max-pin-radius diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, meshH, rho, E, fRotorStart, nModes, totalLength, maxPinRadius, crankConfig, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000375_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_crankshaft_test.py",
+          "NGsolve crankshaft eigenmode replay, six phase-shifted crank pins, and max-pin-radius diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, meshH, rho, E, fRotorStart, nModes, totalLength, maxPinRadius, crankConfig, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000375_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "dc1a0ba4b2fe3f5444da58860854716c827714a89dd289614dd73692f87c0731"
+      ],
+      "python_hashes_before": [
+        "74ef948a119023ac58a14534ec2aafd335287d5a2998811f72d8eeb39328f15b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_crankshaft_test.py",
+          "NGsolve crankshaft eigenmode replay, six phase-shifted crank pins, and max-pin-radius diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, meshH, rho, E, fRotorStart, nModes, totalLength, maxPinRadius, crankConfig, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000375_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "98c4dccbb9ee3039a65d4655258242292fc8a3f124c7e24e4ec29c65573eef12"
+      ],
+      "python_hashes_before": [
+        "74ef948a119023ac58a14534ec2aafd335287d5a2998811f72d8eeb39328f15b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_crankshaft_test.py",
+          "NGsolve crankshaft eigenmode replay, six phase-shifted crank pins, and max-pin-radius diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, meshH, rho, E, fRotorStart, nModes, totalLength, maxPinRadius, crankConfig, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000375_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b947de9cc27d374a4e759ddde178867b2e9221422e0b5657d74c9ce6b3e56af5"
+      ],
+      "python_hashes_before": [
+        "598194e45a0aed0d6e6d8b6ba3f83cd5c5a96ecc0296af3a30365ade7f16bab7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_crankshaft_test.py",
+          "NGsolve crankshaft eigenmode replay, six phase-shifted crank pins, and max-pin-radius diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, meshH, rho, E, fRotorStart, nModes, totalLength, maxPinRadius, crankConfig, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000375_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a600a09573dfc79f713403a93081f206b3ac6bf2310c215561b7a994ed16f21e"
+      ],
+      "python_hashes_before": [
+        "2646a791b78d2b51887e9b5b6218fa0da714de9b8885766f85df018d58af77ae"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_crankshaft_test.py",
+          "NGsolve crankshaft eigenmode replay, six phase-shifted crank pins, and max-pin-radius diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, meshH, rho, E, fRotorStart, nModes, totalLength, maxPinRadius, crankConfig, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000375_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ngsolve_crankshaft_modes_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

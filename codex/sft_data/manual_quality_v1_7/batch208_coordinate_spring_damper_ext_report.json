@@ -1,0 +1,204 @@
+{
+  "batch": "batch208_coordinate_spring_damper_ext",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 110,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "friction_mentions": 297,
+    "gear_mentions": 285,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000208_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000208_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch208.jsonl",
+    "records": 3451,
+    "row_mentions": 277,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 113,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/coordinate_spring_damper_ext_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch207.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch207.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 110,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "friction_mentions": 297,
+    "gear_mentions": 285,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000208_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000208_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch208.jsonl",
+    "records": 3580,
+    "row_mentions": 277,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 113,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper_ext.py",
+          "regularized friction, bristle friction, limit stops, explicit force loads, visual coils, and gear ratio preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "row-force, bristle, gear-ratio, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000208_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper_ext.py",
+          "regularized friction, bristle friction, limit stops, explicit force loads, visual coils, and gear ratio preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "row-force, bristle, gear-ratio, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000208_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper_ext.py",
+          "regularized friction, bristle friction, limit stops, explicit force loads, visual coils, and gear ratio preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "row-force, bristle, gear-ratio, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000208_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "612fe4138f099174b7e441f53aaed1a88ab922dca660eff4146d13c9aa5a156a"
+      ],
+      "python_hashes_before": [
+        "d0da94b0a6a8418e7f08fc88c82d11dace8ed8042fb14b6ab208a435e58e520f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper_ext.py",
+          "regularized friction, bristle friction, limit stops, explicit force loads, visual coils, and gear ratio preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "row-force, bristle, gear-ratio, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000208_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "da3e8e96de674c80e90545d044d0de3b1b7d33094471fefbe8abbab9603a74b2"
+      ],
+      "python_hashes_before": [
+        "d0da94b0a6a8418e7f08fc88c82d11dace8ed8042fb14b6ab208a435e58e520f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper_ext.py",
+          "regularized friction, bristle friction, limit stops, explicit force loads, visual coils, and gear ratio preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "row-force, bristle, gear-ratio, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000208_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ba8a622c7fb367682ad6f860308e9d540fe7fddd9c7888890766f82b15dacb4a"
+      ],
+      "python_hashes_before": [
+        "cf4662860e5f81918b4b918ec98d55af9473b6e970ec27918003cd624458ec83"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper_ext.py",
+          "regularized friction, bristle friction, limit stops, explicit force loads, visual coils, and gear ratio preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "row-force, bristle, gear-ratio, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000208_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6e669c8af80dbdd1bf08f0f95b431e98953b58d8af6ae2f63e221690a6c6acdf"
+      ],
+      "python_hashes_before": [
+        "0535004a7e84fdcce2124d136f608bacc968f1e9169d0f497dc9091f1144c1d0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper_ext.py",
+          "regularized friction, bristle friction, limit stops, explicit force loads, visual coils, and gear ratio preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "row-force, bristle, gear-ratio, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000208_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/coordinate_spring_damper_ext_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

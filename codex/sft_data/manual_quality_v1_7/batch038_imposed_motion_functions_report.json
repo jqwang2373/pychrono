@@ -1,0 +1,303 @@
+{
+  "broad": {
+    "axis_rotation_mentions": 24,
+    "bspline_mentions": 28,
+    "changed_records": 7,
+    "constraint_norm_mentions": 75,
+    "diagnostic_mentions": 230,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "imposed_link_mentions": 70,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "manual_motion_rejection_mentions": 15,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch038.jsonl",
+    "path_visual_mentions": 24,
+    "position_line_mentions": 28,
+    "ramp_mentions": 16,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "setpoint_mentions": 49,
+    "setpoint_order_mentions": 26,
+    "system_mentions": 22,
+    "template_residue_mentions": 0,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0,
+    "xyz_function_mentions": 24
+  },
+  "mix": {
+    "axis_rotation_mentions": 24,
+    "bspline_mentions": 28,
+    "changed_records": 7,
+    "constraint_norm_mentions": 75,
+    "diagnostic_mentions": 230,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "imposed_link_mentions": 70,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "manual_motion_rejection_mentions": 15,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch038.jsonl",
+    "path_visual_mentions": 24,
+    "position_line_mentions": 28,
+    "ramp_mentions": 16,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "setpoint_mentions": 49,
+    "setpoint_order_mentions": 26,
+    "system_mentions": 22,
+    "template_residue_mentions": 0,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0,
+    "xyz_function_mentions": 24
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "e508cb4c2aed87caeffa713522de4d9d74e33f50",
+      "assistant_hash_before": "47bfaf33363e5d975e5c8a513d2fd985f132f354",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "treats the demo as imposed motion, not sensing or filtered frame output",
+          "uses ChLinkMotionImposed and the correct Chrono function families",
+          "states setpoint updates must happen before stepping",
+          "keeps visualization tied to real driven bodies and the B-spline path",
+          "uses residual diagnostics from GetConstraintViolation"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000038_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "473b2878b25f89cc1c923ea32987bb435b21a6ea",
+      "assistant_hash_before": "36de98f77cfec50ef80dbf4b8c70bf90854d09a9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "treats the demo as imposed motion, not sensing or filtered frame output",
+          "uses ChLinkMotionImposed and the correct Chrono function families",
+          "states setpoint updates must happen before stepping",
+          "keeps visualization tied to real driven bodies and the B-spline path",
+          "uses residual diagnostics from GetConstraintViolation"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000038_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "8f53a601780fc36027d8683ecf645e2218db11dc",
+      "assistant_hash_before": "003cd425ceae639bb6858bf58f62ca38bf872f75",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "treats the demo as imposed motion, not sensing or filtered frame output",
+          "uses ChLinkMotionImposed and the correct Chrono function families",
+          "states setpoint updates must happen before stepping",
+          "keeps visualization tied to real driven bodies and the B-spline path",
+          "uses residual diagnostics from GetConstraintViolation",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000038_03_nl2api_weak",
+      "python_hashes_after": [
+        "cc3ba07623e810db0e8a7279db5948d985aa6be0"
+      ],
+      "python_hashes_before": [
+        "67bd7c3d46a8540c85d0829b1378e11c556a8de2"
+      ]
+    },
+    {
+      "assistant_hash_after": "8f53a601780fc36027d8683ecf645e2218db11dc",
+      "assistant_hash_before": "693df334dd2d193263627296e0a129eee03dfdb9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "treats the demo as imposed motion, not sensing or filtered frame output",
+          "uses ChLinkMotionImposed and the correct Chrono function families",
+          "states setpoint updates must happen before stepping",
+          "keeps visualization tied to real driven bodies and the B-spline path",
+          "uses residual diagnostics from GetConstraintViolation",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000038_04_nl2api_precise",
+      "python_hashes_after": [
+        "cc3ba07623e810db0e8a7279db5948d985aa6be0"
+      ],
+      "python_hashes_before": [
+        "67bd7c3d46a8540c85d0829b1378e11c556a8de2"
+      ]
+    },
+    {
+      "assistant_hash_after": "1f50f9a3528d43bdc0815a8b3a694b7c53b02337",
+      "assistant_hash_before": "0d8aafe90c42cc066245b861141c39def9a4ad27",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "treats the demo as imposed motion, not sensing or filtered frame output",
+          "uses ChLinkMotionImposed and the correct Chrono function families",
+          "states setpoint updates must happen before stepping",
+          "keeps visualization tied to real driven bodies and the B-spline path",
+          "uses residual diagnostics from GetConstraintViolation",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000038_05_nl2code_weak",
+      "python_hashes_after": [
+        "c73f77ac770213732a5a40abb73edba8b3f88db3"
+      ],
+      "python_hashes_before": [
+        "c73f77ac770213732a5a40abb73edba8b3f88db3"
+      ]
+    },
+    {
+      "assistant_hash_after": "7499cf4eeddee6f97c83d2ec0b7734c2766d263b",
+      "assistant_hash_before": "d1750ff7bd7c70eada32b0a87f41778ae00d2090",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "treats the demo as imposed motion, not sensing or filtered frame output",
+          "uses ChLinkMotionImposed and the correct Chrono function families",
+          "states setpoint updates must happen before stepping",
+          "keeps visualization tied to real driven bodies and the B-spline path",
+          "uses residual diagnostics from GetConstraintViolation",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000038_06_nl2code_precise",
+      "python_hashes_after": [
+        "89adc27a1eb55dbb23c6f6ca3ed11a9f8d4f64b7"
+      ],
+      "python_hashes_before": [
+        "89adc27a1eb55dbb23c6f6ca3ed11a9f8d4f64b7"
+      ]
+    },
+    {
+      "assistant_hash_after": "00bd5d554096eaa1eecf13da401a1c16c2378691",
+      "assistant_hash_before": "53f8533c6968ac44bbf2043873ed3a3e5a4600ef",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "treats the demo as imposed motion, not sensing or filtered frame output",
+          "uses ChLinkMotionImposed and the correct Chrono function families",
+          "states setpoint updates must happen before stepping",
+          "keeps visualization tied to real driven bodies and the B-spline path",
+          "uses residual diagnostics from GetConstraintViolation"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000038_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000038_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000038_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000038_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000038_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000038_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000038_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000038_07_repair_mixed"
+  ]
+}

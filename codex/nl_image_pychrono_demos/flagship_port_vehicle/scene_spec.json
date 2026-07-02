@@ -1,0 +1,52 @@
+{
+  "demo_id": "port_dock_vehicle_dynamics_v1",
+  "input_modality": "natural_language",
+  "physics_engine": "PyChrono",
+  "primary_claim": "Chrono-driven vehicle dynamics and cargo contact can be converted into a high-quality dock-scene presentation render.",
+  "scene": {
+    "environment": "industrial port dock loading lane",
+    "terrain": {
+      "type": "rigid concrete",
+      "friction": 0.88,
+      "length_m": 48,
+      "width_m": 26
+    },
+    "vehicle": {
+      "model": "Chrono Vehicle HMMWV_Reduced",
+      "initial_pose": {
+        "x": -13.5,
+        "y": -1.15,
+        "z": 0.55,
+        "yaw_rad": 0.04
+      },
+      "driver_program": "accelerate, steer into lane center, coast, brake near cargo"
+    },
+    "cargo": {
+      "dynamic_boxes": 7,
+      "collision_proxy": "vehicle front bumper proxy following chassis trajectory"
+    },
+    "visual_context": [
+      "dock edge and water",
+      "container stacks",
+      "gantry-crane silhouettes",
+      "traffic barriers",
+      "palletized cargo",
+      "wet concrete tire tracks"
+    ]
+  },
+  "validation_gates": [
+    "vehicle_travel_distance_m >= 8.0",
+    "max_vehicle_speed_mps >= 2.0",
+    "cargo_bodies_moved >= 2",
+    "max_cargo_displacement_m >= 0.25",
+    "min_vehicle_cargo_distance_m <= 0.75",
+    "simulation_has_no_nan == true"
+  ],
+  "artifacts": {
+    "simulation_script": "simulate_port_vehicle.py",
+    "render_script": "render_port_scene.py",
+    "trajectory": "outputs/trajectory.json",
+    "validation_report": "outputs/validation_report.json",
+    "final_image": "outputs/port_dock_vehicle_final.png"
+  }
+}

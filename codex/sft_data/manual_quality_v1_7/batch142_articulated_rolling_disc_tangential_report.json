@@ -1,0 +1,200 @@
+{
+  "batch": "batch142_articulated_rolling_disc_tangential",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 139,
+    "diagnostic_mentions": 123,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000142_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000142_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch142.jsonl",
+    "records": 3451,
+    "rolling_mentions": 115,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 89,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch141.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch141.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 139,
+    "diagnostic_mentions": 123,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000142_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000142_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch142.jsonl",
+    "records": 3580,
+    "rolling_mentions": 115,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 89,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000142_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000142_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000142_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "54db1ce353ca0d661d17c8d986fbb33cd01845eedee468db6caa1bee8933cc94"
+      ],
+      "python_hashes_before": [
+        "a2af2ff1e18a5ce74f60ffb4b38036a68d77bca2171e80b3277976f52fea5c88"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000142_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "683212baf6752f1dc18e836267c207bd43f588c720751dcd91f81d2560b3a3e8"
+      ],
+      "python_hashes_before": [
+        "a2af2ff1e18a5ce74f60ffb4b38036a68d77bca2171e80b3277976f52fea5c88"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000142_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "97f025d084f9ed7086f3439b8b0fcfd3d4ec9ab600efa13539336624ae6e78d9"
+      ],
+      "python_hashes_before": [
+        "24ad9c8acf2f9153d3980c28d1a64539348251ce5047dc9d30c7af6045b21d92"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000142_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c67cd6f6182fa63edc8d8eba18143995f0410ba0f12f14cf0b341bc9cafbd1ea"
+      ],
+      "python_hashes_before": [
+        "a268d29c779f59283ff7bce8f91f09bdc8f40ba5160dfe24f33276325a1485e0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000142_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,206 @@
+{
+  "batch": "batch422_mass_spring_parameter_variation",
+  "broad": {
+    "api_mentions": 219,
+    "changed_records": 7,
+    "constant_mentions": 523,
+    "cue_mentions": 133,
+    "diagnostic_mentions": 2867,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 516,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000442_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000442_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch422.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 80,
+    "visual_mentions": 964,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/mass_spring_parameter_variation_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch421.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch421.jsonl",
+  "mix": {
+    "api_mentions": 219,
+    "changed_records": 7,
+    "constant_mentions": 523,
+    "cue_mentions": 133,
+    "diagnostic_mentions": 2874,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 516,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000442_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000442_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch422.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 80,
+    "visual_mentions": 964,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parameter_variation_example.py",
+          "mass-spring constants, parameter-variation error relation, guided mass, TSDA spring, rail, and error-surface bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, coarse_last, refined_last, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000442_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parameter_variation_example.py",
+          "mass-spring constants, parameter-variation error relation, guided mass, TSDA spring, rail, and error-surface bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, coarse_last, refined_last, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000442_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parameter_variation_example.py",
+          "mass-spring constants, parameter-variation error relation, guided mass, TSDA spring, rail, and error-surface bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, coarse_last, refined_last, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000442_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f642f671e5db1cb5ca89b6ef5f8e2544bd6e6233c3a3e1bc4271716e62a3e396"
+      ],
+      "python_hashes_before": [
+        "18019b67889eb2193089fa3df16b796028d4cb392d8b540637dae596ac83fce8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parameter_variation_example.py",
+          "mass-spring constants, parameter-variation error relation, guided mass, TSDA spring, rail, and error-surface bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, coarse_last, refined_last, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000442_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b524fe1c4d102ae49d057429a8a96323e66cb95edaf7cd82cf194d9aa7a58118"
+      ],
+      "python_hashes_before": [
+        "18019b67889eb2193089fa3df16b796028d4cb392d8b540637dae596ac83fce8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parameter_variation_example.py",
+          "mass-spring constants, parameter-variation error relation, guided mass, TSDA spring, rail, and error-surface bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, coarse_last, refined_last, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000442_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "77bc5d055e58dbbd04a6318eac449ea476d2229fb2e521792e82e730eb7371fc"
+      ],
+      "python_hashes_before": [
+        "757bcb9b0ffb5e0a9e24163a720a5ddd6d58d225165df1e13ce0f338e487cc25"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parameter_variation_example.py",
+          "mass-spring constants, parameter-variation error relation, guided mass, TSDA spring, rail, and error-surface bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, coarse_last, refined_last, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000442_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "55dcabcb5014fee7c5d6cbe90452f1cca9560fb27f74db90e6b9efcf0bff88bb"
+      ],
+      "python_hashes_before": [
+        "8816c46690f500571549f55a92d4bef6798cd16c660d14739ca190e97c27302d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parameter_variation_example.py",
+          "mass-spring constants, parameter-variation error relation, guided mass, TSDA spring, rail, and error-surface bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, coarse_last, refined_last, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000442_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/mass_spring_parameter_variation_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

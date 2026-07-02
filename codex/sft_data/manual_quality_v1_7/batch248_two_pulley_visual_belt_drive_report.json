@@ -1,0 +1,208 @@
+{
+  "batch": "batch248_two_pulley_visual_belt_drive",
+  "broad": {
+    "belt_mentions": 470,
+    "changed_records": 7,
+    "diagnostic_mentions": 207,
+    "drive_mentions": 247,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000248_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000248_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch248.jsonl",
+    "path_mentions": 67,
+    "pulley_mentions": 183,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 97,
+    "visual_mentions": 153,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/two_pulley_belt_drive_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch247.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch247.jsonl",
+  "mix": {
+    "belt_mentions": 470,
+    "changed_records": 7,
+    "diagnostic_mentions": 207,
+    "drive_mentions": 247,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000248_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000248_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch248.jsonl",
+    "path_mentions": 67,
+    "pulley_mentions": 183,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 97,
+    "visual_mentions": 153,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_reeving_system.py",
+          "two-pulley visual belt drive and ramped speed law preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, belt-speed, patch-position, geometry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000248_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_reeving_system.py",
+          "two-pulley visual belt drive and ramped speed law preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, belt-speed, patch-position, geometry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000248_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_reeving_system.py",
+          "two-pulley visual belt drive and ramped speed law preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, belt-speed, patch-position, geometry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000248_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "2219b328280b3e311cd4e2469b39e2b50e65dfe0feb3abaf8013dec4157470ae"
+      ],
+      "python_hashes_before": [
+        "6c781dafbff481a6f9f78a79f745eb89d6240f059d4428847208141397dcadd3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_reeving_system.py",
+          "two-pulley visual belt drive and ramped speed law preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, belt-speed, patch-position, geometry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000248_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0460cd77cc9f4c11f7bedcf649217b0ca23be8ff6cc94d0282c4c6e70f26a938"
+      ],
+      "python_hashes_before": [
+        "6c781dafbff481a6f9f78a79f745eb89d6240f059d4428847208141397dcadd3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_reeving_system.py",
+          "two-pulley visual belt drive and ramped speed law preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, belt-speed, patch-position, geometry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000248_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "432a832f04e8edb85cf4d26bedece7d610cc3946519bd5041676125675a5cc94"
+      ],
+      "python_hashes_before": [
+        "cd9449f5e99fe8d92a84b2ff5d93596715fe7743443844f069920150f062aaa0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_reeving_system.py",
+          "two-pulley visual belt drive and ramped speed law preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, belt-speed, patch-position, geometry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000248_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5010b3fde61a61434ea4483ea6ef379e79ab974d29ffed84c95ae4ea980fbe86"
+      ],
+      "python_hashes_before": [
+        "125b9bfc13d5c7e62e22cf98cc83e9b368ad81cda7c94c5d226eb9e698d20d97"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_reeving_system.py",
+          "two-pulley visual belt drive and ramped speed law preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, belt-speed, patch-position, geometry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000248_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/two_pulley_belt_drive_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

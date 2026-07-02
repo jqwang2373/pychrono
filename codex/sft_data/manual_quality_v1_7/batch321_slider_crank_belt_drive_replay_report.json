@@ -1,0 +1,214 @@
+{
+  "batch": "batch321_slider_crank_belt_drive_replay",
+  "broad": {
+    "belt_mentions": 325,
+    "body_mentions": 232,
+    "changed_records": 7,
+    "constant_mentions": 217,
+    "contact_mentions": 120,
+    "diagnostic_mentions": 262,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000321_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000321_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch321.jsonl",
+    "pulley_mentions": 204,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "slider_mentions": 539,
+    "spring_mentions": 335,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 119,
+    "visual_mentions": 433,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/slider_crank_belt_drive_replay_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch320.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch320.jsonl",
+  "mix": {
+    "belt_mentions": 325,
+    "body_mentions": 232,
+    "changed_records": 7,
+    "constant_mentions": 217,
+    "contact_mentions": 120,
+    "diagnostic_mentions": 262,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000321_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000321_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch321.jsonl",
+    "pulley_mentions": 204,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "slider_mentions": 539,
+    "spring_mentions": 335,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 119,
+    "visual_mentions": 433,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_with_ancf_belt_drive.py",
+          "belt-driven slider-crank replay, visible pulleys, belt patches, cable nodes, crank/rod/slider bodies, bearing markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt constants, omega0, contact/material values, bearing constants, slider_x, patch/node counts, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000321_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_with_ancf_belt_drive.py",
+          "belt-driven slider-crank replay, visible pulleys, belt patches, cable nodes, crank/rod/slider bodies, bearing markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt constants, omega0, contact/material values, bearing constants, slider_x, patch/node counts, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000321_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_with_ancf_belt_drive.py",
+          "belt-driven slider-crank replay, visible pulleys, belt patches, cable nodes, crank/rod/slider bodies, bearing markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt constants, omega0, contact/material values, bearing constants, slider_x, patch/node counts, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000321_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "cfc0b8d65b8b77e76e61f2f34823ba9b9ebc0f0be6a736802a8a21464b2dfdd7"
+      ],
+      "python_hashes_before": [
+        "ac5821890c2f23bd55786991e5e2f2a7c391812cbb1cf31c7b7d6fc2e234976a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_with_ancf_belt_drive.py",
+          "belt-driven slider-crank replay, visible pulleys, belt patches, cable nodes, crank/rod/slider bodies, bearing markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt constants, omega0, contact/material values, bearing constants, slider_x, patch/node counts, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000321_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "06e164539d01ca963231dd7bc3d100687931f9219ee446431f6f2ff5206c8ec5"
+      ],
+      "python_hashes_before": [
+        "ac5821890c2f23bd55786991e5e2f2a7c391812cbb1cf31c7b7d6fc2e234976a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_with_ancf_belt_drive.py",
+          "belt-driven slider-crank replay, visible pulleys, belt patches, cable nodes, crank/rod/slider bodies, bearing markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt constants, omega0, contact/material values, bearing constants, slider_x, patch/node counts, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000321_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0545470bd56f68452e32edcd0c38847ded6a7c30e4157775d76d1a39e439ccc7"
+      ],
+      "python_hashes_before": [
+        "ba0993933c299321c05880770dd02f91230dd1c101236fb0653b69de21252f62"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_with_ancf_belt_drive.py",
+          "belt-driven slider-crank replay, visible pulleys, belt patches, cable nodes, crank/rod/slider bodies, bearing markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt constants, omega0, contact/material values, bearing constants, slider_x, patch/node counts, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000321_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b3f9548f42a1a4ae41cfa5cbaa772d908840214b4741e2acfec1fd9d9ffade91"
+      ],
+      "python_hashes_before": [
+        "5ac3a1a2c229202a6fab088b455eff5efaad491b86de0a6ea65968960280286b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_3d_with_ancf_belt_drive.py",
+          "belt-driven slider-crank replay, visible pulleys, belt patches, cable nodes, crank/rod/slider bodies, bearing markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "belt constants, omega0, contact/material values, bearing constants, slider_x, patch/node counts, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000321_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/slider_crank_belt_drive_replay_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

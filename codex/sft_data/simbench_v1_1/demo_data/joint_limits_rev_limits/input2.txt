@@ -1,0 +1,1 @@
+Create a PyChrono pendulum under gravity with a visible red rod body whose COM starts 1.5 m from the origin, pinned to ground by `ChLinkLockRevolute`, and limited to Rz in [0, 0.75*pi]. Draw the stop directions in the Irrlicht view, support `--no-vis --duration --step`, and print angle, omega_z, limit margins, range_seen, body position, and limit_violation.

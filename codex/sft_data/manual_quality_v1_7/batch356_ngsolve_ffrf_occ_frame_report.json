@@ -1,0 +1,214 @@
+{
+  "batch": "batch356_ngsolve_ffrf_occ_frame",
+  "broad": {
+    "body_mentions": 333,
+    "changed_records": 7,
+    "cms_mentions": 388,
+    "constant_mentions": 5006,
+    "diagnostic_mentions": 269,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 4700,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 272,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000376_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000376_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch356.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "stress_mentions": 267,
+    "support_mentions": 384,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 147,
+    "visual_mentions": 269,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ngsolve_ffrf_occ_frame_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch355.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch355.jsonl",
+  "mix": {
+    "body_mentions": 333,
+    "changed_records": 7,
+    "cms_mentions": 388,
+    "constant_mentions": 5006,
+    "diagnostic_mentions": 269,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 4700,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 272,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000376_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000376_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch356.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "stress_mentions": 267,
+    "support_mentions": 384,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 147,
+    "visual_mentions": 269,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_ffrf.py",
+          "FFRF OCC frame replay, multi-material cues, named boundary rings, torque ramp, and twist diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, materials, boundarySets, torqueRampMax, twistProxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000376_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_ffrf.py",
+          "FFRF OCC frame replay, multi-material cues, named boundary rings, torque ramp, and twist diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, materials, boundarySets, torqueRampMax, twistProxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000376_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_ffrf.py",
+          "FFRF OCC frame replay, multi-material cues, named boundary rings, torque ramp, and twist diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, materials, boundarySets, torqueRampMax, twistProxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000376_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8497fe542db6d00c0e450f6fd16b3a44428f463c76b63866dea67d6626a9afda"
+      ],
+      "python_hashes_before": [
+        "445c4670ce535225e04dcd25cda17f11beda43da3ffd1757d1820658c0ab2021"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_ffrf.py",
+          "FFRF OCC frame replay, multi-material cues, named boundary rings, torque ramp, and twist diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, materials, boundarySets, torqueRampMax, twistProxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000376_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "23821f3e34f1c8a2b437fd717cc37a77230a65273a3900f8484840ea77d7c568"
+      ],
+      "python_hashes_before": [
+        "445c4670ce535225e04dcd25cda17f11beda43da3ffd1757d1820658c0ab2021"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_ffrf.py",
+          "FFRF OCC frame replay, multi-material cues, named boundary rings, torque ramp, and twist diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, materials, boundarySets, torqueRampMax, twistProxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000376_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "585df025d3e602ef6ee5cdd4de23db904b1aadffd58586a329eacdc4a9c26a84"
+      ],
+      "python_hashes_before": [
+        "551d2eedabe72a7b3fcc6f2eb1f1ef3231c83950fe241e820a9e1d12801f967a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_ffrf.py",
+          "FFRF OCC frame replay, multi-material cues, named boundary rings, torque ramp, and twist diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, materials, boundarySets, torqueRampMax, twistProxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000376_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "af215b994cacc9a5d46ae650e288f38930ba8a3f4c7ac57d8435087f10aa238a"
+      ],
+      "python_hashes_before": [
+        "81bf9e4f6e390c09e1603335a2f88f24b74c4db242000a7f06404dfb465b5edb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_ffrf.py",
+          "FFRF OCC frame replay, multi-material cues, named boundary rings, torque ramp, and twist diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, materials, boundarySets, torqueRampMax, twistProxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000376_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ngsolve_ffrf_occ_frame_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

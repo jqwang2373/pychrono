@@ -1,0 +1,205 @@
+{
+  "batch": "batch163_compound_contact_tippe_top",
+  "broad": {
+    "changed_records": 7,
+    "compound_mentions": 213,
+    "contact_mentions": 150,
+    "diagnostic_mentions": 290,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000163_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000163_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch163.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tilt_mentions": 201,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 75,
+    "visual_mentions": 81,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch162.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch162.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "compound_mentions": 213,
+    "contact_mentions": 150,
+    "diagnostic_mentions": 290,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000163_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000163_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch163.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tilt_mentions": 201,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 75,
+    "visual_mentions": 81,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tippe_top.py",
+          "one compound rigid body with two collision spheres, stripe visuals, SMC contact, and tilt/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000163_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tippe_top.py",
+          "one compound rigid body with two collision spheres, stripe visuals, SMC contact, and tilt/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000163_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tippe_top.py",
+          "one compound rigid body with two collision spheres, stripe visuals, SMC contact, and tilt/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000163_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5df178535a1704adde9b741ace676b106b47369550a7d05034c333be2d2ffc67"
+      ],
+      "python_hashes_before": [
+        "a206351163da7b27228fb0efb27eb6f69c2e24589a4b2409741136863d733535"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tippe_top.py",
+          "one compound rigid body with two collision spheres, stripe visuals, SMC contact, and tilt/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000163_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "cabb18543ebfdf9fa3e77d26be376a9989ee54a2b692b70f7cee48385be8fb0e"
+      ],
+      "python_hashes_before": [
+        "a206351163da7b27228fb0efb27eb6f69c2e24589a4b2409741136863d733535"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tippe_top.py",
+          "one compound rigid body with two collision spheres, stripe visuals, SMC contact, and tilt/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000163_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "99cd8e6fd26fd0ff66b98c6d5506e7eca7ce2eba6f14fd237d1f08186acc2330"
+      ],
+      "python_hashes_before": [
+        "45b7c79cd2322897fcc688d377aea358e660b79a27f461750548a0ca0754c5b1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tippe_top.py",
+          "one compound rigid body with two collision spheres, stripe visuals, SMC contact, and tilt/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000163_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5ee3f9c0b32d154012da5def22bfdafe29283d2d141524ae75dd7399c0ec3d56"
+      ],
+      "python_hashes_before": [
+        "b7eb84e98f079434ce8818292f4b09c5af0692e3a26ce74c757f4c16c4c451f8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/tippe_top.py",
+          "one compound rigid body with two collision spheres, stripe visuals, SMC contact, and tilt/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000163_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/tippe_top_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

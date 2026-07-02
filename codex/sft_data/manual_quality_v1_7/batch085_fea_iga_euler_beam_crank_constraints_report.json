@@ -1,0 +1,299 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "constraint_mentions": 348,
+    "diagnostic_mentions": 458,
+    "euler_mentions": 198,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "fea_mentions": 353,
+    "iga_mentions": 262,
+    "lifetime_mentions": 118,
+    "local_source_mentions": 9,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch085.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 297,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "constraint_mentions": 348,
+    "diagnostic_mentions": 458,
+    "euler_mentions": 198,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "fea_mentions": 353,
+    "iga_mentions": 262,
+    "lifetime_mentions": 118,
+    "local_source_mentions": 9,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch085.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 297,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "11d2e053c9ecf612c26a83e0d7970cae96a042f6",
+      "assistant_hash_before": "d82e7b7d298c20e650eefb5ea360ca48dcc6e497",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA IGA/Euler beam-crank content",
+          "uses the local beams_constr.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBuilderBeamEuler, ChLinkMateGeneric, ChLinkMotorRotationAngle, ChVisualShapeFEA, ChTimestepperHHT, and mesh gravity disabled",
+          "preserves the IGA and Euler beam geometry, material constants, section dimensions, node locations, motor law, mate coordinate masks, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the FEA scene: colored FEA surface, node coordinate glyphs, truss body, rigid crank body, constraint marker spheres, grid, skybox, camera, and lights",
+          "checks nodes/elements, motor angle, command angle, node positions, beam-to-beam gap, lower beam-to-crank gap, tip deflection, maximum gap, and mate residual norm",
+          "removes unrelated rigid-mechanism visual wording, generic trajectory tracking wording, placeholder object setup, old provenance, and stale domain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000085_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "78c752210791859f84a155812eca34d8bf9ee4f4",
+      "assistant_hash_before": "4fa5a2905c3b6ff09e3676c5739d4616adb84c2a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA IGA/Euler beam-crank content",
+          "uses the local beams_constr.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBuilderBeamEuler, ChLinkMateGeneric, ChLinkMotorRotationAngle, ChVisualShapeFEA, ChTimestepperHHT, and mesh gravity disabled",
+          "preserves the IGA and Euler beam geometry, material constants, section dimensions, node locations, motor law, mate coordinate masks, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the FEA scene: colored FEA surface, node coordinate glyphs, truss body, rigid crank body, constraint marker spheres, grid, skybox, camera, and lights",
+          "checks nodes/elements, motor angle, command angle, node positions, beam-to-beam gap, lower beam-to-crank gap, tip deflection, maximum gap, and mate residual norm",
+          "removes unrelated rigid-mechanism visual wording, generic trajectory tracking wording, placeholder object setup, old provenance, and stale domain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000085_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "ad8ebdc0d9622dad288d4a1280186987e933f659",
+      "assistant_hash_before": "b67c6cac90b21ddbd26e84b41a72a7473993b1f4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA IGA/Euler beam-crank content",
+          "uses the local beams_constr.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBuilderBeamEuler, ChLinkMateGeneric, ChLinkMotorRotationAngle, ChVisualShapeFEA, ChTimestepperHHT, and mesh gravity disabled",
+          "preserves the IGA and Euler beam geometry, material constants, section dimensions, node locations, motor law, mate coordinate masks, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the FEA scene: colored FEA surface, node coordinate glyphs, truss body, rigid crank body, constraint marker spheres, grid, skybox, camera, and lights",
+          "checks nodes/elements, motor angle, command angle, node positions, beam-to-beam gap, lower beam-to-crank gap, tip deflection, maximum gap, and mate residual norm",
+          "removes unrelated rigid-mechanism visual wording, generic trajectory tracking wording, placeholder object setup, old provenance, and stale domain bucket",
+          "includes a runnable PyChrono FEA beam-crank usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000085_03_nl2api_weak",
+      "python_hashes_after": [
+        "a12a38e05b9ce1b71643cff4e1cdbab78fcc5037"
+      ],
+      "python_hashes_before": [
+        "1e43750da873615a2cd8369f57acfc271613d66f"
+      ]
+    },
+    {
+      "assistant_hash_after": "8732023a255624b1fcfdb3d148211d863f78e123",
+      "assistant_hash_before": "ab20fe0c3a7d6840547ab78cf2961b2854587cb0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA IGA/Euler beam-crank content",
+          "uses the local beams_constr.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBuilderBeamEuler, ChLinkMateGeneric, ChLinkMotorRotationAngle, ChVisualShapeFEA, ChTimestepperHHT, and mesh gravity disabled",
+          "preserves the IGA and Euler beam geometry, material constants, section dimensions, node locations, motor law, mate coordinate masks, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the FEA scene: colored FEA surface, node coordinate glyphs, truss body, rigid crank body, constraint marker spheres, grid, skybox, camera, and lights",
+          "checks nodes/elements, motor angle, command angle, node positions, beam-to-beam gap, lower beam-to-crank gap, tip deflection, maximum gap, and mate residual norm",
+          "removes unrelated rigid-mechanism visual wording, generic trajectory tracking wording, placeholder object setup, old provenance, and stale domain bucket",
+          "includes a runnable PyChrono FEA beam-crank usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000085_04_nl2api_precise",
+      "python_hashes_after": [
+        "a12a38e05b9ce1b71643cff4e1cdbab78fcc5037"
+      ],
+      "python_hashes_before": [
+        "1e43750da873615a2cd8369f57acfc271613d66f"
+      ]
+    },
+    {
+      "assistant_hash_after": "b5994ec4ca2d27b2f48bf9940ad6f03324306374",
+      "assistant_hash_before": "38f2ba2587d1dce77b3b7ed09e9ca1898cb9b8d2",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA IGA/Euler beam-crank content",
+          "uses the local beams_constr.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBuilderBeamEuler, ChLinkMateGeneric, ChLinkMotorRotationAngle, ChVisualShapeFEA, ChTimestepperHHT, and mesh gravity disabled",
+          "preserves the IGA and Euler beam geometry, material constants, section dimensions, node locations, motor law, mate coordinate masks, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the FEA scene: colored FEA surface, node coordinate glyphs, truss body, rigid crank body, constraint marker spheres, grid, skybox, camera, and lights",
+          "checks nodes/elements, motor angle, command angle, node positions, beam-to-beam gap, lower beam-to-crank gap, tip deflection, maximum gap, and mate residual norm",
+          "removes unrelated rigid-mechanism visual wording, generic trajectory tracking wording, placeholder object setup, old provenance, and stale domain bucket",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000085_05_nl2code_weak",
+      "python_hashes_after": [
+        "36ce24a1e84e64108e5cf7a5624a13f3a7e7126e"
+      ],
+      "python_hashes_before": [
+        "36ce24a1e84e64108e5cf7a5624a13f3a7e7126e"
+      ]
+    },
+    {
+      "assistant_hash_after": "f342dbb1b024d0a50f96a802433f8a6d5b8bb788",
+      "assistant_hash_before": "d8886b42de6de43aae0f671117c139c14a1606c2",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA IGA/Euler beam-crank content",
+          "uses the local beams_constr.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBuilderBeamEuler, ChLinkMateGeneric, ChLinkMotorRotationAngle, ChVisualShapeFEA, ChTimestepperHHT, and mesh gravity disabled",
+          "preserves the IGA and Euler beam geometry, material constants, section dimensions, node locations, motor law, mate coordinate masks, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the FEA scene: colored FEA surface, node coordinate glyphs, truss body, rigid crank body, constraint marker spheres, grid, skybox, camera, and lights",
+          "checks nodes/elements, motor angle, command angle, node positions, beam-to-beam gap, lower beam-to-crank gap, tip deflection, maximum gap, and mate residual norm",
+          "removes unrelated rigid-mechanism visual wording, generic trajectory tracking wording, placeholder object setup, old provenance, and stale domain bucket",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000085_06_nl2code_precise",
+      "python_hashes_after": [
+        "5cf3ef78da5e249f110a598cfa8001c18853627d"
+      ],
+      "python_hashes_before": [
+        "5cf3ef78da5e249f110a598cfa8001c18853627d"
+      ]
+    },
+    {
+      "assistant_hash_after": "bd9d604c700173779de4324a89f434ebc560b557",
+      "assistant_hash_before": "18839aea6b876d6b69f820812f3154d843061247",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA IGA/Euler beam-crank content",
+          "uses the local beams_constr.py structure: ChSystemSMC, ChMesh, ChBuilderBeamIGA, ChBeamSectionCosserat, ChBuilderBeamEuler, ChLinkMateGeneric, ChLinkMotorRotationAngle, ChVisualShapeFEA, ChTimestepperHHT, and mesh gravity disabled",
+          "preserves the IGA and Euler beam geometry, material constants, section dimensions, node locations, motor law, mate coordinate masks, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the FEA scene: colored FEA surface, node coordinate glyphs, truss body, rigid crank body, constraint marker spheres, grid, skybox, camera, and lights",
+          "checks nodes/elements, motor angle, command angle, node positions, beam-to-beam gap, lower beam-to-crank gap, tip deflection, maximum gap, and mate residual norm",
+          "removes unrelated rigid-mechanism visual wording, generic trajectory tracking wording, placeholder object setup, old provenance, and stale domain bucket",
+          "focuses the repair on Python lifetime safety, mate coordinate masks, FEA visualization, and gap/residual diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000085_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000085_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000085_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000085_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000085_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000085_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000085_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000085_07_repair_mixed"
+  ]
+}

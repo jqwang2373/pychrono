@@ -1,0 +1,53 @@
+# Curated Set A: Mechanisms, Drives, Robotics
+slider_crank	Slider-crank
+slider_crank_3d_benchmark	3D slider-crank
+four_bar_mechanism_3d	Four-bar mechanism
+four_bar_kinematic_tree_robot	Kinematic robot
+scissor_prismatic_revolute_2d	Scissor mechanism
+bricard_mechanism	Bricard mechanism
+chain_drive_example	Chain drive
+belt_drive_ale	Belt drive
+belt_drive_reeving_system	Reeving belt drive
+drive_train_test	Drive train
+involute_gear_graphics	Involute gear
+cam_follower_example	Cam follower
+roller_bearing_model	Roller bearing
+ball_bearing_model	Ball bearing
+rolling_disc_tangential_forces	Rolling disc forces
+rotating_table_rolling_disc	Rotating table
+mobile_mecanum_wheel_robot_with_lidar	Mecanum robot + LiDAR
+laser_scanner_test	Laser scanner
+human_robot_interaction	Human-robot interaction
+legged_robot	Legged robot
+serial_robot_test	Serial robot
+serial_robot_flexible	Flexible serial robot
+serial_robot_urdf	URDF robot
+hydraulic_actuator_2arms	Hydraulic actuator
+relative_rotation_translation_mechanism	Rotation-translation mechanism
+
+# Curated Set B: Contact, Particles, Flexible Bodies
+general_contact_spheres	Dense sphere contact
+general_contact_cylinder_trigs	Cylinder contact
+contact_sphere_sphere_test	Sphere-sphere contact
+contact_sphere_sphere_eapm	EAPM contact
+convex_contact_test	Convex contact
+create_sphere_quad_contact	Sphere-quad contact
+particles_silo	Particle silo
+particles_bowl	Particle bowl
+particles_3d_box	3D particle box
+particles_3d_dense	Dense particle box
+particle_clusters	Particle clusters
+newtons_cradle_restitution	Newton cradle
+ancf_belt_drive	ANCF belt drive
+ancf_cable_2d_user_function	ANCF cable
+ancf_beam_test	ANCF beam
+ancf_contact_friction_test	ANCF contact friction
+ancf_moving_rigidbody_test	ANCF moving body
+ancf_rotating_cable_2d	Rotating ANCF cable
+fixed_fixed_ancf_ale_discrete_masses	ANCF ALE masses
+finite_segment_method	Finite segment method
+flexible_pendulum_ancf	Flexible pendulum
+flexible_rotor_3d_test	Flexible rotor
+object_ffrf_reduced_order_show_modes	FFRF reduced modes
+graphics_data_example	Graphics data scene
+mass_spring_friction_interactive	Mass-spring friction

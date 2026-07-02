@@ -1,0 +1,206 @@
+{
+  "batch": "batch253_prismatic_tsda_slider",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 135,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 123,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000253_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000253_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch253.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "slider_mentions": 247,
+    "spring_mentions": 326,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 94,
+    "visual_mentions": 113,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/prismatic_tsda_slider_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch252.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch252.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 135,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 123,
+    "local_source_mentions": 21,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000253_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000253_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch253.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "slider_mentions": 247,
+    "spring_mentions": 326,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 94,
+    "visual_mentions": 113,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_linear_spring_damper.py",
+          "prismatic TSDA slider, constant load, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring-force, model-force, guide-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000253_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_linear_spring_damper.py",
+          "prismatic TSDA slider, constant load, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring-force, model-force, guide-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000253_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_linear_spring_damper.py",
+          "prismatic TSDA slider, constant load, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring-force, model-force, guide-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000253_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "72a80dd3e9ec1dc02bdb92659fed088521525419325ea62e8f2d2ff19d2942d3"
+      ],
+      "python_hashes_before": [
+        "c74a75b8eba948bfab2489d95b8e531b7863b8cc0a2e073f0d70b3602109fcca"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_linear_spring_damper.py",
+          "prismatic TSDA slider, constant load, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring-force, model-force, guide-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000253_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "67bc77a8a96a516f1d540c6c76e00502f12061c207119a57e69977e50830edbf"
+      ],
+      "python_hashes_before": [
+        "c74a75b8eba948bfab2489d95b8e531b7863b8cc0a2e073f0d70b3602109fcca"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_linear_spring_damper.py",
+          "prismatic TSDA slider, constant load, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring-force, model-force, guide-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000253_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "4ebd431aa93e7d7b9499635690f0f1e47090c84b7c50909d27c96c1e74698818"
+      ],
+      "python_hashes_before": [
+        "db72a6c4e3f5d345ddd30fdfa0c5d11636be9a2d818a4cb92be69190e0013653"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_linear_spring_damper.py",
+          "prismatic TSDA slider, constant load, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring-force, model-force, guide-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000253_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "59b2670256cc9c3b7b0a92157a2004af27cbd2ac83c42901bf591ecd2688f4f9"
+      ],
+      "python_hashes_before": [
+        "0af81151a50c6cb36f47fc3df6dc55dcddb15c232e509433a514fe997a25e91c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_linear_spring_damper.py",
+          "prismatic TSDA slider, constant load, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring-force, model-force, guide-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000253_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/prismatic_tsda_slider_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

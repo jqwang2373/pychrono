@@ -1,0 +1,13 @@
+newmtl modular_industrial_pipes_01_group01
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/modular_industrial_pipes_01_group01_diff_1k.jpg
+
+newmtl modular_industrial_pipes_01_group02
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/modular_industrial_pipes_01_group02_diff_1k.jpg

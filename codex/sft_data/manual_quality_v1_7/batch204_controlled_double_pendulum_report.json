@@ -1,0 +1,204 @@
+{
+  "batch": "batch204_controlled_double_pendulum",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 181,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motor_mentions": 169,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000204_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000204_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch204.jsonl",
+    "pendulum_mentions": 131,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tracking_mentions": 159,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 110,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/controlled_double_pendulum_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch203.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch203.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 181,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motor_mentions": 169,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000204_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000204_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch204.jsonl",
+    "pendulum_mentions": 131,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tracking_mentions": 159,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 110,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/double_pendulum_2d_control.py",
+          "two-link geometry, motor angle functions, endpoint markers, support visuals, and tip tracking diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000204_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/double_pendulum_2d_control.py",
+          "two-link geometry, motor angle functions, endpoint markers, support visuals, and tip tracking diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000204_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/double_pendulum_2d_control.py",
+          "two-link geometry, motor angle functions, endpoint markers, support visuals, and tip tracking diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000204_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "bf7174c1e9808f835d0e89e963cc353176489027d880da9813b1d951ca4b9efb"
+      ],
+      "python_hashes_before": [
+        "0e6b5a7329968be919e0c0c87c481f20917fbd65b393c8cea0858b6f05e5f1d9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/double_pendulum_2d_control.py",
+          "two-link geometry, motor angle functions, endpoint markers, support visuals, and tip tracking diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000204_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3a0a012918f37af39f71da0c2816cd7f021007609c59bff0d06ee6e3b5bcb6e6"
+      ],
+      "python_hashes_before": [
+        "0e6b5a7329968be919e0c0c87c481f20917fbd65b393c8cea0858b6f05e5f1d9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/double_pendulum_2d_control.py",
+          "two-link geometry, motor angle functions, endpoint markers, support visuals, and tip tracking diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000204_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d66d90a30bf319120c452f434d5936f42b2e807aba408dd87df5dd895a9c965f"
+      ],
+      "python_hashes_before": [
+        "9589c6cf8ebebd765672ccbad4a62db3590063ae70b790717948afcd211d9eba"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/double_pendulum_2d_control.py",
+          "two-link geometry, motor angle functions, endpoint markers, support visuals, and tip tracking diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000204_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c280da1df874fa7b5954b2421999a83fe7f0615edce2947c616fb3a56b68dc1f"
+      ],
+      "python_hashes_before": [
+        "7a3738552ad5824998e79056c15deaafc1c8495cf1fbd3d9af25fef18803ff93"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/double_pendulum_2d_control.py",
+          "two-link geometry, motor angle functions, endpoint markers, support visuals, and tip tracking diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000204_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/controlled_double_pendulum_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

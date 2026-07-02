@@ -1,0 +1,206 @@
+{
+  "batch": "batch396_velocity_verlet_spring_oscillator",
+  "broad": {
+    "api_mentions": 227,
+    "changed_records": 7,
+    "constant_mentions": 284,
+    "cue_mentions": 91,
+    "diagnostic_mentions": 2809,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000416_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000416_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch396.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 859,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 915,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/velocity_verlet_spring_oscillator_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch395.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch395.jsonl",
+  "mix": {
+    "api_mentions": 227,
+    "changed_records": 7,
+    "constant_mentions": 284,
+    "cue_mentions": 91,
+    "diagnostic_mentions": 2823,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000416_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000416_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch396.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 859,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 915,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/velocity_verlet_test.py",
+          "spring oscillator constants, Velocity Verlet update, exact reference, error, mass/rail visualization, and TSDA coil diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, x, v, exact, error, coil_count, MASS, STIFFNESS, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000416_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/velocity_verlet_test.py",
+          "spring oscillator constants, Velocity Verlet update, exact reference, error, mass/rail visualization, and TSDA coil diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, x, v, exact, error, coil_count, MASS, STIFFNESS, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000416_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/velocity_verlet_test.py",
+          "spring oscillator constants, Velocity Verlet update, exact reference, error, mass/rail visualization, and TSDA coil diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, x, v, exact, error, coil_count, MASS, STIFFNESS, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000416_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a4d1604b507544f66aec216e6acc6206d78934d403efdaa4a666a8a709ca0178"
+      ],
+      "python_hashes_before": [
+        "cec169b520050363cbe7da61a120dd461813a4ae06408d39ca509adffe06a9c2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/velocity_verlet_test.py",
+          "spring oscillator constants, Velocity Verlet update, exact reference, error, mass/rail visualization, and TSDA coil diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, x, v, exact, error, coil_count, MASS, STIFFNESS, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000416_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "50b3f38dc1196dbd5cc1975d35015dc60a1bed80075581889341f60d698669d4"
+      ],
+      "python_hashes_before": [
+        "cec169b520050363cbe7da61a120dd461813a4ae06408d39ca509adffe06a9c2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/velocity_verlet_test.py",
+          "spring oscillator constants, Velocity Verlet update, exact reference, error, mass/rail visualization, and TSDA coil diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, x, v, exact, error, coil_count, MASS, STIFFNESS, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000416_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "33065fc390aa6183e2f63a9fef577e1fc204d6fdb31a997712c521f719be2f58"
+      ],
+      "python_hashes_before": [
+        "37d1c01400765c5423a287be5b93ccd3dc49cde4328bdeec03188e28e0eca976"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/velocity_verlet_test.py",
+          "spring oscillator constants, Velocity Verlet update, exact reference, error, mass/rail visualization, and TSDA coil diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, x, v, exact, error, coil_count, MASS, STIFFNESS, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000416_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "22ed026fd20f999935a976b7ed58d00bc6e91f4af03ea87d946f487d0e6cb4b6"
+      ],
+      "python_hashes_before": [
+        "2486a63abd1bad8a1204662fa453159d65c17f7c9700cdad208d8932dd37a532"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/velocity_verlet_test.py",
+          "spring oscillator constants, Velocity Verlet update, exact reference, error, mass/rail visualization, and TSDA coil diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, x, v, exact, error, coil_count, MASS, STIFFNESS, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000416_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/velocity_verlet_spring_oscillator_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

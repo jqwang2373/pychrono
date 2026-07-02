@@ -1,0 +1,241 @@
+{
+  "output_name": "exudyn_validation_5x5_true_simulation_mosaic_motion_v3",
+  "frames": 64,
+  "fps": 8,
+  "step": 0.002,
+  "duration_scale": 1.5,
+  "camera_orbit_degrees": 16.0,
+  "tile_size": [
+    355,
+    144
+  ],
+  "ports": [
+    {
+      "name": "bricard_mechanism",
+      "label": "Bricard mechanism",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 0.5249999999999999,
+      "configured_duration": 0.35,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/bricard_mechanism"
+    },
+    {
+      "name": "stiff_flyball_governor",
+      "label": "Stiff flyball governor",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 0.35,
+      "configured_duration": 0.001,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/stiff_flyball_governor"
+    },
+    {
+      "name": "belt_drive_reeving_system",
+      "label": "Belt reeving system",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.2000000000000002,
+      "configured_duration": 0.8,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/belt_drive_reeving_system"
+    },
+    {
+      "name": "belt_drives_comparison",
+      "label": "Belt-drive comparison",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.2000000000000002,
+      "configured_duration": 0.8,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/belt_drives_comparison"
+    },
+    {
+      "name": "chain_drive_example",
+      "label": "Chain drive",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.2000000000000002,
+      "configured_duration": 0.8,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/chain_drive_example"
+    },
+    {
+      "name": "involute_gear_graphics",
+      "label": "Involute gear graphics",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 0.75,
+      "configured_duration": 0.5,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/involute_gear_graphics"
+    },
+    {
+      "name": "cam_follower_example",
+      "label": "Cam follower",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.2,
+      "configured_duration": 0.16,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/cam_follower_example"
+    },
+    {
+      "name": "relative_rotation_translation_mechanism",
+      "label": "Relative rotation/translation",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 0.9750000000000001,
+      "configured_duration": 0.65,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/relative_rotation_translation_mechanism"
+    },
+    {
+      "name": "reeving_system_open",
+      "label": "Open reeving system",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.2000000000000002,
+      "configured_duration": 0.8,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/reeving_system_open"
+    },
+    {
+      "name": "crane_reeving_system",
+      "label": "Crane reeving system",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.0,
+      "configured_duration": 0.64,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/crane_reeving_system"
+    },
+    {
+      "name": "hydraulic_actuator_2arms",
+      "label": "Hydraulic actuator arms",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.7999999999999998,
+      "configured_duration": 1.2,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/hydraulic_actuator_2arms"
+    },
+    {
+      "name": "hydraulic_actuator_simple_test",
+      "label": "Hydraulic actuator simple",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.5,
+      "configured_duration": 0.4,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/hydraulic_actuator_simple_test"
+    },
+    {
+      "name": "hydraulics_user_function",
+      "label": "Hydraulics user function",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.5,
+      "configured_duration": 0.4,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/hydraulics_user_function"
+    },
+    {
+      "name": "serial_robot_flexible",
+      "label": "Flexible serial robot",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 0.75,
+      "configured_duration": 0.5,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/serial_robot_flexible"
+    },
+    {
+      "name": "serial_robot_urdf",
+      "label": "Serial robot URDF",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 0.8999999999999999,
+      "configured_duration": 0.6,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/serial_robot_urdf"
+    },
+    {
+      "name": "spot_model",
+      "label": "Spot model",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 2.0,
+      "configured_duration": 1.0,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/spot_model"
+    },
+    {
+      "name": "shape_optimization",
+      "label": "Shape optimization",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 2.3,
+      "configured_duration": 0.35,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/shape_optimization"
+    },
+    {
+      "name": "simulator_coupling_two_mbs",
+      "label": "Two-MBS coupling",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 0.5249999999999999,
+      "configured_duration": 0.35,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/simulator_coupling_two_mbs"
+    },
+    {
+      "name": "ale_ancf_pipe",
+      "label": "ALE ANCF pipe",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.2000000000000002,
+      "configured_duration": 0.8,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/ale_ancf_pipe"
+    },
+    {
+      "name": "fixed_fixed_ancf_ale_discrete_masses",
+      "label": "ANCF ALE masses",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.8,
+      "configured_duration": 1.2,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/fixed_fixed_ancf_ale_discrete_masses"
+    },
+    {
+      "name": "ancf_sliding_and_ale_joint_test",
+      "label": "ANCF sliding + ALE",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.4,
+      "configured_duration": 0.8,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/ancf_sliding_and_ale_joint_test"
+    },
+    {
+      "name": "object_ffrf_reduced_order_show_modes",
+      "label": "FFRF reduced modes",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.5,
+      "configured_duration": 0.35,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/object_ffrf_reduced_order_show_modes"
+    },
+    {
+      "name": "object_ffrf_reduced_order_netgen",
+      "label": "FFRF Netgen",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.5,
+      "configured_duration": 1.0,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/object_ffrf_reduced_order_netgen"
+    },
+    {
+      "name": "ngsolve_ffrf",
+      "label": "NGSolve FFRF",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 2.0,
+      "configured_duration": 0.5,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/ngsolve_ffrf"
+    },
+    {
+      "name": "ngsolve_piston_engine",
+      "label": "NGSolve piston engine",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 0.75,
+      "configured_duration": 0.5,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_tiles/ngsolve_piston_engine"
+    }
+  ],
+  "video": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3.avi",
+  "poster": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_validation_5x5_true_simulation_mosaic_motion_v3_poster.png"
+}

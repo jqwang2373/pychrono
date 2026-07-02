@@ -1,0 +1,210 @@
+{
+  "batch": "batch327_ancf_beam_3d_eig",
+  "broad": {
+    "ancf_mentions": 214,
+    "beam_mentions": 572,
+    "body_mentions": 353,
+    "changed_records": 7,
+    "constant_mentions": 188,
+    "diagnostic_mentions": 200,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 143,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000327_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000327_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch327.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 125,
+    "visual_mentions": 317,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_beam_3d_eig_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch326.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch326.jsonl",
+  "mix": {
+    "ancf_mentions": 214,
+    "beam_mentions": 572,
+    "body_mentions": 353,
+    "changed_records": 7,
+    "constant_mentions": 188,
+    "diagnostic_mentions": 200,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 143,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000327_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000327_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch327.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 125,
+    "visual_mentions": 317,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_3d_eig_test.py",
+          "ANCF 3D beam eigenmode replay, visible centerline/shadow, node markers, and mode arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nodeType, elements/nodes, eigen_omega, material/geometry constants, mode_tip, out-of-plane flag, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000327_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_3d_eig_test.py",
+          "ANCF 3D beam eigenmode replay, visible centerline/shadow, node markers, and mode arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nodeType, elements/nodes, eigen_omega, material/geometry constants, mode_tip, out-of-plane flag, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000327_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_3d_eig_test.py",
+          "ANCF 3D beam eigenmode replay, visible centerline/shadow, node markers, and mode arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nodeType, elements/nodes, eigen_omega, material/geometry constants, mode_tip, out-of-plane flag, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000327_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "2dbb188e517fcd0142a6f19ae26cf24d3941f6325ca519b73c2a7c7f3347553d"
+      ],
+      "python_hashes_before": [
+        "f74fb731a6f8c71ba8ea4bc5090ff6bdf6e53aad9973c67642b4f8367d871ac1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_3d_eig_test.py",
+          "ANCF 3D beam eigenmode replay, visible centerline/shadow, node markers, and mode arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nodeType, elements/nodes, eigen_omega, material/geometry constants, mode_tip, out-of-plane flag, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000327_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b233075ab92b73a3b0de4147744d6ea63d444370324f0623eca09a0ea77a8799"
+      ],
+      "python_hashes_before": [
+        "f74fb731a6f8c71ba8ea4bc5090ff6bdf6e53aad9973c67642b4f8367d871ac1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_3d_eig_test.py",
+          "ANCF 3D beam eigenmode replay, visible centerline/shadow, node markers, and mode arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nodeType, elements/nodes, eigen_omega, material/geometry constants, mode_tip, out-of-plane flag, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000327_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "eb2b68bee8f60c0fc4e428912bc4ee969ce416c4de3c70bdf3eff81a8304c443"
+      ],
+      "python_hashes_before": [
+        "ac6c7ffcdfbbbf80f77812bbceb29358a60943f5884bf1f965180adc929becc9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_3d_eig_test.py",
+          "ANCF 3D beam eigenmode replay, visible centerline/shadow, node markers, and mode arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nodeType, elements/nodes, eigen_omega, material/geometry constants, mode_tip, out-of-plane flag, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000327_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2571059bc87245a84c56e2edd02595c26c61aa702cec67fa070668fadd7f74bf"
+      ],
+      "python_hashes_before": [
+        "4b8cb94f09e1af009ae69c05ed6b87cd8baa0e7fc0396a01eb428b5649f2a28a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_beam_3d_eig_test.py",
+          "ANCF 3D beam eigenmode replay, visible centerline/shadow, node markers, and mode arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nodeType, elements/nodes, eigen_omega, material/geometry constants, mode_tip, out-of-plane flag, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000327_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_beam_3d_eig_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

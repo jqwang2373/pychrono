@@ -1,0 +1,206 @@
+{
+  "batch": "batch268_coordinate_vector_double_pendulum",
+  "broad": {
+    "changed_records": 7,
+    "coordinate_mentions": 253,
+    "diagnostic_mentions": 145,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000268_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000268_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch268.jsonl",
+    "position_mentions": 527,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "state_mentions": 402,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 145,
+    "visual_mentions": 162,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/coordinate_vector_double_pendulum_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch267.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch267.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "coordinate_mentions": 253,
+    "diagnostic_mentions": 145,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000268_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000268_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch268.jsonl",
+    "position_mentions": 527,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "state_mentions": 402,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 145,
+    "visual_mentions": 162,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint_generic_ode2.py",
+          "coordinate-vector double pendulum equations, residual checks, and RK4 replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "constraint residual, reference-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000268_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint_generic_ode2.py",
+          "coordinate-vector double pendulum equations, residual checks, and RK4 replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "constraint residual, reference-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000268_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint_generic_ode2.py",
+          "coordinate-vector double pendulum equations, residual checks, and RK4 replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "constraint residual, reference-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000268_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9cb090238026773a8820ccf5cf469239357ca35b0379a3761e491a4c34a70f55"
+      ],
+      "python_hashes_before": [
+        "f443fef954399e2f6303175a1106510a9892e819caa8b6c5bc429d8029311949"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint_generic_ode2.py",
+          "coordinate-vector double pendulum equations, residual checks, and RK4 replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "constraint residual, reference-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000268_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4f8548a8d80896f5a4d905849123e35ebc39818719cf4534f0458765cc686d35"
+      ],
+      "python_hashes_before": [
+        "f443fef954399e2f6303175a1106510a9892e819caa8b6c5bc429d8029311949"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint_generic_ode2.py",
+          "coordinate-vector double pendulum equations, residual checks, and RK4 replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "constraint residual, reference-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000268_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "76b448e39a9f618d22cb967df44f143b4d73da569bfc9a7f6472ebf28ee7cc5f"
+      ],
+      "python_hashes_before": [
+        "3d7f8d1c551a5eeb325261060d1787a155748fcbcf4a0ccb77ed4f10f98a2386"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint_generic_ode2.py",
+          "coordinate-vector double pendulum equations, residual checks, and RK4 replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "constraint residual, reference-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000268_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "675768a917e257ab5bf61a4de7ba448ed2160ca94fd63eca2aa22e3e95b6b8d3"
+      ],
+      "python_hashes_before": [
+        "fab92d727e302390cad9d8e984ac92566da0472e99fd4a85d10b1e5f442e41f0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_vector_constraint_generic_ode2.py",
+          "coordinate-vector double pendulum equations, residual checks, and RK4 replay preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "constraint residual, reference-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000268_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/coordinate_vector_double_pendulum_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

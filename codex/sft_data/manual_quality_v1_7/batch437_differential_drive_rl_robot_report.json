@@ -1,0 +1,206 @@
+{
+  "batch": "batch437_differential_drive_rl_robot",
+  "broad": {
+    "api_mentions": 131,
+    "changed_records": 7,
+    "constant_mentions": 205,
+    "cue_mentions": 880,
+    "diagnostic_mentions": 567,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1148,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000457_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000457_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch437.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 78,
+    "visual_mentions": 920,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/differential_drive_rl_robot_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch436.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch436.jsonl",
+  "mix": {
+    "api_mentions": 131,
+    "changed_records": 7,
+    "constant_mentions": 205,
+    "cue_mentions": 880,
+    "diagnostic_mentions": 567,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1148,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000457_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000457_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch437.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 78,
+    "visual_mentions": 920,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reinforcement_learning_robot.py",
+          "differential-drive RL constants, platform cylinder, two wheel cylinders, target marker, path trace, and reward/action bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, states, actions, pose, wheelOmega, rewardProxy, distance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000457_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reinforcement_learning_robot.py",
+          "differential-drive RL constants, platform cylinder, two wheel cylinders, target marker, path trace, and reward/action bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, states, actions, pose, wheelOmega, rewardProxy, distance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000457_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reinforcement_learning_robot.py",
+          "differential-drive RL constants, platform cylinder, two wheel cylinders, target marker, path trace, and reward/action bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, states, actions, pose, wheelOmega, rewardProxy, distance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000457_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d94f3b83ee9d38c89f2fef5ef082be6a6fc43362d7d9da74c71dd704ba52c90f"
+      ],
+      "python_hashes_before": [
+        "78824a7807155c2289df2a8531aa49f1dd2c9c903f1744eeda6316bcdf93053a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reinforcement_learning_robot.py",
+          "differential-drive RL constants, platform cylinder, two wheel cylinders, target marker, path trace, and reward/action bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, states, actions, pose, wheelOmega, rewardProxy, distance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000457_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "7367a832df17cac802e062ae60691fec822e6ff2366bc2a669ae099cdfd09331"
+      ],
+      "python_hashes_before": [
+        "78824a7807155c2289df2a8531aa49f1dd2c9c903f1744eeda6316bcdf93053a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reinforcement_learning_robot.py",
+          "differential-drive RL constants, platform cylinder, two wheel cylinders, target marker, path trace, and reward/action bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, states, actions, pose, wheelOmega, rewardProxy, distance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000457_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "bc5d2ad30f2c0e3c3d14c81223e7f05caa105b3101361fbb1c84791783f98ddb"
+      ],
+      "python_hashes_before": [
+        "9e452744620b8f046b44fee49b1aad9ffc21cf61667d13a0fae96c6baf6880fa"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reinforcement_learning_robot.py",
+          "differential-drive RL constants, platform cylinder, two wheel cylinders, target marker, path trace, and reward/action bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, states, actions, pose, wheelOmega, rewardProxy, distance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000457_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a6e94693d88e896d819b2df1a588c9c1faf1f61166fa4c6167dc66b0cc3e3aeb"
+      ],
+      "python_hashes_before": [
+        "843443ced86c9bfb180be12e5033ff4248de9a26538674a5366d31475cdcdc3d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reinforcement_learning_robot.py",
+          "differential-drive RL constants, platform cylinder, two wheel cylinders, target marker, path trace, and reward/action bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, states, actions, pose, wheelOmega, rewardProxy, distance, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000457_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/differential_drive_rl_robot_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

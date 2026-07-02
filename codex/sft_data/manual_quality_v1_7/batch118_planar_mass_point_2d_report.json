@@ -1,0 +1,292 @@
+{
+  "batch": "batch118_planar_mass_point_2d",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 175,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000118_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000118_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch118.jsonl",
+    "planar_mentions": 172,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 151,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch117.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch117.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 175,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000118_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000118_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch118.jsonl",
+    "planar_mentions": 172,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 151,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "f4a71944c4adc95cdc63d792b2e19bcc96ab4088",
+      "assistant_hash_before": "4182274061242b330da163740cb8b1df13028409",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono planar 2D mass-point constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasySphere, ChLinkLockPlanar, ChBodyEasyBox-style visuals, and ChVisualSystemIrrlicht correctly",
+          "uses a real xy-plane planar link rather than manual replay or an unconstrained spatial body",
+          "uses a visible fixed reference body for the planar link and keeps every created body visible",
+          "checks position, velocity, exact_x, x error, y, z-plane error, speed, body/link counts, plane, and visibility",
+          "removes plus-N residue, stale source metadata, placeholder NL2API sketches, generic force/torque wording, and hidden ground-reference patterns"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000118_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "7978fd2735fdc0c00ca37e87bab1d5d1a0a1a042",
+      "assistant_hash_before": "3f88ead5f8882187baa3cbfff53dd4aa4153e91a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono planar 2D mass-point constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasySphere, ChLinkLockPlanar, ChBodyEasyBox-style visuals, and ChVisualSystemIrrlicht correctly",
+          "uses a real xy-plane planar link rather than manual replay or an unconstrained spatial body",
+          "uses a visible fixed reference body for the planar link and keeps every created body visible",
+          "checks position, velocity, exact_x, x error, y, z-plane error, speed, body/link counts, plane, and visibility",
+          "removes plus-N residue, stale source metadata, placeholder NL2API sketches, generic force/torque wording, and hidden ground-reference patterns"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000118_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "fcc0f250214200687e4b54a27d84446a78984fc5",
+      "assistant_hash_before": "46400497bee8f93a3aa27ade12dafa08b3cb9116",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono planar 2D mass-point constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasySphere, ChLinkLockPlanar, ChBodyEasyBox-style visuals, and ChVisualSystemIrrlicht correctly",
+          "uses a real xy-plane planar link rather than manual replay or an unconstrained spatial body",
+          "uses a visible fixed reference body for the planar link and keeps every created body visible",
+          "checks position, velocity, exact_x, x error, y, z-plane error, speed, body/link counts, plane, and visibility",
+          "removes plus-N residue, stale source metadata, placeholder NL2API sketches, generic force/torque wording, and hidden ground-reference patterns",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000118_03_nl2api_weak",
+      "python_hashes_after": [
+        "0322432167f0375cb12bc84fb0142228a1daccc1"
+      ],
+      "python_hashes_before": [
+        "01f70c5a4ed9c01b8c0651a232e4a011d09521db"
+      ]
+    },
+    {
+      "assistant_hash_after": "a58020ed65da4451e78bba5e7e4175f1a4db430f",
+      "assistant_hash_before": "fee161943f71d31a65614d36e9843daa79878299",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono planar 2D mass-point constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasySphere, ChLinkLockPlanar, ChBodyEasyBox-style visuals, and ChVisualSystemIrrlicht correctly",
+          "uses a real xy-plane planar link rather than manual replay or an unconstrained spatial body",
+          "uses a visible fixed reference body for the planar link and keeps every created body visible",
+          "checks position, velocity, exact_x, x error, y, z-plane error, speed, body/link counts, plane, and visibility",
+          "removes plus-N residue, stale source metadata, placeholder NL2API sketches, generic force/torque wording, and hidden ground-reference patterns",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000118_04_nl2api_precise",
+      "python_hashes_after": [
+        "0322432167f0375cb12bc84fb0142228a1daccc1"
+      ],
+      "python_hashes_before": [
+        "01f70c5a4ed9c01b8c0651a232e4a011d09521db"
+      ]
+    },
+    {
+      "assistant_hash_after": "31211b1e9ac2aaae667c595251aab764c3fddc97",
+      "assistant_hash_before": "82b98bdea49b9070718642858417f5fb5e9caa8a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono planar 2D mass-point constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasySphere, ChLinkLockPlanar, ChBodyEasyBox-style visuals, and ChVisualSystemIrrlicht correctly",
+          "uses a real xy-plane planar link rather than manual replay or an unconstrained spatial body",
+          "uses a visible fixed reference body for the planar link and keeps every created body visible",
+          "checks position, velocity, exact_x, x error, y, z-plane error, speed, body/link counts, plane, and visibility",
+          "removes plus-N residue, stale source metadata, placeholder NL2API sketches, generic force/torque wording, and hidden ground-reference patterns",
+          "the runnable code exposes exact in-plane motion and z-plane constraint diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000118_05_nl2code_weak",
+      "python_hashes_after": [
+        "1edf272fe1fe89913cb6614ac295119939c4fa9a"
+      ],
+      "python_hashes_before": [
+        "777719a27d18b55f9470db303001cfd5d0be0196"
+      ]
+    },
+    {
+      "assistant_hash_after": "14c2e4ca7eb478bd453cd665273b644f8033cafa",
+      "assistant_hash_before": "a095e7ace84d8f4fbbd4c8cd332ccd73ec3b895e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono planar 2D mass-point constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasySphere, ChLinkLockPlanar, ChBodyEasyBox-style visuals, and ChVisualSystemIrrlicht correctly",
+          "uses a real xy-plane planar link rather than manual replay or an unconstrained spatial body",
+          "uses a visible fixed reference body for the planar link and keeps every created body visible",
+          "checks position, velocity, exact_x, x error, y, z-plane error, speed, body/link counts, plane, and visibility",
+          "removes plus-N residue, stale source metadata, placeholder NL2API sketches, generic force/torque wording, and hidden ground-reference patterns",
+          "the runnable code exposes exact in-plane motion and z-plane constraint diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000118_06_nl2code_precise",
+      "python_hashes_after": [
+        "82120ddf2b69a948b914d46ca366d92cacf4c0b1"
+      ],
+      "python_hashes_before": [
+        "fd97867840fc21b343cd07417a4b6dd3497a9ac8"
+      ]
+    },
+    {
+      "assistant_hash_after": "da721bc352437e271f03199aa1f37d55381a8f5a",
+      "assistant_hash_before": "3cf9da89475fca6c41667f6eacfc49ceb7f04df9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono planar 2D mass-point constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasySphere, ChLinkLockPlanar, ChBodyEasyBox-style visuals, and ChVisualSystemIrrlicht correctly",
+          "uses a real xy-plane planar link rather than manual replay or an unconstrained spatial body",
+          "uses a visible fixed reference body for the planar link and keeps every created body visible",
+          "checks position, velocity, exact_x, x error, y, z-plane error, speed, body/link counts, plane, and visibility",
+          "removes plus-N residue, stale source metadata, placeholder NL2API sketches, generic force/torque wording, and hidden ground-reference patterns"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000118_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "broad": {
+    "aux_ref_mentions": 56,
+    "bullet_mentions": 18,
+    "changed_records": 7,
+    "collision_enable_mentions": 7,
+    "collision_mesh_mentions": 41,
+    "com_offset_mentions": 56,
+    "diagnostic_mentions": 158,
+    "easy_mesh_mentions": 65,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "inertia_mentions": 64,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 23,
+    "mesh_file_mentions": 30,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch044.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "system_mentions": 29,
+    "template_residue_mentions": 0,
+    "triangle_mesh_mentions": 35,
+    "visual_mentions": 157,
+    "visual_mesh_mentions": 41,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "aux_ref_mentions": 56,
+    "bullet_mentions": 18,
+    "changed_records": 7,
+    "collision_enable_mentions": 7,
+    "collision_mesh_mentions": 41,
+    "com_offset_mentions": 56,
+    "diagnostic_mentions": 158,
+    "easy_mesh_mentions": 65,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "inertia_mentions": 64,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 23,
+    "mesh_file_mentions": 30,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch044.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "system_mentions": 29,
+    "template_residue_mentions": 0,
+    "triangle_mesh_mentions": 35,
+    "visual_mentions": 157,
+    "visual_mesh_mentions": 41,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "89e182e7f3bf35c6bdfcb7c8bd19716c90b78357",
+      "assistant_hash_before": "4d4fe2a0babe35fed49a88612925976bfe0a245a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "treats the example as rigid-body triangle-mesh collision, not a node/element structural model",
+          "compares ChBodyEasyMesh helper construction against manual ChBodyAuxRef construction",
+          "distinguishes ChVisualShapeTriangleMesh from ChCollisionShapeTriangleMesh",
+          "keeps AuxRef COM-to-reference offset explicit and testable",
+          "requires visible shapes for the floor and both mesh bodies",
+          "checks masses, speeds, contact counts, min_y, mesh name, and AuxRef offset in no-vis mode"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000044_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "d75c7fdd4e17ae5c2d82ed965744c040ee550fc4",
+      "assistant_hash_before": "013cdbe342e716d91b52cf4f5f240b770378f0c6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "treats the example as rigid-body triangle-mesh collision, not a node/element structural model",
+          "compares ChBodyEasyMesh helper construction against manual ChBodyAuxRef construction",
+          "distinguishes ChVisualShapeTriangleMesh from ChCollisionShapeTriangleMesh",
+          "keeps AuxRef COM-to-reference offset explicit and testable",
+          "requires visible shapes for the floor and both mesh bodies",
+          "checks masses, speeds, contact counts, min_y, mesh name, and AuxRef offset in no-vis mode"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000044_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "5cdfe12a646301e2c4ebeb16bb456658deccdd0b",
+      "assistant_hash_before": "19b410227d1e6733931eafc308b031c512ceb6f1",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "treats the example as rigid-body triangle-mesh collision, not a node/element structural model",
+          "compares ChBodyEasyMesh helper construction against manual ChBodyAuxRef construction",
+          "distinguishes ChVisualShapeTriangleMesh from ChCollisionShapeTriangleMesh",
+          "keeps AuxRef COM-to-reference offset explicit and testable",
+          "requires visible shapes for the floor and both mesh bodies",
+          "checks masses, speeds, contact counts, min_y, mesh name, and AuxRef offset in no-vis mode",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000044_03_nl2api_weak",
+      "python_hashes_after": [
+        "8ef11eabb9c095442efc6e88603b87705f3b0210"
+      ],
+      "python_hashes_before": [
+        "a2692c909597d8dde68ee1cae94c61944d68d7cc"
+      ]
+    },
+    {
+      "assistant_hash_after": "5cdfe12a646301e2c4ebeb16bb456658deccdd0b",
+      "assistant_hash_before": "31fa64a9071c86c3faa3686651dcad8732f89b1b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "treats the example as rigid-body triangle-mesh collision, not a node/element structural model",
+          "compares ChBodyEasyMesh helper construction against manual ChBodyAuxRef construction",
+          "distinguishes ChVisualShapeTriangleMesh from ChCollisionShapeTriangleMesh",
+          "keeps AuxRef COM-to-reference offset explicit and testable",
+          "requires visible shapes for the floor and both mesh bodies",
+          "checks masses, speeds, contact counts, min_y, mesh name, and AuxRef offset in no-vis mode",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000044_04_nl2api_precise",
+      "python_hashes_after": [
+        "8ef11eabb9c095442efc6e88603b87705f3b0210"
+      ],
+      "python_hashes_before": [
+        "a2692c909597d8dde68ee1cae94c61944d68d7cc"
+      ]
+    },
+    {
+      "assistant_hash_after": "c4908470e80db4115ee3e893fb9b5dfae0e2af74",
+      "assistant_hash_before": "ceb09949b1d2511cda183ff30420b16f553ea94f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "treats the example as rigid-body triangle-mesh collision, not a node/element structural model",
+          "compares ChBodyEasyMesh helper construction against manual ChBodyAuxRef construction",
+          "distinguishes ChVisualShapeTriangleMesh from ChCollisionShapeTriangleMesh",
+          "keeps AuxRef COM-to-reference offset explicit and testable",
+          "requires visible shapes for the floor and both mesh bodies",
+          "checks masses, speeds, contact counts, min_y, mesh name, and AuxRef offset in no-vis mode",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000044_05_nl2code_weak",
+      "python_hashes_after": [
+        "af2fd4a1d43a114841ee290c8f9829f93e4f5f71"
+      ],
+      "python_hashes_before": [
+        "af2fd4a1d43a114841ee290c8f9829f93e4f5f71"
+      ]
+    },
+    {
+      "assistant_hash_after": "a5409ae8ea3666948f80b62822d84f35454bb90d",
+      "assistant_hash_before": "f68ab352386ea8548ec188a6a56282c472069a39",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "treats the example as rigid-body triangle-mesh collision, not a node/element structural model",
+          "compares ChBodyEasyMesh helper construction against manual ChBodyAuxRef construction",
+          "distinguishes ChVisualShapeTriangleMesh from ChCollisionShapeTriangleMesh",
+          "keeps AuxRef COM-to-reference offset explicit and testable",
+          "requires visible shapes for the floor and both mesh bodies",
+          "checks masses, speeds, contact counts, min_y, mesh name, and AuxRef offset in no-vis mode",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000044_06_nl2code_precise",
+      "python_hashes_after": [
+        "7b07ea05c63aab36f024def7b4b9662fa9b6c814"
+      ],
+      "python_hashes_before": [
+        "7b07ea05c63aab36f024def7b4b9662fa9b6c814"
+      ]
+    },
+    {
+      "assistant_hash_after": "db8c5010dd86f0ab1753a944fecc370c1281f84f",
+      "assistant_hash_before": "bbc638107d6ef2919ec9a1aef7640fd865d7806d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "treats the example as rigid-body triangle-mesh collision, not a node/element structural model",
+          "compares ChBodyEasyMesh helper construction against manual ChBodyAuxRef construction",
+          "distinguishes ChVisualShapeTriangleMesh from ChCollisionShapeTriangleMesh",
+          "keeps AuxRef COM-to-reference offset explicit and testable",
+          "requires visible shapes for the floor and both mesh bodies",
+          "checks masses, speeds, contact counts, min_y, mesh name, and AuxRef offset in no-vis mode"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000044_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000044_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000044_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000044_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000044_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000044_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000044_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000044_07_repair_mixed"
+  ]
+}

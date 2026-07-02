@@ -1,0 +1,308 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 145,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 375,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch066.jsonl",
+    "powertrain_mentions": 113,
+    "records": 3451,
+    "sedan_mentions": 359,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 85,
+    "tire_mentions": 108,
+    "trailer_mentions": 184,
+    "visual_mentions": 107,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 145,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 375,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch066.jsonl",
+    "powertrain_mentions": 113,
+    "records": 3580,
+    "sedan_mentions": 359,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 85,
+    "tire_mentions": 108,
+    "trailer_mentions": 184,
+    "visual_mentions": 107,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "99bcc12a6835c3e619810faa6e442cdb71f3d823",
+      "assistant_hash_before": "d955573f804dc9a42c3ffd3f1dcbacd6f3a7bd4a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local trailer.py APIs and structure: WheeledVehicle, WheeledTrailer, TMeasyTire, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the important hitch API explicit by calling trailer.Initialize(vehicle.GetChassis())",
+          "initializes all Sedan and UltraTow tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle and trailer assets: Sedan mesh chassis, wheel meshes, trailer primitives, tires, and rigid plane terrain",
+          "checks vehicle and trailer axle counts, Sedan pose, trailer pose, hitch distance, max hitch distance, speed, max speed, throttle, steering, and braking",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000066_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "f56b8a1224a8d3afe330506c2c2b2b8c534dfb39",
+      "assistant_hash_before": "0dc53451582d892909d4f480056933c0447e16c0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local trailer.py APIs and structure: WheeledVehicle, WheeledTrailer, TMeasyTire, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the important hitch API explicit by calling trailer.Initialize(vehicle.GetChassis())",
+          "initializes all Sedan and UltraTow tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle and trailer assets: Sedan mesh chassis, wheel meshes, trailer primitives, tires, and rigid plane terrain",
+          "checks vehicle and trailer axle counts, Sedan pose, trailer pose, hitch distance, max hitch distance, speed, max speed, throttle, steering, and braking",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000066_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "956b347c4073e2f25c5bfdc1e5be4fe9823fdb23",
+      "assistant_hash_before": "d6833faf971d6dcd3a812786d1e7ec9207d9f761",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local trailer.py APIs and structure: WheeledVehicle, WheeledTrailer, TMeasyTire, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the important hitch API explicit by calling trailer.Initialize(vehicle.GetChassis())",
+          "initializes all Sedan and UltraTow tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle and trailer assets: Sedan mesh chassis, wheel meshes, trailer primitives, tires, and rigid plane terrain",
+          "checks vehicle and trailer axle counts, Sedan pose, trailer pose, hitch distance, max hitch distance, speed, max speed, throttle, steering, and braking",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono Sedan-plus-trailer usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000066_03_nl2api_weak",
+      "python_hashes_after": [
+        "4ee0258f63a8da98d99aec1acd0cedc5f5c260b1"
+      ],
+      "python_hashes_before": [
+        "ccdf71960604ea3c09c1db9d5d163bbb0f91ee11"
+      ]
+    },
+    {
+      "assistant_hash_after": "c82e12e19361dd7cafd5722c45939c1f0d8032e4",
+      "assistant_hash_before": "d50b0e2fd1733806cb145fb1e9bf90f63b12fcdd",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local trailer.py APIs and structure: WheeledVehicle, WheeledTrailer, TMeasyTire, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the important hitch API explicit by calling trailer.Initialize(vehicle.GetChassis())",
+          "initializes all Sedan and UltraTow tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle and trailer assets: Sedan mesh chassis, wheel meshes, trailer primitives, tires, and rigid plane terrain",
+          "checks vehicle and trailer axle counts, Sedan pose, trailer pose, hitch distance, max hitch distance, speed, max speed, throttle, steering, and braking",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono Sedan-plus-trailer usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000066_04_nl2api_precise",
+      "python_hashes_after": [
+        "4ee0258f63a8da98d99aec1acd0cedc5f5c260b1"
+      ],
+      "python_hashes_before": [
+        "ccdf71960604ea3c09c1db9d5d163bbb0f91ee11"
+      ]
+    },
+    {
+      "assistant_hash_after": "d39a899e9af0248c1b9d06fa29466ac427b31dd6",
+      "assistant_hash_before": "10a1f8947c8f88603d6f59050b909c03c2a0b37b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local trailer.py APIs and structure: WheeledVehicle, WheeledTrailer, TMeasyTire, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the important hitch API explicit by calling trailer.Initialize(vehicle.GetChassis())",
+          "initializes all Sedan and UltraTow tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle and trailer assets: Sedan mesh chassis, wheel meshes, trailer primitives, tires, and rigid plane terrain",
+          "checks vehicle and trailer axle counts, Sedan pose, trailer pose, hitch distance, max hitch distance, speed, max speed, throttle, steering, and braking",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000066_05_nl2code_weak",
+      "python_hashes_after": [
+        "8eada02ad75064ed0d928b48fcd57dec8d8b4c24"
+      ],
+      "python_hashes_before": [
+        "8eada02ad75064ed0d928b48fcd57dec8d8b4c24"
+      ]
+    },
+    {
+      "assistant_hash_after": "f80ab43d1b5a4374ac94a6721dffd114b7360372",
+      "assistant_hash_before": "ce76c59efcfcd03a7e41fb5f2eb47bad3db271f3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local trailer.py APIs and structure: WheeledVehicle, WheeledTrailer, TMeasyTire, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the important hitch API explicit by calling trailer.Initialize(vehicle.GetChassis())",
+          "initializes all Sedan and UltraTow tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle and trailer assets: Sedan mesh chassis, wheel meshes, trailer primitives, tires, and rigid plane terrain",
+          "checks vehicle and trailer axle counts, Sedan pose, trailer pose, hitch distance, max hitch distance, speed, max speed, throttle, steering, and braking",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000066_06_nl2code_precise",
+      "python_hashes_after": [
+        "8f7d65a4573fb4a64912c2a16054d08b6d881938"
+      ],
+      "python_hashes_before": [
+        "8f7d65a4573fb4a64912c2a16054d08b6d881938"
+      ]
+    },
+    {
+      "assistant_hash_after": "14f56053da04ac4ccbd757f93054d011391ad473",
+      "assistant_hash_before": "8e4c4a83e402464d7fe154bb8972962e09783bc7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local trailer.py APIs and structure: WheeledVehicle, WheeledTrailer, TMeasyTire, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the important hitch API explicit by calling trailer.Initialize(vehicle.GetChassis())",
+          "initializes all Sedan and UltraTow tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle and trailer assets: Sedan mesh chassis, wheel meshes, trailer primitives, tires, and rigid plane terrain",
+          "checks vehicle and trailer axle counts, Sedan pose, trailer pose, hitch distance, max hitch distance, speed, max speed, throttle, steering, and braking",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket",
+          "focuses the repair on proving the trailer is coupled to the sedan with no-vis hitch-distance diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000066_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000066_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000066_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000066_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000066_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000066_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000066_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000066_07_repair_mixed"
+  ]
+}

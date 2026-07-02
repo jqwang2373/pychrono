@@ -1,0 +1,333 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 945,
+    "displacement_mentions": 188,
+    "edge_fixed_mentions": 88,
+    "elasticity_mentions": 38,
+    "element_mentions": 63,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gravity_mentions": 64,
+    "grid_mentions": 152,
+    "layer_mentions": 38,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 39,
+    "mesh_mentions": 37,
+    "neighbor_mentions": 168,
+    "nl2api_sketches_rewritten": 2,
+    "node_mentions": 42,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch055.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "solver_mentions": 76,
+    "system_mentions": 37,
+    "template_residue_mentions": 0,
+    "timestepper_mentions": 77,
+    "triangle_mentions": 215,
+    "visual_fea_mentions": 69,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 945,
+    "displacement_mentions": 188,
+    "edge_fixed_mentions": 88,
+    "elasticity_mentions": 38,
+    "element_mentions": 63,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gravity_mentions": 64,
+    "grid_mentions": 152,
+    "layer_mentions": 38,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 39,
+    "mesh_mentions": 37,
+    "neighbor_mentions": 168,
+    "nl2api_sketches_rewritten": 2,
+    "node_mentions": 42,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch055.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "solver_mentions": 76,
+    "system_mentions": 37,
+    "template_residue_mentions": 0,
+    "timestepper_mentions": 77,
+    "triangle_mentions": 215,
+    "visual_fea_mentions": 69,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "082cd8038bb20c7d549bda5376b6c956c53a27d6",
+      "assistant_hash_before": "e685da01e0480777f23d6557212ad4dbac3558a6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the BST-shell APIs from shellsBST.py: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChElasticityKirchhoffIsothropic, ChMaterialShellKirchhoff, ChElementShellBST, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperEulerImplicitLinearized",
+          "keeps the compact 1 x 1 sheet, 6 x 6 cell grid, 49 nodes, and 72 triangular shell elements used by the validated code records",
+          "teaches the key BST detail: each triangle needs adjacent boundary-neighbor nodes, with None only outside the mesh boundary",
+          "fixes the whole x=0 node column and tracks the free corner",
+          "uses FEA shell and node-dot visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_y, element, grid, triangles, and thickness in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000055_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "45c4fcefd36ff9280f7c22a8157e3e8fcd2b28bc",
+      "assistant_hash_before": "2b6850af5624432fa0cb56273f1703a5bb395bae",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the BST-shell APIs from shellsBST.py: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChElasticityKirchhoffIsothropic, ChMaterialShellKirchhoff, ChElementShellBST, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperEulerImplicitLinearized",
+          "keeps the compact 1 x 1 sheet, 6 x 6 cell grid, 49 nodes, and 72 triangular shell elements used by the validated code records",
+          "teaches the key BST detail: each triangle needs adjacent boundary-neighbor nodes, with None only outside the mesh boundary",
+          "fixes the whole x=0 node column and tracks the free corner",
+          "uses FEA shell and node-dot visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_y, element, grid, triangles, and thickness in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000055_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "05a2295edc5af893d417e9e631085ffbd11e2fd6",
+      "assistant_hash_before": "e3ff1a321368f4e2e4493c09d6c2e708f8647b6a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the BST-shell APIs from shellsBST.py: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChElasticityKirchhoffIsothropic, ChMaterialShellKirchhoff, ChElementShellBST, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperEulerImplicitLinearized",
+          "keeps the compact 1 x 1 sheet, 6 x 6 cell grid, 49 nodes, and 72 triangular shell elements used by the validated code records",
+          "teaches the key BST detail: each triangle needs adjacent boundary-neighbor nodes, with None only outside the mesh boundary",
+          "fixes the whole x=0 node column and tracks the free corner",
+          "uses FEA shell and node-dot visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_y, element, grid, triangles, and thickness in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000055_03_nl2api_weak",
+      "python_hashes_after": [
+        "09673a5f2a17857ad368ce1e6dc8f4b9f8187694"
+      ],
+      "python_hashes_before": [
+        "825d32701bfd083f68828f3d4d694b1ddd13543e"
+      ]
+    },
+    {
+      "assistant_hash_after": "fd4a254370f2b88f1b3db03a8776ee9f3086794f",
+      "assistant_hash_before": "d39b4b5c776fe9d563e29c21c037602989a79400",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the BST-shell APIs from shellsBST.py: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChElasticityKirchhoffIsothropic, ChMaterialShellKirchhoff, ChElementShellBST, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperEulerImplicitLinearized",
+          "keeps the compact 1 x 1 sheet, 6 x 6 cell grid, 49 nodes, and 72 triangular shell elements used by the validated code records",
+          "teaches the key BST detail: each triangle needs adjacent boundary-neighbor nodes, with None only outside the mesh boundary",
+          "fixes the whole x=0 node column and tracks the free corner",
+          "uses FEA shell and node-dot visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_y, element, grid, triangles, and thickness in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000055_04_nl2api_precise",
+      "python_hashes_after": [
+        "09673a5f2a17857ad368ce1e6dc8f4b9f8187694"
+      ],
+      "python_hashes_before": [
+        "825d32701bfd083f68828f3d4d694b1ddd13543e"
+      ]
+    },
+    {
+      "assistant_hash_after": "ee8f6de2b4a853f98db7a87e05a495f55bee0eef",
+      "assistant_hash_before": "9a1f88909c381509c85b064b1b5903b462946b0a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the BST-shell APIs from shellsBST.py: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChElasticityKirchhoffIsothropic, ChMaterialShellKirchhoff, ChElementShellBST, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperEulerImplicitLinearized",
+          "keeps the compact 1 x 1 sheet, 6 x 6 cell grid, 49 nodes, and 72 triangular shell elements used by the validated code records",
+          "teaches the key BST detail: each triangle needs adjacent boundary-neighbor nodes, with None only outside the mesh boundary",
+          "fixes the whole x=0 node column and tracks the free corner",
+          "uses FEA shell and node-dot visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_y, element, grid, triangles, and thickness in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000055_05_nl2code_weak",
+      "python_hashes_after": [
+        "b0b1e8c3b7e6b56ab62b2715ac6ba43ed4e8689f"
+      ],
+      "python_hashes_before": [
+        "b0b1e8c3b7e6b56ab62b2715ac6ba43ed4e8689f"
+      ]
+    },
+    {
+      "assistant_hash_after": "2a33a3aef4f0c3e98a9625b6d574e8f24869f0fc",
+      "assistant_hash_before": "3f378474f2d16d949f46634186a115f26281a7ed",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the BST-shell APIs from shellsBST.py: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChElasticityKirchhoffIsothropic, ChMaterialShellKirchhoff, ChElementShellBST, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperEulerImplicitLinearized",
+          "keeps the compact 1 x 1 sheet, 6 x 6 cell grid, 49 nodes, and 72 triangular shell elements used by the validated code records",
+          "teaches the key BST detail: each triangle needs adjacent boundary-neighbor nodes, with None only outside the mesh boundary",
+          "fixes the whole x=0 node column and tracks the free corner",
+          "uses FEA shell and node-dot visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_y, element, grid, triangles, and thickness in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000055_06_nl2code_precise",
+      "python_hashes_after": [
+        "a3d81252fa962dc9441896d2bebd41b72776c4c9"
+      ],
+      "python_hashes_before": [
+        "a3d81252fa962dc9441896d2bebd41b72776c4c9"
+      ]
+    },
+    {
+      "assistant_hash_after": "34dfafd87826cf0df2e368539afedb4d07a668fc",
+      "assistant_hash_before": "430f3c26a0a71f01f03863367c9580aebf9e015b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the BST-shell APIs from shellsBST.py: ChSystemSMC, ChMesh, ChNodeFEAxyz, ChElasticityKirchhoffIsothropic, ChMaterialShellKirchhoff, ChElementShellBST, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperEulerImplicitLinearized",
+          "keeps the compact 1 x 1 sheet, 6 x 6 cell grid, 49 nodes, and 72 triangular shell elements used by the validated code records",
+          "teaches the key BST detail: each triangle needs adjacent boundary-neighbor nodes, with None only outside the mesh boundary",
+          "fixes the whole x=0 node column and tracks the free corner",
+          "uses FEA shell and node-dot visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_y, element, grid, triangles, and thickness in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "focuses the repair on BST neighbor nodes, two-triangle cell splitting, AddLayer, edge fixation, FEA visuals, and headless diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000055_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000055_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000055_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000055_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000055_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000055_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000055_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000055_07_repair_mixed"
+  ]
+}

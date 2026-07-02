@@ -1,0 +1,308 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "component_mentions": 165,
+    "diagnostic_mentions": 209,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 354,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch068.jsonl",
+    "powertrain_mentions": 132,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 89,
+    "tire_mentions": 205,
+    "vehicle_mentions": 306,
+    "visual_mentions": 91,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "component_mentions": 165,
+    "diagnostic_mentions": 209,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 354,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch068.jsonl",
+    "powertrain_mentions": 132,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 89,
+    "tire_mentions": 205,
+    "vehicle_mentions": 306,
+    "visual_mentions": 91,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "a2fba217ded512a0750f87e9ab35a1c4ec2710c8",
+      "assistant_hash_before": "a1a4245c97649c0a5f7548c2f0a4763db4420d5f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local wheeled_json.py APIs and structure: WheeledVehicle, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, ReadTireJSON, InitializeTire, ExportComponentList, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps JSON assembly evidence explicit through the exact JSON file names, tire count, component_json_len, and component_count",
+          "initializes all four Pac02 tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle assembly: primitive HMMWV chassis/suspension/steering, mesh tires, hidden wheel bodies, and rigid plane terrain",
+          "checks vehicle pose, speed, max speed, throttle, steering, braking, JSON filenames, tire count, and component export metrics",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path/driver-following residue, old source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000068_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "5ff1323f104f7b65f7cad666c1e61cec818a7bf7",
+      "assistant_hash_before": "fc822302e22a9f00750cf6739e83aa31c8a436e8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local wheeled_json.py APIs and structure: WheeledVehicle, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, ReadTireJSON, InitializeTire, ExportComponentList, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps JSON assembly evidence explicit through the exact JSON file names, tire count, component_json_len, and component_count",
+          "initializes all four Pac02 tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle assembly: primitive HMMWV chassis/suspension/steering, mesh tires, hidden wheel bodies, and rigid plane terrain",
+          "checks vehicle pose, speed, max speed, throttle, steering, braking, JSON filenames, tire count, and component export metrics",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path/driver-following residue, old source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000068_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "5a0c0f140836a24d4a4fd6512865d395df824d4f",
+      "assistant_hash_before": "3f0c07a167fd57aa25436687663668db3a711ce8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local wheeled_json.py APIs and structure: WheeledVehicle, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, ReadTireJSON, InitializeTire, ExportComponentList, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps JSON assembly evidence explicit through the exact JSON file names, tire count, component_json_len, and component_count",
+          "initializes all four Pac02 tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle assembly: primitive HMMWV chassis/suspension/steering, mesh tires, hidden wheel bodies, and rigid plane terrain",
+          "checks vehicle pose, speed, max speed, throttle, steering, braking, JSON filenames, tire count, and component export metrics",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path/driver-following residue, old source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono HMMWV JSON-assembly usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000068_03_nl2api_weak",
+      "python_hashes_after": [
+        "60edbaa2172b422f8c5a5b8dba2a05cce1907443"
+      ],
+      "python_hashes_before": [
+        "8312c742a589395b14a7fa09d0c06d9e9a3e185b"
+      ]
+    },
+    {
+      "assistant_hash_after": "007d59653cdc53bb5d7ef07b64a8caa3e4b2b401",
+      "assistant_hash_before": "5c1a8046a8ac29551dd2721591e0eacf3d7c22ee",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local wheeled_json.py APIs and structure: WheeledVehicle, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, ReadTireJSON, InitializeTire, ExportComponentList, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps JSON assembly evidence explicit through the exact JSON file names, tire count, component_json_len, and component_count",
+          "initializes all four Pac02 tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle assembly: primitive HMMWV chassis/suspension/steering, mesh tires, hidden wheel bodies, and rigid plane terrain",
+          "checks vehicle pose, speed, max speed, throttle, steering, braking, JSON filenames, tire count, and component export metrics",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path/driver-following residue, old source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono HMMWV JSON-assembly usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000068_04_nl2api_precise",
+      "python_hashes_after": [
+        "60edbaa2172b422f8c5a5b8dba2a05cce1907443"
+      ],
+      "python_hashes_before": [
+        "8312c742a589395b14a7fa09d0c06d9e9a3e185b"
+      ]
+    },
+    {
+      "assistant_hash_after": "54ceeb7cbdc5cfa6657c02474371fa07915bf580",
+      "assistant_hash_before": "5eafed5d6772d7c98b1b8407e8859e3b8979ed3f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local wheeled_json.py APIs and structure: WheeledVehicle, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, ReadTireJSON, InitializeTire, ExportComponentList, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps JSON assembly evidence explicit through the exact JSON file names, tire count, component_json_len, and component_count",
+          "initializes all four Pac02 tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle assembly: primitive HMMWV chassis/suspension/steering, mesh tires, hidden wheel bodies, and rigid plane terrain",
+          "checks vehicle pose, speed, max speed, throttle, steering, braking, JSON filenames, tire count, and component export metrics",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path/driver-following residue, old source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000068_05_nl2code_weak",
+      "python_hashes_after": [
+        "9f03d387b733177006a37be86c4617e69d88741f"
+      ],
+      "python_hashes_before": [
+        "9f03d387b733177006a37be86c4617e69d88741f"
+      ]
+    },
+    {
+      "assistant_hash_after": "6abee839e1afcd288eebf7d85555cdaa55f9ccc4",
+      "assistant_hash_before": "3b47075c85d6899be6677727b46f8d900da1c44c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local wheeled_json.py APIs and structure: WheeledVehicle, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, ReadTireJSON, InitializeTire, ExportComponentList, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps JSON assembly evidence explicit through the exact JSON file names, tire count, component_json_len, and component_count",
+          "initializes all four Pac02 tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle assembly: primitive HMMWV chassis/suspension/steering, mesh tires, hidden wheel bodies, and rigid plane terrain",
+          "checks vehicle pose, speed, max speed, throttle, steering, braking, JSON filenames, tire count, and component export metrics",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path/driver-following residue, old source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000068_06_nl2code_precise",
+      "python_hashes_after": [
+        "12e94cad39ed5d0f2b0ae2d6ea800ccc23334bb0"
+      ],
+      "python_hashes_before": [
+        "12e94cad39ed5d0f2b0ae2d6ea800ccc23334bb0"
+      ]
+    },
+    {
+      "assistant_hash_after": "1ec174e2c295ce9dd91d95f48aa4f8e18fb0eebd",
+      "assistant_hash_before": "152f3db2708dcc78ab4bb055314dc03a74a28829",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local wheeled_json.py APIs and structure: WheeledVehicle, ReadEngineJSON, ReadTransmissionJSON, ChPowertrainAssembly, ReadTireJSON, InitializeTire, ExportComponentList, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps JSON assembly evidence explicit through the exact JSON file names, tire count, component_json_len, and component_count",
+          "initializes all four Pac02 tires instead of using placeholder bodies or simplified rigid boxes",
+          "keeps visual evidence tied to the real vehicle assembly: primitive HMMWV chassis/suspension/steering, mesh tires, hidden wheel bodies, and rigid plane terrain",
+          "checks vehicle pose, speed, max speed, throttle, steering, braking, JSON filenames, tire count, and component export metrics",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path/driver-following residue, old source paths, and the generic vehicle bucket",
+          "focuses the repair on proving JSON loading and component export instead of only rendering a vehicle"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000068_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000068_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000068_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000068_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000068_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000068_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000068_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000068_07_repair_mixed"
+  ]
+}

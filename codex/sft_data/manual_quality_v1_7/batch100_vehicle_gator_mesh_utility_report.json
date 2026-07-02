@@ -1,0 +1,301 @@
+{
+  "batch": "batch100_vehicle_gator_mesh_utility",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 501,
+    "driver_input_mentions": 449,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gator_mentions": 269,
+    "local_source_mentions": 27,
+    "manual_batch_records": 7,
+    "mesh_visual_mentions": 224,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000100_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000100_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch100.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 496,
+    "tire_mentions": 257,
+    "unexpected_code_hash_changes": [],
+    "visualization_mentions": 284,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch099.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch099.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 501,
+    "driver_input_mentions": 449,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gator_mentions": 269,
+    "local_source_mentions": 27,
+    "manual_batch_records": 7,
+    "mesh_visual_mentions": 224,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000100_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000100_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch100.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 496,
+    "tire_mentions": 257,
+    "unexpected_code_hash_changes": [],
+    "visualization_mentions": 284,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "4e99135000e048db09a70fffd4af9c0c55e23b7d",
+      "assistant_hash_before": "f4b060e42a92f25ddc1111c814400e633fc67e11",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Gator utility-vehicle content",
+          "uses the local vehicle/models/Gator.py structure: Gator, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Gator mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes deformable-structure wording, generic actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000100_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "c6798095c3e9ae367f4ff61e21fa612fdb51b1ef",
+      "assistant_hash_before": "67f29924713fe42ae83c5504252b4fbae15c9336",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Gator utility-vehicle content",
+          "uses the local vehicle/models/Gator.py structure: Gator, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Gator mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes deformable-structure wording, generic actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000100_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "9e0dd5def300f6b0e5d24b5351783cfaa6c92dbf",
+      "assistant_hash_before": "045cf008852576c0802f3644c6dc6ef8b4e36972",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Gator utility-vehicle content",
+          "uses the local vehicle/models/Gator.py structure: Gator, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Gator mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes deformable-structure wording, generic actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue",
+          "includes a runnable Gator/RigidTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000100_03_nl2api_weak",
+      "python_hashes_after": [
+        "0f8f5c41f1852f05d88127a9e26b317f84c37b71"
+      ],
+      "python_hashes_before": [
+        "7e8db5cfff711b520036bccd09af1ac48670ec42"
+      ]
+    },
+    {
+      "assistant_hash_after": "daf1389186f7e088963e91bc3b7d6390d05011ed",
+      "assistant_hash_before": "6f70d8bc5251cadad3a85162182c79edaa8ad8c4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Gator utility-vehicle content",
+          "uses the local vehicle/models/Gator.py structure: Gator, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Gator mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes deformable-structure wording, generic actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue",
+          "includes a runnable Gator/RigidTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000100_04_nl2api_precise",
+      "python_hashes_after": [
+        "0f8f5c41f1852f05d88127a9e26b317f84c37b71"
+      ],
+      "python_hashes_before": [
+        "7e8db5cfff711b520036bccd09af1ac48670ec42"
+      ]
+    },
+    {
+      "assistant_hash_after": "7523d80d01d727cedab03eeb557ebd3fef9a3115",
+      "assistant_hash_before": "20dfcc27f802c3df2e0e2755496562ffd9914645",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Gator utility-vehicle content",
+          "uses the local vehicle/models/Gator.py structure: Gator, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Gator mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes deformable-structure wording, generic actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue",
+          "updates the validated runnable Python code to print a mesh visualization tuple while preserving the Gator mechanism"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000100_05_nl2code_weak",
+      "python_hashes_after": [
+        "895d5fdf9e94629463056863ed53b510596dcf46"
+      ],
+      "python_hashes_before": [
+        "b6fc1c8f0e572cac890f146bcbd912f53b4cb89d"
+      ]
+    },
+    {
+      "assistant_hash_after": "f3e89c9092065169bf79831b1dac7ca46903e5cf",
+      "assistant_hash_before": "e4d0addbaf967ee56dc63596686b29bed6e5f550",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Gator utility-vehicle content",
+          "uses the local vehicle/models/Gator.py structure: Gator, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Gator mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes deformable-structure wording, generic actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue",
+          "updates the validated runnable Python code to print a mesh visualization tuple while preserving the Gator mechanism"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000100_06_nl2code_precise",
+      "python_hashes_after": [
+        "f86c894c3d553174e4edf76f766e798c51fe7a31"
+      ],
+      "python_hashes_before": [
+        "fba14ab531196389e110356ff3954f84e61bb837"
+      ]
+    },
+    {
+      "assistant_hash_after": "1cd6527b1f2ba44eaa52f3b4e24781f97f7e9bc9",
+      "assistant_hash_before": "969ee3b7d2fe213076049873fe5e6183e30099b5",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Gator utility-vehicle content",
+          "uses the local vehicle/models/Gator.py structure: Gator, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Gator mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes deformable-structure wording, generic actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue",
+          "focuses the repair on Gator mesh visualization calls, deterministic no-vis DriverInputs, update order, and diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000100_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

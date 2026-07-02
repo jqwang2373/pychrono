@@ -1,0 +1,210 @@
+{
+  "batch": "batch325_ancf_ale_material_flow",
+  "broad": {
+    "ale_mentions": 354,
+    "ancf_mentions": 140,
+    "body_mentions": 345,
+    "changed_records": 7,
+    "constant_mentions": 468,
+    "diagnostic_mentions": 226,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 338,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000325_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000325_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch325.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 128,
+    "visual_mentions": 373,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_ale_material_flow_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch324.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch324.jsonl",
+  "mix": {
+    "ale_mentions": 354,
+    "ancf_mentions": 140,
+    "body_mentions": 345,
+    "changed_records": 7,
+    "constant_mentions": 468,
+    "diagnostic_mentions": 226,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 338,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000325_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000325_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch325.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 128,
+    "visual_mentions": 373,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_ale_test.py",
+          "tilted ANCF ALE material-flow replay, visible centerline/shadow, clamps, material markers, and arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "elements/nodes, phi, vALE, ALE coordinate, tip, polyline length, material constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000325_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_ale_test.py",
+          "tilted ANCF ALE material-flow replay, visible centerline/shadow, clamps, material markers, and arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "elements/nodes, phi, vALE, ALE coordinate, tip, polyline length, material constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000325_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_ale_test.py",
+          "tilted ANCF ALE material-flow replay, visible centerline/shadow, clamps, material markers, and arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "elements/nodes, phi, vALE, ALE coordinate, tip, polyline length, material constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000325_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7393593ba2804849e63d9b74f49f2890b43d814f96987328826ec12289628323"
+      ],
+      "python_hashes_before": [
+        "9e36e1da5301a2eb45ce2bdad913f4375854ebfce76ad23de0e06b5e61102551"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_ale_test.py",
+          "tilted ANCF ALE material-flow replay, visible centerline/shadow, clamps, material markers, and arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "elements/nodes, phi, vALE, ALE coordinate, tip, polyline length, material constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000325_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d885da266d895468038ad02ad17c88d8c84175724f9b584231361a2352ad3f71"
+      ],
+      "python_hashes_before": [
+        "9e36e1da5301a2eb45ce2bdad913f4375854ebfce76ad23de0e06b5e61102551"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_ale_test.py",
+          "tilted ANCF ALE material-flow replay, visible centerline/shadow, clamps, material markers, and arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "elements/nodes, phi, vALE, ALE coordinate, tip, polyline length, material constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000325_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "06541260a99705cd9d2c0c49b278f1b6a03d3087dd816f5be42d6901c2d4df21"
+      ],
+      "python_hashes_before": [
+        "f3dd33b0173e7257101e2b946d5314576748e75dd56644cd747e0777a3b2659c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_ale_test.py",
+          "tilted ANCF ALE material-flow replay, visible centerline/shadow, clamps, material markers, and arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "elements/nodes, phi, vALE, ALE coordinate, tip, polyline length, material constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000325_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "18bb0f91928d9877fe9c72d7b694b8eba79c4ae88a6a818e5102d0edd1c2b7a0"
+      ],
+      "python_hashes_before": [
+        "cc69c4fe08983e65d79ee2a2aade3f59aefaf9ffa63370a36b02a394ba0d820f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_ale_test.py",
+          "tilted ANCF ALE material-flow replay, visible centerline/shadow, clamps, material markers, and arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "elements/nodes, phi, vALE, ALE coordinate, tip, polyline length, material constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000325_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_ale_material_flow_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

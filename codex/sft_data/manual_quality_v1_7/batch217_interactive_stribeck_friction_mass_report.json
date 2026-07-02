@@ -1,0 +1,204 @@
+{
+  "batch": "batch217_interactive_stribeck_friction_mass",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 408,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "interaction_mentions": 291,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000217_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000217_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch217.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 316,
+    "stribeck_mentions": 357,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 118,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/interactive_stribeck_friction_mass_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch216.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch216.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 408,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "interaction_mentions": 291,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000217_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000217_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch217.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 316,
+    "stribeck_mentions": 357,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 118,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mass_spring_friction_interactive.py",
+          "moving belt, visible mass, TSDA coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "Stribeck friction, spring-length, maxima, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000217_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mass_spring_friction_interactive.py",
+          "moving belt, visible mass, TSDA coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "Stribeck friction, spring-length, maxima, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000217_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mass_spring_friction_interactive.py",
+          "moving belt, visible mass, TSDA coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "Stribeck friction, spring-length, maxima, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000217_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7f6392122e2ffe93153991fcac8f489a9ab1205f8e640dd22c43e53110530497"
+      ],
+      "python_hashes_before": [
+        "36d1b68fffe0e8499b5ebee8ab80570ed4e2e4f2034d1171b006a7a8754faf69"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mass_spring_friction_interactive.py",
+          "moving belt, visible mass, TSDA coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "Stribeck friction, spring-length, maxima, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000217_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b11dc13ab309a3c6aab0812889f06845c95254ae10be2dd2e1395afd24f0ba5e"
+      ],
+      "python_hashes_before": [
+        "36d1b68fffe0e8499b5ebee8ab80570ed4e2e4f2034d1171b006a7a8754faf69"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mass_spring_friction_interactive.py",
+          "moving belt, visible mass, TSDA coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "Stribeck friction, spring-length, maxima, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000217_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d67a7786bb09174145b39d6a1a043f7c6d216f3d7abe4c9778beb2d70ac96fb7"
+      ],
+      "python_hashes_before": [
+        "876a2fe589c36aa4379d4f33572d12e11627c11eb3945522e9e103dbb3377853"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mass_spring_friction_interactive.py",
+          "moving belt, visible mass, TSDA coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "Stribeck friction, spring-length, maxima, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000217_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9638a2b5bd193230aba148bd110d4fc5da95d41cdb4c1ae044d8e2a4921dbe45"
+      ],
+      "python_hashes_before": [
+        "2108eebdebed0a9da62459f99f3e903e79e8439f265f7e6936464eb5afede014"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mass_spring_friction_interactive.py",
+          "moving belt, visible mass, TSDA coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "Stribeck friction, spring-length, maxima, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000217_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/interactive_stribeck_friction_mass_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

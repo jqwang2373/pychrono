@@ -1,0 +1,1 @@
+Can you make a PyChrono shaft-inertia baseline with a rotor visual and a headless exact-angle check?

@@ -1,0 +1,1 @@
+Can you make a PyChrono camera-sensor demo that orbits a vehicle mesh and still has a headless check for the camera pose and filter chain?

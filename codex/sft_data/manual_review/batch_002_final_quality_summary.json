@@ -1,0 +1,24 @@
+{
+  "code_records": 48,
+  "code_variants_applied": 0,
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "families": {
+    "api2nl": 48,
+    "nl2api": 48,
+    "nl2code": 48,
+    "repair": 24
+  },
+  "input_records": 168,
+  "missing_think": 0,
+  "output_records": 168,
+  "provenance_hits": 0,
+  "sources": 24,
+  "think_variants_applied": 0,
+  "unique_assistants": 168,
+  "unique_code_blocks": 48,
+  "unique_think_blocks": 168,
+  "unique_user_prompts": 168
+}

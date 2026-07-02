@@ -1,0 +1,206 @@
+{
+  "batch": "batch420_netgen_reduced_order_beam",
+  "broad": {
+    "api_mentions": 245,
+    "changed_records": 7,
+    "constant_mentions": 7786,
+    "cue_mentions": 568,
+    "diagnostic_mentions": 949,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 821,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000440_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000440_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch420.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 102,
+    "visual_mentions": 936,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/netgen_reduced_order_beam_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch419.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch419.jsonl",
+  "mix": {
+    "api_mentions": 245,
+    "changed_records": 7,
+    "constant_mentions": 7807,
+    "cue_mentions": 568,
+    "diagnostic_mentions": 949,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 821,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000440_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000440_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch420.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 102,
+    "visual_mentions": 936,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_netgen.py",
+          "Netgen beam constants, target tip displacement, flexible mesh, HCB clamp, visible nodes, support coils, tip sensor, and load cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, tip/path, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000440_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_netgen.py",
+          "Netgen beam constants, target tip displacement, flexible mesh, HCB clamp, visible nodes, support coils, tip sensor, and load cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, tip/path, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000440_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_netgen.py",
+          "Netgen beam constants, target tip displacement, flexible mesh, HCB clamp, visible nodes, support coils, tip sensor, and load cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, tip/path, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000440_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f0116010f70f755549027f04b643d0704e8d104597865b9fafde784302072c37"
+      ],
+      "python_hashes_before": [
+        "7f00d42a74cbd7154a04249a6f155f460407b5cadeea6a6ae9a7e80c6f3f68c3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_netgen.py",
+          "Netgen beam constants, target tip displacement, flexible mesh, HCB clamp, visible nodes, support coils, tip sensor, and load cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, tip/path, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000440_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "7cf97150d01f0c4bfff7f0a54b9659b2e07bdbaaff6f42d2cc4a8e8f294cf72a"
+      ],
+      "python_hashes_before": [
+        "7f00d42a74cbd7154a04249a6f155f460407b5cadeea6a6ae9a7e80c6f3f68c3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_netgen.py",
+          "Netgen beam constants, target tip displacement, flexible mesh, HCB clamp, visible nodes, support coils, tip sensor, and load cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, tip/path, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000440_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5e2e0556b367992b5f05fd2b31e98f93099558c741404796280874a053bd4031"
+      ],
+      "python_hashes_before": [
+        "a67b9f5e3846bfa34b26e6e896180d6c6cd71713a096176835d435c3b59b89ef"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_netgen.py",
+          "Netgen beam constants, target tip displacement, flexible mesh, HCB clamp, visible nodes, support coils, tip sensor, and load cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, tip/path, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000440_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0cc804bf0aa696da8edc1f84a593bf95aad3cd73050753b53a5d0a5a96df0858"
+      ],
+      "python_hashes_before": [
+        "c3f77c6c6f348a22758d9cc61f8b7c874e527e8aec04d8b0aaa0b410020c1aab"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_netgen.py",
+          "Netgen beam constants, target tip displacement, flexible mesh, HCB clamp, visible nodes, support coils, tip sensor, and load cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, tip/path, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000440_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/netgen_reduced_order_beam_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

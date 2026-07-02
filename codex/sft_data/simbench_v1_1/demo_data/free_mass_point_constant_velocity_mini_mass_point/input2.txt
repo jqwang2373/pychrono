@@ -1,0 +1,1 @@
+Create a zero-gravity PyChrono baseline with one visible 1 kg sphere at [1.5, 1.0, 0] and initial velocity [0.5, 0, 0], plus a fixed visual rail for scale. Do not add links or loads. Support `--no-vis --duration --step` and print position, velocity, exact_x=x0+vx0*t, x_error, speed, mass, body count, and link count.

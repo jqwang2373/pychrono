@@ -1,0 +1,1 @@
+Can you make a PyChrono rotational spring-damper demo where a body swings about a tilted revolute joint and the spring torque comes from a custom torque functor?

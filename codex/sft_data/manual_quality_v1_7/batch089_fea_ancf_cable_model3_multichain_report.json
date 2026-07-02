@@ -1,0 +1,301 @@
+{
+  "broad": {
+    "ancf_mentions": 157,
+    "body_mentions": 229,
+    "changed_records": 7,
+    "constraint_mentions": 327,
+    "diagnostic_mentions": 469,
+    "element_pattern_mentions": 141,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "helper_source_mentions": 13,
+    "lifetime_mentions": 154,
+    "local_source_mentions": 12,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch089.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 219,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "ancf_mentions": 157,
+    "body_mentions": 229,
+    "changed_records": 7,
+    "constraint_mentions": 327,
+    "diagnostic_mentions": 469,
+    "element_pattern_mentions": 141,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "helper_source_mentions": 13,
+    "lifetime_mentions": 154,
+    "local_source_mentions": 12,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch089.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 219,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "08305c278924a8196362aeb1e867086cb2e20c77",
+      "assistant_hash_before": "7652c981f121010dd2713f8c5733a1dc55bb2c6d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ANCF cable Model3 content",
+          "uses the local demo_FEA_cables.py and cables.py structure: ChSystemSMC, ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChBodyEasyBox, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the six-row element pattern, section constants, left terminal force, fixed root hinges, intermediate/end boxes, node-frame and node-slope links, solver/timestepper, and diagnostics",
+          "keeps visualization tied to the real scene: FEA beam-moment coloring, node-dot glyphs, fixed support, intermediate boxes, end boxes, camera, skybox/logo, and lights",
+          "checks chain count, node/element counts, left/right element totals, final end-body position, end-body y range, root hinge gap, and node/body attachment gap",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000089_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "490ffe39f63c1b040dca289e922d44564206fc74",
+      "assistant_hash_before": "aa0e8be07266d0d35cb818b0c2ee3ecfe9fcba79",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ANCF cable Model3 content",
+          "uses the local demo_FEA_cables.py and cables.py structure: ChSystemSMC, ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChBodyEasyBox, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the six-row element pattern, section constants, left terminal force, fixed root hinges, intermediate/end boxes, node-frame and node-slope links, solver/timestepper, and diagnostics",
+          "keeps visualization tied to the real scene: FEA beam-moment coloring, node-dot glyphs, fixed support, intermediate boxes, end boxes, camera, skybox/logo, and lights",
+          "checks chain count, node/element counts, left/right element totals, final end-body position, end-body y range, root hinge gap, and node/body attachment gap",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000089_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "34f17d3910eeddcf77b9ba0ce91bfaf1efaf9859",
+      "assistant_hash_before": "52bdad65b2687018413854d2fddd6976f74d6197",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ANCF cable Model3 content",
+          "uses the local demo_FEA_cables.py and cables.py structure: ChSystemSMC, ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChBodyEasyBox, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the six-row element pattern, section constants, left terminal force, fixed root hinges, intermediate/end boxes, node-frame and node-slope links, solver/timestepper, and diagnostics",
+          "keeps visualization tied to the real scene: FEA beam-moment coloring, node-dot glyphs, fixed support, intermediate boxes, end boxes, camera, skybox/logo, and lights",
+          "checks chain count, node/element counts, left/right element totals, final end-body position, end-body y range, root hinge gap, and node/body attachment gap",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket",
+          "includes a runnable PyChrono Model3 cable usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000089_03_nl2api_weak",
+      "python_hashes_after": [
+        "aaf0c0e9a0c48c09ec170d5e01598fc95ff444fc"
+      ],
+      "python_hashes_before": [
+        "556cd11c0c31ad54147432f32bafa2ddeec1739d"
+      ]
+    },
+    {
+      "assistant_hash_after": "6efa6d8c5afff46e49a376f4c2b32b88d2dae555",
+      "assistant_hash_before": "3a6bf6223dc8bd3380c37f775c1656b927a28ae4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ANCF cable Model3 content",
+          "uses the local demo_FEA_cables.py and cables.py structure: ChSystemSMC, ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChBodyEasyBox, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the six-row element pattern, section constants, left terminal force, fixed root hinges, intermediate/end boxes, node-frame and node-slope links, solver/timestepper, and diagnostics",
+          "keeps visualization tied to the real scene: FEA beam-moment coloring, node-dot glyphs, fixed support, intermediate boxes, end boxes, camera, skybox/logo, and lights",
+          "checks chain count, node/element counts, left/right element totals, final end-body position, end-body y range, root hinge gap, and node/body attachment gap",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket",
+          "includes a runnable PyChrono Model3 cable usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000089_04_nl2api_precise",
+      "python_hashes_after": [
+        "aaf0c0e9a0c48c09ec170d5e01598fc95ff444fc"
+      ],
+      "python_hashes_before": [
+        "556cd11c0c31ad54147432f32bafa2ddeec1739d"
+      ]
+    },
+    {
+      "assistant_hash_after": "53fb0daad4ab46d2e71d6b22eb371807721020b2",
+      "assistant_hash_before": "e83451ee82fc2188ed01675f900959db97480901",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ANCF cable Model3 content",
+          "uses the local demo_FEA_cables.py and cables.py structure: ChSystemSMC, ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChBodyEasyBox, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the six-row element pattern, section constants, left terminal force, fixed root hinges, intermediate/end boxes, node-frame and node-slope links, solver/timestepper, and diagnostics",
+          "keeps visualization tied to the real scene: FEA beam-moment coloring, node-dot glyphs, fixed support, intermediate boxes, end boxes, camera, skybox/logo, and lights",
+          "checks chain count, node/element counts, left/right element totals, final end-body position, end-body y range, root hinge gap, and node/body attachment gap",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000089_05_nl2code_weak",
+      "python_hashes_after": [
+        "aabd5aeb0ea2822b768e2b8632b185f0ad9ba5d1"
+      ],
+      "python_hashes_before": [
+        "aabd5aeb0ea2822b768e2b8632b185f0ad9ba5d1"
+      ]
+    },
+    {
+      "assistant_hash_after": "88784f670aeb6c095b24dcabb5adfceab2fe9f8e",
+      "assistant_hash_before": "699dfa2c4bc83912c5d4f328d25e3c415cb7e5f1",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ANCF cable Model3 content",
+          "uses the local demo_FEA_cables.py and cables.py structure: ChSystemSMC, ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChBodyEasyBox, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the six-row element pattern, section constants, left terminal force, fixed root hinges, intermediate/end boxes, node-frame and node-slope links, solver/timestepper, and diagnostics",
+          "keeps visualization tied to the real scene: FEA beam-moment coloring, node-dot glyphs, fixed support, intermediate boxes, end boxes, camera, skybox/logo, and lights",
+          "checks chain count, node/element counts, left/right element totals, final end-body position, end-body y range, root hinge gap, and node/body attachment gap",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000089_06_nl2code_precise",
+      "python_hashes_after": [
+        "c90f27b5cbc5028ab8d46ce4d1126a1e32291d5a"
+      ],
+      "python_hashes_before": [
+        "c90f27b5cbc5028ab8d46ce4d1126a1e32291d5a"
+      ]
+    },
+    {
+      "assistant_hash_after": "af7768edaf82721f7c7ff807d398f384115f7356",
+      "assistant_hash_before": "04fe1b29d24788ae2a83d625b2af714b8f9ad316",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ANCF cable Model3 content",
+          "uses the local demo_FEA_cables.py and cables.py structure: ChSystemSMC, ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChBodyEasyBox, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the six-row element pattern, section constants, left terminal force, fixed root hinges, intermediate/end boxes, node-frame and node-slope links, solver/timestepper, and diagnostics",
+          "keeps visualization tied to the real scene: FEA beam-moment coloring, node-dot glyphs, fixed support, intermediate boxes, end boxes, camera, skybox/logo, and lights",
+          "checks chain count, node/element counts, left/right element totals, final end-body position, end-body y range, root hinge gap, and node/body attachment gap",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket",
+          "focuses the repair on retained builders/node vectors, real box attachments, slope links, visualization, and no-vis gap diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000089_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000089_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000089_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000089_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000089_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000089_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000089_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000089_07_repair_mixed"
+  ]
+}

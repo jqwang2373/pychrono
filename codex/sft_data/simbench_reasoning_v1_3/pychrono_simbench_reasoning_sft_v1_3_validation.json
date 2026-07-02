@@ -1,0 +1,18 @@
+{
+  "assistant_python_compile_ok": 215,
+  "assistant_reasoning_ok": 215,
+  "assistant_turns": 215,
+  "dataset": "codex/sft_data/simbench_reasoning_v1_3/pychrono_simbench_reasoning_sft_v1_3.jsonl",
+  "duplicate_user_prompt_buckets": 0,
+  "failed": 0,
+  "families": {
+    "simbench_code_modify": 43,
+    "simbench_code_repair": 43,
+    "simbench_multiturn_code": 43
+  },
+  "issues": [],
+  "records": 129,
+  "run_attempted": 82,
+  "run_ok": 82,
+  "unique_scripts": 82
+}

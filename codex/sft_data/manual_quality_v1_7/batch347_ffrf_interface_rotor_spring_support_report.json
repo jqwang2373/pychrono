@@ -1,0 +1,212 @@
+{
+  "batch": "batch347_ffrf_interface_rotor_spring_support",
+  "broad": {
+    "body_mentions": 369,
+    "changed_records": 7,
+    "constant_mentions": 300,
+    "diagnostic_mentions": 331,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 170,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 222,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000367_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000367_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch347.jsonl",
+    "records": 3451,
+    "rotor_mentions": 281,
+    "self_judge_passes": 7,
+    "support_mentions": 435,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 152,
+    "visual_mentions": 546,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ffrf_interface_rotor_spring_support_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch346.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch346.jsonl",
+  "mix": {
+    "body_mentions": 369,
+    "changed_records": 7,
+    "constant_mentions": 300,
+    "diagnostic_mentions": 331,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 170,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 222,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000367_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000367_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch347.jsonl",
+    "records": 3580,
+    "rotor_mentions": 281,
+    "self_judge_passes": 7,
+    "support_mentions": 435,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 152,
+    "visual_mentions": 546,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_test2.py",
+          "FFRF interface rotor mesh, spring-damper support, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, support, shaft_length, disc_z, unbalance, spring diagnostics, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000367_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_test2.py",
+          "FFRF interface rotor mesh, spring-damper support, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, support, shaft_length, disc_z, unbalance, spring diagnostics, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000367_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_test2.py",
+          "FFRF interface rotor mesh, spring-damper support, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, support, shaft_length, disc_z, unbalance, spring diagnostics, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000367_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7da8bf8c9451ff16e6b26d52bb4a5fa88ba49b85a8495065b694d5e2a797d516"
+      ],
+      "python_hashes_before": [
+        "fb1389839c01c469e8a988b9a767a75ecd94226f4bb36d3b4a0f75cb2202b31b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_test2.py",
+          "FFRF interface rotor mesh, spring-damper support, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, support, shaft_length, disc_z, unbalance, spring diagnostics, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000367_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6be8e13c39d302fa037656efad4e9b5a39eec1ffd3de1468728924af007bf52a"
+      ],
+      "python_hashes_before": [
+        "fb1389839c01c469e8a988b9a767a75ecd94226f4bb36d3b4a0f75cb2202b31b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_test2.py",
+          "FFRF interface rotor mesh, spring-damper support, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, support, shaft_length, disc_z, unbalance, spring diagnostics, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000367_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "dbd5f22c6a4b8074af17ac2dc01239a0910134b4f781bad37670e84d530a3c60"
+      ],
+      "python_hashes_before": [
+        "41c83b073c7ed2e1bf64b50fdd0fb47ffdbab53216c87a8b4b7328f4d0ab60d7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_test2.py",
+          "FFRF interface rotor mesh, spring-damper support, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, support, shaft_length, disc_z, unbalance, spring diagnostics, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000367_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "22cb62c74d7cdede314a3dc56a2d5e0f023d689f964d933e9195d7213729eda4"
+      ],
+      "python_hashes_before": [
+        "dadaacad5b9b936cf283898d071684f107e6132e30ba6c012e1c1e90c48cf061"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_test2.py",
+          "FFRF interface rotor mesh, spring-damper support, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, support, shaft_length, disc_z, unbalance, spring diagnostics, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000367_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ffrf_interface_rotor_spring_support_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

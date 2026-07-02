@@ -1,0 +1,1 @@
+Can you build a tiny PyChrono slider with a real prismatic joint, a coil spring-damper, and a 1 N load so I can check the displacement headlessly?

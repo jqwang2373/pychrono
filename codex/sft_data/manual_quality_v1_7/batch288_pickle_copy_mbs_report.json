@@ -1,0 +1,208 @@
+{
+  "batch": "batch288_pickle_copy_mbs",
+  "broad": {
+    "changed_records": 7,
+    "copy_mentions": 262,
+    "diagnostic_mentions": 183,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "file_label_mentions": 154,
+    "joint_mentions": 169,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000288_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000288_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch288.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "state_mentions": 663,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 135,
+    "visual_mentions": 252,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/pickle_copy_mbs_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch287.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch287.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "copy_mentions": 262,
+    "diagnostic_mentions": 183,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "file_label_mentions": 154,
+    "joint_mentions": 169,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000288_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000288_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch288.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "state_mentions": 663,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 135,
+    "visual_mentions": 252,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pickle_copy_mbs.py",
+          "pickle/HDF5 copy replay, rail, prismatic base, revolute arm, hinge/tip markers, and save-load flow arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base/hinge/tip state, arm angle and length, slider travel, guide error, file-label, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000288_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pickle_copy_mbs.py",
+          "pickle/HDF5 copy replay, rail, prismatic base, revolute arm, hinge/tip markers, and save-load flow arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base/hinge/tip state, arm angle and length, slider travel, guide error, file-label, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000288_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pickle_copy_mbs.py",
+          "pickle/HDF5 copy replay, rail, prismatic base, revolute arm, hinge/tip markers, and save-load flow arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base/hinge/tip state, arm angle and length, slider travel, guide error, file-label, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000288_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c5e6627bdfa2618080a8e0e50cb7c6e76db124633860e384d7f648cf450488d2"
+      ],
+      "python_hashes_before": [
+        "d8bd21447f3f49a1349958da5a057af14d4c2706c5bb050014dc07e715f18191"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pickle_copy_mbs.py",
+          "pickle/HDF5 copy replay, rail, prismatic base, revolute arm, hinge/tip markers, and save-load flow arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base/hinge/tip state, arm angle and length, slider travel, guide error, file-label, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000288_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "87ef0251bbc37d8bc6e3b89e016239128b8578e9bf59b858214f204d78ced124"
+      ],
+      "python_hashes_before": [
+        "d8bd21447f3f49a1349958da5a057af14d4c2706c5bb050014dc07e715f18191"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pickle_copy_mbs.py",
+          "pickle/HDF5 copy replay, rail, prismatic base, revolute arm, hinge/tip markers, and save-load flow arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base/hinge/tip state, arm angle and length, slider travel, guide error, file-label, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000288_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "4433e0b3e85026e399dc74e10458d6b31c4e0524c83f5f7682da9fbfbaf0d37b"
+      ],
+      "python_hashes_before": [
+        "3cfb0418b0d25421375719e414d43c006daadd1c888acf3bc8eff01e9173bda7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pickle_copy_mbs.py",
+          "pickle/HDF5 copy replay, rail, prismatic base, revolute arm, hinge/tip markers, and save-load flow arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base/hinge/tip state, arm angle and length, slider travel, guide error, file-label, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000288_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b1ddd32317076720313dddb8da621322294f9bb6c93956192c9a2778ceffdc0b"
+      ],
+      "python_hashes_before": [
+        "7a3aa5198f83ad4d4d75fd884097c8e939c2367dd3cc399e95cb352488e18754"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pickle_copy_mbs.py",
+          "pickle/HDF5 copy replay, rail, prismatic base, revolute arm, hinge/tip markers, and save-load flow arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base/hinge/tip state, arm angle and length, slider travel, guide error, file-label, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000288_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/pickle_copy_mbs_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

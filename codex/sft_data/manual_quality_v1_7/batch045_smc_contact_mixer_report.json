@@ -1,0 +1,326 @@
+{
+  "broad": {
+    "bullet_mentions": 38,
+    "changed_records": 7,
+    "contact_mentions": 73,
+    "diagnostic_mentions": 196,
+    "easy_box_mentions": 58,
+    "easy_sphere_mentions": 23,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_norm_mentions": 82,
+    "item_count_mentions": 28,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motor_mentions": 50,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch045.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "smc_material_mentions": 61,
+    "speed_function_mentions": 38,
+    "system_mentions": 43,
+    "template_residue_mentions": 0,
+    "theta_dot_mentions": 31,
+    "visual_mentions": 212,
+    "wall_shape_mentions": 31,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "bullet_mentions": 38,
+    "changed_records": 7,
+    "contact_mentions": 73,
+    "diagnostic_mentions": 196,
+    "easy_box_mentions": 58,
+    "easy_sphere_mentions": 23,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_norm_mentions": 82,
+    "item_count_mentions": 28,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motor_mentions": 50,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch045.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "smc_material_mentions": 61,
+    "speed_function_mentions": 38,
+    "system_mentions": 43,
+    "template_residue_mentions": 0,
+    "theta_dot_mentions": 31,
+    "visual_mentions": 212,
+    "wall_shape_mentions": 31,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "2367a67b6df5d03e3048fe404477c843f6e66987",
+      "assistant_hash_before": "b0068f6bb0176f735d4f6d4c0b17cf1d234f9689",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemSMC and ChContactMaterialSMC consistently for smooth contact",
+          "represents the fixed boundary as five real collision walls with matching visual walls",
+          "uses ChBodyEasyBox for a visible colliding mixer paddle rather than a visual-only proxy",
+          "drives the paddle with ChLinkMotorRotationSpeed and ChFunctionConst(pi/2)",
+          "keeps all falling spheres and boxes visible and collision-enabled",
+          "checks contacts, max_contacts, motor speed, mixer contact force, item height, and average speed in no-vis mode",
+          "removes unrelated restitution, driver-follow-error, and placeholder API-sketch residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000045_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "b283186429a1d607510723dbd33c22a8be0f9454",
+      "assistant_hash_before": "a755ab3acc7433295b327c5fcdee9ecc5f6a25a3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemSMC and ChContactMaterialSMC consistently for smooth contact",
+          "represents the fixed boundary as five real collision walls with matching visual walls",
+          "uses ChBodyEasyBox for a visible colliding mixer paddle rather than a visual-only proxy",
+          "drives the paddle with ChLinkMotorRotationSpeed and ChFunctionConst(pi/2)",
+          "keeps all falling spheres and boxes visible and collision-enabled",
+          "checks contacts, max_contacts, motor speed, mixer contact force, item height, and average speed in no-vis mode",
+          "removes unrelated restitution, driver-follow-error, and placeholder API-sketch residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000045_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "64f6972f8671c42e89c56f2d7e590eb10241218e",
+      "assistant_hash_before": "1778990510e7deca6087aede2ac85f657677993a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemSMC and ChContactMaterialSMC consistently for smooth contact",
+          "represents the fixed boundary as five real collision walls with matching visual walls",
+          "uses ChBodyEasyBox for a visible colliding mixer paddle rather than a visual-only proxy",
+          "drives the paddle with ChLinkMotorRotationSpeed and ChFunctionConst(pi/2)",
+          "keeps all falling spheres and boxes visible and collision-enabled",
+          "checks contacts, max_contacts, motor speed, mixer contact force, item height, and average speed in no-vis mode",
+          "removes unrelated restitution, driver-follow-error, and placeholder API-sketch residue",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000045_03_nl2api_weak",
+      "python_hashes_after": [
+        "7e3b980d486aa04e65ee8de1d2a69105341cac89"
+      ],
+      "python_hashes_before": [
+        "fa207363c4e660984b044113f6763841d319c983"
+      ]
+    },
+    {
+      "assistant_hash_after": "735131f7e46c4de5152ba0e754ddac2b4f8661c7",
+      "assistant_hash_before": "4ab361cbea69fc83d37aac4a021cb7cdc9e996f7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemSMC and ChContactMaterialSMC consistently for smooth contact",
+          "represents the fixed boundary as five real collision walls with matching visual walls",
+          "uses ChBodyEasyBox for a visible colliding mixer paddle rather than a visual-only proxy",
+          "drives the paddle with ChLinkMotorRotationSpeed and ChFunctionConst(pi/2)",
+          "keeps all falling spheres and boxes visible and collision-enabled",
+          "checks contacts, max_contacts, motor speed, mixer contact force, item height, and average speed in no-vis mode",
+          "removes unrelated restitution, driver-follow-error, and placeholder API-sketch residue",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000045_04_nl2api_precise",
+      "python_hashes_after": [
+        "7e3b980d486aa04e65ee8de1d2a69105341cac89"
+      ],
+      "python_hashes_before": [
+        "fa207363c4e660984b044113f6763841d319c983"
+      ]
+    },
+    {
+      "assistant_hash_after": "fdd3be794f81ef30265a4ad7deead2fbf237a0e5",
+      "assistant_hash_before": "d8b8693fea0f0c534fbaa82aec84c77510beb0ed",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemSMC and ChContactMaterialSMC consistently for smooth contact",
+          "represents the fixed boundary as five real collision walls with matching visual walls",
+          "uses ChBodyEasyBox for a visible colliding mixer paddle rather than a visual-only proxy",
+          "drives the paddle with ChLinkMotorRotationSpeed and ChFunctionConst(pi/2)",
+          "keeps all falling spheres and boxes visible and collision-enabled",
+          "checks contacts, max_contacts, motor speed, mixer contact force, item height, and average speed in no-vis mode",
+          "removes unrelated restitution, driver-follow-error, and placeholder API-sketch residue",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000045_05_nl2code_weak",
+      "python_hashes_after": [
+        "2456d92c81b0b5b81e8baee14bcb09afc9ec7fa2"
+      ],
+      "python_hashes_before": [
+        "2456d92c81b0b5b81e8baee14bcb09afc9ec7fa2"
+      ]
+    },
+    {
+      "assistant_hash_after": "56291f4782a8aaac32a0813f532b65e3c3a6ff8c",
+      "assistant_hash_before": "4e9b337ea33cd911b22e97b17274a43efc1e8d4e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemSMC and ChContactMaterialSMC consistently for smooth contact",
+          "represents the fixed boundary as five real collision walls with matching visual walls",
+          "uses ChBodyEasyBox for a visible colliding mixer paddle rather than a visual-only proxy",
+          "drives the paddle with ChLinkMotorRotationSpeed and ChFunctionConst(pi/2)",
+          "keeps all falling spheres and boxes visible and collision-enabled",
+          "checks contacts, max_contacts, motor speed, mixer contact force, item height, and average speed in no-vis mode",
+          "removes unrelated restitution, driver-follow-error, and placeholder API-sketch residue",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000045_06_nl2code_precise",
+      "python_hashes_after": [
+        "a11bb4efa61b90f3cecf4c35169fc66f021cf203"
+      ],
+      "python_hashes_before": [
+        "a11bb4efa61b90f3cecf4c35169fc66f021cf203"
+      ]
+    },
+    {
+      "assistant_hash_after": "5251c42a6883525646ffa72a8934ad209d37c16e",
+      "assistant_hash_before": "0678350fdba600b52099c5b0ea1aced267297a3f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemSMC and ChContactMaterialSMC consistently for smooth contact",
+          "represents the fixed boundary as five real collision walls with matching visual walls",
+          "uses ChBodyEasyBox for a visible colliding mixer paddle rather than a visual-only proxy",
+          "drives the paddle with ChLinkMotorRotationSpeed and ChFunctionConst(pi/2)",
+          "keeps all falling spheres and boxes visible and collision-enabled",
+          "checks contacts, max_contacts, motor speed, mixer contact force, item height, and average speed in no-vis mode",
+          "removes unrelated restitution, driver-follow-error, and placeholder API-sketch residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000045_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000045_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000045_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000045_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000045_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000045_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000045_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000045_07_repair_mixed"
+  ]
+}

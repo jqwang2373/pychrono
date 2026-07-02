@@ -1,0 +1,206 @@
+{
+  "batch": "batch244_four_link_revolute_pendulum_chain",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 143,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "four_link_mentions": 36,
+    "gap_mentions": 94,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000244_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000244_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch244.jsonl",
+    "records": 3451,
+    "revolute_mentions": 86,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tip_mentions": 324,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 98,
+    "visual_mentions": 102,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/four_link_pendulum_chain_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch243.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch243.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 143,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "four_link_mentions": 36,
+    "gap_mentions": 94,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000244_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000244_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch244.jsonl",
+    "records": 3580,
+    "revolute_mentions": 86,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tip_mentions": 324,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 98,
+    "visual_mentions": 102,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/four_link_pendulum_chain.py",
+          "four-link revolute pendulum topology preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, angle, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000244_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/four_link_pendulum_chain.py",
+          "four-link revolute pendulum topology preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, angle, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000244_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/four_link_pendulum_chain.py",
+          "four-link revolute pendulum topology preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, angle, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000244_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0c06397581af69ac4a07933dea4f2ce6815b56fb64532b57d9acbfdc85d7b356"
+      ],
+      "python_hashes_before": [
+        "0d08e9ce2e1ec596b76c3bab63cd7afed3b1608bdddf518e4ad0c86072554421"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/four_link_pendulum_chain.py",
+          "four-link revolute pendulum topology preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, angle, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000244_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b1c4d9d3d917fb906e0bdd7144b91d4a974d27129e5176ce882cea68776fba9d"
+      ],
+      "python_hashes_before": [
+        "0d08e9ce2e1ec596b76c3bab63cd7afed3b1608bdddf518e4ad0c86072554421"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/four_link_pendulum_chain.py",
+          "four-link revolute pendulum topology preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, angle, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000244_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "455bf5118c72717a06edff43bbfe6b6be2c2cac0a334b6f94d101ab0b43c352a"
+      ],
+      "python_hashes_before": [
+        "a44b9ab543afab19661210c44192fa093c956e7d1ce3f09eb2398deb5f7c2a2b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/four_link_pendulum_chain.py",
+          "four-link revolute pendulum topology preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, angle, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000244_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "db1a99a491d328362c9a349d26dae01ab100c15b37c15d95ebbccba2c97dde82"
+      ],
+      "python_hashes_before": [
+        "73dec7a41eed234c86aa1436482eb08e0f7cf8a057ab612b34ecd3de0e881f19"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/four_link_pendulum_chain.py",
+          "four-link revolute pendulum topology preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, angle, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000244_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/four_link_pendulum_chain_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

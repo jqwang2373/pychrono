@@ -1,0 +1,204 @@
+{
+  "batch": "batch184_right_angle_frame_static_replay",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 216,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "frame_mentions": 178,
+    "load_mentions": 102,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000184_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000184_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch184.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 109,
+    "visual_mentions": 206,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/right_angle_frame_replay_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch183.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch183.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 216,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "frame_mentions": 178,
+    "load_mentions": 102,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000184_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000184_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch184.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 109,
+    "visual_mentions": 206,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/right_angle_frame.py",
+          "right-angle frame load replay and displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for visible segment and node bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000184_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/right_angle_frame.py",
+          "right-angle frame load replay and displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for visible segment and node bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000184_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/right_angle_frame.py",
+          "right-angle frame load replay and displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for visible segment and node bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000184_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8578d96331b6d97cb0a6b768f0bae7a0130543e3a0a6bfff69273a13dec4fc60"
+      ],
+      "python_hashes_before": [
+        "113d7cb8fed471b8fa1ad51336f4995a2929ad97b1fb44ed930a354a15b5319a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/right_angle_frame.py",
+          "right-angle frame load replay and displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for visible segment and node bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000184_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e6de13d719a9e753b08ee8be3b4b313e0c900e3a7f2dc91f792e7fa538bbc009"
+      ],
+      "python_hashes_before": [
+        "113d7cb8fed471b8fa1ad51336f4995a2929ad97b1fb44ed930a354a15b5319a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/right_angle_frame.py",
+          "right-angle frame load replay and displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for visible segment and node bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000184_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f3a58b06e5b000beec0d7ab100b4220904ead1807eb7d78360d7b2897677436c"
+      ],
+      "python_hashes_before": [
+        "93a1929f0ed6ca470cca3d5c6af27f8529d0a41ea3c49e53fe00d8e6a4ce6571"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/right_angle_frame.py",
+          "right-angle frame load replay and displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for visible segment and node bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000184_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8acff17719ef75ab99d7a87a95781d696fc7fbb00044660082a973ce91c57525"
+      ],
+      "python_hashes_before": [
+        "69b39941a33a6f3b9f2010990a4e50776e4e21413e749e9efdfefb4585d0bb75"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/right_angle_frame.py",
+          "right-angle frame load replay and displacement diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for visible segment and node bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000184_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/right_angle_frame_replay_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

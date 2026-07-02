@@ -1,0 +1,201 @@
+{
+  "batch": "batch159_closed_loop_bricard_linkage",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 295,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "loop_mentions": 92,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000159_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000159_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch159.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 79,
+    "visual_mentions": 74,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch158.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch158.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 295,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "loop_mentions": 92,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000159_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000159_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch159.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 79,
+    "visual_mentions": 74,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bricard_mechanism.py",
+          "six-revolute closed-loop Bricard-style linkage preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000159_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bricard_mechanism.py",
+          "six-revolute closed-loop Bricard-style linkage preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000159_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bricard_mechanism.py",
+          "six-revolute closed-loop Bricard-style linkage preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000159_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9549e18c7c6552a1cb8ff4ffa6b421d3b572f4802ff05f384bf30c69cf747a42"
+      ],
+      "python_hashes_before": [
+        "2227610e95dec8e15825a809d3a7b400b8b4efb0692f6dbdf223dee54fe542d9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bricard_mechanism.py",
+          "six-revolute closed-loop Bricard-style linkage preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000159_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4d4567cbbdbff3f66c95daa6a0ba4a8950b287b8a13b36b6022ef8f1ab35071d"
+      ],
+      "python_hashes_before": [
+        "2227610e95dec8e15825a809d3a7b400b8b4efb0692f6dbdf223dee54fe542d9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bricard_mechanism.py",
+          "six-revolute closed-loop Bricard-style linkage preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000159_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f8ef36d72556b08290f64083153716ceaa0b38649d2db96027c48c96129d2058"
+      ],
+      "python_hashes_before": [
+        "70e10421d8c96402bdda6d8d5682b828ebd82d53d950dc333890d4ac17096755"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bricard_mechanism.py",
+          "six-revolute closed-loop Bricard-style linkage preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000159_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "77cb863ae9b8678f6415448e1badfa588ccfc72fb045691376cef13c0e8eb47b"
+      ],
+      "python_hashes_before": [
+        "24cae3e3795e680b0fa2c1d5e18ae45e6c78c35c912509436c11ed2efb85d61d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/bricard_mechanism.py",
+          "six-revolute closed-loop Bricard-style linkage preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000159_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/bricard_closed_loop_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

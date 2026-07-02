@@ -1,0 +1,315 @@
+{
+  "broad": {
+    "add_callback_mentions": 61,
+    "body_box_mentions": 28,
+    "bullet_mentions": 32,
+    "changed_records": 7,
+    "composite_material_mentions": 35,
+    "constraint_offset_mentions": 31,
+    "diagnostic_mentions": 78,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "friction_rule_mentions": 46,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 24,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch041.jsonl",
+    "records": 3451,
+    "report_callback_mentions": 80,
+    "self_judge_passes": 7,
+    "speed_position_mentions": 47,
+    "system_mentions": 22,
+    "template_residue_mentions": 0,
+    "visual_mentions": 124,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "add_callback_mentions": 61,
+    "body_box_mentions": 28,
+    "bullet_mentions": 32,
+    "changed_records": 7,
+    "composite_material_mentions": 35,
+    "constraint_offset_mentions": 31,
+    "diagnostic_mentions": 78,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "friction_rule_mentions": 46,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 24,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch041.jsonl",
+    "records": 3580,
+    "report_callback_mentions": 80,
+    "self_judge_passes": 7,
+    "speed_position_mentions": 47,
+    "system_mentions": 22,
+    "template_residue_mentions": 0,
+    "visual_mentions": 124,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "e15c8210fbd4c34750c51a13ba4dc15c8caf96d1",
+      "assistant_hash_before": "8e2ba7fe94e71deec2e0b890aa22cf49c79915c9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses NSC/Bullet contact consistently and avoids mixed smooth-contact template wording",
+          "models the friction change through AddContactCallback and ChContactMaterialCompositeNSC",
+          "uses the current ReportContactCallback signature with constraint_offset",
+          "requires visible shapes for the floor and both physical box bodies",
+          "checks both callback branch counts and ReportAllContacts force summaries",
+          "removes template residue such as plus-count placeholders and restitution-only wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000041_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "78116c57e484fc23d2da3989337b6badb3240a54",
+      "assistant_hash_before": "aaf9a8150cf62ab38c32b0d55396f91b8a17f926",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses NSC/Bullet contact consistently and avoids mixed smooth-contact template wording",
+          "models the friction change through AddContactCallback and ChContactMaterialCompositeNSC",
+          "uses the current ReportContactCallback signature with constraint_offset",
+          "requires visible shapes for the floor and both physical box bodies",
+          "checks both callback branch counts and ReportAllContacts force summaries",
+          "removes template residue such as plus-count placeholders and restitution-only wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000041_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "f912e4654ed1179badd30d64fe7ca81ca9e86e85",
+      "assistant_hash_before": "09ffd4321846b8ad659a495de817b34f4d6f874f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses NSC/Bullet contact consistently and avoids mixed smooth-contact template wording",
+          "models the friction change through AddContactCallback and ChContactMaterialCompositeNSC",
+          "uses the current ReportContactCallback signature with constraint_offset",
+          "requires visible shapes for the floor and both physical box bodies",
+          "checks both callback branch counts and ReportAllContacts force summaries",
+          "removes template residue such as plus-count placeholders and restitution-only wording",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000041_03_nl2api_weak",
+      "python_hashes_after": [
+        "8c9afa4bbfa31da37d7d76e1836c7b9cf118c02e"
+      ],
+      "python_hashes_before": [
+        "8c298ab1bc3bedf589ff2dd9ea38390f839fda48"
+      ]
+    },
+    {
+      "assistant_hash_after": "f912e4654ed1179badd30d64fe7ca81ca9e86e85",
+      "assistant_hash_before": "27ecab627e3e3446f61c3313cc3e70e89e415c95",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses NSC/Bullet contact consistently and avoids mixed smooth-contact template wording",
+          "models the friction change through AddContactCallback and ChContactMaterialCompositeNSC",
+          "uses the current ReportContactCallback signature with constraint_offset",
+          "requires visible shapes for the floor and both physical box bodies",
+          "checks both callback branch counts and ReportAllContacts force summaries",
+          "removes template residue such as plus-count placeholders and restitution-only wording",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000041_04_nl2api_precise",
+      "python_hashes_after": [
+        "8c9afa4bbfa31da37d7d76e1836c7b9cf118c02e"
+      ],
+      "python_hashes_before": [
+        "8c298ab1bc3bedf589ff2dd9ea38390f839fda48"
+      ]
+    },
+    {
+      "assistant_hash_after": "1b2cb163211c66ed873e51fe032d00dc3cfe1247",
+      "assistant_hash_before": "8f93a296c4f7c26058c18804bd9a6fc60d481bc9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses NSC/Bullet contact consistently and avoids mixed smooth-contact template wording",
+          "models the friction change through AddContactCallback and ChContactMaterialCompositeNSC",
+          "uses the current ReportContactCallback signature with constraint_offset",
+          "requires visible shapes for the floor and both physical box bodies",
+          "checks both callback branch counts and ReportAllContacts force summaries",
+          "removes template residue such as plus-count placeholders and restitution-only wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000041_05_nl2code_weak",
+      "python_hashes_after": [
+        "3643fe767a01e72eafba3da105e914b99f12c8d9"
+      ],
+      "python_hashes_before": [
+        "3643fe767a01e72eafba3da105e914b99f12c8d9"
+      ]
+    },
+    {
+      "assistant_hash_after": "5b739d6c2b5cb3d007c363f1ec1cf175f762f943",
+      "assistant_hash_before": "3761ad35375aba24a34bf7d173da22afbdc5c41c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses NSC/Bullet contact consistently and avoids mixed smooth-contact template wording",
+          "models the friction change through AddContactCallback and ChContactMaterialCompositeNSC",
+          "uses the current ReportContactCallback signature with constraint_offset",
+          "requires visible shapes for the floor and both physical box bodies",
+          "checks both callback branch counts and ReportAllContacts force summaries",
+          "removes template residue such as plus-count placeholders and restitution-only wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000041_06_nl2code_precise",
+      "python_hashes_after": [
+        "af2b8ffa6f3f69b4628a0a67b70c631873349d63"
+      ],
+      "python_hashes_before": [
+        "af2b8ffa6f3f69b4628a0a67b70c631873349d63"
+      ]
+    },
+    {
+      "assistant_hash_after": "b659af65596b5d324d1e495505f174230c4b185a",
+      "assistant_hash_before": "81c070642339b6829fda233b3ccc15175bb1dd94",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses NSC/Bullet contact consistently and avoids mixed smooth-contact template wording",
+          "models the friction change through AddContactCallback and ChContactMaterialCompositeNSC",
+          "uses the current ReportContactCallback signature with constraint_offset",
+          "requires visible shapes for the floor and both physical box bodies",
+          "checks both callback branch counts and ReportAllContacts force summaries",
+          "removes template residue such as plus-count placeholders and restitution-only wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000041_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000041_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000041_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000041_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000041_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000041_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000041_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000041_07_repair_mixed"
+  ]
+}

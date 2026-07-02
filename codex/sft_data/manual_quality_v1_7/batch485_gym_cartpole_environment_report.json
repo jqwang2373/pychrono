@@ -1,0 +1,213 @@
+{
+  "batch": "batch485_gym_cartpole_environment",
+  "broad": {
+    "api_mentions": 109,
+    "changed_records": 7,
+    "constant_mentions": 2507,
+    "cue_mentions": 129,
+    "diagnostic_mentions": 1624,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 927,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000505_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000505_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch485.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 62,
+    "visual_mentions": 720,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/gym_cartpole_environment_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch484.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch484.jsonl",
+  "mix": {
+    "api_mentions": 109,
+    "changed_records": 7,
+    "constant_mentions": 2514,
+    "cue_mentions": 129,
+    "diagnostic_mentions": 1631,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 927,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000505_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000505_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch485.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 62,
+    "visual_mentions": 720,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_gym_cartpole_env.py",
+          "Gym cart-pole constants, cart rail, cart body, pole segment, tip marker, force arrow, reward/done diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, role, stateSize, actionSpace, solver, stepUpdate, x, theta, force, reward, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000505_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_gym_cartpole_env.py",
+          "Gym cart-pole constants, cart rail, cart body, pole segment, tip marker, force arrow, reward/done diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, role, stateSize, actionSpace, solver, stepUpdate, x, theta, force, reward, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000505_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_gym_cartpole_env.py",
+          "Gym cart-pole constants, cart rail, cart body, pole segment, tip marker, force arrow, reward/done diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, role, stateSize, actionSpace, solver, stepUpdate, x, theta, force, reward, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000505_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e9d07f7c3ddcdaafc26cf5058dc96e56d70bd1fadc9d08f281cc148dcd23296f"
+      ],
+      "python_hashes_before": [
+        "f18a82389a8f713bd15b1eb8a867f889d420d5fec6346afa69e149c828aa1589"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_gym_cartpole_env.py",
+          "Gym cart-pole constants, cart rail, cart body, pole segment, tip marker, force arrow, reward/done diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, role, stateSize, actionSpace, solver, stepUpdate, x, theta, force, reward, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000505_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4a50739e6b3a4ff7c03a33f7467b5d8ae8ebfb71bb8fe9169060f6dc210098e7"
+      ],
+      "python_hashes_before": [
+        "f18a82389a8f713bd15b1eb8a867f889d420d5fec6346afa69e149c828aa1589"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_gym_cartpole_env.py",
+          "Gym cart-pole constants, cart rail, cart body, pole segment, tip marker, force arrow, reward/done diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, role, stateSize, actionSpace, solver, stepUpdate, x, theta, force, reward, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000505_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "4bcc6404bf338ac5c503106d70ed9b516faed715daf635589c0a03411e102704"
+      ],
+      "python_hashes_before": [
+        "05f7034eed9eb1503585449bae90fedca5da03040a1a8cc6c202d6f3c26185c4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_gym_cartpole_env.py",
+          "Gym cart-pole constants, cart rail, cart body, pole segment, tip marker, force arrow, reward/done diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, role, stateSize, actionSpace, solver, stepUpdate, x, theta, force, reward, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000505_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8c46a9f2f3ed49ed1c8f0b4f1587beca42cf583fc31722daad818adcda024e5e"
+      ],
+      "python_hashes_before": [
+        "542468fe96039e7ce3e33d4304c62de651613799e934c42aa0166f102d128acf"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_gym_cartpole_env.py",
+          "Gym cart-pole constants, cart rail, cart body, pole segment, tip marker, force arrow, reward/done diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, role, stateSize, actionSpace, solver, stepUpdate, x, theta, force, reward, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000505_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/gym_cartpole_environment_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

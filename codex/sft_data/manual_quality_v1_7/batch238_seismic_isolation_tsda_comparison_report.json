@@ -1,0 +1,206 @@
+{
+  "batch": "batch238_seismic_isolation_tsda_comparison",
+  "broad": {
+    "base_motion_mentions": 128,
+    "changed_records": 7,
+    "diagnostic_mentions": 81,
+    "drift_mentions": 289,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 175,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000238_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000238_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch238.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tsda_mentions": 123,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 110,
+    "visual_mentions": 175,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/seismic_isolation_pair_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch237.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch237.jsonl",
+  "mix": {
+    "base_motion_mentions": 128,
+    "changed_records": 7,
+    "diagnostic_mentions": 81,
+    "drift_mentions": 289,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 175,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000238_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000238_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch238.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tsda_mentions": 123,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 110,
+    "visual_mentions": 175,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/seismic_isolation.py",
+          "sine-driven two-base TSDA isolation comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base, drift, force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000238_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/seismic_isolation.py",
+          "sine-driven two-base TSDA isolation comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base, drift, force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000238_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/seismic_isolation.py",
+          "sine-driven two-base TSDA isolation comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base, drift, force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000238_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "384cd2c2add6563750129cd00cdcb39ad9f4aa09f50edd56c40f3867a377a909"
+      ],
+      "python_hashes_before": [
+        "ae91553b98b676f04b3a22c616b9c22ca3ecba31b2ea2a338d039a20a9ac218f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/seismic_isolation.py",
+          "sine-driven two-base TSDA isolation comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base, drift, force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000238_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "dfd2a0374e8f98d06df3280a31b02b59c70b9a82b4c0e63024836be96055e8d4"
+      ],
+      "python_hashes_before": [
+        "ae91553b98b676f04b3a22c616b9c22ca3ecba31b2ea2a338d039a20a9ac218f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/seismic_isolation.py",
+          "sine-driven two-base TSDA isolation comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base, drift, force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000238_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "fa4c187b0c85875d34e9f42e34921c55f500c9efef0d341e23db6ced10a89d59"
+      ],
+      "python_hashes_before": [
+        "439a6e653d4d23be2f7e898de3a94205474c41b049dbac06de6540a099fca172"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/seismic_isolation.py",
+          "sine-driven two-base TSDA isolation comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base, drift, force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000238_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0346b0ac95859597965c16fd0b7c10d12f10db0e3f148472be4f979a04285e4a"
+      ],
+      "python_hashes_before": [
+        "62d44101bfcdc96e48ba6dc099b3d6e901eace5885dd287334692ee00596a7e2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/seismic_isolation.py",
+          "sine-driven two-base TSDA isolation comparison preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "base, drift, force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000238_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/seismic_isolation_pair_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

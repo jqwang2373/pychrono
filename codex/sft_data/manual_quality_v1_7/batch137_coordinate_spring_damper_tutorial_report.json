@@ -1,0 +1,295 @@
+{
+  "batch": "batch137_coordinate_spring_damper_tutorial",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 153,
+    "exact_mentions": 178,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000137_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000137_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch137.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 127,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 93,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch136.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch136.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 153,
+    "exact_mentions": 178,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000137_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000137_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch137.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 127,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 93,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "44cc82c5d604f861758dbb1cdab236534890a7b6",
+      "assistant_hash_before": "8c8ad21c6bb16973f89356407e6eb65b89ac7e12",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono coordinate spring-damper tutorial",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, and ChVisualSystemIrrlicht correctly",
+          "uses a real prismatic guide and TSDA spring-damper rather than replaying the analytic solution",
+          "keeps the guided mass, anchor marker, rail, and spring coil visible",
+          "checks exact oscillator displacement/velocity, spring force, force delta, y/z drift, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic coordinate cue wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000137_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "4af1ce84e08ca9d11cf31285db16c6f3f39db1a4",
+      "assistant_hash_before": "c00ea6409d0a757ac36f71194b0d437d04489b98",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono coordinate spring-damper tutorial",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, and ChVisualSystemIrrlicht correctly",
+          "uses a real prismatic guide and TSDA spring-damper rather than replaying the analytic solution",
+          "keeps the guided mass, anchor marker, rail, and spring coil visible",
+          "checks exact oscillator displacement/velocity, spring force, force delta, y/z drift, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic coordinate cue wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000137_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "23593f7d9afc3428ce11c1944f776c39d140b3ee",
+      "assistant_hash_before": "f5a04614508e68a66a9820c47ef4f8b503557e60",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono coordinate spring-damper tutorial",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, and ChVisualSystemIrrlicht correctly",
+          "uses a real prismatic guide and TSDA spring-damper rather than replaying the analytic solution",
+          "keeps the guided mass, anchor marker, rail, and spring coil visible",
+          "checks exact oscillator displacement/velocity, spring force, force delta, y/z drift, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic coordinate cue wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000137_03_nl2api_weak",
+      "python_hashes_after": [
+        "0b67235ed690176f02db98a74d36943f5f4ca01c"
+      ],
+      "python_hashes_before": [
+        "5cf662422f0a6b4ed28c5c5e2da5256acff0ece6"
+      ]
+    },
+    {
+      "assistant_hash_after": "49ffaa82151517ab833c4ac3c04df550697dbfdc",
+      "assistant_hash_before": "c9c72e8c14722b9e40318f2a63c8e49adccf9650",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono coordinate spring-damper tutorial",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, and ChVisualSystemIrrlicht correctly",
+          "uses a real prismatic guide and TSDA spring-damper rather than replaying the analytic solution",
+          "keeps the guided mass, anchor marker, rail, and spring coil visible",
+          "checks exact oscillator displacement/velocity, spring force, force delta, y/z drift, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic coordinate cue wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000137_04_nl2api_precise",
+      "python_hashes_after": [
+        "0b67235ed690176f02db98a74d36943f5f4ca01c"
+      ],
+      "python_hashes_before": [
+        "5cf662422f0a6b4ed28c5c5e2da5256acff0ece6"
+      ]
+    },
+    {
+      "assistant_hash_after": "596414a15a72c8dea24d765171b065779d5dd7d5",
+      "assistant_hash_before": "92e18d6d6e82bae43910cd3ffd393299d1fa3007",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono coordinate spring-damper tutorial",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, and ChVisualSystemIrrlicht correctly",
+          "uses a real prismatic guide and TSDA spring-damper rather than replaying the analytic solution",
+          "keeps the guided mass, anchor marker, rail, and spring coil visible",
+          "checks exact oscillator displacement/velocity, spring force, force delta, y/z drift, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic coordinate cue wording, and placeholder NL2API sketches",
+          "the runnable code exposes exact-solution and TSDA force diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000137_05_nl2code_weak",
+      "python_hashes_after": [
+        "8dbc639bab687769c6e10776b2a0d74671b52b6e"
+      ],
+      "python_hashes_before": [
+        "189a8d9347b001370d1ef5675fb797d7a9dfe96f"
+      ]
+    },
+    {
+      "assistant_hash_after": "aef27a1b2c6ced75136d01a7c23de2f0e6321fbc",
+      "assistant_hash_before": "b9e2380104a1122231a1a5a3ec03e2220854c3ff",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono coordinate spring-damper tutorial",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, and ChVisualSystemIrrlicht correctly",
+          "uses a real prismatic guide and TSDA spring-damper rather than replaying the analytic solution",
+          "keeps the guided mass, anchor marker, rail, and spring coil visible",
+          "checks exact oscillator displacement/velocity, spring force, force delta, y/z drift, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic coordinate cue wording, and placeholder NL2API sketches",
+          "the runnable code exposes exact-solution and TSDA force diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000137_06_nl2code_precise",
+      "python_hashes_after": [
+        "4f6c83cef31a49abb0833c3cc6b6d4f3cb2922bb"
+      ],
+      "python_hashes_before": [
+        "363ad645a0f128b755db0c502bde0f26425e05e6"
+      ]
+    },
+    {
+      "assistant_hash_after": "8a2acbff356a066d2efeb7f8425e642e27cc35ae",
+      "assistant_hash_before": "3ff990c818490c5ad1d699f4f59477087faa7aae",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono coordinate spring-damper tutorial",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, and ChVisualSystemIrrlicht correctly",
+          "uses a real prismatic guide and TSDA spring-damper rather than replaying the analytic solution",
+          "keeps the guided mass, anchor marker, rail, and spring coil visible",
+          "checks exact oscillator displacement/velocity, spring force, force delta, y/z drift, counts, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic coordinate cue wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000137_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

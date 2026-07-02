@@ -1,0 +1,204 @@
+{
+  "batch": "batch232_bushing_with_hanging_weight",
+  "broad": {
+    "bushing_mentions": 142,
+    "changed_records": 7,
+    "diagnostic_mentions": 157,
+    "distance_mentions": 271,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "matrix_mentions": 62,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000232_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000232_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch232.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 103,
+    "visual_mentions": 91,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/bushing_hanging_weight_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch231.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch231.jsonl",
+  "mix": {
+    "bushing_mentions": 142,
+    "changed_records": 7,
+    "diagnostic_mentions": 157,
+    "distance_mentions": 271,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 17,
+    "manual_batch_records": 7,
+    "matrix_mentions": 62,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000232_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000232_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch232.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 103,
+    "visual_mentions": 91,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/link_bushing.py",
+          "6D ChLinkBushing matrices, ChLinkDistance load connector, and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, displacement, matrix-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000232_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/link_bushing.py",
+          "6D ChLinkBushing matrices, ChLinkDistance load connector, and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, displacement, matrix-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000232_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/link_bushing.py",
+          "6D ChLinkBushing matrices, ChLinkDistance load connector, and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, displacement, matrix-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000232_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9ace997238f08e92ec156a1fff8f99a3e0fa52f9bc05fd031653a57d5e6becad"
+      ],
+      "python_hashes_before": [
+        "9b9db807b7bf6047549d2f4eeffa2b4cfc5b060aff64921236a2e29dc7119e48"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/link_bushing.py",
+          "6D ChLinkBushing matrices, ChLinkDistance load connector, and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, displacement, matrix-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000232_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "01dd89312fecf5addde841d46df2b68d9662cd6476297c12b4aba130183fc513"
+      ],
+      "python_hashes_before": [
+        "9b9db807b7bf6047549d2f4eeffa2b4cfc5b060aff64921236a2e29dc7119e48"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/link_bushing.py",
+          "6D ChLinkBushing matrices, ChLinkDistance load connector, and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, displacement, matrix-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000232_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "41da5458e829f427a3385345874a9e36e17ff3584fea0a5574aeacbd3e287b15"
+      ],
+      "python_hashes_before": [
+        "0ac1ade4077a5fd6afd555effb4df609d7e6b6c0f620ddb7b5923ae2d1620af6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/link_bushing.py",
+          "6D ChLinkBushing matrices, ChLinkDistance load connector, and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, displacement, matrix-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000232_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9c2fcbdc1fa2ab0729eed18335f7ecaa244598acf1e3326661cf726c0a9dc70c"
+      ],
+      "python_hashes_before": [
+        "61f2b0b45fb28045f95b3c06d21b775c2b24ec0ad7dcf6f5f41af9849cd7c9f6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/link_bushing.py",
+          "6D ChLinkBushing matrices, ChLinkDistance load connector, and mutable segment visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "distance, displacement, matrix-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000232_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/bushing_hanging_weight_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

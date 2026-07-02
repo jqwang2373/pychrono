@@ -1,0 +1,306 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 132,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "motor_mentions": 184,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch067.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "soil_mentions": 73,
+    "system_mentions": 71,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 195,
+    "visual_mentions": 141,
+    "wheel_mentions": 131,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 132,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "motor_mentions": 184,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch067.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "soil_mentions": 73,
+    "system_mentions": 71,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 195,
+    "visual_mentions": 141,
+    "wheel_mentions": 131,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "9cff624e678c69895bcd195ae35c2ddb226e3313",
+      "assistant_hash_before": "cc8a2c936d51f249b3bd1e5447081a01e9e7410a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local scm_singlewheel.py mechanism: ChSystemSMC, Bullet collision, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, ChCollisionShapeTriangleMesh, ChLinkMotorRotationAngle, ChFunctionRamp, SCMTerrain, SoilParametersCallback, and SetPlotType",
+          "preserves the validated binding-compatible terrain setup by avoiding the unavailable SCMTerrain.SetPlane call while keeping the SCM terrain training signal",
+          "keeps wheel visualization and collision tied to the actual tractor_wheel OBJ mesh instead of placeholder rigid bodies",
+          "keeps motor-angle evidence explicit by comparing GetMotorAngle with theta_cmd=(pi/4)t and printing motor rate and torque",
+          "checks variable soil, wheel pose, displacement, sinkage proxy, min z, max speed, motor diagnostics, terrain size/spacing, pressure plot, and wheel mesh",
+          "removes placeholder API-sketch objects, plus-count residue, generic vehicle-driver/path wording, wrong source paths, and the incorrect FEA bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000067_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "39bc1c65f255604021a1e875c27f19c4e39efede",
+      "assistant_hash_before": "314712930b6a70f4eb72a18196ed57632898237d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local scm_singlewheel.py mechanism: ChSystemSMC, Bullet collision, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, ChCollisionShapeTriangleMesh, ChLinkMotorRotationAngle, ChFunctionRamp, SCMTerrain, SoilParametersCallback, and SetPlotType",
+          "preserves the validated binding-compatible terrain setup by avoiding the unavailable SCMTerrain.SetPlane call while keeping the SCM terrain training signal",
+          "keeps wheel visualization and collision tied to the actual tractor_wheel OBJ mesh instead of placeholder rigid bodies",
+          "keeps motor-angle evidence explicit by comparing GetMotorAngle with theta_cmd=(pi/4)t and printing motor rate and torque",
+          "checks variable soil, wheel pose, displacement, sinkage proxy, min z, max speed, motor diagnostics, terrain size/spacing, pressure plot, and wheel mesh",
+          "removes placeholder API-sketch objects, plus-count residue, generic vehicle-driver/path wording, wrong source paths, and the incorrect FEA bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000067_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "9ef1fd7935553cb80a10d8a3a94838312cf9921c",
+      "assistant_hash_before": "b20f6908d393bec222d240a34614ccd4ede39e84",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local scm_singlewheel.py mechanism: ChSystemSMC, Bullet collision, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, ChCollisionShapeTriangleMesh, ChLinkMotorRotationAngle, ChFunctionRamp, SCMTerrain, SoilParametersCallback, and SetPlotType",
+          "preserves the validated binding-compatible terrain setup by avoiding the unavailable SCMTerrain.SetPlane call while keeping the SCM terrain training signal",
+          "keeps wheel visualization and collision tied to the actual tractor_wheel OBJ mesh instead of placeholder rigid bodies",
+          "keeps motor-angle evidence explicit by comparing GetMotorAngle with theta_cmd=(pi/4)t and printing motor rate and torque",
+          "checks variable soil, wheel pose, displacement, sinkage proxy, min z, max speed, motor diagnostics, terrain size/spacing, pressure plot, and wheel mesh",
+          "removes placeholder API-sketch objects, plus-count residue, generic vehicle-driver/path wording, wrong source paths, and the incorrect FEA bucket",
+          "includes a runnable PyChrono SCM single-wheel usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000067_03_nl2api_weak",
+      "python_hashes_after": [
+        "4081f02d6de499e2d64222b82f80cab25768a852"
+      ],
+      "python_hashes_before": [
+        "f2edaafa2fe1e7029cf6ee3c52d0e6c0f22c1d53"
+      ]
+    },
+    {
+      "assistant_hash_after": "c70480a7be5a704c7d4cf5b2c32ef1aab2dfad58",
+      "assistant_hash_before": "dd01d802772baa8821c34c34d61bd1007a5de02d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local scm_singlewheel.py mechanism: ChSystemSMC, Bullet collision, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, ChCollisionShapeTriangleMesh, ChLinkMotorRotationAngle, ChFunctionRamp, SCMTerrain, SoilParametersCallback, and SetPlotType",
+          "preserves the validated binding-compatible terrain setup by avoiding the unavailable SCMTerrain.SetPlane call while keeping the SCM terrain training signal",
+          "keeps wheel visualization and collision tied to the actual tractor_wheel OBJ mesh instead of placeholder rigid bodies",
+          "keeps motor-angle evidence explicit by comparing GetMotorAngle with theta_cmd=(pi/4)t and printing motor rate and torque",
+          "checks variable soil, wheel pose, displacement, sinkage proxy, min z, max speed, motor diagnostics, terrain size/spacing, pressure plot, and wheel mesh",
+          "removes placeholder API-sketch objects, plus-count residue, generic vehicle-driver/path wording, wrong source paths, and the incorrect FEA bucket",
+          "includes a runnable PyChrono SCM single-wheel usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000067_04_nl2api_precise",
+      "python_hashes_after": [
+        "4081f02d6de499e2d64222b82f80cab25768a852"
+      ],
+      "python_hashes_before": [
+        "f2edaafa2fe1e7029cf6ee3c52d0e6c0f22c1d53"
+      ]
+    },
+    {
+      "assistant_hash_after": "43505cb0201bf6eab682594d211ef93bb506268f",
+      "assistant_hash_before": "f43935c22ba8dc01ec0961e81ea71d71b126219d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local scm_singlewheel.py mechanism: ChSystemSMC, Bullet collision, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, ChCollisionShapeTriangleMesh, ChLinkMotorRotationAngle, ChFunctionRamp, SCMTerrain, SoilParametersCallback, and SetPlotType",
+          "preserves the validated binding-compatible terrain setup by avoiding the unavailable SCMTerrain.SetPlane call while keeping the SCM terrain training signal",
+          "keeps wheel visualization and collision tied to the actual tractor_wheel OBJ mesh instead of placeholder rigid bodies",
+          "keeps motor-angle evidence explicit by comparing GetMotorAngle with theta_cmd=(pi/4)t and printing motor rate and torque",
+          "checks variable soil, wheel pose, displacement, sinkage proxy, min z, max speed, motor diagnostics, terrain size/spacing, pressure plot, and wheel mesh",
+          "removes placeholder API-sketch objects, plus-count residue, generic vehicle-driver/path wording, wrong source paths, and the incorrect FEA bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000067_05_nl2code_weak",
+      "python_hashes_after": [
+        "709a1034debc83d71b71e53c4bb3fe0823f08919"
+      ],
+      "python_hashes_before": [
+        "709a1034debc83d71b71e53c4bb3fe0823f08919"
+      ]
+    },
+    {
+      "assistant_hash_after": "da4fff01ab53254e4a9109d0ef1508d4c393574f",
+      "assistant_hash_before": "5936a1bf2d4a4f31f39497579126648c6fa44c25",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local scm_singlewheel.py mechanism: ChSystemSMC, Bullet collision, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, ChCollisionShapeTriangleMesh, ChLinkMotorRotationAngle, ChFunctionRamp, SCMTerrain, SoilParametersCallback, and SetPlotType",
+          "preserves the validated binding-compatible terrain setup by avoiding the unavailable SCMTerrain.SetPlane call while keeping the SCM terrain training signal",
+          "keeps wheel visualization and collision tied to the actual tractor_wheel OBJ mesh instead of placeholder rigid bodies",
+          "keeps motor-angle evidence explicit by comparing GetMotorAngle with theta_cmd=(pi/4)t and printing motor rate and torque",
+          "checks variable soil, wheel pose, displacement, sinkage proxy, min z, max speed, motor diagnostics, terrain size/spacing, pressure plot, and wheel mesh",
+          "removes placeholder API-sketch objects, plus-count residue, generic vehicle-driver/path wording, wrong source paths, and the incorrect FEA bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000067_06_nl2code_precise",
+      "python_hashes_after": [
+        "272f5364daa1f397f102f6d5c675e12fa12c3675"
+      ],
+      "python_hashes_before": [
+        "272f5364daa1f397f102f6d5c675e12fa12c3675"
+      ]
+    },
+    {
+      "assistant_hash_after": "a0d1a476d1ec1399918579adb4a1a9889ec0b140",
+      "assistant_hash_before": "048433653d7146e4d596341bcb46a5f4a5131c2d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local scm_singlewheel.py mechanism: ChSystemSMC, Bullet collision, ChTriangleMeshConnected, ChVisualShapeTriangleMesh, ChCollisionShapeTriangleMesh, ChLinkMotorRotationAngle, ChFunctionRamp, SCMTerrain, SoilParametersCallback, and SetPlotType",
+          "preserves the validated binding-compatible terrain setup by avoiding the unavailable SCMTerrain.SetPlane call while keeping the SCM terrain training signal",
+          "keeps wheel visualization and collision tied to the actual tractor_wheel OBJ mesh instead of placeholder rigid bodies",
+          "keeps motor-angle evidence explicit by comparing GetMotorAngle with theta_cmd=(pi/4)t and printing motor rate and torque",
+          "checks variable soil, wheel pose, displacement, sinkage proxy, min z, max speed, motor diagnostics, terrain size/spacing, pressure plot, and wheel mesh",
+          "removes placeholder API-sketch objects, plus-count residue, generic vehicle-driver/path wording, wrong source paths, and the incorrect FEA bucket",
+          "focuses the repair on SetPlane compatibility while preserving motorized wheel, SCM terrain, split soil, visualization, and no-vis diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000067_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000067_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000067_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000067_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000067_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000067_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000067_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000067_07_repair_mixed"
+  ]
+}

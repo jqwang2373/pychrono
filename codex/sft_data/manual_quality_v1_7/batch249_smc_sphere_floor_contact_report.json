@@ -1,0 +1,208 @@
+{
+  "batch": "batch249_smc_sphere_floor_contact",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 495,
+    "diagnostic_mentions": 346,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 84,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000249_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000249_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch249.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "smc_mentions": 182,
+    "sphere_mentions": 209,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 97,
+    "visual_mentions": 92,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/smc_sphere_floor_contact_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch248.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch248.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 495,
+    "diagnostic_mentions": 346,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 84,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000249_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000249_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch249.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "smc_mentions": 182,
+    "sphere_mentions": 209,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 97,
+    "visual_mentions": 92,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_implicit_1.py",
+          "SMC sphere-floor contact and material parameters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, penetration, contact-counter, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000249_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_implicit_1.py",
+          "SMC sphere-floor contact and material parameters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, penetration, contact-counter, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000249_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_implicit_1.py",
+          "SMC sphere-floor contact and material parameters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, penetration, contact-counter, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000249_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5240c34a0d62515360f4f31ce8eafd54b84d0fc5a3d41c06af40e500e9a9187c"
+      ],
+      "python_hashes_before": [
+        "36898e479ee79cca1fc9ff1760cc4c3280f20976697f9015be3e38a5878aa099"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_implicit_1.py",
+          "SMC sphere-floor contact and material parameters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, penetration, contact-counter, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000249_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "80e089bd2de8d381e82ecd9fd7b21c7af37b1cb8130bade5b3595758c2f15ecd"
+      ],
+      "python_hashes_before": [
+        "36898e479ee79cca1fc9ff1760cc4c3280f20976697f9015be3e38a5878aa099"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_implicit_1.py",
+          "SMC sphere-floor contact and material parameters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, penetration, contact-counter, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000249_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "17d7e425a48ee19378a35547968295c9e80b9ac6d7c3daf1cf89a0a4b5b14ce9"
+      ],
+      "python_hashes_before": [
+        "34fab22976db9b94c9b5e61d57b6427f69131d75395b97e5de453d7bc3db1868"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_implicit_1.py",
+          "SMC sphere-floor contact and material parameters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, penetration, contact-counter, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000249_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d87c17d032c393163a72b03a9c8947eefd5d0cd83ac4d2f2a638b6d7a276e9b1"
+      ],
+      "python_hashes_before": [
+        "e920fbfe8f7d9a38d365a74ec3f6bd16708913e792928815564b8e25057717e9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_implicit_1.py",
+          "SMC sphere-floor contact and material parameters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, penetration, contact-counter, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000249_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/smc_sphere_floor_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

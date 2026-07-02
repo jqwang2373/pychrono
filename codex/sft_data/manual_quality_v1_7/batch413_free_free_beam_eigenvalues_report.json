@@ -1,0 +1,206 @@
+{
+  "batch": "batch413_free_free_beam_eigenvalues",
+  "broad": {
+    "api_mentions": 167,
+    "changed_records": 7,
+    "constant_mentions": 1438,
+    "cue_mentions": 118,
+    "diagnostic_mentions": 1273,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "fem_mentions": 848,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000433_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000433_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch413.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 82,
+    "visual_mentions": 860,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/free_free_beam_eigenvalues_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch412.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch412.jsonl",
+  "mix": {
+    "api_mentions": 167,
+    "changed_records": 7,
+    "constant_mentions": 1438,
+    "cue_mentions": 118,
+    "diagnostic_mentions": 1273,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "fem_mentions": 848,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000433_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000433_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch413.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 82,
+    "visual_mentions": 860,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_eigenvalues_test.py",
+          "free-free beam constants, bending mode curves, undeformed beam reference, and frequency comparison diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega_numerical, omega_analytical, omega_difference, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000433_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_eigenvalues_test.py",
+          "free-free beam constants, bending mode curves, undeformed beam reference, and frequency comparison diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega_numerical, omega_analytical, omega_difference, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000433_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_eigenvalues_test.py",
+          "free-free beam constants, bending mode curves, undeformed beam reference, and frequency comparison diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega_numerical, omega_analytical, omega_difference, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000433_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "64024d1eac6020e8f613aaf406770bd030615027ea47862e5e77a796d1437fed"
+      ],
+      "python_hashes_before": [
+        "08663bff9c9b0c4f565839745c18ec4a8fbabed53d7924d3661bf853579230b5"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_eigenvalues_test.py",
+          "free-free beam constants, bending mode curves, undeformed beam reference, and frequency comparison diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega_numerical, omega_analytical, omega_difference, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000433_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "20714cb6c9592aed001c71cf8650ac343da7e0d6074ff4d5884f050b3d47d2c0"
+      ],
+      "python_hashes_before": [
+        "08663bff9c9b0c4f565839745c18ec4a8fbabed53d7924d3661bf853579230b5"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_eigenvalues_test.py",
+          "free-free beam constants, bending mode curves, undeformed beam reference, and frequency comparison diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega_numerical, omega_analytical, omega_difference, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000433_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ae1a9127d24a627efea707f1d9b53603456c812c551c45e0a5501a49e0c7ebfe"
+      ],
+      "python_hashes_before": [
+        "1a4fa46d7d6fca3efe21288e2d7155932ce8caeeea05ed895907f58543819037"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_eigenvalues_test.py",
+          "free-free beam constants, bending mode curves, undeformed beam reference, and frequency comparison diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega_numerical, omega_analytical, omega_difference, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000433_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1a0960af7ab4ab6f8fef2d0c81b421ec0d3e752ed84fadf7e37f1c55734ec830"
+      ],
+      "python_hashes_before": [
+        "40e8ee1e0363152fae7a7bf0c657b9625d0b045ea89ad4e98eeb615d83af0d43"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_eigenvalues_test.py",
+          "free-free beam constants, bending mode curves, undeformed beam reference, and frequency comparison diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega_numerical, omega_analytical, omega_difference, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000433_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/free_free_beam_eigenvalues_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

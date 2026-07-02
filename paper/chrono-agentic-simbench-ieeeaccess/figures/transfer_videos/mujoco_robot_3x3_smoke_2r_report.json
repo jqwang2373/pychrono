@@ -1,0 +1,28 @@
+{
+  "output_name": "mujoco_robot_3x3_smoke_2r",
+  "frames": 12,
+  "fps": 6,
+  "step": 0.002,
+  "duration_scale": 1.15,
+  "camera_orbit_degrees": 18.0,
+  "tile_size": [
+    1812,
+    884
+  ],
+  "tiles": [
+    {
+      "key": "robot_2r_arm_dynamics",
+      "label": "2R torque arm",
+      "tag": "DYN",
+      "status": "recorded",
+      "frames": 12,
+      "duration": 2.3,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/robot_2r_arm_dynamics.py",
+      "model": null,
+      "visual_only": false,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_smoke_2r_tiles/robot_2r_arm_dynamics"
+    }
+  ],
+  "video": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_smoke_2r.avi",
+  "poster": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_smoke_2r_poster.png"
+}

@@ -1,0 +1,206 @@
+{
+  "batch": "batch429_solver_function_beam_eigenvalues",
+  "broad": {
+    "api_mentions": 157,
+    "changed_records": 7,
+    "constant_mentions": 1021,
+    "cue_mentions": 140,
+    "diagnostic_mentions": 1120,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 927,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000449_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000449_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch429.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 90,
+    "visual_mentions": 867,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/solver_function_beam_eigenvalues_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch428.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch428.jsonl",
+  "mix": {
+    "api_mentions": 157,
+    "changed_records": 7,
+    "constant_mentions": 1021,
+    "cue_mentions": 140,
+    "diagnostic_mentions": 1120,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 927,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000449_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000449_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch429.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 90,
+    "visual_mentions": 867,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solver_functions_test_eigenvalues.py",
+          "beam constants, eigenfrequency relation, max relative error, mode-shape polylines, analytical root markers, and reference beam preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega arrays, max_rel_error, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000449_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solver_functions_test_eigenvalues.py",
+          "beam constants, eigenfrequency relation, max relative error, mode-shape polylines, analytical root markers, and reference beam preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega arrays, max_rel_error, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000449_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solver_functions_test_eigenvalues.py",
+          "beam constants, eigenfrequency relation, max relative error, mode-shape polylines, analytical root markers, and reference beam preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega arrays, max_rel_error, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000449_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "3741427bebab6ffdeefa5b896fc4ca0312b813696f987434e4c8ac754d2d7ff9"
+      ],
+      "python_hashes_before": [
+        "1808fd76c570bae8701560a4830a3ca68b6cdaccb7c18127364601d36481613a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solver_functions_test_eigenvalues.py",
+          "beam constants, eigenfrequency relation, max relative error, mode-shape polylines, analytical root markers, and reference beam preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega arrays, max_rel_error, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000449_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "7b328665e1067c4fff4044017b64ba584cded6a8f0e0ff021ca621ca09b803ab"
+      ],
+      "python_hashes_before": [
+        "1808fd76c570bae8701560a4830a3ca68b6cdaccb7c18127364601d36481613a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solver_functions_test_eigenvalues.py",
+          "beam constants, eigenfrequency relation, max relative error, mode-shape polylines, analytical root markers, and reference beam preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega arrays, max_rel_error, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000449_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "870455a278f7af7b62230d96ded61e86254a8075389ba1059e6a8a55cd88e049"
+      ],
+      "python_hashes_before": [
+        "9790fe3bdda80a791b6e5bfdddf186135b33f6c5ab7346c959edee7428d26aba"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solver_functions_test_eigenvalues.py",
+          "beam constants, eigenfrequency relation, max relative error, mode-shape polylines, analytical root markers, and reference beam preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega arrays, max_rel_error, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000449_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "61310290ba14e64c2c4421976b6286e4e8a25f4113e35091fa1f754380262679"
+      ],
+      "python_hashes_before": [
+        "0755b6cbe01a25ba5cd83b6336ecc8c463f5a141adc46bcc5bbe81bc9f6bb562"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solver_functions_test_eigenvalues.py",
+          "beam constants, eigenfrequency relation, max relative error, mode-shape polylines, analytical root markers, and reference beam preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, E, rho, N_ELEMENTS, omega arrays, max_rel_error, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000449_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/solver_function_beam_eigenvalues_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

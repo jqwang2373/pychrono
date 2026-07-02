@@ -1,0 +1,292 @@
+{
+  "batch": "batch115_prismatic_mass_1d",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 160,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000115_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000115_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch115.jsonl",
+    "prismatic_mentions": 177,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 151,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch114.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch114.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 160,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000115_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000115_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch115.jsonl",
+    "prismatic_mentions": 177,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 151,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "5cdd125e3069e3f5d4a421b88dbeb0aec4f7a17c",
+      "assistant_hash_before": "f5e1fe800ec8f99d6bbea00e6e573b369a86d628",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono prismatic 1D mass constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockPrismatic, and ChVisualSystemIrrlicht correctly",
+          "uses a real x-axis prismatic joint instead of scripted kinematic playback or unconstrained spatial motion",
+          "uses the visible rail as the fixed reference body and keeps every created body visible",
+          "checks x, vx, exact_x, x error, y/z drift, speed, body/link counts, slider tag, axis, and visibility",
+          "removes generic force/torque residue, hidden ground-reference body patterns, plus-N residue, and stale source metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000115_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "0be9527fedd9e074c1447aab2607f7479791c2f4",
+      "assistant_hash_before": "3874f154860665962166eb5e81c41a78b6e5c3fa",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono prismatic 1D mass constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockPrismatic, and ChVisualSystemIrrlicht correctly",
+          "uses a real x-axis prismatic joint instead of scripted kinematic playback or unconstrained spatial motion",
+          "uses the visible rail as the fixed reference body and keeps every created body visible",
+          "checks x, vx, exact_x, x error, y/z drift, speed, body/link counts, slider tag, axis, and visibility",
+          "removes generic force/torque residue, hidden ground-reference body patterns, plus-N residue, and stale source metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000115_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "7639545879857fcbbb04ff9f67803afadea2249b",
+      "assistant_hash_before": "e961278352cf9d9e9c14dc1bcdc6fdd3f054e1eb",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono prismatic 1D mass constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockPrismatic, and ChVisualSystemIrrlicht correctly",
+          "uses a real x-axis prismatic joint instead of scripted kinematic playback or unconstrained spatial motion",
+          "uses the visible rail as the fixed reference body and keeps every created body visible",
+          "checks x, vx, exact_x, x error, y/z drift, speed, body/link counts, slider tag, axis, and visibility",
+          "removes generic force/torque residue, hidden ground-reference body patterns, plus-N residue, and stale source metadata",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000115_03_nl2api_weak",
+      "python_hashes_after": [
+        "63b1df019a16683d3157e681118123adf1b5897a"
+      ],
+      "python_hashes_before": [
+        "327d9142075d05932f3dc3f2cb0c44eb0331c18e"
+      ]
+    },
+    {
+      "assistant_hash_after": "f366f5fc0052469cb4dac67a99f6b40329534dda",
+      "assistant_hash_before": "8000ba385cb905f8ee2fd9b7189b1454bc394b0d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono prismatic 1D mass constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockPrismatic, and ChVisualSystemIrrlicht correctly",
+          "uses a real x-axis prismatic joint instead of scripted kinematic playback or unconstrained spatial motion",
+          "uses the visible rail as the fixed reference body and keeps every created body visible",
+          "checks x, vx, exact_x, x error, y/z drift, speed, body/link counts, slider tag, axis, and visibility",
+          "removes generic force/torque residue, hidden ground-reference body patterns, plus-N residue, and stale source metadata",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000115_04_nl2api_precise",
+      "python_hashes_after": [
+        "63b1df019a16683d3157e681118123adf1b5897a"
+      ],
+      "python_hashes_before": [
+        "327d9142075d05932f3dc3f2cb0c44eb0331c18e"
+      ]
+    },
+    {
+      "assistant_hash_after": "082959e727fc4455706fe5366b602e1f720bee3a",
+      "assistant_hash_before": "0a5e4828ea65bddede16e012d66318091e267bf9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono prismatic 1D mass constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockPrismatic, and ChVisualSystemIrrlicht correctly",
+          "uses a real x-axis prismatic joint instead of scripted kinematic playback or unconstrained spatial motion",
+          "uses the visible rail as the fixed reference body and keeps every created body visible",
+          "checks x, vx, exact_x, x error, y/z drift, speed, body/link counts, slider tag, axis, and visibility",
+          "removes generic force/torque residue, hidden ground-reference body patterns, plus-N residue, and stale source metadata",
+          "the runnable code exposes exact-solution and prismatic drift diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000115_05_nl2code_weak",
+      "python_hashes_after": [
+        "aa43a9c088d4df5eb088bfd8cdaacf4bbe16b101"
+      ],
+      "python_hashes_before": [
+        "04886ad0a531cd6d2fff59831dad123c3cca3a34"
+      ]
+    },
+    {
+      "assistant_hash_after": "98800a80ff76f155866a658a3b85b42855c21165",
+      "assistant_hash_before": "775214f9595f3b387827de6d8bdecded138a0aca",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono prismatic 1D mass constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockPrismatic, and ChVisualSystemIrrlicht correctly",
+          "uses a real x-axis prismatic joint instead of scripted kinematic playback or unconstrained spatial motion",
+          "uses the visible rail as the fixed reference body and keeps every created body visible",
+          "checks x, vx, exact_x, x error, y/z drift, speed, body/link counts, slider tag, axis, and visibility",
+          "removes generic force/torque residue, hidden ground-reference body patterns, plus-N residue, and stale source metadata",
+          "the runnable code exposes exact-solution and prismatic drift diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000115_06_nl2code_precise",
+      "python_hashes_after": [
+        "4828d22e17490d945fef5f1d76bf60b315b6804f"
+      ],
+      "python_hashes_before": [
+        "ab568fad33e4cd6f531b7ecef2afb0e8ca799213"
+      ]
+    },
+    {
+      "assistant_hash_after": "f90020248b9d7b53082f00d7728117755eee3c15",
+      "assistant_hash_before": "f570cc3100805246653837622aca8d7303e25a71",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono prismatic 1D mass constant-velocity baseline",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockPrismatic, and ChVisualSystemIrrlicht correctly",
+          "uses a real x-axis prismatic joint instead of scripted kinematic playback or unconstrained spatial motion",
+          "uses the visible rail as the fixed reference body and keeps every created body visible",
+          "checks x, vx, exact_x, x error, y/z drift, speed, body/link counts, slider tag, axis, and visibility",
+          "removes generic force/torque residue, hidden ground-reference body patterns, plus-N residue, and stale source metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000115_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

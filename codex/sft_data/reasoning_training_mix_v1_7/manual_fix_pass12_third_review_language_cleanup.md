@@ -1,0 +1,464 @@
+# Pass12 third-review language and portability cleanup
+
+- Target: `codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch493_singleturn_simbench34.jsonl`
+- Lines changed: 449
+- user_template_tail_removed: 12
+- assistant_language_updated: 363
+- tmp_path_updated: 76
+
+## Policy
+- Removed user prompt template tails such as `Use the ... variant ... with detail`.
+- Replaced assistant dataset/eval-internal wording (`training signal`, `record teaches`, `automated scoring`, `scoreable`, `single-turn example`) with user-facing simulation/validation wording.
+- Expanded generated `plus N more` diagnostic placeholders into explicit diagnostic categories.
+- Replaced hardcoded `/tmp` STL paths with `tempfile.gettempdir()` without changing model behavior.
+
+## Changed lines
+- line 7: `repair` `pendulum` - cleaned assistant internal/template wording
+- line 143: `nl2api` `spring_damper` - cleaned assistant internal/template wording
+- line 144: `nl2api` `spring_damper` - cleaned assistant internal/template wording
+- line 238: `repair` `rolling_spinning_friction` - cleaned assistant internal/template wording
+- line 267: `api2nl` `motor_constraints` - cleaned assistant internal/template wording
+- line 268: `api2nl` `motor_constraints` - cleaned assistant internal/template wording
+- line 269: `nl2api` `motor_constraints` - cleaned assistant internal/template wording
+- line 270: `nl2api` `motor_constraints` - cleaned assistant internal/template wording
+- line 271: `nl2code` `motor_constraints` - cleaned assistant internal/template wording
+- line 272: `nl2code` `motor_constraints` - cleaned assistant internal/template wording
+- line 273: `repair` `motor_constraints` - cleaned assistant internal/template wording
+- line 304: `nl2api` `triangle_mesh_collision` - cleaned assistant internal/template wording
+- line 305: `nl2api` `triangle_mesh_collision` - cleaned assistant internal/template wording
+- line 311: `nl2api` `smc_contact_mixer` - cleaned assistant internal/template wording
+- line 312: `nl2api` `smc_contact_mixer` - cleaned assistant internal/template wording
+- line 313: `nl2code` `smc_contact_mixer` - cleaned assistant internal/template wording
+- line 314: `nl2code` `smc_contact_mixer` - cleaned assistant internal/template wording
+- line 318: `nl2api` `associative_friction_convex_hull` - cleaned assistant internal/template wording
+- line 319: `nl2api` `associative_friction_convex_hull` - cleaned assistant internal/template wording
+- line 320: `nl2code` `associative_friction_convex_hull` - cleaned assistant internal/template wording
+- line 321: `nl2code` `associative_friction_convex_hull` - cleaned assistant internal/template wording
+- line 325: `nl2api` `particle_emitter_force_field` - cleaned assistant internal/template wording
+- line 326: `nl2api` `particle_emitter_force_field` - cleaned assistant internal/template wording
+- line 327: `nl2code` `particle_emitter_force_field` - cleaned assistant internal/template wording
+- line 328: `nl2code` `particle_emitter_force_field` - cleaned assistant internal/template wording
+- line 329: `repair` `particle_emitter_force_field` - cleaned assistant internal/template wording
+- line 332: `nl2api` `simple_revolute_joint` - cleaned assistant internal/template wording
+- line 333: `nl2api` `simple_revolute_joint` - cleaned assistant internal/template wording
+- line 334: `nl2code` `simple_revolute_joint` - cleaned assistant internal/template wording
+- line 335: `nl2code` `simple_revolute_joint` - cleaned assistant internal/template wording
+- line 339: `nl2api` `fea_ancf_cable` - cleaned assistant internal/template wording
+- line 340: `nl2api` `fea_ancf_cable` - cleaned assistant internal/template wording
+- line 341: `nl2code` `fea_ancf_cable` - cleaned assistant internal/template wording
+- line 342: `nl2code` `fea_ancf_cable` - cleaned assistant internal/template wording
+- line 346: `nl2api` `fea_euler_beam` - cleaned assistant internal/template wording
+- line 347: `nl2api` `fea_euler_beam` - cleaned assistant internal/template wording
+- line 348: `nl2code` `fea_euler_beam` - cleaned assistant internal/template wording
+- line 349: `nl2code` `fea_euler_beam` - cleaned assistant internal/template wording
+- line 353: `nl2api` `fea_load_container` - cleaned assistant internal/template wording
+- line 354: `nl2api` `fea_load_container` - cleaned assistant internal/template wording
+- line 360: `nl2api` `fea_hexa_ancf_solid` - cleaned assistant internal/template wording
+- line 361: `nl2api` `fea_hexa_ancf_solid` - cleaned assistant internal/template wording
+- line 367: `nl2api` `fea_ancf_beam` - cleaned assistant internal/template wording
+- line 368: `nl2api` `fea_ancf_beam` - cleaned assistant internal/template wording
+- line 392: `repair` `fea_reissner_shell_static` - cleaned assistant internal/template wording
+- line 395: `nl2api` `robot_turtlebot_differential_drive` - cleaned assistant internal/template wording
+- line 396: `nl2api` `robot_turtlebot_differential_drive` - cleaned assistant internal/template wording
+- line 399: `repair` `robot_turtlebot_differential_drive` - cleaned assistant internal/template wording
+- line 402: `nl2api` `robot_viper_rover_steering` - cleaned assistant internal/template wording
+- line 403: `nl2api` `robot_viper_rover_steering` - cleaned assistant internal/template wording
+- line 406: `repair` `robot_viper_rover_steering` - cleaned assistant internal/template wording
+- line 409: `nl2api` `robot_curiosity_rover_steering` - cleaned assistant internal/template wording
+- line 410: `nl2api` `robot_curiosity_rover_steering` - cleaned assistant internal/template wording
+- line 413: `repair` `robot_curiosity_rover_steering` - cleaned assistant internal/template wording
+- line 416: `nl2api` `vehicle_hmmwv_path_follower` - cleaned assistant internal/template wording
+- line 417: `nl2api` `vehicle_hmmwv_path_follower` - cleaned assistant internal/template wording
+- line 420: `repair` `vehicle_hmmwv_path_follower` - cleaned assistant internal/template wording
+- line 423: `nl2api` `vehicle_hmmwv_tire_model_choice` - cleaned assistant internal/template wording
+- line 424: `nl2api` `vehicle_hmmwv_tire_model_choice` - cleaned assistant internal/template wording
+- line 427: `repair` `vehicle_hmmwv_tire_model_choice` - cleaned assistant internal/template wording
+- line 430: `nl2api` `vehicle_hmmwv_powertrain_choice` - cleaned assistant internal/template wording
+- line 431: `nl2api` `vehicle_hmmwv_powertrain_choice` - cleaned assistant internal/template wording
+- line 434: `repair` `vehicle_hmmwv_powertrain_choice` - cleaned assistant internal/template wording
+- line 437: `nl2api` `vehicle_two_hmmwv_data_drivers` - cleaned assistant internal/template wording
+- line 438: `nl2api` `vehicle_two_hmmwv_data_drivers` - cleaned assistant internal/template wording
+- line 444: `nl2api` `vehicle_hmmwv_rigid_multipatch_terrain` - cleaned assistant internal/template wording
+- line 445: `nl2api` `vehicle_hmmwv_rigid_multipatch_terrain` - cleaned assistant internal/template wording
+- line 451: `nl2api` `vehicle_hmmwv_circle_steering_controller` - cleaned assistant internal/template wording
+- line 452: `nl2api` `vehicle_hmmwv_circle_steering_controller` - cleaned assistant internal/template wording
+- line 455: `repair` `vehicle_hmmwv_circle_steering_controller` - cleaned assistant internal/template wording
+- line 458: `nl2api` `vehicle_sedan_trailer_json_hitch` - cleaned assistant internal/template wording
+- line 459: `nl2api` `vehicle_sedan_trailer_json_hitch` - cleaned assistant internal/template wording
+- line 462: `repair` `vehicle_sedan_trailer_json_hitch` - cleaned assistant internal/template wording
+- line 465: `nl2api` `vehicle_scm_single_wheel_soil` - cleaned assistant internal/template wording
+- line 466: `nl2api` `vehicle_scm_single_wheel_soil` - cleaned assistant internal/template wording
+- line 472: `nl2api` `vehicle_wheeled_json_assembly` - cleaned assistant internal/template wording
+- line 473: `nl2api` `vehicle_wheeled_json_assembly` - cleaned assistant internal/template wording
+- line 476: `repair` `vehicle_wheeled_json_assembly` - cleaned assistant internal/template wording
+- line 479: `nl2api` `vehicle_hmmwv_full_subsystems` - cleaned assistant internal/template wording
+- line 480: `nl2api` `vehicle_hmmwv_full_subsystems` - cleaned assistant internal/template wording
+- line 483: `repair` `vehicle_hmmwv_full_subsystems` - cleaned assistant internal/template wording
+- line 486: `nl2api` `vehicle_gator_utility_vehicle` - cleaned assistant internal/template wording
+- line 487: `nl2api` `vehicle_gator_utility_vehicle` - cleaned assistant internal/template wording
+- line 490: `repair` `vehicle_gator_utility_vehicle` - cleaned assistant internal/template wording
+- line 493: `nl2api` `vehicle_citybus_full_model` - cleaned assistant internal/template wording
+- line 494: `nl2api` `vehicle_citybus_full_model` - cleaned assistant internal/template wording
+- line 497: `repair` `vehicle_citybus_full_model` - cleaned assistant internal/template wording
+- line 504: `repair` `vehicle_hmmwv_rigid_highway_mesh_terrain` - cleaned assistant internal/template wording
+- line 511: `repair` `vehicle_uazbus_leafspring_kingpin` - cleaned assistant internal/template wording
+- line 518: `repair` `vehicle_man10t_8wd_truck` - cleaned assistant internal/template wording
+- line 525: `repair` `vehicle_m113_tracked_single_pin` - cleaned assistant internal/template wording
+- line 532: `repair` `vehicle_hmmwv_scm_deformable_soil` - cleaned assistant internal/template wording
+- line 539: `repair` `vehicle_artcar_data_driver_motor` - cleaned assistant internal/template wording
+- line 546: `repair` `vehicle_feda_simple_map_powertrain` - cleaned assistant internal/template wording
+- line 553: `repair` `vehicle_hmmwv_reduced_yup_world_frame` - cleaned assistant internal/template wording
+- line 560: `repair` `vehicle_hmmwv_scm_heightmap_hill` - cleaned assistant internal/template wording
+- line 561: `api2nl` `planar_joint_with_tsda_spring` - cleaned assistant internal/template wording
+- line 567: `repair` `planar_joint_with_tsda_spring` - cleaned assistant internal/template wording
+- line 574: `repair` `tsda_default_vs_force_functor` - cleaned assistant internal/template wording
+- line 581: `repair` `universal_joint_bent_shafts` - cleaned assistant internal/template wording
+- line 588: `repair` `slider_crank_plot_diagnostics` - cleaned assistant internal/template wording
+- line 595: `repair` `fea_iga_euler_beam_crank_constraints` - cleaned assistant internal/template wording
+- line 602: `repair` `fea_iga_jeffcott_rotor` - cleaned assistant internal/template wording
+- line 609: `repair` `fea_dynamic_custom_stiff_load` - cleaned assistant internal/template wording
+- line 616: `repair` `fea_contact_surface_mesh_node_cloud` - cleaned assistant internal/template wording
+- line 623: `repair` `fea_ancf_cable_model3_multichain` - cleaned assistant internal/template wording
+- line 658: `repair` `vehicle_hmmwv_full_primitives_rigid_terrain` - cleaned assistant internal/template wording
+- line 665: `repair` `vehicle_m113_tracked_bds_smc` - cleaned assistant internal/template wording
+- line 672: `repair` `vehicle_man10t_heavy_wheeled_rigid_terrain` - cleaned assistant internal/template wording
+- line 679: `repair` `vehicle_artcar_motor_parameters_rigid_terrain` - cleaned assistant internal/template wording
+- line 686: `repair` `vehicle_citybus_mixed_visualization_rigid_terrain` - cleaned assistant internal/template wording
+- line 693: `repair` `vehicle_feda_mesh_tmeasy_rigid_terrain` - cleaned assistant internal/template wording
+- line 700: `repair` `vehicle_gator_mesh_tmeasy_rigid_terrain` - cleaned assistant internal/template wording
+- line 707: `repair` `vehicle_uazbus_mesh_tmeasy_rigid_terrain` - cleaned assistant internal/template wording
+- line 731: `nl2api` `distance_constraint_mass` - cleaned assistant internal/template wording
+- line 732: `nl2api` `distance_constraint_mass` - cleaned assistant internal/template wording
+- line 735: `repair` `distance_constraint_mass` - cleaned assistant internal/template wording
+- line 742: `repair` `coordinate_motor_offset` - cleaned assistant internal/template wording
+- line 749: `repair` `torsional_spring_damper` - cleaned assistant internal/template wording
+- line 770: `repair` `nonlinear_coordinate_spring_damper` - cleaned assistant internal/template wording
+- line 927: `nl2api` `tiny_constant_force_mass_point` - cleaned assistant internal/template wording
+- line 928: `nl2api` `tiny_constant_force_mass_point` - cleaned assistant internal/template wording
+- line 981: `api2nl` `rigid_body_revolute_tutorial` - cleaned assistant internal/template wording
+- line 982: `api2nl` `rigid_body_revolute_tutorial` - cleaned assistant internal/template wording
+- line 983: `nl2api` `rigid_body_revolute_tutorial` - cleaned assistant internal/template wording
+- line 984: `nl2api` `rigid_body_revolute_tutorial` - cleaned assistant internal/template wording
+- line 985: `nl2code` `rigid_body_revolute_tutorial` - cleaned assistant internal/template wording
+- line 986: `nl2code` `rigid_body_revolute_tutorial` - cleaned assistant internal/template wording
+- line 987: `repair` `rigid_body_revolute_tutorial` - cleaned assistant internal/template wording
+- line 988: `api2nl` `articulated_rolling_disc_tangential` - cleaned assistant internal/template wording; removed user template/detail tail
+- line 989: `api2nl` `articulated_rolling_disc_tangential` - cleaned assistant internal/template wording; removed user template/detail tail
+- line 990: `nl2api` `articulated_rolling_disc_tangential` - cleaned assistant internal/template wording
+- line 991: `nl2api` `articulated_rolling_disc_tangential` - cleaned assistant internal/template wording
+- line 992: `nl2code` `articulated_rolling_disc_tangential` - cleaned assistant internal/template wording
+- line 993: `nl2code` `articulated_rolling_disc_tangential` - cleaned assistant internal/template wording
+- line 994: `repair` `articulated_rolling_disc_tangential` - cleaned assistant internal/template wording
+- line 995: `api2nl` `revolute_prismatic_bushing_chain` - cleaned assistant internal/template wording
+- line 996: `api2nl` `revolute_prismatic_bushing_chain` - cleaned assistant internal/template wording
+- line 997: `nl2api` `revolute_prismatic_bushing_chain` - cleaned assistant internal/template wording
+- line 998: `nl2api` `revolute_prismatic_bushing_chain` - cleaned assistant internal/template wording
+- line 999: `nl2code` `revolute_prismatic_bushing_chain` - cleaned assistant internal/template wording
+- line 1000: `nl2code` `revolute_prismatic_bushing_chain` - cleaned assistant internal/template wording
+- line 1001: `repair` `revolute_prismatic_bushing_chain` - cleaned assistant internal/template wording
+- line 1002: `api2nl` `right_angle_frame_static_load` - cleaned assistant internal/template wording
+- line 1003: `api2nl` `right_angle_frame_static_load` - cleaned assistant internal/template wording
+- line 1004: `nl2api` `right_angle_frame_static_load` - cleaned assistant internal/template wording
+- line 1005: `nl2api` `right_angle_frame_static_load` - cleaned assistant internal/template wording
+- line 1006: `nl2code` `right_angle_frame_static_load` - cleaned assistant internal/template wording
+- line 1007: `nl2code` `right_angle_frame_static_load` - cleaned assistant internal/template wording
+- line 1008: `repair` `right_angle_frame_static_load` - cleaned assistant internal/template wording
+- line 1086: `api2nl` `four_link_revolute_pendulum` - cleaned assistant internal/template wording
+- line 1087: `api2nl` `four_link_revolute_pendulum` - cleaned assistant internal/template wording
+- line 1088: `nl2api` `four_link_revolute_pendulum` - cleaned assistant internal/template wording
+- line 1089: `nl2api` `four_link_revolute_pendulum` - cleaned assistant internal/template wording
+- line 1090: `nl2code` `four_link_revolute_pendulum` - cleaned assistant internal/template wording
+- line 1091: `nl2code` `four_link_revolute_pendulum` - cleaned assistant internal/template wording
+- line 1092: `repair` `four_link_revolute_pendulum` - cleaned assistant internal/template wording
+- line 1174: `nl2code` `rigid_sphere_clusters` - cleaned assistant internal/template wording
+- line 1175: `nl2code` `rigid_sphere_clusters` - cleaned assistant internal/template wording
+- line 1188: `nl2code` `planar_double_revolute_pendulum` - cleaned assistant internal/template wording
+- line 1189: `nl2code` `planar_double_revolute_pendulum` - cleaned assistant internal/template wording
+- line 1230: `nl2code` `rigid_body_com_reference_comparison` - cleaned assistant internal/template wording
+- line 1231: `nl2code` `rigid_body_com_reference_comparison` - cleaned assistant internal/template wording
+- line 1275: `api2nl` `articulated_rolling_disc_tangential_indicator` - removed user template/detail tail
+- line 1276: `api2nl` `articulated_rolling_disc_tangential_indicator` - removed user template/detail tail
+- line 1314: `nl2code` `newtonian_gravity_satellite_orbits` - cleaned assistant internal/template wording
+- line 1315: `nl2code` `newtonian_gravity_satellite_orbits` - cleaned assistant internal/template wording
+- line 1349: `nl2code` `generic_joint_offset_chain` - cleaned assistant internal/template wording
+- line 1350: `nl2code` `generic_joint_offset_chain` - cleaned assistant internal/template wording
+- line 1363: `nl2code` `sphere_triangle_quad_patch_contact` - cleaned assistant internal/template wording
+- line 1364: `nl2code` `sphere_triangle_quad_patch_contact` - cleaned assistant internal/template wording
+- line 1377: `nl2code` `four_piston_drivetrain_replay` - cleaned assistant internal/template wording
+- line 1378: `nl2code` `four_piston_drivetrain_replay` - cleaned assistant internal/template wording
+- line 1384: `nl2code` `mecanum_wheel_chassis_contact` - cleaned assistant internal/template wording
+- line 1385: `nl2code` `mecanum_wheel_chassis_contact` - cleaned assistant internal/template wording
+- line 1433: `nl2code` `four_wheel_steered_rolling_disc_car` - cleaned assistant internal/template wording
+- line 1434: `nl2code` `four_wheel_steered_rolling_disc_car` - cleaned assistant internal/template wording
+- line 1468: `nl2code` `preloaded_sliding_sphere_smc_contact` - cleaned assistant internal/template wording
+- line 1469: `nl2code` `preloaded_sliding_sphere_smc_contact` - cleaned assistant internal/template wording
+- line 1503: `nl2code` `visual_roller_bearing_kinematics` - cleaned assistant internal/template wording
+- line 1504: `nl2code` `visual_roller_bearing_kinematics` - cleaned assistant internal/template wording
+- line 1517: `nl2code` `interactive_stribeck_friction_mass` - cleaned assistant internal/template wording
+- line 1518: `nl2code` `interactive_stribeck_friction_mass` - cleaned assistant internal/template wording
+- line 1524: `nl2code` `torque_driven_laval_rotor_runup` - cleaned assistant internal/template wording
+- line 1525: `nl2code` `torque_driven_laval_rotor_runup` - cleaned assistant internal/template wording
+- line 1538: `nl2code` `nine_pulley_reeving_path_visual` - cleaned assistant internal/template wording
+- line 1539: `nl2code` `nine_pulley_reeving_path_visual` - cleaned assistant internal/template wording
+- line 1545: `nl2code` `circular_curve_pin_contact` - cleaned assistant internal/template wording
+- line 1546: `nl2code` `circular_curve_pin_contact` - cleaned assistant internal/template wording
+- line 1559: `nl2code` `six_axis_dh_robot_trajectory` - cleaned assistant internal/template wording
+- line 1560: `nl2code` `six_axis_dh_robot_trajectory` - cleaned assistant internal/template wording
+- line 1580: `nl2code` `actuated_prismatic_force_pair` - cleaned assistant internal/template wording
+- line 1581: `nl2code` `actuated_prismatic_force_pair` - cleaned assistant internal/template wording
+- line 1594: `nl2code` `gear_pulley_constraint_train` - cleaned assistant internal/template wording
+- line 1595: `nl2code` `gear_pulley_constraint_train` - cleaned assistant internal/template wording
+- line 1601: `nl2code` `dual_tsda_spring_pair` - cleaned assistant internal/template wording
+- line 1602: `nl2code` `dual_tsda_spring_pair` - cleaned assistant internal/template wording
+- line 1615: `nl2code` `imposed_motion_function_gallery` - cleaned assistant internal/template wording
+- line 1616: `nl2code` `imposed_motion_function_gallery` - cleaned assistant internal/template wording
+- line 1629: `nl2code` `planar_constraint_tsda_slider` - cleaned assistant internal/template wording
+- line 1630: `nl2code` `planar_constraint_tsda_slider` - cleaned assistant internal/template wording
+- line 1643: `nl2code` `earthquake_shaker_brick_stack` - cleaned assistant internal/template wording
+- line 1644: `nl2code` `earthquake_shaker_brick_stack` - cleaned assistant internal/template wording
+- line 1688: `api2nl` `n_mass_eigenmode_chain` - removed user template/detail tail
+- line 1689: `api2nl` `n_mass_eigenmode_chain` - removed user template/detail tail
+- line 1692: `nl2code` `n_mass_eigenmode_chain` - cleaned assistant internal/template wording
+- line 1693: `nl2code` `n_mass_eigenmode_chain` - cleaned assistant internal/template wording
+- line 1720: `nl2code` `d_controlled_closed_loop_four_bar` - cleaned assistant internal/template wording
+- line 1721: `nl2code` `d_controlled_closed_loop_four_bar` - cleaned assistant internal/template wording
+- line 1734: `nl2code` `two_pulley_visual_belt_drive` - cleaned assistant internal/template wording
+- line 1735: `nl2code` `two_pulley_visual_belt_drive` - cleaned assistant internal/template wording
+- line 1762: `nl2code` `torsional_rsda_arm` - cleaned assistant internal/template wording
+- line 1763: `nl2code` `torsional_rsda_arm` - cleaned assistant internal/template wording
+- line 1776: `nl2code` `revolute_z_constant_torque_arm` - cleaned assistant internal/template wording
+- line 1777: `nl2code` `revolute_z_constant_torque_arm` - cleaned assistant internal/template wording
+- line 1797: `nl2code` `nonlinear_coordinate_spring_damper` - cleaned assistant internal/template wording
+- line 1798: `nl2code` `nonlinear_coordinate_spring_damper` - cleaned assistant internal/template wording
+- line 1804: `nl2code` `coordinate_position_motor_offset` - cleaned assistant internal/template wording
+- line 1805: `nl2code` `coordinate_position_motor_offset` - cleaned assistant internal/template wording
+- line 1811: `nl2code` `rigid_body_bushing_launch` - cleaned assistant internal/template wording
+- line 1812: `nl2code` `rigid_body_bushing_launch` - cleaned assistant internal/template wording
+- line 1818: `nl2code` `rotational_shaft_inertia` - cleaned assistant internal/template wording
+- line 1819: `nl2code` `rotational_shaft_inertia` - cleaned assistant internal/template wording
+- line 1825: `nl2code` `tcp_locked_four_bar_user_torque` - cleaned assistant internal/template wording
+- line 1826: `nl2code` `tcp_locked_four_bar_user_torque` - cleaned assistant internal/template wording
+- line 1832: `nl2code` `three_sheave_reeving_spring_system` - cleaned assistant internal/template wording
+- line 1833: `nl2code` `three_sheave_reeving_spring_system` - cleaned assistant internal/template wording
+- line 1839: `nl2code` `tower_crane_reeving_replay` - cleaned assistant internal/template wording
+- line 1840: `nl2code` `tower_crane_reeving_replay` - cleaned assistant internal/template wording
+- line 1846: `nl2code` `static_ancf_cable_sag` - cleaned assistant internal/template wording
+- line 1847: `nl2code` `static_ancf_cable_sag` - cleaned assistant internal/template wording
+- line 1853: `nl2code` `load_feedback_closed_loop_four_bar` - cleaned assistant internal/template wording
+- line 1854: `nl2code` `load_feedback_closed_loop_four_bar` - cleaned assistant internal/template wording
+- line 1867: `nl2code` `create_api_sampler_scene` - cleaned assistant internal/template wording
+- line 1868: `nl2code` `create_api_sampler_scene` - cleaned assistant internal/template wording
+- line 1874: `nl2code` `coordinate_vector_double_pendulum` - cleaned assistant internal/template wording
+- line 1875: `nl2code` `coordinate_vector_double_pendulum` - cleaned assistant internal/template wording
+- line 1888: `nl2code` `two_tree_kinematic_replay` - cleaned assistant internal/template wording
+- line 1889: `nl2code` `two_tree_kinematic_replay` - cleaned assistant internal/template wording
+- line 1895: `nl2code` `generic_ode2_matrix_swept_load` - cleaned assistant internal/template wording
+- line 1896: `nl2code` `generic_ode2_matrix_swept_load` - cleaned assistant internal/template wording
+- line 1902: `nl2code` `two_node_generic_ode2_spring_system` - cleaned assistant internal/template wording
+- line 1903: `nl2code` `two_node_generic_ode2_spring_system` - cleaned assistant internal/template wording
+- line 1923: `nl2code` `lugre_friction_ode1_comparison` - cleaned assistant internal/template wording
+- line 1924: `nl2code` `lugre_friction_ode1_comparison` - cleaned assistant internal/template wording
+- line 1947: `api2nl` `n_mass_spring_chain_eigenmodes` - removed user template/detail tail
+- line 1948: `api2nl` `n_mass_spring_chain_eigenmodes` - removed user template/detail tail
+- line 1951: `nl2code` `n_mass_spring_chain_eigenmodes` - cleaned assistant internal/template wording
+- line 1952: `nl2code` `n_mass_spring_chain_eigenmodes` - cleaned assistant internal/template wording
+- line 2056: `nl2code` `post_step_smc_contact_switch` - cleaned assistant internal/template wording
+- line 2057: `nl2code` `post_step_smc_contact_switch` - cleaned assistant internal/template wording
+- line 2077: `nl2code` `implicit_timestepper_pendulum_comparison` - cleaned assistant internal/template wording
+- line 2078: `nl2code` `implicit_timestepper_pendulum_comparison` - cleaned assistant internal/template wording
+- line 2105: `nl2code` `dense_ancf_cable_circle_contact` - cleaned assistant internal/template wording
+- line 2106: `nl2code` `dense_ancf_cable_circle_contact` - cleaned assistant internal/template wording
+- line 2140: `nl2code` `orbiting_lidar_sensor_point_cloud` - cleaned assistant internal/template wording
+- line 2141: `nl2code` `orbiting_lidar_sensor_point_cloud` - cleaned assistant internal/template wording
+- line 2161: `nl2code` `single_ball_bearing_kinematic_replay` - cleaned assistant internal/template wording
+- line 2162: `nl2code` `single_ball_bearing_kinematic_replay` - cleaned assistant internal/template wording
+- line 2164: `api2nl` `ancf_belt_drive_roll_replay` - removed user template/detail tail
+- line 2165: `api2nl` `ancf_belt_drive_roll_replay` - removed user template/detail tail
+- line 2175: `nl2code` `dual_beam_tutorial_replay` - cleaned assistant internal/template wording
+- line 2176: `nl2code` `dual_beam_tutorial_replay` - cleaned assistant internal/template wording
+- line 2252: `nl2code` `ancf_belt_controller_slider_crank` - cleaned assistant internal/template wording
+- line 2253: `nl2code` `ancf_belt_controller_slider_crank` - cleaned assistant internal/template wording
+- line 2297: `api2nl` `ancf_belt_drive_measurement_roll` - removed user template/detail tail
+- line 2298: `api2nl` `ancf_belt_drive_measurement_roll` - removed user template/detail tail
+- line 2411: `nl2api` `linear_fem_generic_block` - replaced hardcoded /tmp STL path
+- line 2412: `nl2api` `linear_fem_generic_block` - replaced hardcoded /tmp STL path
+- line 2413: `nl2code` `linear_fem_generic_block` - replaced hardcoded /tmp STL path
+- line 2414: `nl2code` `linear_fem_generic_block` - replaced hardcoded /tmp STL path
+- line 2418: `nl2api` `ffrf_rotor_marker_support` - replaced hardcoded /tmp STL path
+- line 2419: `nl2api` `ffrf_rotor_marker_support` - replaced hardcoded /tmp STL path
+- line 2420: `nl2code` `ffrf_rotor_marker_support` - replaced hardcoded /tmp STL path
+- line 2421: `nl2code` `ffrf_rotor_marker_support` - replaced hardcoded /tmp STL path
+- line 2425: `nl2api` `ffrf_interface_rotor_spring_support` - replaced hardcoded /tmp STL path
+- line 2426: `nl2api` `ffrf_interface_rotor_spring_support` - replaced hardcoded /tmp STL path
+- line 2427: `nl2code` `ffrf_interface_rotor_spring_support` - replaced hardcoded /tmp STL path
+- line 2428: `nl2code` `ffrf_interface_rotor_spring_support` - replaced hardcoded /tmp STL path
+- line 2432: `nl2api` `hcb_reduced_order_rotor` - replaced hardcoded /tmp STL path
+- line 2433: `nl2api` `hcb_reduced_order_rotor` - replaced hardcoded /tmp STL path
+- line 2434: `nl2code` `hcb_reduced_order_rotor` - replaced hardcoded /tmp STL path
+- line 2435: `nl2code` `hcb_reduced_order_rotor` - replaced hardcoded /tmp STL path
+- line 2439: `nl2api` `hcb_rotor_mode_display` - replaced hardcoded /tmp STL path
+- line 2440: `nl2api` `hcb_rotor_mode_display` - replaced hardcoded /tmp STL path
+- line 2441: `nl2code` `hcb_rotor_mode_display` - replaced hardcoded /tmp STL path
+- line 2442: `nl2code` `hcb_rotor_mode_display` - replaced hardcoded /tmp STL path
+- line 2446: `nl2api` `hcb_cantilever_convergence` - replaced hardcoded /tmp STL path
+- line 2447: `nl2api` `hcb_cantilever_convergence` - replaced hardcoded /tmp STL path
+- line 2448: `nl2code` `hcb_cantilever_convergence` - replaced hardcoded /tmp STL path
+- line 2449: `nl2code` `hcb_cantilever_convergence` - replaced hardcoded /tmp STL path
+- line 2453: `nl2api` `hcb_hinge_convergence` - replaced hardcoded /tmp STL path
+- line 2454: `nl2api` `hcb_hinge_convergence` - replaced hardcoded /tmp STL path
+- line 2455: `nl2code` `hcb_hinge_convergence` - replaced hardcoded /tmp STL path
+- line 2456: `nl2code` `hcb_hinge_convergence` - replaced hardcoded /tmp STL path
+- line 2460: `nl2api` `ngsolve_cms_load_save_beam` - replaced hardcoded /tmp STL path
+- line 2461: `nl2api` `ngsolve_cms_load_save_beam` - replaced hardcoded /tmp STL path
+- line 2462: `nl2code` `ngsolve_cms_load_save_beam` - replaced hardcoded /tmp STL path
+- line 2463: `nl2code` `ngsolve_cms_load_save_beam` - replaced hardcoded /tmp STL path
+- line 2467: `nl2api` `ngsolve_hinge_cms_tutorial` - replaced hardcoded /tmp STL path
+- line 2468: `nl2api` `ngsolve_hinge_cms_tutorial` - replaced hardcoded /tmp STL path
+- line 2469: `nl2code` `ngsolve_hinge_cms_tutorial` - replaced hardcoded /tmp STL path
+- line 2470: `nl2code` `ngsolve_hinge_cms_tutorial` - replaced hardcoded /tmp STL path
+- line 2474: `nl2api` `ngsolve_craig_bampton_beam` - replaced hardcoded /tmp STL path
+- line 2475: `nl2api` `ngsolve_craig_bampton_beam` - replaced hardcoded /tmp STL path
+- line 2476: `nl2code` `ngsolve_craig_bampton_beam` - replaced hardcoded /tmp STL path
+- line 2477: `nl2code` `ngsolve_craig_bampton_beam` - replaced hardcoded /tmp STL path
+- line 2481: `nl2api` `ngsolve_crankshaft_modes` - replaced hardcoded /tmp STL path
+- line 2482: `nl2api` `ngsolve_crankshaft_modes` - replaced hardcoded /tmp STL path
+- line 2483: `nl2code` `ngsolve_crankshaft_modes` - replaced hardcoded /tmp STL path
+- line 2484: `nl2code` `ngsolve_crankshaft_modes` - replaced hardcoded /tmp STL path
+- line 2488: `nl2api` `ngsolve_ffrf_occ_frame` - replaced hardcoded /tmp STL path
+- line 2489: `nl2api` `ngsolve_ffrf_occ_frame` - replaced hardcoded /tmp STL path
+- line 2490: `nl2code` `ngsolve_ffrf_occ_frame` - replaced hardcoded /tmp STL path
+- line 2491: `nl2code` `ngsolve_ffrf_occ_frame` - replaced hardcoded /tmp STL path
+- line 2495: `nl2api` `ngsolve_linear_fem_block` - replaced hardcoded /tmp STL path
+- line 2496: `nl2api` `ngsolve_linear_fem_block` - replaced hardcoded /tmp STL path
+- line 2497: `nl2code` `ngsolve_linear_fem_block` - replaced hardcoded /tmp STL path
+- line 2498: `nl2code` `ngsolve_linear_fem_block` - replaced hardcoded /tmp STL path
+- line 2502: `nl2api` `ngsolve_modal_crane` - replaced hardcoded /tmp STL path
+- line 2503: `nl2api` `ngsolve_modal_crane` - replaced hardcoded /tmp STL path
+- line 2504: `nl2code` `ngsolve_modal_crane` - replaced hardcoded /tmp STL path
+- line 2505: `nl2code` `ngsolve_modal_crane` - replaced hardcoded /tmp STL path
+- line 2509: `nl2api` `ngsolve_six_piston_engine` - replaced hardcoded /tmp STL path
+- line 2510: `nl2api` `ngsolve_six_piston_engine` - replaced hardcoded /tmp STL path
+- line 2511: `nl2code` `ngsolve_six_piston_engine` - replaced hardcoded /tmp STL path
+- line 2512: `nl2code` `ngsolve_six_piston_engine` - replaced hardcoded /tmp STL path
+- line 2516: `nl2api` `ngsolve_stress_postprocessing_beam` - replaced hardcoded /tmp STL path
+- line 2517: `nl2api` `ngsolve_stress_postprocessing_beam` - replaced hardcoded /tmp STL path
+- line 2518: `nl2code` `ngsolve_stress_postprocessing_beam` - replaced hardcoded /tmp STL path
+- line 2519: `nl2code` `ngsolve_stress_postprocessing_beam` - replaced hardcoded /tmp STL path
+- line 2523: `nl2api` `marker_super_element_position_load` - replaced hardcoded /tmp STL path
+- line 2524: `nl2api` `marker_super_element_position_load` - replaced hardcoded /tmp STL path
+- line 2525: `nl2code` `marker_super_element_position_load` - replaced hardcoded /tmp STL path
+- line 2526: `nl2code` `marker_super_element_position_load` - replaced hardcoded /tmp STL path
+- line 2530: `nl2api` `super_element_rigid_joint_pair` - replaced hardcoded /tmp STL path
+- line 2531: `nl2api` `super_element_rigid_joint_pair` - replaced hardcoded /tmp STL path
+- line 2532: `nl2code` `super_element_rigid_joint_pair` - replaced hardcoded /tmp STL path
+- line 2533: `nl2code` `super_element_rigid_joint_pair` - replaced hardcoded /tmp STL path
+- line 2537: `nl2api` `netgen_stl_gyro_cms` - replaced hardcoded /tmp STL path
+- line 2538: `nl2api` `netgen_stl_gyro_cms` - replaced hardcoded /tmp STL path
+- line 2539: `nl2code` `netgen_stl_gyro_cms` - replaced hardcoded /tmp STL path
+- line 2540: `nl2code` `netgen_stl_gyro_cms` - replaced hardcoded /tmp STL path
+- line 3127: `nl2code` `graphics_primitive_gallery` - cleaned assistant internal/template wording
+- line 3128: `nl2code` `graphics_primitive_gallery` - cleaned assistant internal/template wording
+- line 3211: `nl2code` `parts_ate_spring_mesh` - cleaned assistant internal/template wording
+- line 3212: `nl2code` `parts_ate_spring_mesh` - cleaned assistant internal/template wording
+- line 3452: `simbench_singleturn_code` `fea_euler_beam` - cleaned assistant internal/template wording
+- line 3454: `simbench_singleturn_code` `fea_euler_beam` - cleaned assistant internal/template wording
+- line 3456: `simbench_code_repair` `fea_euler_beam` - cleaned assistant internal/template wording
+- line 3457: `simbench_singleturn_code` `fea_ancf_beam` - cleaned assistant internal/template wording
+- line 3459: `simbench_singleturn_code` `fea_ancf_beam` - cleaned assistant internal/template wording
+- line 3461: `simbench_code_repair` `fea_ancf_beam` - cleaned assistant internal/template wording
+- line 3462: `simbench_singleturn_code` `fea_ancf_cable` - cleaned assistant internal/template wording
+- line 3464: `simbench_singleturn_code` `fea_ancf_cable` - cleaned assistant internal/template wording
+- line 3466: `simbench_code_repair` `fea_ancf_cable` - cleaned assistant internal/template wording
+- line 3467: `simbench_singleturn_code` `multi_link_pendulum` - cleaned assistant internal/template wording
+- line 3469: `simbench_singleturn_code` `multi_link_pendulum` - cleaned assistant internal/template wording
+- line 3471: `simbench_code_repair` `multi_link_pendulum` - cleaned assistant internal/template wording
+- line 3472: `simbench_singleturn_code` `gear_constraints` - cleaned assistant internal/template wording
+- line 3474: `simbench_singleturn_code` `gear_constraints` - cleaned assistant internal/template wording
+- line 3476: `simbench_code_repair` `gear_constraints` - cleaned assistant internal/template wording
+- line 3477: `simbench_singleturn_code` `bushing_flexible_joint` - cleaned assistant internal/template wording
+- line 3479: `simbench_singleturn_code` `bushing_flexible_joint` - cleaned assistant internal/template wording
+- line 3481: `simbench_code_repair` `bushing_flexible_joint` - cleaned assistant internal/template wording
+- line 3482: `simbench_singleturn_code` `planar_joint_with_tsda_spring` - cleaned assistant internal/template wording
+- line 3484: `simbench_singleturn_code` `planar_joint_with_tsda_spring` - cleaned assistant internal/template wording
+- line 3486: `simbench_code_repair` `planar_joint_with_tsda_spring` - cleaned assistant internal/template wording
+- line 3487: `simbench_singleturn_code` `actuated_prismatic_joint` - cleaned assistant internal/template wording
+- line 3489: `simbench_singleturn_code` `actuated_prismatic_joint` - cleaned assistant internal/template wording
+- line 3491: `simbench_code_repair` `actuated_prismatic_joint` - cleaned assistant internal/template wording
+- line 3492: `simbench_singleturn_code` `joint_limits` - cleaned assistant internal/template wording
+- line 3494: `simbench_singleturn_code` `joint_limits` - cleaned assistant internal/template wording
+- line 3496: `simbench_code_repair` `joint_limits` - cleaned assistant internal/template wording
+- line 3497: `simbench_singleturn_code` `rotational_spring_damper` - cleaned assistant internal/template wording
+- line 3499: `simbench_singleturn_code` `rotational_spring_damper` - cleaned assistant internal/template wording
+- line 3501: `simbench_code_repair` `rotational_spring_damper` - cleaned assistant internal/template wording
+- line 3502: `simbench_singleturn_code` `spring_damper` - cleaned assistant internal/template wording
+- line 3504: `simbench_singleturn_code` `spring_damper` - cleaned assistant internal/template wording
+- line 3506: `simbench_code_repair` `spring_damper` - cleaned assistant internal/template wording
+- line 3507: `simbench_singleturn_code` `pendulum_revolute` - cleaned assistant internal/template wording
+- line 3509: `simbench_singleturn_code` `pendulum_revolute` - cleaned assistant internal/template wording
+- line 3511: `simbench_code_repair` `pendulum_revolute` - cleaned assistant internal/template wording
+- line 3512: `simbench_singleturn_code` `kinematic_linkage` - cleaned assistant internal/template wording
+- line 3514: `simbench_singleturn_code` `kinematic_linkage` - cleaned assistant internal/template wording
+- line 3516: `simbench_code_repair` `kinematic_linkage` - cleaned assistant internal/template wording
+- line 3517: `simbench_singleturn_code` `shaft_coupling` - cleaned assistant internal/template wording
+- line 3519: `simbench_singleturn_code` `shaft_coupling` - cleaned assistant internal/template wording
+- line 3521: `simbench_code_repair` `shaft_coupling` - cleaned assistant internal/template wording
+- line 3522: `simbench_singleturn_code` `contact` - cleaned assistant internal/template wording
+- line 3524: `simbench_singleturn_code` `contact` - cleaned assistant internal/template wording
+- line 3526: `simbench_code_repair` `contact` - cleaned assistant internal/template wording
+- line 3527: `simbench_singleturn_code` `vibration_isolation` - cleaned assistant internal/template wording
+- line 3529: `simbench_singleturn_code` `vibration_isolation` - cleaned assistant internal/template wording
+- line 3531: `simbench_code_repair` `vibration_isolation` - cleaned assistant internal/template wording
+- line 3532: `simbench_singleturn_code` `vibration_control` - cleaned assistant internal/template wording
+- line 3534: `simbench_singleturn_code` `vibration_control` - cleaned assistant internal/template wording
+- line 3536: `simbench_code_repair` `vibration_control` - cleaned assistant internal/template wording
+- line 3537: `simbench_singleturn_code` `spring_damper` - cleaned assistant internal/template wording
+- line 3539: `simbench_singleturn_code` `spring_damper` - cleaned assistant internal/template wording
+- line 3541: `simbench_code_repair` `spring_damper` - cleaned assistant internal/template wording
+- line 3542: `simbench_singleturn_code` `distance_constraint_pendulum` - cleaned assistant internal/template wording
+- line 3544: `simbench_singleturn_code` `distance_constraint_pendulum` - cleaned assistant internal/template wording
+- line 3546: `simbench_code_repair` `distance_constraint_pendulum` - cleaned assistant internal/template wording
+- line 3547: `simbench_singleturn_code` `tiny_constant_force_mass_point` - cleaned assistant internal/template wording
+- line 3549: `simbench_singleturn_code` `tiny_constant_force_mass_point` - cleaned assistant internal/template wording
+- line 3551: `simbench_code_repair` `tiny_constant_force_mass_point` - cleaned assistant internal/template wording
+- line 3552: `simbench_singleturn_code` `cartesian_bushing_spring_damper` - cleaned assistant internal/template wording
+- line 3554: `simbench_singleturn_code` `cartesian_bushing_spring_damper` - cleaned assistant internal/template wording
+- line 3556: `simbench_code_repair` `cartesian_bushing_spring_damper` - cleaned assistant internal/template wording
+- line 3557: `simbench_singleturn_code` `coordinate_motor_offset` - cleaned assistant internal/template wording
+- line 3559: `simbench_singleturn_code` `coordinate_motor_offset` - cleaned assistant internal/template wording
+- line 3561: `simbench_code_repair` `coordinate_motor_offset` - cleaned assistant internal/template wording
+- line 3562: `simbench_singleturn_code` `nonlinear_coordinate_spring_damper` - cleaned assistant internal/template wording
+- line 3564: `simbench_singleturn_code` `nonlinear_coordinate_spring_damper` - cleaned assistant internal/template wording
+- line 3566: `simbench_code_repair` `nonlinear_coordinate_spring_damper` - cleaned assistant internal/template wording
+- line 3567: `simbench_singleturn_code` `distance_constraint_mass` - cleaned assistant internal/template wording
+- line 3569: `simbench_singleturn_code` `distance_constraint_mass` - cleaned assistant internal/template wording
+- line 3571: `simbench_code_repair` `distance_constraint_mass` - cleaned assistant internal/template wording
+- line 3572: `simbench_singleturn_code` `prismatic_linear_spring_damper` - cleaned assistant internal/template wording
+- line 3574: `simbench_singleturn_code` `prismatic_linear_spring_damper` - cleaned assistant internal/template wording
+- line 3576: `simbench_code_repair` `prismatic_linear_spring_damper` - cleaned assistant internal/template wording
+- line 3577: `simbench_singleturn_code` `mass_proportional_gravity_load` - cleaned assistant internal/template wording
+- line 3579: `simbench_singleturn_code` `mass_proportional_gravity_load` - cleaned assistant internal/template wording
+- line 3581: `simbench_code_repair` `mass_proportional_gravity_load` - cleaned assistant internal/template wording
+- line 3582: `simbench_singleturn_code` `prismatic_mass_1d` - cleaned assistant internal/template wording
+- line 3584: `simbench_singleturn_code` `prismatic_mass_1d` - cleaned assistant internal/template wording
+- line 3586: `simbench_code_repair` `prismatic_mass_1d` - cleaned assistant internal/template wording
+- line 3587: `simbench_singleturn_code` `free_mass_point_constant_velocity` - cleaned assistant internal/template wording
+- line 3589: `simbench_singleturn_code` `free_mass_point_constant_velocity` - cleaned assistant internal/template wording
+- line 3591: `simbench_code_repair` `free_mass_point_constant_velocity` - cleaned assistant internal/template wording
+- line 3592: `simbench_singleturn_code` `planar_mass_point_2d` - cleaned assistant internal/template wording
+- line 3594: `simbench_singleturn_code` `planar_mass_point_2d` - cleaned assistant internal/template wording
+- line 3596: `simbench_code_repair` `planar_mass_point_2d` - cleaned assistant internal/template wording
+- line 3597: `simbench_singleturn_code` `revolute_z_torque` - cleaned assistant internal/template wording
+- line 3599: `simbench_singleturn_code` `revolute_z_torque` - cleaned assistant internal/template wording
+- line 3601: `simbench_code_repair` `revolute_z_torque` - cleaned assistant internal/template wording
+- line 3602: `simbench_singleturn_code` `planar_rigid_body_2d` - cleaned assistant internal/template wording
+- line 3604: `simbench_singleturn_code` `planar_rigid_body_2d` - cleaned assistant internal/template wording
+- line 3606: `simbench_code_repair` `planar_rigid_body_2d` - cleaned assistant internal/template wording
+- line 3607: `simbench_singleturn_code` `rigid_body_bushing_launch` - cleaned assistant internal/template wording
+- line 3609: `simbench_singleturn_code` `rigid_body_bushing_launch` - cleaned assistant internal/template wording
+- line 3611: `simbench_code_repair` `rigid_body_bushing_launch` - cleaned assistant internal/template wording
+- line 3612: `simbench_singleturn_code` `shaft_rotational_mass_1d` - cleaned assistant internal/template wording
+- line 3614: `simbench_singleturn_code` `shaft_rotational_mass_1d` - cleaned assistant internal/template wording
+- line 3616: `simbench_code_repair` `shaft_rotational_mass_1d` - cleaned assistant internal/template wording
+- line 3617: `simbench_singleturn_code` `linear_tsda_spring_mass` - cleaned assistant internal/template wording
+- line 3619: `simbench_singleturn_code` `linear_tsda_spring_mass` - cleaned assistant internal/template wording
+- line 3621: `simbench_code_repair` `linear_tsda_spring_mass` - cleaned assistant internal/template wording

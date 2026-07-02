@@ -1,0 +1,204 @@
+{
+  "batch": "batch215_visual_roller_bearing",
+  "broad": {
+    "bearing_mentions": 353,
+    "changed_records": 7,
+    "diagnostic_mentions": 100,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "kinematic_mentions": 178,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000215_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000215_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch215.jsonl",
+    "records": 3451,
+    "roller_mentions": 484,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 107,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/visual_roller_bearing_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch214.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch214.jsonl",
+  "mix": {
+    "bearing_mentions": 353,
+    "changed_records": 7,
+    "diagnostic_mentions": 100,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "kinematic_mentions": 178,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000215_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000215_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch215.jsonl",
+    "records": 3580,
+    "roller_mentions": 484,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 107,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/roller_bearing_model.py",
+          "outer race, rotating inner race, cage, eight rollers, spokes, and kinematic update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "roller kinematic, radial-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000215_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/roller_bearing_model.py",
+          "outer race, rotating inner race, cage, eight rollers, spokes, and kinematic update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "roller kinematic, radial-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000215_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/roller_bearing_model.py",
+          "outer race, rotating inner race, cage, eight rollers, spokes, and kinematic update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "roller kinematic, radial-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000215_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f026997fefa4537c84fe4e58bca273c9c9423927995588ff33faf30f028dab9a"
+      ],
+      "python_hashes_before": [
+        "a90e7789a2fe7e77dd847cec0ba52b85891410ea7905352428f929f6d0f7eddb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/roller_bearing_model.py",
+          "outer race, rotating inner race, cage, eight rollers, spokes, and kinematic update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "roller kinematic, radial-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000215_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "263a79d6c6114c9c21db4c1badf7b9d61f59c3c64cdf801e85aaeaaaafcded39"
+      ],
+      "python_hashes_before": [
+        "a90e7789a2fe7e77dd847cec0ba52b85891410ea7905352428f929f6d0f7eddb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/roller_bearing_model.py",
+          "outer race, rotating inner race, cage, eight rollers, spokes, and kinematic update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "roller kinematic, radial-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000215_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "65dcb77621870677ec73773f69c74636ceac936a4ab4f522565d8db22764d537"
+      ],
+      "python_hashes_before": [
+        "683a27862f6e4450987bf71f540e98e05e1118f14b1cdd8bf8094b7afcb44fa3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/roller_bearing_model.py",
+          "outer race, rotating inner race, cage, eight rollers, spokes, and kinematic update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "roller kinematic, radial-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000215_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fbf2baf02b944f434f3e5b3524b402bfd4b1297f4e8e8cb16dbb6c1f0b6b34e6"
+      ],
+      "python_hashes_before": [
+        "70cc392605576c9e3f940a2199cf8e376b07701ec035bb07f1194adc95afc2a3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/roller_bearing_model.py",
+          "outer race, rotating inner race, cage, eight rollers, spokes, and kinematic update preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "roller kinematic, radial-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000215_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/visual_roller_bearing_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

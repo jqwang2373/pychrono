@@ -1,0 +1,28 @@
+{
+  "domains": {
+    "contact": 4,
+    "distance_constraint_mass": 4,
+    "fea_euler_beam": 4,
+    "multi_link_pendulum": 4,
+    "pendulum_revolute": 4,
+    "prismatic_linear_spring_damper": 4,
+    "revolute_z_torque": 4,
+    "robot_turtlebot_differential_drive": 4,
+    "rolling_disc_contact": 4,
+    "torsional_spring_damper": 4
+  },
+  "duplicate_assistants": 0,
+  "duplicate_user_prompts": 0,
+  "missing_think": [],
+  "nl2api_json_errors": [],
+  "nl2api_python_errors": [],
+  "prompt_strengths": {
+    "precise": 20,
+    "weak": 20
+  },
+  "records": 40,
+  "task_families": {
+    "api2nl": 20,
+    "nl2api": 20
+  }
+}

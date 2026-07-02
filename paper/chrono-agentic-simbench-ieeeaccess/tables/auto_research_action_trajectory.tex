@@ -1,0 +1,13 @@
+\begin{tabularx}{\linewidth}{@{}L{0.07\linewidth}L{0.28\linewidth}Y L{0.28\linewidth}@{}}
+\toprule
+Step & External action & State change & Verification gate \\
+\midrule
+T0 & User request and task card & Three pendulum cases are normalized: inverse speed, damping identification, and torque-pulse swing-up. Constants, horizons, tolerances, and search variables are fixed before code generation. & Defines the experimental contract. \\
+T1 & PyChrono suite generation & The agent writes the model builder, simulator, force update, search routines, exporters, and static import check. & Establishes an executable simulator instrument. \\
+T2 & Predicate repair & ``Reach the top'' is rejected as ambiguous and split into horizontal reach, top-neighborhood reach, and finite-margin clear-top predicates. & Eq.~\eqref{eq:auto-predicates} fixes the acceptance predicates before Case A is accepted. \\
+T3 & Case A execution & Bisection searches over $v_0$ store brackets, probes, final witness pairs, analytic comparison, residuals, and timestep sensitivity. & Analytic baseline plus residual and sensitivity gates. \\
+T4 & Case B identification & A synthetic trajectory with $c^\star=0.12$ is matched by first peak and peak-decay ratio, then replayed at the fitted value. & Parameter recovery and objective-collapse gate. \\
+T5 & Case C inverse design & A finite tangential pulse is bracketed and bisected on $\tau_0$ from rest. The accepted run is the first-pass witness above the final failing probe. & Last-fail/first-pass witness gate. \\
+T6 & Evidence packaging & Results are normalized into manuscript tables, equations, predicates, search traces, repairs, convergence checks, witnesses, and stored records. & Connects computed results to paper-level evidence. \\
+\bottomrule
+\end{tabularx}

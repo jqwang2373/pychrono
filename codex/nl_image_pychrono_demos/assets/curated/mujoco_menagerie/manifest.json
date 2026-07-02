@@ -1,0 +1,264 @@
+{
+  "source": "external/mujoco_menagerie",
+  "upstream": "https://github.com/google-deepmind/mujoco_menagerie",
+  "policy": "Use each robot's local LICENSE file; do not assume a single license for the entire collection.",
+  "robots": {
+    "boston_dynamics_spot": {
+      "available": true,
+      "note": "quadruped robot dog with optional arm; strong candidate for warehouse/dock inspection scenes",
+      "root": "external/mujoco_menagerie/boston_dynamics_spot",
+      "license_file": "external/mujoco_menagerie/boston_dynamics_spot/LICENSE",
+      "license_first_line": "BSD 3-Clause License",
+      "readme": "external/mujoco_menagerie/boston_dynamics_spot/README.md",
+      "mjcf_files": [
+        "external/mujoco_menagerie/boston_dynamics_spot/scene.xml",
+        "external/mujoco_menagerie/boston_dynamics_spot/scene_arm.xml",
+        "external/mujoco_menagerie/boston_dynamics_spot/spot.xml",
+        "external/mujoco_menagerie/boston_dynamics_spot/spot_arm.xml"
+      ],
+      "mesh_counts": {
+        "obj": 54,
+        "stl": 0,
+        "dae": 0
+      },
+      "preview_images": [
+        "external/mujoco_menagerie/boston_dynamics_spot/spot.png"
+      ]
+    },
+    "unitree_go2": {
+      "available": true,
+      "note": "compact quadruped robot dog; strong candidate for indoor/outdoor robot demos",
+      "root": "external/mujoco_menagerie/unitree_go2",
+      "license_file": "external/mujoco_menagerie/unitree_go2/LICENSE",
+      "license_first_line": "Copyright (c) 2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. (\"Unitree Robotics\")",
+      "readme": "external/mujoco_menagerie/unitree_go2/README.md",
+      "mjcf_files": [
+        "external/mujoco_menagerie/unitree_go2/go2.xml",
+        "external/mujoco_menagerie/unitree_go2/go2_mjx.xml",
+        "external/mujoco_menagerie/unitree_go2/scene.xml",
+        "external/mujoco_menagerie/unitree_go2/scene_mjx.xml"
+      ],
+      "mesh_counts": {
+        "obj": 16,
+        "stl": 0,
+        "dae": 0
+      },
+      "preview_images": [
+        "external/mujoco_menagerie/unitree_go2/go2.png",
+        "external/mujoco_menagerie/unitree_go2/go2_mjx.png"
+      ]
+    },
+    "unitree_go1": {
+      "available": true,
+      "note": "compact quadruped robot dog; related but useful as Go2 comparison",
+      "root": "external/mujoco_menagerie/unitree_go1",
+      "license_file": "external/mujoco_menagerie/unitree_go1/LICENSE",
+      "license_first_line": "BSD 3-Clause License",
+      "readme": "external/mujoco_menagerie/unitree_go1/README.md",
+      "mjcf_files": [
+        "external/mujoco_menagerie/unitree_go1/go1.xml",
+        "external/mujoco_menagerie/unitree_go1/scene.xml"
+      ],
+      "mesh_counts": {
+        "obj": 0,
+        "stl": 5,
+        "dae": 0
+      },
+      "preview_images": [
+        "external/mujoco_menagerie/unitree_go1/go1.png"
+      ]
+    },
+    "anybotics_anymal_c": {
+      "available": true,
+      "note": "industrial quadruped inspection robot",
+      "root": "external/mujoco_menagerie/anybotics_anymal_c",
+      "license_file": "external/mujoco_menagerie/anybotics_anymal_c/LICENSE",
+      "license_first_line": "Copyright 2020, ANYbotics AG.",
+      "readme": "external/mujoco_menagerie/anybotics_anymal_c/README.md",
+      "mjcf_files": [
+        "external/mujoco_menagerie/anybotics_anymal_c/anymal_c.xml",
+        "external/mujoco_menagerie/anybotics_anymal_c/anymal_c_mjx.xml",
+        "external/mujoco_menagerie/anybotics_anymal_c/scene.xml",
+        "external/mujoco_menagerie/anybotics_anymal_c/scene_mjx.xml"
+      ],
+      "mesh_counts": {
+        "obj": 24,
+        "stl": 0,
+        "dae": 0
+      },
+      "preview_images": [
+        "external/mujoco_menagerie/anybotics_anymal_c/anymal_c.png"
+      ]
+    },
+    "google_barkour_vb": {
+      "available": true,
+      "note": "quadruped agility robot",
+      "root": "external/mujoco_menagerie/google_barkour_vb",
+      "license_file": "external/mujoco_menagerie/google_barkour_vb/LICENSE",
+      "license_first_line": "Apache License",
+      "readme": "external/mujoco_menagerie/google_barkour_vb/README.md",
+      "mjcf_files": [
+        "external/mujoco_menagerie/google_barkour_vb/barkour_vb.xml",
+        "external/mujoco_menagerie/google_barkour_vb/barkour_vb_mjx.xml",
+        "external/mujoco_menagerie/google_barkour_vb/scene.xml",
+        "external/mujoco_menagerie/google_barkour_vb/scene_hfield_mjx.xml",
+        "external/mujoco_menagerie/google_barkour_vb/scene_mjx.xml"
+      ],
+      "mesh_counts": {
+        "obj": 0,
+        "stl": 11,
+        "dae": 0
+      },
+      "preview_images": [
+        "external/mujoco_menagerie/google_barkour_vb/barkour_vb.png"
+      ]
+    },
+    "franka_emika_panda": {
+      "available": true,
+      "note": "tabletop manipulator for kitchen/lab/warehouse manipulation",
+      "root": "external/mujoco_menagerie/franka_emika_panda",
+      "license_file": "external/mujoco_menagerie/franka_emika_panda/LICENSE",
+      "license_first_line": "Apache License",
+      "readme": "external/mujoco_menagerie/franka_emika_panda/README.md",
+      "mjcf_files": [
+        "external/mujoco_menagerie/franka_emika_panda/hand.xml",
+        "external/mujoco_menagerie/franka_emika_panda/mjx_hand.xml",
+        "external/mujoco_menagerie/franka_emika_panda/mjx_panda.xml",
+        "external/mujoco_menagerie/franka_emika_panda/mjx_panda_nohand.xml",
+        "external/mujoco_menagerie/franka_emika_panda/mjx_scene.xml",
+        "external/mujoco_menagerie/franka_emika_panda/mjx_single_cube.xml",
+        "external/mujoco_menagerie/franka_emika_panda/panda.xml",
+        "external/mujoco_menagerie/franka_emika_panda/panda_nohand.xml",
+        "external/mujoco_menagerie/franka_emika_panda/scene.xml"
+      ],
+      "mesh_counts": {
+        "obj": 59,
+        "stl": 8,
+        "dae": 0
+      },
+      "preview_images": [
+        "external/mujoco_menagerie/franka_emika_panda/panda.png"
+      ]
+    },
+    "kuka_iiwa_14": {
+      "available": true,
+      "note": "industrial manipulator for warehouse/factory demos",
+      "root": "external/mujoco_menagerie/kuka_iiwa_14",
+      "license_file": "external/mujoco_menagerie/kuka_iiwa_14/LICENSE",
+      "license_first_line": "All components of Drake are licensed under the BSD 3-Clause License",
+      "readme": "external/mujoco_menagerie/kuka_iiwa_14/README.md",
+      "mjcf_files": [
+        "external/mujoco_menagerie/kuka_iiwa_14/iiwa14.xml",
+        "external/mujoco_menagerie/kuka_iiwa_14/scene.xml"
+      ],
+      "mesh_counts": {
+        "obj": 13,
+        "stl": 0,
+        "dae": 0
+      },
+      "preview_images": [
+        "external/mujoco_menagerie/kuka_iiwa_14/iiwa_14.png"
+      ]
+    },
+    "universal_robots_ur5e": {
+      "available": true,
+      "note": "industrial cobot for pick-and-place demos",
+      "root": "external/mujoco_menagerie/universal_robots_ur5e",
+      "license_file": "external/mujoco_menagerie/universal_robots_ur5e/LICENSE",
+      "license_first_line": "Copyright 2018 ROS Industrial Consortium",
+      "readme": "external/mujoco_menagerie/universal_robots_ur5e/README.md",
+      "mjcf_files": [
+        "external/mujoco_menagerie/universal_robots_ur5e/scene.xml",
+        "external/mujoco_menagerie/universal_robots_ur5e/ur5e.xml"
+      ],
+      "mesh_counts": {
+        "obj": 20,
+        "stl": 0,
+        "dae": 0
+      },
+      "preview_images": [
+        "external/mujoco_menagerie/universal_robots_ur5e/ur5e.png"
+      ]
+    },
+    "skydio_x2": {
+      "available": true,
+      "note": "drone mesh/model for inspection scenes",
+      "root": "external/mujoco_menagerie/skydio_x2",
+      "license_file": "external/mujoco_menagerie/skydio_x2/LICENSE",
+      "license_first_line": "Apache License",
+      "readme": "external/mujoco_menagerie/skydio_x2/README.md",
+      "mjcf_files": [
+        "external/mujoco_menagerie/skydio_x2/scene.xml",
+        "external/mujoco_menagerie/skydio_x2/x2.xml"
+      ],
+      "mesh_counts": {
+        "obj": 1,
+        "stl": 0,
+        "dae": 0
+      },
+      "preview_images": [
+        "external/mujoco_menagerie/skydio_x2/x2.png"
+      ]
+    },
+    "agility_cassie": {
+      "available": true,
+      "note": "biped robot for locomotion demos",
+      "root": "external/mujoco_menagerie/agility_cassie",
+      "license_file": "external/mujoco_menagerie/agility_cassie/LICENSE",
+      "license_first_line": "Copyright (c) 2022 Agility Robotics",
+      "readme": "external/mujoco_menagerie/agility_cassie/README.md",
+      "mjcf_files": [
+        "external/mujoco_menagerie/agility_cassie/cassie.xml",
+        "external/mujoco_menagerie/agility_cassie/scene.xml"
+      ],
+      "mesh_counts": {
+        "obj": 13,
+        "stl": 0,
+        "dae": 0
+      },
+      "preview_images": [
+        "external/mujoco_menagerie/agility_cassie/cassie.png"
+      ]
+    },
+    "robotis_op3": {
+      "available": true,
+      "note": "humanoid robot for indoor scenes",
+      "root": "external/mujoco_menagerie/robotis_op3",
+      "license_file": "external/mujoco_menagerie/robotis_op3/LICENSE",
+      "license_first_line": "Apache License",
+      "readme": "external/mujoco_menagerie/robotis_op3/README.md",
+      "mjcf_files": [
+        "external/mujoco_menagerie/robotis_op3/op3.xml",
+        "external/mujoco_menagerie/robotis_op3/scene.xml"
+      ],
+      "mesh_counts": {
+        "obj": 0,
+        "stl": 48,
+        "dae": 0
+      },
+      "preview_images": [
+        "external/mujoco_menagerie/robotis_op3/op3.png"
+      ]
+    },
+    "hello_robot_stretch": {
+      "available": true,
+      "note": "mobile manipulator for service/kitchen scenes",
+      "root": "external/mujoco_menagerie/hello_robot_stretch",
+      "license_file": "external/mujoco_menagerie/hello_robot_stretch/LICENSE",
+      "license_first_line": "The Clear BSD License",
+      "readme": "external/mujoco_menagerie/hello_robot_stretch/README.md",
+      "mjcf_files": [
+        "external/mujoco_menagerie/hello_robot_stretch/scene.xml",
+        "external/mujoco_menagerie/hello_robot_stretch/stretch.xml"
+      ],
+      "mesh_counts": {
+        "obj": 65,
+        "stl": 3,
+        "dae": 0
+      },
+      "preview_images": [
+        "external/mujoco_menagerie/hello_robot_stretch/stretch.png"
+      ]
+    }
+  }
+}

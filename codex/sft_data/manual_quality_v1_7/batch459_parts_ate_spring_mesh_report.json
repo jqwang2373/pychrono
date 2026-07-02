@@ -1,0 +1,213 @@
+{
+  "batch": "batch459_parts_ate_spring_mesh",
+  "broad": {
+    "api_mentions": 150,
+    "changed_records": 7,
+    "constant_mentions": 682,
+    "cue_mentions": 369,
+    "diagnostic_mentions": 578,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1018,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000479_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000479_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch459.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "visual_mentions": 885,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/parts_ate_spring_mesh_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch458.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch458.jsonl",
+  "mix": {
+    "api_mentions": 150,
+    "changed_records": 7,
+    "constant_mentions": 682,
+    "cue_mentions": 369,
+    "diagnostic_mentions": 578,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1018,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000479_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000479_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch459.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "visual_mentions": 885,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parts_ates_moving.py",
+          "PARTS ATE constants, triangular bars, coil spring-dampers, load, and right_top_y diagnostics preserved",
+          "source springs=84 is preserved while actual sampled native ChLinkTSDA links are corrected to 24",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, load, bars, springs, right_top_y, source_ref, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000479_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parts_ates_moving.py",
+          "PARTS ATE constants, triangular bars, coil spring-dampers, load, and right_top_y diagnostics preserved",
+          "source springs=84 is preserved while actual sampled native ChLinkTSDA links are corrected to 24",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, load, bars, springs, right_top_y, source_ref, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000479_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parts_ates_moving.py",
+          "PARTS ATE constants, triangular bars, coil spring-dampers, load, and right_top_y diagnostics preserved",
+          "source springs=84 is preserved while actual sampled native ChLinkTSDA links are corrected to 24",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, load, bars, springs, right_top_y, source_ref, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000479_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "87fb1a3e95437fdbab7fa00294046c8fbe2ba571017d331ecd9de1935ab1da05"
+      ],
+      "python_hashes_before": [
+        "21bb2862ddb7f59c5f1d915d418fa284fc323c6172f8bbb6e266a865f109e3d0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parts_ates_moving.py",
+          "PARTS ATE constants, triangular bars, coil spring-dampers, load, and right_top_y diagnostics preserved",
+          "source springs=84 is preserved while actual sampled native ChLinkTSDA links are corrected to 24",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, load, bars, springs, right_top_y, source_ref, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000479_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "85976c8b85ca5f255f63005e5db069dabdcd06a62d2efbc901a7dbf7b4709eb4"
+      ],
+      "python_hashes_before": [
+        "21bb2862ddb7f59c5f1d915d418fa284fc323c6172f8bbb6e266a865f109e3d0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parts_ates_moving.py",
+          "PARTS ATE constants, triangular bars, coil spring-dampers, load, and right_top_y diagnostics preserved",
+          "source springs=84 is preserved while actual sampled native ChLinkTSDA links are corrected to 24",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, load, bars, springs, right_top_y, source_ref, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000479_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "06e0d23b181e4a127f76c08899afefa40301faf5ab463beeae5b78839ac1a22d"
+      ],
+      "python_hashes_before": [
+        "b42d314faf94a045143ffcb43fa6e9e4e60074b335de754bc2063f31ca23c423"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parts_ates_moving.py",
+          "PARTS ATE constants, triangular bars, coil spring-dampers, load, and right_top_y diagnostics preserved",
+          "source springs=84 is preserved while actual sampled native ChLinkTSDA links are corrected to 24",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, load, bars, springs, right_top_y, source_ref, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000479_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2ac75eea91c14fa3b4f03bb8f161e150fd6bdc4b097ecf5cf88421ad46017e4a"
+      ],
+      "python_hashes_before": [
+        "64c9b3f27af2a2a19d4c681da0671b82f39c44412cd9fa44fd35818b3399fd62"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/parts_ates_moving.py",
+          "PARTS ATE constants, triangular bars, coil spring-dampers, load, and right_top_y diagnostics preserved",
+          "source springs=84 is preserved while actual sampled native ChLinkTSDA links are corrected to 24",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, load, bars, springs, right_top_y, source_ref, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000479_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/parts_ate_spring_mesh_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

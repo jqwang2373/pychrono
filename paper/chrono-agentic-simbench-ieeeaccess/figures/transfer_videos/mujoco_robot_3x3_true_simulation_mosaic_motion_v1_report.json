@@ -1,0 +1,124 @@
+{
+  "output_name": "mujoco_robot_3x3_true_simulation_mosaic_motion_v1",
+  "frames": 64,
+  "fps": 8,
+  "step": 0.002,
+  "duration_scale": 1.15,
+  "camera_orbit_degrees": 18.0,
+  "tile_size": [
+    593,
+    261
+  ],
+  "tiles": [
+    {
+      "key": "robot_2r_arm_dynamics",
+      "label": "2R torque arm",
+      "tag": "DYN",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 2.3,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/robot_2r_arm_dynamics.py",
+      "model": null,
+      "visual_only": false,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_true_simulation_mosaic_motion_v1_tiles/robot_2r_arm_dynamics"
+    },
+    {
+      "key": "robot_skid_steer_dynamics",
+      "label": "Skid-steer contact",
+      "tag": "DYN",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 2.53,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/robot_skid_steer_dynamics.py",
+      "model": null,
+      "visual_only": false,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_true_simulation_mosaic_motion_v1_tiles/robot_skid_steer_dynamics"
+    },
+    {
+      "key": "robot_quadruped_leg_dynamics",
+      "label": "Quadruped stance",
+      "tag": "DYN",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 2.07,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/robot_quadruped_leg_dynamics.py",
+      "model": null,
+      "visual_only": false,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_true_simulation_mosaic_motion_v1_tiles/robot_quadruped_leg_dynamics"
+    },
+    {
+      "key": "robot_quadruped_compliant_dynamics",
+      "label": "Compliant quadruped",
+      "tag": "DYN",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.6099999999999999,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/robot_quadruped_compliant_dynamics.py",
+      "model": null,
+      "visual_only": false,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_true_simulation_mosaic_motion_v1_tiles/robot_quadruped_compliant_dynamics"
+    },
+    {
+      "key": "robot_dog_trot_replay",
+      "label": "Robot dog trot",
+      "tag": "REPLAY",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 3.6,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/robot_dog_trot_replay.py",
+      "model": null,
+      "visual_only": false,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_true_simulation_mosaic_motion_v1_tiles/robot_dog_trot_replay"
+    },
+    {
+      "key": "humanoid_balance_walk",
+      "label": "Humanoid balance",
+      "tag": "REPLAY",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 3.4499999999999997,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/humanoid_balance_walk.py",
+      "model": null,
+      "visual_only": false,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_true_simulation_mosaic_motion_v1_tiles/humanoid_balance_walk"
+    },
+    {
+      "key": "menagerie_spot",
+      "label": "Menagerie Spot",
+      "tag": "MJCF",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.38,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/mujoco_menagerie_import_demo.py",
+      "model": "spot",
+      "visual_only": true,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_true_simulation_mosaic_motion_v1_tiles/menagerie_spot"
+    },
+    {
+      "key": "menagerie_go2",
+      "label": "Menagerie Go2",
+      "tag": "MJCF",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.38,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/mujoco_menagerie_import_demo.py",
+      "model": "go2",
+      "visual_only": true,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_true_simulation_mosaic_motion_v1_tiles/menagerie_go2"
+    },
+    {
+      "key": "menagerie_panda",
+      "label": "Menagerie Panda",
+      "tag": "MJCF",
+      "status": "recorded",
+      "frames": 64,
+      "duration": 1.38,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/mujoco_menagerie_import_demo.py",
+      "model": "panda",
+      "visual_only": true,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_true_simulation_mosaic_motion_v1_tiles/menagerie_panda"
+    }
+  ],
+  "video": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_true_simulation_mosaic_motion_v1.avi",
+  "poster": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_true_simulation_mosaic_motion_v1_poster.png"
+}

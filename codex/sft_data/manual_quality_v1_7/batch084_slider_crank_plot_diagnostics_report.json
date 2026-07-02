@@ -1,0 +1,299 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "constraint_mentions": 108,
+    "crank_mentions": 482,
+    "diagnostic_mentions": 534,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "joint_mentions": 252,
+    "local_source_mentions": 9,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch084.jsonl",
+    "plot_mentions": 397,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "slider_mentions": 722,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 280,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "constraint_mentions": 108,
+    "crank_mentions": 482,
+    "diagnostic_mentions": 534,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "joint_mentions": 252,
+    "local_source_mentions": 9,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch084.jsonl",
+    "plot_mentions": 397,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "slider_mentions": 722,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 280,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "2ca7fe29ca5aa0012f72582d85efd9d3f03fe8eb",
+      "assistant_hash_before": "dfa87d46bc7333744e692b92b54d07f52a577c43",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono slider-crank plotting content",
+          "uses the local crank_plot.py structure: ChSystemNSC, ChBodyEasyBox truss and rod, ChBodyEasyCylinder crank and piston, ChLinkMotorRotationSpeed, ChFunctionConst, two ChLinkLockRevolute joints, ChLinkLockPrismatic, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves crank center, crank radius and thickness, rod length, piston geometry, body poses, motor speed, joint locations, prismatic orientation, step size, and plot sample collection",
+          "keeps visualization tied to the mechanism: truss, crank disc, rod, piston, viewer camera, logo, skybox, and lights",
+          "checks motor angle, motor speed, piston x position and velocity, travel, min/max x, sample counts, prismatic residuals, joint names, crank radius, and rod length",
+          "removes generic endpoint, travel-stop, actuator, spring, follow-error, placeholder graph, old provenance, and stale domain-bucket wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000084_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "26f73e2439abbe85988b1c3187fbef1c25969a1e",
+      "assistant_hash_before": "920664d5a8b48d49e9879d07ed547c39ea34682d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono slider-crank plotting content",
+          "uses the local crank_plot.py structure: ChSystemNSC, ChBodyEasyBox truss and rod, ChBodyEasyCylinder crank and piston, ChLinkMotorRotationSpeed, ChFunctionConst, two ChLinkLockRevolute joints, ChLinkLockPrismatic, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves crank center, crank radius and thickness, rod length, piston geometry, body poses, motor speed, joint locations, prismatic orientation, step size, and plot sample collection",
+          "keeps visualization tied to the mechanism: truss, crank disc, rod, piston, viewer camera, logo, skybox, and lights",
+          "checks motor angle, motor speed, piston x position and velocity, travel, min/max x, sample counts, prismatic residuals, joint names, crank radius, and rod length",
+          "removes generic endpoint, travel-stop, actuator, spring, follow-error, placeholder graph, old provenance, and stale domain-bucket wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000084_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "4dd70d02ddc5dccf4ba278a615df4cd394337d8c",
+      "assistant_hash_before": "7db379038f2abe1fc5029d74560ce521a6e5317c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono slider-crank plotting content",
+          "uses the local crank_plot.py structure: ChSystemNSC, ChBodyEasyBox truss and rod, ChBodyEasyCylinder crank and piston, ChLinkMotorRotationSpeed, ChFunctionConst, two ChLinkLockRevolute joints, ChLinkLockPrismatic, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves crank center, crank radius and thickness, rod length, piston geometry, body poses, motor speed, joint locations, prismatic orientation, step size, and plot sample collection",
+          "keeps visualization tied to the mechanism: truss, crank disc, rod, piston, viewer camera, logo, skybox, and lights",
+          "checks motor angle, motor speed, piston x position and velocity, travel, min/max x, sample counts, prismatic residuals, joint names, crank radius, and rod length",
+          "removes generic endpoint, travel-stop, actuator, spring, follow-error, placeholder graph, old provenance, and stale domain-bucket wording",
+          "includes a runnable PyChrono slider-crank usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000084_03_nl2api_weak",
+      "python_hashes_after": [
+        "7d04e26402843028fe35c890fc75de780d899577"
+      ],
+      "python_hashes_before": [
+        "440a196a09d2bc3523be772bab166bd240863a9b"
+      ]
+    },
+    {
+      "assistant_hash_after": "925cdd287b3ad35dba873dd17c795186fb2fa49c",
+      "assistant_hash_before": "80c59ca0a1c9b5229af18cec2bfe2c545cbb6afd",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono slider-crank plotting content",
+          "uses the local crank_plot.py structure: ChSystemNSC, ChBodyEasyBox truss and rod, ChBodyEasyCylinder crank and piston, ChLinkMotorRotationSpeed, ChFunctionConst, two ChLinkLockRevolute joints, ChLinkLockPrismatic, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves crank center, crank radius and thickness, rod length, piston geometry, body poses, motor speed, joint locations, prismatic orientation, step size, and plot sample collection",
+          "keeps visualization tied to the mechanism: truss, crank disc, rod, piston, viewer camera, logo, skybox, and lights",
+          "checks motor angle, motor speed, piston x position and velocity, travel, min/max x, sample counts, prismatic residuals, joint names, crank radius, and rod length",
+          "removes generic endpoint, travel-stop, actuator, spring, follow-error, placeholder graph, old provenance, and stale domain-bucket wording",
+          "includes a runnable PyChrono slider-crank usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000084_04_nl2api_precise",
+      "python_hashes_after": [
+        "7d04e26402843028fe35c890fc75de780d899577"
+      ],
+      "python_hashes_before": [
+        "440a196a09d2bc3523be772bab166bd240863a9b"
+      ]
+    },
+    {
+      "assistant_hash_after": "326577095caad0b36ca362cd2e4ae0e572b1558e",
+      "assistant_hash_before": "6e1ba4f3cb0eee6faba38cd0de308f07dfa1f0c4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono slider-crank plotting content",
+          "uses the local crank_plot.py structure: ChSystemNSC, ChBodyEasyBox truss and rod, ChBodyEasyCylinder crank and piston, ChLinkMotorRotationSpeed, ChFunctionConst, two ChLinkLockRevolute joints, ChLinkLockPrismatic, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves crank center, crank radius and thickness, rod length, piston geometry, body poses, motor speed, joint locations, prismatic orientation, step size, and plot sample collection",
+          "keeps visualization tied to the mechanism: truss, crank disc, rod, piston, viewer camera, logo, skybox, and lights",
+          "checks motor angle, motor speed, piston x position and velocity, travel, min/max x, sample counts, prismatic residuals, joint names, crank radius, and rod length",
+          "removes generic endpoint, travel-stop, actuator, spring, follow-error, placeholder graph, old provenance, and stale domain-bucket wording",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000084_05_nl2code_weak",
+      "python_hashes_after": [
+        "d2537e783dd7d5baede9b57aebca7fd161593439"
+      ],
+      "python_hashes_before": [
+        "d2537e783dd7d5baede9b57aebca7fd161593439"
+      ]
+    },
+    {
+      "assistant_hash_after": "80622db20bf2af19ba07e1c4f1fa7069ad6dbd67",
+      "assistant_hash_before": "2768fa29a9620b90e30a3e6d7f888b268b532376",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono slider-crank plotting content",
+          "uses the local crank_plot.py structure: ChSystemNSC, ChBodyEasyBox truss and rod, ChBodyEasyCylinder crank and piston, ChLinkMotorRotationSpeed, ChFunctionConst, two ChLinkLockRevolute joints, ChLinkLockPrismatic, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves crank center, crank radius and thickness, rod length, piston geometry, body poses, motor speed, joint locations, prismatic orientation, step size, and plot sample collection",
+          "keeps visualization tied to the mechanism: truss, crank disc, rod, piston, viewer camera, logo, skybox, and lights",
+          "checks motor angle, motor speed, piston x position and velocity, travel, min/max x, sample counts, prismatic residuals, joint names, crank radius, and rod length",
+          "removes generic endpoint, travel-stop, actuator, spring, follow-error, placeholder graph, old provenance, and stale domain-bucket wording",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000084_06_nl2code_precise",
+      "python_hashes_after": [
+        "3e96f7cb19a1dc473791531b94314c5c139906f4"
+      ],
+      "python_hashes_before": [
+        "3e96f7cb19a1dc473791531b94314c5c139906f4"
+      ]
+    },
+    {
+      "assistant_hash_after": "e3920a2368234949cdd6979832fa35078f97613c",
+      "assistant_hash_before": "d6050a49a27e7de71779c7edd68001758289ae08",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono slider-crank plotting content",
+          "uses the local crank_plot.py structure: ChSystemNSC, ChBodyEasyBox truss and rod, ChBodyEasyCylinder crank and piston, ChLinkMotorRotationSpeed, ChFunctionConst, two ChLinkLockRevolute joints, ChLinkLockPrismatic, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves crank center, crank radius and thickness, rod length, piston geometry, body poses, motor speed, joint locations, prismatic orientation, step size, and plot sample collection",
+          "keeps visualization tied to the mechanism: truss, crank disc, rod, piston, viewer camera, logo, skybox, and lights",
+          "checks motor angle, motor speed, piston x position and velocity, travel, min/max x, sample counts, prismatic residuals, joint names, crank radius, and rod length",
+          "removes generic endpoint, travel-stop, actuator, spring, follow-error, placeholder graph, old provenance, and stale domain-bucket wording",
+          "focuses the repair on the real speed motor, two revolute joints, prismatic guide, plot samples, and no-vis residual diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000084_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000084_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000084_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000084_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000084_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000084_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000084_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000084_07_repair_mixed"
+  ]
+}

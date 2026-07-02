@@ -1,0 +1,1 @@
+Can you make a PyChrono demo of a mass on a prismatic guide, pulled by a constant x-force and attached to ground by a visible coil spring-damper? I need a no-vis check for displacement, transverse lock, and spring force.

@@ -1,0 +1,214 @@
+{
+  "batch": "batch492_ros_sensor_manager_rig",
+  "broad": {
+    "api_mentions": 122,
+    "changed_records": 7,
+    "constant_mentions": 1904,
+    "cue_mentions": 417,
+    "diagnostic_mentions": 908,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 726,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000512_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000512_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch492.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 584,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ros_sensor_manager_rig_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch491.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch491.jsonl",
+  "mix": {
+    "api_mentions": 122,
+    "changed_records": 7,
+    "constant_mentions": 1904,
+    "cue_mentions": 417,
+    "diagnostic_mentions": 908,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 726,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000512_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000512_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch492.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 584,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_sensor.py",
+          "ROS sensor constants, chassis proxy, sensor handler bars, and sensor diagnostics preserved",
+          "actual visible body count resolved to 9 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sensors, camera, lidar, gps_reference, imu_rate, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000512_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_sensor.py",
+          "ROS sensor constants, chassis proxy, sensor handler bars, and sensor diagnostics preserved",
+          "actual visible body count resolved to 9 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sensors, camera, lidar, gps_reference, imu_rate, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000512_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_sensor.py",
+          "ROS sensor constants, chassis proxy, sensor handler bars, and sensor diagnostics preserved",
+          "actual visible body count resolved to 9 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sensors, camera, lidar, gps_reference, imu_rate, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000512_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "4d6913495c102a48394d9b7ee1c5592511b4cda6b4ff7d984f36b9e6e677493a"
+      ],
+      "python_hashes_before": [
+        "2812ead94e7a45e8f41f5b172313322f8f61cfd70b93cd86f3843e3d8cb8d835"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_sensor.py",
+          "ROS sensor constants, chassis proxy, sensor handler bars, and sensor diagnostics preserved",
+          "actual visible body count resolved to 9 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sensors, camera, lidar, gps_reference, imu_rate, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000512_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b7fa3ec9cfd2aaf31400bb154ee89ece0194a37a64a5ad82f7fc6512fad01607"
+      ],
+      "python_hashes_before": [
+        "2812ead94e7a45e8f41f5b172313322f8f61cfd70b93cd86f3843e3d8cb8d835"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_sensor.py",
+          "ROS sensor constants, chassis proxy, sensor handler bars, and sensor diagnostics preserved",
+          "actual visible body count resolved to 9 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sensors, camera, lidar, gps_reference, imu_rate, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000512_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9d49163d4a769da220679b3cc4c341632f814ebe4c0c0798de8ac1f2705b97dd"
+      ],
+      "python_hashes_before": [
+        "7957190ffd6aaf71b86e99b170a2789829972eb444a21d5ce7be44854cc97a8c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_sensor.py",
+          "ROS sensor constants, chassis proxy, sensor handler bars, and sensor diagnostics preserved",
+          "actual visible body count resolved to 9 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sensors, camera, lidar, gps_reference, imu_rate, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000512_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2fe04a8ee480e9da0c01050d78434e88e9eff2151071295e202fa6570ecf8077"
+      ],
+      "python_hashes_before": [
+        "b12a229c52f8552152dee5509f92d13ac3b22ef2776291840aa0b64bfe55405b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_sensor.py",
+          "ROS sensor constants, chassis proxy, sensor handler bars, and sensor diagnostics preserved",
+          "actual visible body count resolved to 9 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, sensors, camera, lidar, gps_reference, imu_rate, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000512_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ros_sensor_manager_rig_records.jsonl",
+  "spot_check": "mode=ros_sensor t=0.2000 sensors=[camera,lidar,gps,accelerometer,gyroscope,magnetometer,imu] camera=[1280,720,30] lidar=[90,300,5] gps_reference=[-89.4,+433.07,+260] imu_rate=100 bodies=9 visible_bodies=9 links=0 all_physical_bodies_visible=True",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

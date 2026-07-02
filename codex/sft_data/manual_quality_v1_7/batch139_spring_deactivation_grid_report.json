@@ -1,0 +1,295 @@
+{
+  "batch": "batch139_spring_deactivation_grid",
+  "broad": {
+    "changed_records": 7,
+    "deactivation_mentions": 116,
+    "diagnostic_mentions": 98,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 70,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000139_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000139_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch139.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 92,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch138.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch138.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "deactivation_mentions": 116,
+    "diagnostic_mentions": 98,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 70,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000139_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000139_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch139.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 92,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "8ca59224266309aaaad855d84b11618dde04c9ba",
+      "assistant_hash_before": "fa57fea3c7323e193e90dff87cd47bbbf12f693d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono spring deactivation grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, SetDisabled, and ChVisualSystemIrrlicht correctly",
+          "disables overloaded TSDA links directly rather than only updating a Python list",
+          "keeps supports, free masses, reference plate, and spring coils visible",
+          "checks active and broken counts, first break time, max force, tip motion, chunks, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic base-reference wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000139_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "cfe805d8cc9993fab6c85b74aae08088b1ae291e",
+      "assistant_hash_before": "05f24dc8a274346433668e90d2c4c289c20e0777",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono spring deactivation grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, SetDisabled, and ChVisualSystemIrrlicht correctly",
+          "disables overloaded TSDA links directly rather than only updating a Python list",
+          "keeps supports, free masses, reference plate, and spring coils visible",
+          "checks active and broken counts, first break time, max force, tip motion, chunks, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic base-reference wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000139_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "a6022400d2a1236ac39a0a12ba1baabf0b8f9250",
+      "assistant_hash_before": "b790132da687a609d157d0534ca07e8c77c9af09",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono spring deactivation grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, SetDisabled, and ChVisualSystemIrrlicht correctly",
+          "disables overloaded TSDA links directly rather than only updating a Python list",
+          "keeps supports, free masses, reference plate, and spring coils visible",
+          "checks active and broken counts, first break time, max force, tip motion, chunks, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic base-reference wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000139_03_nl2api_weak",
+      "python_hashes_after": [
+        "fc233aa5b5ba42248088bceebb0cf4a63d1032f0"
+      ],
+      "python_hashes_before": [
+        "7df40b472dc48265968d7bd21963d692e1822a77"
+      ]
+    },
+    {
+      "assistant_hash_after": "3c872d8592dfe7faf1a6b4b8b0c165cf4830c747",
+      "assistant_hash_before": "91703e9199c1749e138a3651a727afa29bf0cf4d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono spring deactivation grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, SetDisabled, and ChVisualSystemIrrlicht correctly",
+          "disables overloaded TSDA links directly rather than only updating a Python list",
+          "keeps supports, free masses, reference plate, and spring coils visible",
+          "checks active and broken counts, first break time, max force, tip motion, chunks, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic base-reference wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000139_04_nl2api_precise",
+      "python_hashes_after": [
+        "fc233aa5b5ba42248088bceebb0cf4a63d1032f0"
+      ],
+      "python_hashes_before": [
+        "7df40b472dc48265968d7bd21963d692e1822a77"
+      ]
+    },
+    {
+      "assistant_hash_after": "b9100b9453146b0a300b7057cd0f96374810f56e",
+      "assistant_hash_before": "38f17d2a52af1bd37c8f05f090a68546de688189",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono spring deactivation grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, SetDisabled, and ChVisualSystemIrrlicht correctly",
+          "disables overloaded TSDA links directly rather than only updating a Python list",
+          "keeps supports, free masses, reference plate, and spring coils visible",
+          "checks active and broken counts, first break time, max force, tip motion, chunks, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic base-reference wording, and placeholder NL2API sketches",
+          "the runnable code exposes deactivation and spring-force diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000139_05_nl2code_weak",
+      "python_hashes_after": [
+        "8f46b72ee9b20181af729c28bf49cb9794528608"
+      ],
+      "python_hashes_before": [
+        "ab1a26a03125f962168edb767a602a3c182b80d7"
+      ]
+    },
+    {
+      "assistant_hash_after": "c7e73884a449874e5e2f4f19fddd6fd97f352e93",
+      "assistant_hash_before": "e5b8aca101a248fd8875936dda8b909414dad7f4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono spring deactivation grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, SetDisabled, and ChVisualSystemIrrlicht correctly",
+          "disables overloaded TSDA links directly rather than only updating a Python list",
+          "keeps supports, free masses, reference plate, and spring coils visible",
+          "checks active and broken counts, first break time, max force, tip motion, chunks, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic base-reference wording, and placeholder NL2API sketches",
+          "the runnable code exposes deactivation and spring-force diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000139_06_nl2code_precise",
+      "python_hashes_after": [
+        "a55f5b9dc01afec13194c87b8703a304dc341fd3"
+      ],
+      "python_hashes_before": [
+        "1c031dc5299e0a0ebb5b49c801fee282ad3e67ca"
+      ]
+    },
+    {
+      "assistant_hash_after": "a12ce32ff790b29b1fa49c3c470a62330292d301",
+      "assistant_hash_before": "a08f3451e5f8da731343703ea8c820ac807f0520",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono spring deactivation grid",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkTSDA, ChVisualShapeSpring, ChForce, ChFunctionConst, SetDisabled, and ChVisualSystemIrrlicht correctly",
+          "disables overloaded TSDA links directly rather than only updating a Python list",
+          "keeps supports, free masses, reference plate, and spring coils visible",
+          "checks active and broken counts, first break time, max force, tip motion, chunks, counts, visuals, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, generic base-reference wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000139_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

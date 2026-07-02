@@ -1,0 +1,50 @@
+{
+  "bad_source_counts": {},
+  "code_records": 40,
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "families": {
+    "api2nl": 40,
+    "nl2api": 40,
+    "nl2code": 40,
+    "repair": 20
+  },
+  "missing_no_vis_in_code_records": [],
+  "missing_think": 0,
+  "provenance_hits": 0,
+  "records": 140,
+  "source_counts": {
+    "pychrono_demos/ports/mini_cartesian_spring_damper.py": 7,
+    "pychrono_demos/ports/mini_coordinate_constraint.py": 7,
+    "pychrono_demos/ports/mini_coordinate_spring_damper.py": 7,
+    "pychrono_demos/ports/mini_distance_constraint.py": 7,
+    "pychrono_demos/ports/mini_gravity_orbit.py": 7,
+    "pychrono_demos/ports/mini_load_mass_proportional.py": 7,
+    "pychrono_demos/ports/mini_mass_1d.py": 7,
+    "pychrono_demos/ports/mini_mass_point.py": 7,
+    "pychrono_demos/ports/mini_mass_point_2d.py": 7,
+    "pychrono_demos/ports/mini_object_ancf_cable.py": 7,
+    "pychrono_demos/ports/mini_object_kinematic_tree.py": 7,
+    "pychrono_demos/ports/mini_revolute_z.py": 7,
+    "pychrono_demos/ports/mini_rigid_body_2d.py": 7,
+    "pychrono_demos/ports/mini_rigid_body_spring_damper.py": 7,
+    "pychrono_demos/ports/mini_rotational_mass_1d.py": 7,
+    "pychrono_demos/ports/mini_spring_damper.py": 7,
+    "pychrono_demos/ports/mini_torsional_spring_damper.py": 7,
+    "pychrono_demos/ports/pendulum_friction.py": 7,
+    "pychrono_demos/ports/spring_mass_friction.py": 7,
+    "pychrono_demos/ports/three_springs_distance.py": 7
+  },
+  "sources": 20,
+  "strengths": {
+    "mixed": 20,
+    "precise": 60,
+    "weak": 60
+  },
+  "unique_assistants": 140,
+  "unique_code_blocks": 40,
+  "unique_think_blocks": 140,
+  "unique_user_prompts": 140
+}

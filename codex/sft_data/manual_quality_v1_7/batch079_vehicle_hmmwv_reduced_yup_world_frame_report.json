@@ -1,0 +1,304 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 365,
+    "driver_mentions": 495,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "hmmwv_mentions": 128,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch079.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 374,
+    "visual_mentions": 217,
+    "world_frame_mentions": 428,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 365,
+    "driver_mentions": 495,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "hmmwv_mentions": 128,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch079.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 374,
+    "visual_mentions": 217,
+    "world_frame_mentions": 428,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "9911a696a9056a434ec29c6042b8c53643547891",
+      "assistant_hash_before": "589e6d8caecb049f7e35cd0328d9d5209e51eead",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Reduced vehicle content",
+          "uses the local hmmwv9_yup.py structure: ChWorldFrame.SetYUP, HMMWV_Reduced, NSC contact, Y-axis yaw, simple engine, automatic SimpleMap transmission, AWD, TMEASY tires, rotated RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Y-up frame convention and rotated terrain frame as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the Y-up scene: camera vertical Y, primitive chassis/suspension/steering, mesh wheels/tires, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks world frame, vertical axis, pose, speed, max speed, min_y, contact count, max contact count, terrain frame, subsystem labels, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000079_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "988e1241af1deda82cc1fa1e1d04b414948db147",
+      "assistant_hash_before": "70f4a2b5cacef757f5b68767d0fe3ef7628072b7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Reduced vehicle content",
+          "uses the local hmmwv9_yup.py structure: ChWorldFrame.SetYUP, HMMWV_Reduced, NSC contact, Y-axis yaw, simple engine, automatic SimpleMap transmission, AWD, TMEASY tires, rotated RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Y-up frame convention and rotated terrain frame as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the Y-up scene: camera vertical Y, primitive chassis/suspension/steering, mesh wheels/tires, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks world frame, vertical axis, pose, speed, max speed, min_y, contact count, max contact count, terrain frame, subsystem labels, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000079_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "c6394d97295773feddcfa9584c3efe3744cb2600",
+      "assistant_hash_before": "885ce9d10a745cd0dbff4e325cba87f2f4becd78",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Reduced vehicle content",
+          "uses the local hmmwv9_yup.py structure: ChWorldFrame.SetYUP, HMMWV_Reduced, NSC contact, Y-axis yaw, simple engine, automatic SimpleMap transmission, AWD, TMEASY tires, rotated RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Y-up frame convention and rotated terrain frame as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the Y-up scene: camera vertical Y, primitive chassis/suspension/steering, mesh wheels/tires, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks world frame, vertical axis, pose, speed, max speed, min_y, contact count, max contact count, terrain frame, subsystem labels, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording",
+          "includes a runnable PyChrono HMMWV Y-up usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000079_03_nl2api_weak",
+      "python_hashes_after": [
+        "92e3bc1e048c6605645c3bd7386150958931189d"
+      ],
+      "python_hashes_before": [
+        "d38f82b217d5767202cc772d88a26126f0d7c257"
+      ]
+    },
+    {
+      "assistant_hash_after": "5088089365cd57fe835bbf0f26e67a4baba4d8ae",
+      "assistant_hash_before": "af069fa29c90c4d82b41c0023fdffb463dd881a8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Reduced vehicle content",
+          "uses the local hmmwv9_yup.py structure: ChWorldFrame.SetYUP, HMMWV_Reduced, NSC contact, Y-axis yaw, simple engine, automatic SimpleMap transmission, AWD, TMEASY tires, rotated RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Y-up frame convention and rotated terrain frame as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the Y-up scene: camera vertical Y, primitive chassis/suspension/steering, mesh wheels/tires, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks world frame, vertical axis, pose, speed, max speed, min_y, contact count, max contact count, terrain frame, subsystem labels, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording",
+          "includes a runnable PyChrono HMMWV Y-up usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000079_04_nl2api_precise",
+      "python_hashes_after": [
+        "92e3bc1e048c6605645c3bd7386150958931189d"
+      ],
+      "python_hashes_before": [
+        "d38f82b217d5767202cc772d88a26126f0d7c257"
+      ]
+    },
+    {
+      "assistant_hash_after": "95f2c2a33e01dde4a4e202f06396ecd2a997865c",
+      "assistant_hash_before": "6cc2fd6a282f15c2539fd8abc435231d63a6de52",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Reduced vehicle content",
+          "uses the local hmmwv9_yup.py structure: ChWorldFrame.SetYUP, HMMWV_Reduced, NSC contact, Y-axis yaw, simple engine, automatic SimpleMap transmission, AWD, TMEASY tires, rotated RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Y-up frame convention and rotated terrain frame as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the Y-up scene: camera vertical Y, primitive chassis/suspension/steering, mesh wheels/tires, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks world frame, vertical axis, pose, speed, max speed, min_y, contact count, max contact count, terrain frame, subsystem labels, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000079_05_nl2code_weak",
+      "python_hashes_after": [
+        "949c82ee896318fb0b08defd3389553e96a378b6"
+      ],
+      "python_hashes_before": [
+        "949c82ee896318fb0b08defd3389553e96a378b6"
+      ]
+    },
+    {
+      "assistant_hash_after": "5aea90fc74b8a1c89f55ee9d7b94b9e0e4fe07b6",
+      "assistant_hash_before": "52b535423bdc999c174aa8303716b900a2c9c4ca",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Reduced vehicle content",
+          "uses the local hmmwv9_yup.py structure: ChWorldFrame.SetYUP, HMMWV_Reduced, NSC contact, Y-axis yaw, simple engine, automatic SimpleMap transmission, AWD, TMEASY tires, rotated RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Y-up frame convention and rotated terrain frame as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the Y-up scene: camera vertical Y, primitive chassis/suspension/steering, mesh wheels/tires, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks world frame, vertical axis, pose, speed, max speed, min_y, contact count, max contact count, terrain frame, subsystem labels, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000079_06_nl2code_precise",
+      "python_hashes_after": [
+        "495cf6337ad26389e3448f3e6bae82bcc6c0e7b2"
+      ],
+      "python_hashes_before": [
+        "495cf6337ad26389e3448f3e6bae82bcc6c0e7b2"
+      ]
+    },
+    {
+      "assistant_hash_after": "4099730de494c7afabc56481dd68d64600b4dc52",
+      "assistant_hash_before": "067cb566e68583cc28ec8f3cc80b7ae9ed741c7f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono HMMWV_Reduced vehicle content",
+          "uses the local hmmwv9_yup.py structure: ChWorldFrame.SetYUP, HMMWV_Reduced, NSC contact, Y-axis yaw, simple engine, automatic SimpleMap transmission, AWD, TMEASY tires, rotated RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the Y-up frame convention and rotated terrain frame as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the Y-up scene: camera vertical Y, primitive chassis/suspension/steering, mesh wheels/tires, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks world frame, vertical axis, pose, speed, max speed, min_y, contact count, max contact count, terrain frame, subsystem labels, and fixed inputs",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording",
+          "focuses the repair on SetYUP, Y-axis initialization, terrain rotation, camera vertical, and min_y diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000079_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000079_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000079_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000079_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000079_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000079_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000079_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000079_07_repair_mixed"
+  ]
+}

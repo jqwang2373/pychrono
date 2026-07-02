@@ -1,0 +1,1 @@
+Can you build a small PyChrono demo where a mass is prescribed along x by a smooth coordinate command, and print the tracking error headlessly?

@@ -1,0 +1,25 @@
+{
+  "output_name": "exudyn_motion_v2_smoke",
+  "frames": 12,
+  "fps": 6,
+  "step": 0.002,
+  "duration_scale": 1.5,
+  "camera_orbit_degrees": 16.0,
+  "tile_size": [
+    1816,
+    888
+  ],
+  "ports": [
+    {
+      "name": "shape_optimization",
+      "label": "Shape optimization",
+      "status": "recorded",
+      "frames": 12,
+      "duration": 2.3,
+      "configured_duration": 0.35,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_motion_v2_smoke_tiles/shape_optimization"
+    }
+  ],
+  "video": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_motion_v2_smoke.avi",
+  "poster": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_motion_v2_smoke_poster.png"
+}

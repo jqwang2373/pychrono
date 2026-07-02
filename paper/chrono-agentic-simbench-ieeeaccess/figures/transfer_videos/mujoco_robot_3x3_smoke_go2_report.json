@@ -1,0 +1,28 @@
+{
+  "output_name": "mujoco_robot_3x3_smoke_go2",
+  "frames": 12,
+  "fps": 6,
+  "step": 0.002,
+  "duration_scale": 1.15,
+  "camera_orbit_degrees": 18.0,
+  "tile_size": [
+    1812,
+    884
+  ],
+  "tiles": [
+    {
+      "key": "menagerie_go2",
+      "label": "Menagerie Go2",
+      "tag": "MJCF",
+      "status": "recorded",
+      "frames": 12,
+      "duration": 1.38,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/mujoco_menagerie_import_demo.py",
+      "model": "go2",
+      "visual_only": true,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_smoke_go2_tiles/menagerie_go2"
+    }
+  ],
+  "video": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_smoke_go2.avi",
+  "poster": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_robot_3x3_smoke_go2_poster.png"
+}

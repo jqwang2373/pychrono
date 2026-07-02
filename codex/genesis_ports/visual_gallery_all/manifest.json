@@ -1,0 +1,3952 @@
+{
+  "all_inventory": true,
+  "selected_count": 116,
+  "captured_count": 116,
+  "failed_count": 0,
+  "captures": [
+    {
+      "name": "IPC_Solver__ipc_momentum",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/IPC_Solver__ipc_momentum.py",
+      "source": "examples/IPC_Solver/ipc_momentum.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/IPC_Solver/ipc_momentum.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/IPC_Solver__ipc_momentum.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.18,
+          214.57,
+          227.98
+        ],
+        "stddev_rgb": [
+          21.1,
+          21.15,
+          18.83
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "skipped_existing"
+    },
+    {
+      "name": "IPC_Solver__ipc_objects_falling",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/IPC_Solver__ipc_objects_falling.py",
+      "source": "examples/IPC_Solver/ipc_objects_falling.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/IPC_Solver/ipc_objects_falling.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/IPC_Solver__ipc_objects_falling.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.18,
+          214.56,
+          227.98
+        ],
+        "stddev_rgb": [
+          21.11,
+          21.18,
+          18.85
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "skipped_existing"
+    },
+    {
+      "name": "IPC_Solver__ipc_robot_cloth_teleop",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/IPC_Solver__ipc_robot_cloth_teleop.py",
+      "source": "examples/IPC_Solver/ipc_robot_cloth_teleop.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/IPC_Solver/ipc_robot_cloth_teleop.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/IPC_Solver__ipc_robot_cloth_teleop.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          207.97,
+          215.23,
+          228.55
+        ],
+        "stddev_rgb": [
+          21.88,
+          18.76,
+          16.91
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "skipped_existing"
+    },
+    {
+      "name": "IPC_Solver__ipc_robot_grasp_cube",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/IPC_Solver__ipc_robot_grasp_cube.py",
+      "source": "examples/IPC_Solver/ipc_robot_grasp_cube.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/IPC_Solver/ipc_robot_grasp_cube.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/IPC_Solver__ipc_robot_grasp_cube.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.38,
+          214.92,
+          228.19
+        ],
+        "stddev_rgb": [
+          20.71,
+          19.76,
+          17.99
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "collision__contype",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/collision__contype.py",
+      "source": "examples/collision/contype.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/collision/contype.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/collision__contype.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.92,
+          215.39,
+          229.64
+        ],
+        "stddev_rgb": [
+          23.15,
+          19.97,
+          19.97
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "collision__pyramid",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/collision__pyramid.py",
+      "source": "examples/collision/pyramid.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/collision/pyramid.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/collision__pyramid.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          204.15,
+          213.46,
+          228.7
+        ],
+        "stddev_rgb": [
+          27.8,
+          22.26,
+          19.28
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "collision__tower",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/collision__tower.py",
+      "source": "examples/collision/tower.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/collision/tower.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/collision__tower.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          204.11,
+          211.78,
+          226.16
+        ],
+        "stddev_rgb": [
+          23.75,
+          22.92,
+          24.24
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "coupling__cloth_attached_to_rigid",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/coupling__cloth_attached_to_rigid.py",
+      "source": "examples/coupling/cloth_attached_to_rigid.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/coupling/cloth_attached_to_rigid.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/coupling__cloth_attached_to_rigid.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          207.97,
+          215.24,
+          228.57
+        ],
+        "stddev_rgb": [
+          21.7,
+          18.5,
+          16.61
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "coupling__cloth_on_rigid",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/coupling__cloth_on_rigid.py",
+      "source": "examples/coupling/cloth_on_rigid.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/coupling/cloth_on_rigid.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/coupling__cloth_on_rigid.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          207.99,
+          215.27,
+          228.59
+        ],
+        "stddev_rgb": [
+          21.64,
+          18.43,
+          16.53
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "coupling__cut_dragon",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/coupling__cut_dragon.py",
+      "source": "examples/coupling/cut_dragon.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/coupling/cut_dragon.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/coupling__cut_dragon.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.52,
+          215.2,
+          228.35
+        ],
+        "stddev_rgb": [
+          20.43,
+          18.44,
+          17.4
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "coupling__fem_cube_linked_with_arm",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/coupling__fem_cube_linked_with_arm.py",
+      "source": "examples/coupling/fem_cube_linked_with_arm.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/coupling/fem_cube_linked_with_arm.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/coupling__fem_cube_linked_with_arm.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.39,
+          214.93,
+          228.2
+        ],
+        "stddev_rgb": [
+          20.7,
+          19.72,
+          17.97
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "coupling__flush_cubes",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/coupling__flush_cubes.py",
+      "source": "examples/coupling/flush_cubes.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/coupling/flush_cubes.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/coupling__flush_cubes.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.45,
+          215.05,
+          228.27
+        ],
+        "stddev_rgb": [
+          20.58,
+          19.14,
+          17.71
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "coupling__grasp_soft_cube",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/coupling__grasp_soft_cube.py",
+      "source": "examples/coupling/grasp_soft_cube.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/coupling/grasp_soft_cube.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/coupling__grasp_soft_cube.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.37,
+          214.9,
+          228.18
+        ],
+        "stddev_rgb": [
+          20.74,
+          19.88,
+          18.04
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "coupling__rigid_mpm_attachment",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/coupling__rigid_mpm_attachment.py",
+      "source": "examples/coupling/rigid_mpm_attachment.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/coupling/rigid_mpm_attachment.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/coupling__rigid_mpm_attachment.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.36,
+          214.89,
+          228.17
+        ],
+        "stddev_rgb": [
+          20.75,
+          19.92,
+          18.06
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "coupling__sand_wheel",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/coupling__sand_wheel.py",
+      "source": "examples/coupling/sand_wheel.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/coupling/sand_wheel.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/coupling__sand_wheel.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.39,
+          214.94,
+          228.2
+        ],
+        "stddev_rgb": [
+          20.7,
+          19.69,
+          17.95
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "coupling__sph_mpm",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/coupling__sph_mpm.py",
+      "source": "examples/coupling/sph_mpm.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/coupling/sph_mpm.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/coupling__sph_mpm.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.38,
+          213.61,
+          226.77
+        ],
+        "stddev_rgb": [
+          24.88,
+          22.81,
+          22.25
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "coupling__sph_rigid",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/coupling__sph_rigid.py",
+      "source": "examples/coupling/sph_rigid.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/coupling/sph_rigid.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/coupling__sph_rigid.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.34,
+          213.59,
+          226.75
+        ],
+        "stddev_rgb": [
+          24.95,
+          22.83,
+          22.26
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "coupling__water_wheel",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/coupling__water_wheel.py",
+      "source": "examples/coupling/water_wheel.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "direct_or_partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/coupling/water_wheel.py` (direct_or_partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/coupling__water_wheel.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.34,
+          209.88,
+          224.17
+        ],
+        "stddev_rgb": [
+          26.92,
+          24.7,
+          23.48
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "ddp_multi_gpu",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/ddp_multi_gpu.py",
+      "source": "examples/ddp_multi_gpu.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/ddp_multi_gpu.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/ddp_multi_gpu.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.16,
+          25.82
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "differentiable_push",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/differentiable_push.py",
+      "source": "examples/differentiable_push.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/differentiable_push.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/differentiable_push.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.35,
+          214.86,
+          228.15
+        ],
+        "stddev_rgb": [
+          20.78,
+          20.06,
+          18.13
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "drone__fly",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/drone__fly.py",
+      "source": "examples/drone/fly.py",
+      "action": "drone_force_dynamics_port",
+      "portability": "partial",
+      "caption": "drone_force_dynamics_port for Genesis `examples/drone/fly.py` (partial, gate `static_plus_headless_dynamics_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/drone__fly.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          212.93,
+          219.52,
+          230.92
+        ],
+        "stddev_rgb": [
+          17.71,
+          14.24,
+          16.73
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "drone__fly_route",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/drone__fly_route.py",
+      "source": "examples/drone/fly_route.py",
+      "action": "drone_force_dynamics_port",
+      "portability": "partial",
+      "caption": "drone_force_dynamics_port for Genesis `examples/drone/fly_route.py` (partial, gate `static_plus_headless_dynamics_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/drone__fly_route.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          212.93,
+          219.52,
+          230.92
+        ],
+        "stddev_rgb": [
+          17.68,
+          14.22,
+          16.71
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "drone__hover_env",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/drone__hover_env.py",
+      "source": "examples/drone/hover_env.py",
+      "action": "drone_force_dynamics_port",
+      "portability": "partial",
+      "caption": "drone_force_dynamics_port for Genesis `examples/drone/hover_env.py` (partial, gate `static_plus_headless_dynamics_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/drone__hover_env.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          212.94,
+          219.52,
+          230.93
+        ],
+        "stddev_rgb": [
+          17.65,
+          14.19,
+          16.67
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "drone__hover_eval",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/drone__hover_eval.py",
+      "source": "examples/drone/hover_eval.py",
+      "action": "drone_force_dynamics_port",
+      "portability": "partial",
+      "caption": "drone_force_dynamics_port for Genesis `examples/drone/hover_eval.py` (partial, gate `static_plus_headless_dynamics_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/drone__hover_eval.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          212.95,
+          219.52,
+          230.93
+        ],
+        "stddev_rgb": [
+          17.61,
+          14.15,
+          16.64
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "drone__hover_train",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/drone__hover_train.py",
+      "source": "examples/drone/hover_train.py",
+      "action": "drone_force_dynamics_port",
+      "portability": "partial",
+      "caption": "drone_force_dynamics_port for Genesis `examples/drone/hover_train.py` (partial, gate `static_plus_headless_dynamics_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/drone__hover_train.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          212.92,
+          219.52,
+          230.92
+        ],
+        "stddev_rgb": [
+          17.74,
+          14.28,
+          16.77
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "drone__interactive_drone",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/drone__interactive_drone.py",
+      "source": "examples/drone/interactive_drone.py",
+      "action": "drone_force_dynamics_port",
+      "portability": "partial",
+      "caption": "drone_force_dynamics_port for Genesis `examples/drone/interactive_drone.py` (partial, gate `static_plus_headless_dynamics_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/drone__interactive_drone.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          212.91,
+          219.52,
+          230.92
+        ],
+        "stddev_rgb": [
+          17.76,
+          14.3,
+          16.79
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "drone__quadcopter_controller",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/drone__quadcopter_controller.py",
+      "source": "examples/drone/quadcopter_controller.py",
+      "action": "drone_force_dynamics_port",
+      "portability": "partial",
+      "caption": "drone_force_dynamics_port for Genesis `examples/drone/quadcopter_controller.py` (partial, gate `static_plus_headless_dynamics_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/drone__quadcopter_controller.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          212.95,
+          219.52,
+          230.93
+        ],
+        "stddev_rgb": [
+          17.64,
+          14.19,
+          16.67
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "elastic_dragon",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/elastic_dragon.py",
+      "source": "examples/elastic_dragon.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/elastic_dragon.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/elastic_dragon.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.34,
+          214.84,
+          228.15
+        ],
+        "stddev_rgb": [
+          20.8,
+          20.14,
+          18.17
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "fem_hard_and_soft_constraint",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/fem_hard_and_soft_constraint.py",
+      "source": "examples/fem_hard_and_soft_constraint.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/fem_hard_and_soft_constraint.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/fem_hard_and_soft_constraint.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.27,
+          214.72,
+          228.08
+        ],
+        "stddev_rgb": [
+          20.91,
+          20.67,
+          18.42
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "gui__imgui_joint_control",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/gui__imgui_joint_control.py",
+      "source": "examples/gui/imgui_joint_control.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/gui/imgui_joint_control.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/gui__imgui_joint_control.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.24,
+          29.18,
+          25.84
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "hibernation",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/hibernation.py",
+      "source": "examples/hibernation.py",
+      "action": "visual_scene_port",
+      "portability": "partial",
+      "caption": "visual_scene_port for Genesis `examples/hibernation.py` (partial, gate `static_plus_headless_visual_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/hibernation.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.69,
+          215.22,
+          229.53
+        ],
+        "stddev_rgb": [
+          24.39,
+          20.71,
+          20.42
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "keyboard_teleop",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/keyboard_teleop.py",
+      "source": "examples/keyboard_teleop.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/keyboard_teleop.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/keyboard_teleop.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.23,
+          29.18,
+          25.84
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "kinematic__go2_kinematic",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/kinematic__go2_kinematic.py",
+      "source": "examples/kinematic/go2_kinematic.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "direct_or_partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/kinematic/go2_kinematic.py` (direct_or_partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/kinematic__go2_kinematic.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          210.74,
+          217.19,
+          229.11
+        ],
+        "stddev_rgb": [
+          26.56,
+          25.93,
+          27.1
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "locomotion__go2_backflip",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/locomotion__go2_backflip.py",
+      "source": "examples/locomotion/go2_backflip.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/locomotion/go2_backflip.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/locomotion__go2_backflip.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          210.74,
+          217.19,
+          229.1
+        ],
+        "stddev_rgb": [
+          26.56,
+          25.93,
+          27.1
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "locomotion__go2_env",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/locomotion__go2_env.py",
+      "source": "examples/locomotion/go2_env.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/locomotion/go2_env.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/locomotion__go2_env.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          210.75,
+          217.19,
+          229.1
+        ],
+        "stddev_rgb": [
+          26.55,
+          25.93,
+          27.1
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "locomotion__go2_eval",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/locomotion__go2_eval.py",
+      "source": "examples/locomotion/go2_eval.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/locomotion/go2_eval.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/locomotion__go2_eval.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          210.75,
+          217.19,
+          229.11
+        ],
+        "stddev_rgb": [
+          26.55,
+          25.92,
+          27.09
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "locomotion__go2_train",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/locomotion__go2_train.py",
+      "source": "examples/locomotion/go2_train.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/locomotion/go2_train.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/locomotion__go2_train.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          210.74,
+          217.19,
+          229.1
+        ],
+        "stddev_rgb": [
+          26.56,
+          25.93,
+          27.1
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "manipulation__behavior_cloning",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/manipulation__behavior_cloning.py",
+      "source": "examples/manipulation/behavior_cloning.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/manipulation/behavior_cloning.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/manipulation__behavior_cloning.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.34,
+          209.88,
+          224.18
+        ],
+        "stddev_rgb": [
+          26.91,
+          24.7,
+          23.48
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "manipulation__grasp_env",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/manipulation__grasp_env.py",
+      "source": "examples/manipulation/grasp_env.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/manipulation/grasp_env.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/manipulation__grasp_env.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.16,
+          25.82
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "manipulation__grasp_eval",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/manipulation__grasp_eval.py",
+      "source": "examples/manipulation/grasp_eval.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/manipulation/grasp_eval.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/manipulation__grasp_eval.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.34,
+          209.88,
+          224.18
+        ],
+        "stddev_rgb": [
+          26.91,
+          24.7,
+          23.48
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "manipulation__grasp_train",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/manipulation__grasp_train.py",
+      "source": "examples/manipulation/grasp_train.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/manipulation/grasp_train.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/manipulation__grasp_train.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.34,
+          209.88,
+          224.17
+        ],
+        "stddev_rgb": [
+          26.87,
+          24.72,
+          23.54
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "pbd_liquid",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/pbd_liquid.py",
+      "source": "examples/pbd_liquid.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/pbd_liquid.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/pbd_liquid.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          207.97,
+          215.24,
+          228.57
+        ],
+        "stddev_rgb": [
+          21.69,
+          18.49,
+          16.59
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "render_async",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/render_async.py",
+      "source": "examples/render_async.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/render_async.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/render_async.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.23,
+          29.17,
+          25.83
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rendering__demo",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rendering__demo.py",
+      "source": "examples/rendering/demo.py",
+      "action": "visual_scene_port",
+      "portability": "partial",
+      "caption": "visual_scene_port for Genesis `examples/rendering/demo.py` (partial, gate `static_plus_headless_visual_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rendering__demo.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.8,
+          215.3,
+          229.59
+        ],
+        "stddev_rgb": [
+          23.81,
+          20.34,
+          20.17
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rendering__follow_entity",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rendering__follow_entity.py",
+      "source": "examples/rendering/follow_entity.py",
+      "action": "visual_scene_port",
+      "portability": "partial",
+      "caption": "visual_scene_port for Genesis `examples/rendering/follow_entity.py` (partial, gate `static_plus_headless_visual_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rendering__follow_entity.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.67,
+          215.19,
+          229.51
+        ],
+        "stddev_rgb": [
+          24.5,
+          20.8,
+          20.53
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rendering__moving_camera",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rendering__moving_camera.py",
+      "source": "examples/rendering/moving_camera.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rendering/moving_camera.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rendering__moving_camera.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.16,
+          25.81
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rendering__speed_test",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rendering__speed_test.py",
+      "source": "examples/rendering/speed_test.py",
+      "action": "visual_scene_port",
+      "portability": "partial",
+      "caption": "visual_scene_port for Genesis `examples/rendering/speed_test.py` (partial, gate `static_plus_headless_visual_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rendering__speed_test.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.7,
+          215.22,
+          229.54
+        ],
+        "stddev_rgb": [
+          24.36,
+          20.67,
+          20.38
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__accelerometer_duck",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__accelerometer_duck.py",
+      "source": "examples/rigid/accelerometer_duck.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/rigid/accelerometer_duck.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__accelerometer_duck.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.87,
+          215.36,
+          229.62
+        ],
+        "stddev_rgb": [
+          23.39,
+          20.11,
+          20.04
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__accelerometer_franka",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__accelerometer_franka.py",
+      "source": "examples/rigid/accelerometer_franka.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/accelerometer_franka.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__accelerometer_franka.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.23,
+          29.17,
+          25.83
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__apply_external_force_torque",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__apply_external_force_torque.py",
+      "source": "examples/rigid/apply_external_force_torque.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/rigid/apply_external_force_torque.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__apply_external_force_torque.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.41,
+          210.33,
+          225.0
+        ],
+        "stddev_rgb": [
+          26.79,
+          23.21,
+          20.19
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__authored_decomp",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__authored_decomp.py",
+      "source": "examples/rigid/authored_decomp.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "direct_or_partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/rigid/authored_decomp.py` (direct_or_partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__authored_decomp.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.35,
+          209.88,
+          224.17
+        ],
+        "stddev_rgb": [
+          26.93,
+          24.69,
+          23.48
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__bolt_nut_self_screw",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__bolt_nut_self_screw.py",
+      "source": "examples/rigid/bolt_nut_self_screw.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/rigid/bolt_nut_self_screw.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__bolt_nut_self_screw.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.9,
+          215.37,
+          229.63
+        ],
+        "stddev_rgb": [
+          23.27,
+          20.04,
+          20.0
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__closed_loop",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__closed_loop.py",
+      "source": "examples/rigid/closed_loop.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/closed_loop.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__closed_loop.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          191.5,
+          195.85,
+          211.61
+        ],
+        "stddev_rgb": [
+          39.42,
+          41.4,
+          39.49
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__control_franka",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__control_franka.py",
+      "source": "examples/rigid/control_franka.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/control_franka.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__control_franka.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.23,
+          29.18,
+          25.84
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__control_mesh",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__control_mesh.py",
+      "source": "examples/rigid/control_mesh.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/rigid/control_mesh.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__control_mesh.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.74,
+          215.26,
+          229.56
+        ],
+        "stddev_rgb": [
+          24.12,
+          20.52,
+          20.27
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__convex_decomposition",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__convex_decomposition.py",
+      "source": "examples/rigid/convex_decomposition.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/convex_decomposition.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__convex_decomposition.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.33,
+          209.88,
+          224.17
+        ],
+        "stddev_rgb": [
+          26.87,
+          24.72,
+          23.53
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__diffik_controller",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__diffik_controller.py",
+      "source": "examples/rigid/diffik_controller.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/diffik_controller.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__diffik_controller.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.34,
+          209.88,
+          224.17
+        ],
+        "stddev_rgb": [
+          26.87,
+          24.72,
+          23.53
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__domain_randomization",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__domain_randomization.py",
+      "source": "examples/rigid/domain_randomization.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "direct_or_partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/rigid/domain_randomization.py` (direct_or_partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__domain_randomization.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          210.74,
+          217.19,
+          229.1
+        ],
+        "stddev_rgb": [
+          26.56,
+          25.93,
+          27.1
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__franka_cube",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__franka_cube.py",
+      "source": "examples/rigid/franka_cube.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/franka_cube.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__franka_cube.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.17,
+          25.83
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__grasp_bottle",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__grasp_bottle.py",
+      "source": "examples/rigid/grasp_bottle.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/grasp_bottle.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__grasp_bottle.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.23,
+          29.17,
+          25.83
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__gravity_compensation",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__gravity_compensation.py",
+      "source": "examples/rigid/gravity_compensation.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/gravity_compensation.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__gravity_compensation.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.16,
+          25.82
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__heterogeneous_simulation",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__heterogeneous_simulation.py",
+      "source": "examples/rigid/heterogeneous_simulation.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/heterogeneous_simulation.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__heterogeneous_simulation.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.16,
+          25.82
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__ik_custom_chain",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__ik_custom_chain.py",
+      "source": "examples/rigid/ik_custom_chain.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "direct_or_partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/rigid/ik_custom_chain.py` (direct_or_partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__ik_custom_chain.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.34,
+          209.88,
+          224.18
+        ],
+        "stddev_rgb": [
+          26.92,
+          24.7,
+          23.48
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__ik_duck",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__ik_duck.py",
+      "source": "examples/rigid/ik_duck.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/rigid/ik_duck.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__ik_duck.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.68,
+          215.21,
+          229.52
+        ],
+        "stddev_rgb": [
+          24.43,
+          20.73,
+          20.45
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__ik_franka",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__ik_franka.py",
+      "source": "examples/rigid/ik_franka.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/ik_franka.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__ik_franka.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.24,
+          29.18,
+          25.84
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__ik_franka_batched",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__ik_franka_batched.py",
+      "source": "examples/rigid/ik_franka_batched.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/ik_franka_batched.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__ik_franka_batched.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.16,
+          25.82
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__ik_shadow_hand",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__ik_shadow_hand.py",
+      "source": "examples/rigid/ik_shadow_hand.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "direct_or_partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/rigid/ik_shadow_hand.py` (direct_or_partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__ik_shadow_hand.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.35,
+          209.88,
+          224.17
+        ],
+        "stddev_rgb": [
+          26.93,
+          24.69,
+          23.48
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__merge_entities",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__merge_entities.py",
+      "source": "examples/rigid/merge_entities.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/merge_entities.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__merge_entities.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.44,
+          199.52,
+          214.79
+        ],
+        "stddev_rgb": [
+          31.28,
+          28.17,
+          24.56
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__multi_gpu",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__multi_gpu.py",
+      "source": "examples/rigid/multi_gpu.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/multi_gpu.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__multi_gpu.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.23,
+          29.18,
+          25.84
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__nonconvex_mesh",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__nonconvex_mesh.py",
+      "source": "examples/rigid/nonconvex_mesh.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/rigid/nonconvex_mesh.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__nonconvex_mesh.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.7,
+          215.23,
+          229.54
+        ],
+        "stddev_rgb": [
+          24.34,
+          20.66,
+          20.36
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__set_phys_attr",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__set_phys_attr.py",
+      "source": "examples/rigid/set_phys_attr.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/set_phys_attr.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__set_phys_attr.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.16,
+          25.82
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__single_franka",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__single_franka.py",
+      "source": "examples/rigid/single_franka.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/single_franka.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__single_franka.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.17,
+          25.83
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__single_franka_batch_render",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__single_franka_batch_render.py",
+      "source": "examples/rigid/single_franka_batch_render.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/single_franka_batch_render.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__single_franka_batch_render.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.16,
+          25.82
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__single_franka_envs",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__single_franka_envs.py",
+      "source": "examples/rigid/single_franka_envs.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/single_franka_envs.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__single_franka_envs.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.23,
+          29.18,
+          25.84
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__suction_cup",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__suction_cup.py",
+      "source": "examples/rigid/suction_cup.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/rigid/suction_cup.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__suction_cup.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.24,
+          29.18,
+          25.84
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__terrain_from_mesh",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__terrain_from_mesh.py",
+      "source": "examples/rigid/terrain_from_mesh.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/rigid/terrain_from_mesh.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__terrain_from_mesh.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.81,
+          215.31,
+          229.6
+        ],
+        "stddev_rgb": [
+          23.72,
+          20.3,
+          20.14
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__terrain_height_field",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__terrain_height_field.py",
+      "source": "examples/rigid/terrain_height_field.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/rigid/terrain_height_field.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__terrain_height_field.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.74,
+          215.26,
+          229.56
+        ],
+        "stddev_rgb": [
+          24.12,
+          20.52,
+          20.27
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "rigid__terrain_subterrain",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__terrain_subterrain.py",
+      "source": "examples/rigid/terrain_subterrain.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/rigid/terrain_subterrain.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/rigid__terrain_subterrain.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.89,
+          215.37,
+          229.63
+        ],
+        "stddev_rgb": [
+          23.32,
+          20.07,
+          20.02
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sap_coupling__fem_fixed_constraint",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sap_coupling__fem_fixed_constraint.py",
+      "source": "examples/sap_coupling/fem_fixed_constraint.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/sap_coupling/fem_fixed_constraint.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sap_coupling__fem_fixed_constraint.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.39,
+          214.95,
+          228.21
+        ],
+        "stddev_rgb": [
+          20.69,
+          19.65,
+          17.93
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sap_coupling__fem_sphere_and_cube",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sap_coupling__fem_sphere_and_cube.py",
+      "source": "examples/sap_coupling/fem_sphere_and_cube.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/sap_coupling/fem_sphere_and_cube.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sap_coupling__fem_sphere_and_cube.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.37,
+          213.61,
+          226.77
+        ],
+        "stddev_rgb": [
+          24.88,
+          22.81,
+          22.25
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sap_coupling__franka_grasp_fem_sphere",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sap_coupling__franka_grasp_fem_sphere.py",
+      "source": "examples/sap_coupling/franka_grasp_fem_sphere.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/sap_coupling/franka_grasp_fem_sphere.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sap_coupling__franka_grasp_fem_sphere.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.38,
+          213.61,
+          226.77
+        ],
+        "stddev_rgb": [
+          24.88,
+          22.81,
+          22.25
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sap_coupling__franka_grasp_rigid_cube",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sap_coupling__franka_grasp_rigid_cube.py",
+      "source": "examples/sap_coupling/franka_grasp_rigid_cube.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/sap_coupling/franka_grasp_rigid_cube.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sap_coupling__franka_grasp_rigid_cube.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.17,
+          25.83
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sensors__camera_as_sensor",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sensors__camera_as_sensor.py",
+      "source": "examples/sensors/camera_as_sensor.py",
+      "action": "sensor_diagnostic_port",
+      "portability": "partial",
+      "caption": "sensor_diagnostic_port for Genesis `examples/sensors/camera_as_sensor.py` (partial, gate `static_plus_headless_sensor_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sensors__camera_as_sensor.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.84,
+          215.34,
+          229.61
+        ],
+        "stddev_rgb": [
+          23.56,
+          20.2,
+          20.09
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sensors__contact_force_go2",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sensors__contact_force_go2.py",
+      "source": "examples/sensors/contact_force_go2.py",
+      "action": "sensor_diagnostic_port",
+      "portability": "partial",
+      "caption": "sensor_diagnostic_port for Genesis `examples/sensors/contact_force_go2.py` (partial, gate `static_plus_headless_sensor_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sensors__contact_force_go2.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          210.74,
+          217.19,
+          229.1
+        ],
+        "stddev_rgb": [
+          26.56,
+          25.93,
+          27.1
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sensors__depth_camera_custom_vverts",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sensors__depth_camera_custom_vverts.py",
+      "source": "examples/sensors/depth_camera_custom_vverts.py",
+      "action": "sensor_diagnostic_port",
+      "portability": "partial",
+      "caption": "sensor_diagnostic_port for Genesis `examples/sensors/depth_camera_custom_vverts.py` (partial, gate `static_plus_headless_sensor_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sensors__depth_camera_custom_vverts.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.85,
+          215.34,
+          229.61
+        ],
+        "stddev_rgb": [
+          23.52,
+          20.18,
+          20.07
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sensors__imu_franka",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sensors__imu_franka.py",
+      "source": "examples/sensors/imu_franka.py",
+      "action": "sensor_diagnostic_port",
+      "portability": "partial",
+      "caption": "sensor_diagnostic_port for Genesis `examples/sensors/imu_franka.py` (partial, gate `static_plus_headless_sensor_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sensors__imu_franka.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.34,
+          209.88,
+          224.18
+        ],
+        "stddev_rgb": [
+          26.92,
+          24.7,
+          23.48
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sensors__lidar_teleop",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sensors__lidar_teleop.py",
+      "source": "examples/sensors/lidar_teleop.py",
+      "action": "sensor_diagnostic_port",
+      "portability": "partial",
+      "caption": "sensor_diagnostic_port for Genesis `examples/sensors/lidar_teleop.py` (partial, gate `static_plus_headless_sensor_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sensors__lidar_teleop.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.69,
+          215.21,
+          229.53
+        ],
+        "stddev_rgb": [
+          24.41,
+          20.72,
+          20.43
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sensors__surface_distance_shadowhand",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sensors__surface_distance_shadowhand.py",
+      "source": "examples/sensors/surface_distance_shadowhand.py",
+      "action": "sensor_diagnostic_port",
+      "portability": "partial",
+      "caption": "sensor_diagnostic_port for Genesis `examples/sensors/surface_distance_shadowhand.py` (partial, gate `static_plus_headless_sensor_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sensors__surface_distance_shadowhand.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.76,
+          215.28,
+          229.57
+        ],
+        "stddev_rgb": [
+          24.0,
+          20.45,
+          20.22
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sensors__tactile_franka",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sensors__tactile_franka.py",
+      "source": "examples/sensors/tactile_franka.py",
+      "action": "sensor_diagnostic_port",
+      "portability": "partial",
+      "caption": "sensor_diagnostic_port for Genesis `examples/sensors/tactile_franka.py` (partial, gate `static_plus_headless_sensor_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sensors__tactile_franka.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.34,
+          209.88,
+          224.17
+        ],
+        "stddev_rgb": [
+          26.92,
+          24.7,
+          23.48
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sensors__tactile_sandbox",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sensors__tactile_sandbox.py",
+      "source": "examples/sensors/tactile_sandbox.py",
+      "action": "sensor_diagnostic_port",
+      "portability": "partial",
+      "caption": "sensor_diagnostic_port for Genesis `examples/sensors/tactile_sandbox.py` (partial, gate `static_plus_headless_sensor_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sensors__tactile_sandbox.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.71,
+          215.23,
+          229.55
+        ],
+        "stddev_rgb": [
+          24.31,
+          20.63,
+          20.33
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "sensors__temperature_grid",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/sensors__temperature_grid.py",
+      "source": "examples/sensors/temperature_grid.py",
+      "action": "sensor_diagnostic_port",
+      "portability": "partial",
+      "caption": "sensor_diagnostic_port for Genesis `examples/sensors/temperature_grid.py` (partial, gate `static_plus_headless_sensor_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/sensors__temperature_grid.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.78,
+          215.29,
+          229.58
+        ],
+        "stddev_rgb": [
+          23.92,
+          20.41,
+          20.21
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "smoke",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/smoke.py",
+      "source": "examples/smoke.py",
+      "action": "manual_source_card_first",
+      "portability": "review",
+      "caption": "manual_source_card_first for Genesis `examples/smoke.py` (review, gate `static_catalog_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/smoke.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          198.39,
+          206.06,
+          221.35
+        ],
+        "stddev_rgb": [
+          28.42,
+          27.57,
+          25.61
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "speed_benchmark__anymal_c",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/speed_benchmark__anymal_c.py",
+      "source": "examples/speed_benchmark/anymal_c.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "direct_or_partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/speed_benchmark/anymal_c.py` (direct_or_partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/speed_benchmark__anymal_c.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          210.74,
+          217.19,
+          229.1
+        ],
+        "stddev_rgb": [
+          26.56,
+          25.93,
+          27.1
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "speed_benchmark__franka",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/speed_benchmark__franka.py",
+      "source": "examples/speed_benchmark/franka.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/speed_benchmark/franka.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/speed_benchmark__franka.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.23,
+          29.18,
+          25.84
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "speed_benchmark__timers",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/speed_benchmark__timers.py",
+      "source": "examples/speed_benchmark/timers.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "direct_or_partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/speed_benchmark/timers.py` (direct_or_partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/speed_benchmark__timers.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          210.74,
+          217.19,
+          229.1
+        ],
+        "stddev_rgb": [
+          26.56,
+          25.93,
+          27.1
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__IK_motion_planning_grasp",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__IK_motion_planning_grasp.py",
+      "source": "examples/tutorials/IK_motion_planning_grasp.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/tutorials/IK_motion_planning_grasp.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__IK_motion_planning_grasp.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.24,
+          29.18,
+          25.84
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__advanced_IK_multilink",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__advanced_IK_multilink.py",
+      "source": "examples/tutorials/advanced_IK_multilink.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/tutorials/advanced_IK_multilink.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__advanced_IK_multilink.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.23,
+          29.17,
+          25.83
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__advanced_hybrid_robot",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__advanced_hybrid_robot.py",
+      "source": "examples/tutorials/advanced_hybrid_robot.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/tutorials/advanced_hybrid_robot.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__advanced_hybrid_robot.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.36,
+          214.88,
+          228.17
+        ],
+        "stddev_rgb": [
+          20.75,
+          19.95,
+          18.08
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__advanced_muscle",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__advanced_muscle.py",
+      "source": "examples/tutorials/advanced_muscle.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/tutorials/advanced_muscle.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__advanced_muscle.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.33,
+          214.82,
+          228.14
+        ],
+        "stddev_rgb": [
+          20.81,
+          20.21,
+          18.19
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__advanced_worm",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__advanced_worm.py",
+      "source": "examples/tutorials/advanced_worm.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/tutorials/advanced_worm.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__advanced_worm.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.36,
+          214.89,
+          228.17
+        ],
+        "stddev_rgb": [
+          20.75,
+          19.92,
+          18.06
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__batched_IK",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__batched_IK.py",
+      "source": "examples/tutorials/batched_IK.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/tutorials/batched_IK.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__batched_IK.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.17,
+          25.83
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__control_your_robot",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__control_your_robot.py",
+      "source": "examples/tutorials/control_your_robot.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/tutorials/control_your_robot.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__control_your_robot.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.23,
+          29.18,
+          25.84
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__draw_debug",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__draw_debug.py",
+      "source": "examples/tutorials/draw_debug.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/tutorials/draw_debug.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__draw_debug.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.88,
+          215.36,
+          229.63
+        ],
+        "stddev_rgb": [
+          23.36,
+          20.09,
+          20.03
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__entity_name",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__entity_name.py",
+      "source": "examples/tutorials/entity_name.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "direct_or_partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/tutorials/entity_name.py` (direct_or_partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__entity_name.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          210.75,
+          217.19,
+          229.1
+        ],
+        "stddev_rgb": [
+          26.55,
+          25.93,
+          27.1
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__hello_genesis",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__hello_genesis.py",
+      "source": "examples/tutorials/hello_genesis.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/tutorials/hello_genesis.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__hello_genesis.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.16,
+          25.82
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__interactive_debugging",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__interactive_debugging.py",
+      "source": "examples/tutorials/interactive_debugging.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/tutorials/interactive_debugging.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__interactive_debugging.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.16,
+          25.82
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__mpm",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__mpm.py",
+      "source": "examples/tutorials/mpm.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/tutorials/mpm.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__mpm.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          208.49,
+          215.13,
+          228.31
+        ],
+        "stddev_rgb": [
+          20.5,
+          18.78,
+          17.55
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__parallel_simulation",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__parallel_simulation.py",
+      "source": "examples/tutorials/parallel_simulation.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/tutorials/parallel_simulation.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__parallel_simulation.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.17,
+          25.83
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__pbd_cloth",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__pbd_cloth.py",
+      "source": "examples/tutorials/pbd_cloth.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/tutorials/pbd_cloth.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__pbd_cloth.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          207.97,
+          215.24,
+          228.57
+        ],
+        "stddev_rgb": [
+          21.7,
+          18.5,
+          16.61
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__position_control_comparison",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__position_control_comparison.py",
+      "source": "examples/tutorials/position_control_comparison.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/tutorials/position_control_comparison.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__position_control_comparison.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.24,
+          29.18,
+          25.84
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__selecting_rendered_envs",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__selecting_rendered_envs.py",
+      "source": "examples/tutorials/selecting_rendered_envs.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/tutorials/selecting_rendered_envs.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__selecting_rendered_envs.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.23,
+          29.17,
+          25.83
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__sph_liquid",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__sph_liquid.py",
+      "source": "examples/tutorials/sph_liquid.py",
+      "action": "semantic_surrogate_port",
+      "portability": "surrogate",
+      "caption": "semantic_surrogate_port for Genesis `examples/tutorials/sph_liquid.py` (surrogate, gate `static_plus_headless_surrogate_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__sph_liquid.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.37,
+          213.61,
+          226.77
+        ],
+        "stddev_rgb": [
+          24.88,
+          22.81,
+          22.25
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "tutorials__visualization",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__visualization.py",
+      "source": "examples/tutorials/visualization.py",
+      "action": "mjcf_semantic_robot_port",
+      "portability": "partial",
+      "caption": "mjcf_semantic_robot_port for Genesis `examples/tutorials/visualization.py` (partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/tutorials__visualization.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "stddev_rgb": [
+          32.22,
+          29.17,
+          25.83
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "usd__import_stage",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/usd__import_stage.py",
+      "source": "examples/usd/import_stage.py",
+      "action": "manual_source_card_first",
+      "portability": "review",
+      "caption": "manual_source_card_first for Genesis `examples/usd/import_stage.py` (review, gate `static_catalog_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/usd__import_stage.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          198.39,
+          206.06,
+          221.35
+        ],
+        "stddev_rgb": [
+          28.42,
+          27.57,
+          25.61
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "viewer_plugin__mesh_point_selector",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/viewer_plugin__mesh_point_selector.py",
+      "source": "examples/viewer_plugin/mesh_point_selector.py",
+      "action": "urdf_import_or_semantic_port",
+      "portability": "direct_or_partial",
+      "caption": "urdf_import_or_semantic_port for Genesis `examples/viewer_plugin/mesh_point_selector.py` (direct_or_partial, gate `static_plus_headless_robot_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/viewer_plugin__mesh_point_selector.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.34,
+          209.88,
+          224.17
+        ],
+        "stddev_rgb": [
+          26.93,
+          24.69,
+          23.48
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    },
+    {
+      "name": "viewer_plugin__mouse_interaction",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/viewer_plugin__mouse_interaction.py",
+      "source": "examples/viewer_plugin/mouse_interaction.py",
+      "action": "rigid_contact_dynamics_port",
+      "portability": "direct",
+      "caption": "rigid_contact_dynamics_port for Genesis `examples/viewer_plugin/mouse_interaction.py` (direct, gate `static_plus_headless_contact_gate`).",
+      "image": "codex/genesis_ports/visual_gallery_all/viewer_plugin__mouse_interaction.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.78,
+          215.29,
+          229.58
+        ],
+        "stddev_rgb": [
+          23.88,
+          20.39,
+          20.19
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      },
+      "status": "captured"
+    }
+  ]
+}

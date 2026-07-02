@@ -1,0 +1,208 @@
+{
+  "batch": "batch246_d_controlled_closed_loop_four_bar",
+  "broad": {
+    "changed_records": 7,
+    "control_mentions": 126,
+    "diagnostic_mentions": 190,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "four_bar_mentions": 82,
+    "gap_mentions": 103,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000246_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000246_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch246.jsonl",
+    "records": 3451,
+    "revolute_mentions": 108,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 101,
+    "visual_mentions": 104,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/four_bar_joint_control_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch245.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch245.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "control_mentions": 126,
+    "diagnostic_mentions": 190,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "four_bar_mentions": 82,
+    "gap_mentions": 103,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000246_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000246_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch246.jsonl",
+    "records": 3580,
+    "revolute_mentions": 108,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 101,
+    "visual_mentions": 104,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_joint_control.py",
+          "D-controlled closed-loop four-bar topology and ForceRz actuator preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "omega-error, torque, joint-gap, loop-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000246_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_joint_control.py",
+          "D-controlled closed-loop four-bar topology and ForceRz actuator preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "omega-error, torque, joint-gap, loop-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000246_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_joint_control.py",
+          "D-controlled closed-loop four-bar topology and ForceRz actuator preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "omega-error, torque, joint-gap, loop-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000246_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d3bfe2d83ee4273596196c875fe9520594e9e308fc68babd9c5095525f07d939"
+      ],
+      "python_hashes_before": [
+        "9aabf80d37cf7c3e86da5f7862b373e62dd868739a57a309567c9c182c757c1d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_joint_control.py",
+          "D-controlled closed-loop four-bar topology and ForceRz actuator preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "omega-error, torque, joint-gap, loop-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000246_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "23ddcd41bcbe7a41e49ba34505bb463083e041ded5336707bd6a787d15212898"
+      ],
+      "python_hashes_before": [
+        "9aabf80d37cf7c3e86da5f7862b373e62dd868739a57a309567c9c182c757c1d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_joint_control.py",
+          "D-controlled closed-loop four-bar topology and ForceRz actuator preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "omega-error, torque, joint-gap, loop-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000246_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "031d6f7b3c0d3a2c7015be0b324236afcd77a8a8ec92d29afa2c8c3a60d1000d"
+      ],
+      "python_hashes_before": [
+        "79de6fc9eb4b56ac2ae66c28b1919bd77305af493cbc6d273ddf41af2c9b1288"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_joint_control.py",
+          "D-controlled closed-loop four-bar topology and ForceRz actuator preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "omega-error, torque, joint-gap, loop-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000246_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8f0dfd0dba5692dee33047a6a5dbb1e2b8cc92f752a9e9726acb6ad97a9fd69b"
+      ],
+      "python_hashes_before": [
+        "51d16f5abb1e0469e1d9339256021f623a801007ae8dbc64ab187a794f27708a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_joint_control.py",
+          "D-controlled closed-loop four-bar topology and ForceRz actuator preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "omega-error, torque, joint-gap, loop-error, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000246_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/four_bar_joint_control_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

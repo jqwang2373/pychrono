@@ -1,0 +1,2420 @@
+{
+  "count": 345,
+  "records": [
+    {
+      "name": "abaqus_import_test",
+      "thumb": "thumbs/abaqus_import_test.jpg",
+      "source_png": "/tmp/exudyn_batch132_captures/abaqus_import_test.png",
+      "file": "abaqus_import_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "acf_test",
+      "thumb": "thumbs/acf_test.jpg",
+      "source_png": "/tmp/exudyn_batch143_captures/acf_test.png",
+      "file": "acf_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "acnf_sliding_and_ale_joint_test",
+      "thumb": "thumbs/acnf_sliding_and_ale_joint_test.jpg",
+      "source_png": "/tmp/exudyn_batch127_captures/acnf_sliding_and_ale_joint_test.png",
+      "file": "acnf_sliding_and_ale_joint_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ale_ancf_pipe",
+      "thumb": "thumbs/ale_ancf_pipe.jpg",
+      "source_png": "/tmp/exudyn_batch121_captures/ale_ancf_pipe.png",
+      "file": "ale_ancf_pipe.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "all_tests_convergence_parameter_variation",
+      "thumb": "thumbs/all_tests_convergence_parameter_variation.jpg",
+      "source_png": "/tmp/exudyn_batch130_captures_v3/all_tests_convergence_parameter_variation.png",
+      "file": "all_tests_convergence_parameter_variation.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "all_tests_moving_mass_factor",
+      "thumb": "thumbs/all_tests_moving_mass_factor.jpg",
+      "source_png": "/tmp/exudyn_batch130_captures_v3/all_tests_moving_mass_factor.png",
+      "file": "all_tests_moving_mass_factor.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_ale_test",
+      "thumb": "thumbs/ancf_ale_test.jpg",
+      "source_png": "/tmp/exudyn_batch121_captures/ancf_ale_test.png",
+      "file": "ancf_ale_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_beam_3d_eig_test",
+      "thumb": "thumbs/ancf_beam_3d_eig_test.jpg",
+      "source_png": "/tmp/exudyn_batch133_captures/ancf_beam_3d_eig_test.png",
+      "file": "ancf_beam_3d_eig_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_beam_3d_test",
+      "thumb": "thumbs/ancf_beam_3d_test.jpg",
+      "source_png": "/tmp/exudyn_batch133_captures/ancf_beam_3d_test.png",
+      "file": "ancf_beam_3d_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_beam_eig_test",
+      "thumb": "thumbs/ancf_beam_eig_test.jpg",
+      "source_png": "/tmp/exudyn_batch133_captures/ancf_beam_eig_test.png",
+      "file": "ancf_beam_eig_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_beam_test",
+      "thumb": "thumbs/ancf_beam_test.jpg",
+      "source_png": "/tmp/exudyn_batch125_captures/ancf_beam_test.png",
+      "file": "ancf_beam_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_belt_drive",
+      "thumb": "thumbs/ancf_belt_drive.jpg",
+      "source_png": "/tmp/exudyn_batch129_captures/ancf_belt_drive.png",
+      "file": "ancf_belt_drive.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_belt_drive_test",
+      "thumb": "thumbs/ancf_belt_drive_test.jpg",
+      "source_png": "/tmp/exudyn_batch127_captures/ancf_belt_drive_test.png",
+      "file": "ancf_belt_drive_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_cable_2d_user_function",
+      "thumb": "thumbs/ancf_cable_2d_user_function.jpg",
+      "source_png": "/tmp/exudyn_batch114_captures/ancf_cable_2d_user_function.png",
+      "file": "ancf_cable_2d_user_function.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_cable_cantilevered",
+      "thumb": "thumbs/ancf_cable_cantilevered.jpg",
+      "source_png": "/tmp/exudyn_batch118_captures/ancf_cable_cantilevered.png",
+      "file": "ancf_cable_cantilevered.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_cantilever_test",
+      "thumb": "thumbs/ancf_cantilever_test.jpg",
+      "source_png": "/tmp/exudyn_batch116_captures/ancf_cantilever_test.png",
+      "file": "ancf_cantilever_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_cantilever_test_dyn",
+      "thumb": "thumbs/ancf_cantilever_test_dyn.jpg",
+      "source_png": "/tmp/exudyn_batch118_captures/ancf_cantilever_test_dyn.png",
+      "file": "ancf_cantilever_test_dyn.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_contact_circle",
+      "thumb": "thumbs/ancf_contact_circle.jpg",
+      "source_png": "/tmp/exudyn_batch120_captures/ancf_contact_circle.png",
+      "file": "ancf_contact_circle.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_contact_circle_2",
+      "thumb": "thumbs/ancf_contact_circle_2.jpg",
+      "source_png": "/tmp/exudyn_batch120_captures/ancf_contact_circle_2.png",
+      "file": "ancf_contact_circle_2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_contact_circle_test",
+      "thumb": "thumbs/ancf_contact_circle_test.jpg",
+      "source_png": "/tmp/exudyn_batch126_captures/ancf_contact_circle_test.png",
+      "file": "ancf_contact_circle_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_contact_friction_test",
+      "thumb": "thumbs/ancf_contact_friction_test.jpg",
+      "source_png": "/tmp/exudyn_batch126_captures/ancf_contact_friction_test.png",
+      "file": "ancf_contact_friction_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_general_contact_circle",
+      "thumb": "thumbs/ancf_general_contact_circle.jpg",
+      "source_png": "/tmp/exudyn_batch126_captures/ancf_general_contact_circle.png",
+      "file": "ancf_general_contact_circle.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_moving_rigidbody",
+      "thumb": "thumbs/ancf_moving_rigidbody.jpg",
+      "source_png": "/tmp/exudyn_batch124_captures/ancf_moving_rigidbody.png",
+      "file": "ancf_moving_rigidbody.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_moving_rigidbody_test",
+      "thumb": "thumbs/ancf_moving_rigidbody_test.jpg",
+      "source_png": "/tmp/exudyn_batch128_captures/ancf_moving_rigidbody_test.png",
+      "file": "ancf_moving_rigidbody_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_output_test",
+      "thumb": "thumbs/ancf_output_test.jpg",
+      "source_png": "/tmp/exudyn_batch126_captures/ancf_output_test.png",
+      "file": "ancf_output_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_rotating_cable_2d",
+      "thumb": "thumbs/ancf_rotating_cable_2d.jpg",
+      "source_png": "/tmp/exudyn_batch121_captures/ancf_rotating_cable_2d.png",
+      "file": "ancf_rotating_cable_2d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_sliding_and_ale_joint_test",
+      "thumb": "thumbs/ancf_sliding_and_ale_joint_test.jpg",
+      "source_png": "/tmp/exudyn_batch127_captures/ancf_sliding_and_ale_joint_test.png",
+      "file": "ancf_sliding_and_ale_joint_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_sliding_joint_2d",
+      "thumb": "thumbs/ancf_sliding_joint_2d.jpg",
+      "source_png": "/tmp/exudyn_batch126_captures/ancf_sliding_joint_2d.png",
+      "file": "ancf_sliding_joint_2d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_sliding_joint_2d_rigid",
+      "thumb": "thumbs/ancf_sliding_joint_2d_rigid.jpg",
+      "source_png": "/tmp/exudyn_batch127_captures/ancf_sliding_joint_2d_rigid.png",
+      "file": "ancf_sliding_joint_2d_rigid.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_switching_sliding_joint_2d",
+      "thumb": "thumbs/ancf_switching_sliding_joint_2d.jpg",
+      "source_png": "/tmp/exudyn_batch128_captures/ancf_switching_sliding_joint_2d.png",
+      "file": "ancf_switching_sliding_joint_2d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_test_halfcircle",
+      "thumb": "thumbs/ancf_test_halfcircle.jpg",
+      "source_png": "/tmp/exudyn_batch119_captures/ancf_test_halfcircle.png",
+      "file": "ancf_test_halfcircle.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ancf_tests_2",
+      "thumb": "thumbs/ancf_tests_2.jpg",
+      "source_png": "/tmp/exudyn_batch120_captures/ancf_tests_2.png",
+      "file": "ancf_tests_2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ball_bearing_model",
+      "thumb": "thumbs/ball_bearing_model.jpg",
+      "source_png": "/tmp/exudyn_batch9_captures/ball_bearing_model.png",
+      "file": "ball_bearing_model.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ball_bearing_test",
+      "thumb": "thumbs/ball_bearing_test.jpg",
+      "source_png": "/tmp/exudyn_batch14_captures/ball_bearing_test.png",
+      "file": "ball_bearing_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "basic_tutorial_2024",
+      "thumb": "thumbs/basic_tutorial_2024.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/basic_tutorial_2024.png",
+      "file": "basic_tutorial_2024.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "beam_tutorial",
+      "thumb": "thumbs/beam_tutorial.jpg",
+      "source_png": "/tmp/exudyn_batch118_captures/beam_tutorial.png",
+      "file": "beam_tutorial.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "belt_drive_ale",
+      "thumb": "thumbs/belt_drive_ale.jpg",
+      "source_png": "/tmp/exudyn_batch130_captures/belt_drive_ale.png",
+      "file": "belt_drive_ale.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "belt_drive_reeving_system",
+      "thumb": "thumbs/belt_drive_reeving_system.jpg",
+      "source_png": "/tmp/exudyn_batch18_captures/belt_drive_reeving_system.png",
+      "file": "belt_drive_reeving_system.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "belt_drives_comparison",
+      "thumb": "thumbs/belt_drives_comparison.jpg",
+      "source_png": "/tmp/exudyn_batch58_captures/belt_drives_comparison.png",
+      "file": "belt_drives_comparison.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "bicycle_iftomm_benchmark",
+      "thumb": "thumbs/bicycle_iftomm_benchmark.jpg",
+      "source_png": "/tmp/exudyn_batch16_captures/bicycle_iftomm_benchmark.png",
+      "file": "bicycle_iftomm_benchmark.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "bicycle_iftomm_marker_based_joints",
+      "thumb": "thumbs/bicycle_iftomm_marker_based_joints.jpg",
+      "source_png": "/tmp/exudyn_batch17_captures/bicycle_iftomm_marker_based_joints.png",
+      "file": "bicycle_iftomm_marker_based_joints.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "bricard_mechanism",
+      "thumb": "thumbs/bricard_mechanism.jpg",
+      "source_png": "/tmp/exudyn_batch53_captures/bricard_mechanism.png",
+      "file": "bricard_mechanism.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "bungee_jump",
+      "thumb": "thumbs/bungee_jump.jpg",
+      "source_png": "/tmp/exudyn_batch10_captures/bungee_jump.png",
+      "file": "bungee_jump.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "cam_follower_example",
+      "thumb": "thumbs/cam_follower_example.jpg",
+      "source_png": "/tmp/exudyn_batch33_captures/cam_follower_example.png",
+      "file": "cam_follower_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "car_rolling_disc_test",
+      "thumb": "thumbs/car_rolling_disc_test.jpg",
+      "source_png": "/tmp/exudyn_batch54c_captures/car_rolling_disc_test.png",
+      "file": "car_rolling_disc_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "cartesian_spring_damper",
+      "thumb": "thumbs/cartesian_spring_damper.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/cartesian_spring_damper.png",
+      "file": "cartesian_spring_damper.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "cartesian_spring_damper_user_function",
+      "thumb": "thumbs/cartesian_spring_damper_user_function.jpg",
+      "source_png": "/tmp/exudyn_batch91_captures/cartesian_spring_damper_user_function.png",
+      "file": "cartesian_spring_damper_user_function.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "chain_drive_example",
+      "thumb": "thumbs/chain_drive_example.jpg",
+      "source_png": "/tmp/exudyn_batch40_captures/chain_drive_example.png",
+      "file": "chain_drive_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "chatgpt_update",
+      "thumb": "thumbs/chatgpt_update.jpg",
+      "source_png": "/tmp/exudyn_batch47_captures/chatgpt_update.png",
+      "file": "chatgpt_update.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "chatgpt_update2",
+      "thumb": "thumbs/chatgpt_update2.jpg",
+      "source_png": "/tmp/exudyn_batch48_captures/chatgpt_update2.png",
+      "file": "chatgpt_update2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "cms_example_course",
+      "thumb": "thumbs/cms_example_course.jpg",
+      "source_png": "/tmp/exudyn_batch129_captures/cms_example_course.png",
+      "file": "cms_example_course.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "compare_abaqus_ansys_rotor_eigenfrequencies",
+      "thumb": "thumbs/compare_abaqus_ansys_rotor_eigenfrequencies.jpg",
+      "source_png": "/tmp/exudyn_batch132_captures/compare_abaqus_ansys_rotor_eigenfrequencies.png",
+      "file": "compare_abaqus_ansys_rotor_eigenfrequencies.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "compare_full_modified_newton",
+      "thumb": "thumbs/compare_full_modified_newton.jpg",
+      "source_png": "/tmp/exudyn_batch25_captures/compare_full_modified_newton.png",
+      "file": "compare_full_modified_newton.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "complex_eigenvalues_test",
+      "thumb": "thumbs/complex_eigenvalues_test.jpg",
+      "source_png": "/tmp/exudyn_batch51b_captures/complex_eigenvalues_test.png",
+      "file": "complex_eigenvalues_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "compute_ode2_ae_eigenvalues_test",
+      "thumb": "thumbs/compute_ode2_ae_eigenvalues_test.jpg",
+      "source_png": "/tmp/exudyn_batch106_captures/compute_ode2_ae_eigenvalues_test.png",
+      "file": "compute_ode2_ae_eigenvalues_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "compute_ode2_eigenvalues_test",
+      "thumb": "thumbs/compute_ode2_eigenvalues_test.jpg",
+      "source_png": "/tmp/exudyn_batch105_captures/compute_ode2_eigenvalues_test.png",
+      "file": "compute_ode2_eigenvalues_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "compute_sensitivities_example",
+      "thumb": "thumbs/compute_sensitivities_example.jpg",
+      "source_png": "/tmp/exudyn_batch31_captures/compute_sensitivities_example.png",
+      "file": "compute_sensitivities_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "connector_gravity_system",
+      "thumb": "thumbs/connector_gravity_system.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/connector_gravity_system.png",
+      "file": "connector_gravity_system.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "connector_rigid_body_spring_damper_test",
+      "thumb": "thumbs/connector_rigid_body_spring_damper_test.jpg",
+      "source_png": "/tmp/exudyn_batch3_captures/connector_rigid_body_spring_damper_test.png",
+      "file": "connector_rigid_body_spring_damper_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "contact_coordinate_test",
+      "thumb": "thumbs/contact_coordinate_test.jpg",
+      "source_png": "/tmp/exudyn_batch22_captures/contact_coordinate_test.png",
+      "file": "contact_coordinate_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "contact_curve_example",
+      "thumb": "thumbs/contact_curve_example.jpg",
+      "source_png": "/tmp/exudyn_batch38_captures/contact_curve_example.png",
+      "file": "contact_curve_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "contact_curve_polynomial",
+      "thumb": "thumbs/contact_curve_polynomial.jpg",
+      "source_png": "/tmp/exudyn_batch37_captures/contact_curve_polynomial.png",
+      "file": "contact_curve_polynomial.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "contact_curve_with_long_curve",
+      "thumb": "thumbs/contact_curve_with_long_curve.jpg",
+      "source_png": "/tmp/exudyn_batch38_captures/contact_curve_with_long_curve.png",
+      "file": "contact_curve_with_long_curve.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "contact_sphere_sphere_eapm",
+      "thumb": "thumbs/contact_sphere_sphere_eapm.jpg",
+      "source_png": "/tmp/exudyn_batch23_captures/contact_sphere_sphere_eapm.png",
+      "file": "contact_sphere_sphere_eapm.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "contact_sphere_sphere_test",
+      "thumb": "thumbs/contact_sphere_sphere_test.jpg",
+      "source_png": "/tmp/exudyn_batch22_captures/contact_sphere_sphere_test.png",
+      "file": "contact_sphere_sphere_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "convex_contact_test",
+      "thumb": "thumbs/convex_contact_test.jpg",
+      "source_png": "/tmp/exudyn_batch50c_captures/convex_contact_test.png",
+      "file": "convex_contact_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "coordinate_spring_damper",
+      "thumb": "thumbs/coordinate_spring_damper.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/coordinate_spring_damper.png",
+      "file": "coordinate_spring_damper.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "coordinate_spring_damper_ext",
+      "thumb": "thumbs/coordinate_spring_damper_ext.jpg",
+      "source_png": "/tmp/exudyn_batch25_captures/coordinate_spring_damper_ext.png",
+      "file": "coordinate_spring_damper_ext.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "coordinate_vector_constraint",
+      "thumb": "thumbs/coordinate_vector_constraint.jpg",
+      "source_png": "/tmp/exudyn_batch20_captures/coordinate_vector_constraint.png",
+      "file": "coordinate_vector_constraint.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "coordinate_vector_constraint_generic_ode2",
+      "thumb": "thumbs/coordinate_vector_constraint_generic_ode2.jpg",
+      "source_png": "/tmp/exudyn_batch107_captures/coordinate_vector_constraint_generic_ode2.png",
+      "file": "coordinate_vector_constraint_generic_ode2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "crane_reeving_system",
+      "thumb": "thumbs/crane_reeving_system.jpg",
+      "source_png": "/tmp/exudyn_batch120_captures/crane_reeving_system.png",
+      "file": "crane_reeving_system.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "create_functions_test",
+      "thumb": "thumbs/create_functions_test.jpg",
+      "source_png": "/tmp/exudyn_batch56b_captures/create_functions_test.png",
+      "file": "create_functions_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "create_kinematic_tree_test",
+      "thumb": "thumbs/create_kinematic_tree_test.jpg",
+      "source_png": "/tmp/exudyn_batch77_captures/create_kinematic_tree_test.png",
+      "file": "create_kinematic_tree_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "create_sphere_quad_contact",
+      "thumb": "thumbs/create_sphere_quad_contact.jpg",
+      "source_png": "/tmp/exudyn_batch27_captures/create_sphere_quad_contact.png",
+      "file": "create_sphere_quad_contact.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "create_sphere_quad_contact2",
+      "thumb": "thumbs/create_sphere_quad_contact2.jpg",
+      "source_png": "/tmp/exudyn_batch27_captures/create_sphere_quad_contact2.png",
+      "file": "create_sphere_quad_contact2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "create_sphere_triangle_contact",
+      "thumb": "thumbs/create_sphere_triangle_contact.jpg",
+      "source_png": "/tmp/exudyn_batch27_captures/create_sphere_triangle_contact.png",
+      "file": "create_sphere_triangle_contact.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "delete_items_test",
+      "thumb": "thumbs/delete_items_test.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/delete_items_test.png",
+      "file": "delete_items_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "dispy_parameter_variation_example",
+      "thumb": "thumbs/dispy_parameter_variation_example.jpg",
+      "source_png": "/tmp/exudyn_batch139_captures/dispy_parameter_variation_example.png",
+      "file": "dispy_parameter_variation_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "distance_constraint_pendulum",
+      "thumb": "thumbs/distance_constraint_pendulum.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/distance_constraint_pendulum.png",
+      "file": "distance_constraint_pendulum.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "distance_sensor",
+      "thumb": "thumbs/distance_sensor.jpg",
+      "source_png": "/tmp/exudyn_batch102_captures/distance_sensor.png",
+      "file": "distance_sensor.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "double_pendulum_2d",
+      "thumb": "thumbs/double_pendulum_2d.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/double_pendulum_2d.png",
+      "file": "double_pendulum_2d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "double_pendulum_2d_control",
+      "thumb": "thumbs/double_pendulum_2d_control.jpg",
+      "source_png": "/tmp/exudyn_batch21_captures/double_pendulum_2d_control.png",
+      "file": "double_pendulum_2d_control.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "drive_train_test",
+      "thumb": "thumbs/drive_train_test.jpg",
+      "source_png": "/tmp/exudyn_batch109_captures/drive_train_test.png",
+      "file": "drive_train_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "explicit_lie_group_integrator_python_test",
+      "thumb": "thumbs/explicit_lie_group_integrator_python_test.jpg",
+      "source_png": "/tmp/exudyn_batch110_captures/explicit_lie_group_integrator_python_test.png",
+      "file": "explicit_lie_group_integrator_python_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "explicit_lie_group_integrator_test",
+      "thumb": "thumbs/explicit_lie_group_integrator_test.jpg",
+      "source_png": "/tmp/exudyn_batch111_captures/explicit_lie_group_integrator_test.png",
+      "file": "explicit_lie_group_integrator_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "explicit_lie_group_mbs_test",
+      "thumb": "thumbs/explicit_lie_group_mbs_test.jpg",
+      "source_png": "/tmp/exudyn_batch112_captures/explicit_lie_group_mbs_test.png",
+      "file": "explicit_lie_group_mbs_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "finite_segment_method",
+      "thumb": "thumbs/finite_segment_method.jpg",
+      "source_png": "/tmp/exudyn_batch130_captures/finite_segment_method.png",
+      "file": "finite_segment_method.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "fixed_fixed_ancf_ale_discrete_masses",
+      "thumb": "thumbs/fixed_fixed_ancf_ale_discrete_masses.jpg",
+      "source_png": "/tmp/exudyn_batch130_captures/fixed_fixed_ancf_ale_discrete_masses.png",
+      "file": "fixed_fixed_ancf_ale_discrete_masses.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "fixed_fixed_ancf_ale_discrete_masses_postprocessing",
+      "thumb": "thumbs/fixed_fixed_ancf_ale_discrete_masses_postprocessing.jpg",
+      "source_png": "/tmp/exudyn_batch130_captures_v3/fixed_fixed_ancf_ale_discrete_masses_postprocessing.png",
+      "file": "fixed_fixed_ancf_ale_discrete_masses_postprocessing.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "flexible_pendulum_ancf",
+      "thumb": "thumbs/flexible_pendulum_ancf.jpg",
+      "source_png": "/tmp/exudyn_batch117_captures/flexible_pendulum_ancf.png",
+      "file": "flexible_pendulum_ancf.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "flexible_rotor_3d_test",
+      "thumb": "thumbs/flexible_rotor_3d_test.jpg",
+      "source_png": "/tmp/exudyn_batch28_captures/flexible_rotor_3d_test.png",
+      "file": "flexible_rotor_3d_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "four_bar_iftomm",
+      "thumb": "thumbs/four_bar_iftomm.jpg",
+      "source_png": "/tmp/exudyn_batch4_captures/four_bar_iftomm.png",
+      "file": "four_bar_iftomm.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "four_bar_kinematic_tree_gravity",
+      "thumb": "thumbs/four_bar_kinematic_tree_gravity.jpg",
+      "source_png": "/tmp/exudyn_batch68_captures/four_bar_kinematic_tree_gravity.png",
+      "file": "four_bar_kinematic_tree_gravity.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "four_bar_kinematic_tree_joint_control",
+      "thumb": "thumbs/four_bar_kinematic_tree_joint_control.jpg",
+      "source_png": "/tmp/exudyn_batch70_captures/four_bar_kinematic_tree_joint_control.png",
+      "file": "four_bar_kinematic_tree_joint_control.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "four_bar_kinematic_tree_load_dep",
+      "thumb": "thumbs/four_bar_kinematic_tree_load_dep.jpg",
+      "source_png": "/tmp/exudyn_batch69_captures/four_bar_kinematic_tree_load_dep.png",
+      "file": "four_bar_kinematic_tree_load_dep.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "four_bar_kinematic_tree_robot",
+      "thumb": "thumbs/four_bar_kinematic_tree_robot.jpg",
+      "source_png": "/tmp/exudyn_batch71_captures/four_bar_kinematic_tree_robot.png",
+      "file": "four_bar_kinematic_tree_robot.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "four_bar_kinematic_tree_uf",
+      "thumb": "thumbs/four_bar_kinematic_tree_uf.jpg",
+      "source_png": "/tmp/exudyn_batch72_captures/four_bar_kinematic_tree_uf.png",
+      "file": "four_bar_kinematic_tree_uf.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "four_bar_mechanism_3d",
+      "thumb": "thumbs/four_bar_mechanism_3d.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/four_bar_mechanism_3d.png",
+      "file": "four_bar_mechanism_3d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "four_bar_point_mechanism",
+      "thumb": "thumbs/four_bar_point_mechanism.jpg",
+      "source_png": "/tmp/exudyn_batch4_captures/four_bar_point_mechanism.png",
+      "file": "four_bar_point_mechanism.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "general_contact_cylinder",
+      "thumb": "thumbs/general_contact_cylinder.jpg",
+      "source_png": "/tmp/exudyn_batch4_captures/general_contact_cylinder.png",
+      "file": "general_contact_cylinder.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "general_contact_cylinder_trigs",
+      "thumb": "thumbs/general_contact_cylinder_trigs.jpg",
+      "source_png": "/tmp/exudyn_batch5_captures/general_contact_cylinder_trigs.png",
+      "file": "general_contact_cylinder_trigs.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "general_contact_friction_tests",
+      "thumb": "thumbs/general_contact_friction_tests.jpg",
+      "source_png": "/tmp/exudyn_batch114_captures/general_contact_friction_tests.png",
+      "file": "general_contact_friction_tests.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "general_contact_implicit_1",
+      "thumb": "thumbs/general_contact_implicit_1.jpg",
+      "source_png": "/tmp/exudyn_batch5_captures/general_contact_implicit_1.png",
+      "file": "general_contact_implicit_1.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "general_contact_implicit_2",
+      "thumb": "thumbs/general_contact_implicit_2.jpg",
+      "source_png": "/tmp/exudyn_batch26_captures/general_contact_implicit_2.png",
+      "file": "general_contact_implicit_2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "general_contact_spheres",
+      "thumb": "thumbs/general_contact_spheres.jpg",
+      "source_png": "/tmp/exudyn_batch3_captures/general_contact_spheres.png",
+      "file": "general_contact_spheres.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "generic_joint_user_function_test",
+      "thumb": "thumbs/generic_joint_user_function_test.jpg",
+      "source_png": "/tmp/exudyn_batch105_captures/generic_joint_user_function_test.png",
+      "file": "generic_joint_user_function_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "generic_ode2_test",
+      "thumb": "thumbs/generic_ode2_test.jpg",
+      "source_png": "/tmp/exudyn_batch98_captures/generic_ode2_test.png",
+      "file": "generic_ode2_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "genetic_optimization_example",
+      "thumb": "thumbs/genetic_optimization_example.jpg",
+      "source_png": "/tmp/exudyn_batch128_captures/genetic_optimization_example.png",
+      "file": "genetic_optimization_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "genetic_optimization_slider_crank",
+      "thumb": "thumbs/genetic_optimization_slider_crank.jpg",
+      "source_png": "/tmp/exudyn_batch128_captures/genetic_optimization_slider_crank.png",
+      "file": "genetic_optimization_slider_crank.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "genetic_optimization_test",
+      "thumb": "thumbs/genetic_optimization_test.jpg",
+      "source_png": "/tmp/exudyn_batch128_captures/genetic_optimization_test.png",
+      "file": "genetic_optimization_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "geometrically_exact_beam_2d_test",
+      "thumb": "thumbs/geometrically_exact_beam_2d_test.jpg",
+      "source_png": "/tmp/exudyn_batch132_captures/geometrically_exact_beam_2d_test.png",
+      "file": "geometrically_exact_beam_2d_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "geometrically_exact_beam_3d_test",
+      "thumb": "thumbs/geometrically_exact_beam_3d_test.jpg",
+      "source_png": "/tmp/exudyn_batch133_captures/geometrically_exact_beam_3d_test.png",
+      "file": "geometrically_exact_beam_3d_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "geometrically_exact_beam_test",
+      "thumb": "thumbs/geometrically_exact_beam_test.jpg",
+      "source_png": "/tmp/exudyn_batch133_captures/geometrically_exact_beam_test.png",
+      "file": "geometrically_exact_beam_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "graphics_data_example",
+      "thumb": "thumbs/graphics_data_example.jpg",
+      "source_png": "/tmp/exudyn_batch24_captures/graphics_data_example.png",
+      "file": "graphics_data_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "grid_geom_exact_beam_2d",
+      "thumb": "thumbs/grid_geom_exact_beam_2d.jpg",
+      "source_png": "/tmp/exudyn_batch125_captures/grid_geom_exact_beam_2d.png",
+      "file": "grid_geom_exact_beam_2d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "gyro_stability",
+      "thumb": "thumbs/gyro_stability.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/gyro_stability.png",
+      "file": "gyro_stability.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "heavy_top",
+      "thumb": "thumbs/heavy_top.jpg",
+      "source_png": "/tmp/exudyn_batch3_captures/heavy_top.png",
+      "file": "heavy_top.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "human_robot_interaction",
+      "thumb": "thumbs/human_robot_interaction.jpg",
+      "source_png": "/tmp/exudyn_batch133_captures/human_robot_interaction.png",
+      "file": "human_robot_interaction.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "hydraulic_actuator_2arms",
+      "thumb": "thumbs/hydraulic_actuator_2arms.jpg",
+      "source_png": "/tmp/exudyn_batch86_captures/hydraulic_actuator_2arms.png",
+      "file": "hydraulic_actuator_2arms.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "hydraulic_actuator_simple_test",
+      "thumb": "thumbs/hydraulic_actuator_simple_test.jpg",
+      "source_png": "/tmp/exudyn_batch85_captures/hydraulic_actuator_simple_test.png",
+      "file": "hydraulic_actuator_simple_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "hydraulic_actuator_static_initialization",
+      "thumb": "thumbs/hydraulic_actuator_static_initialization.jpg",
+      "source_png": "/tmp/exudyn_batch88_captures/hydraulic_actuator_static_initialization.png",
+      "file": "hydraulic_actuator_static_initialization.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "hydraulics_user_function",
+      "thumb": "thumbs/hydraulics_user_function.jpg",
+      "source_png": "/tmp/exudyn_batch87_captures/hydraulics_user_function.png",
+      "file": "hydraulics_user_function.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "interactive_tutorial",
+      "thumb": "thumbs/interactive_tutorial.jpg",
+      "source_png": "/tmp/exudyn_batch138_captures/interactive_tutorial.png",
+      "file": "interactive_tutorial.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "interface_test",
+      "thumb": "thumbs/interface_test.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/interface_test.png",
+      "file": "interface_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "inverse_kinematics_numerical_example",
+      "thumb": "thumbs/inverse_kinematics_numerical_example.jpg",
+      "source_png": "/tmp/exudyn_batch82_captures/inverse_kinematics_numerical_example.png",
+      "file": "inverse_kinematics_numerical_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "involute_gear_graphics",
+      "thumb": "thumbs/involute_gear_graphics.jpg",
+      "source_png": "/tmp/exudyn_batch39_captures/involute_gear_graphics.png",
+      "file": "involute_gear_graphics.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "joint_args_test",
+      "thumb": "thumbs/joint_args_test.jpg",
+      "source_png": "/tmp/exudyn_batch43_captures/joint_args_test.png",
+      "file": "joint_args_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "kinematic_tree_and_mbs",
+      "thumb": "thumbs/kinematic_tree_and_mbs.jpg",
+      "source_png": "/tmp/exudyn_batch78_captures/kinematic_tree_and_mbs.png",
+      "file": "kinematic_tree_and_mbs.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "kinematic_tree_and_mbs_test",
+      "thumb": "thumbs/kinematic_tree_and_mbs_test.jpg",
+      "source_png": "/tmp/exudyn_batch79_captures/kinematic_tree_and_mbs_test.png",
+      "file": "kinematic_tree_and_mbs_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "kinematic_tree_constraint_test",
+      "thumb": "thumbs/kinematic_tree_constraint_test.jpg",
+      "source_png": "/tmp/exudyn_batch75_captures/kinematic_tree_constraint_test.png",
+      "file": "kinematic_tree_constraint_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "kinematic_tree_pendulum",
+      "thumb": "thumbs/kinematic_tree_pendulum.jpg",
+      "source_png": "/tmp/exudyn_batch73_captures/kinematic_tree_pendulum.png",
+      "file": "kinematic_tree_pendulum.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "kinematic_tree_test",
+      "thumb": "thumbs/kinematic_tree_test.jpg",
+      "source_png": "/tmp/exudyn_batch76b_captures/kinematic_tree_test.png",
+      "file": "kinematic_tree_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "l_shape_geom_exact_beam_2d",
+      "thumb": "thumbs/l_shape_geom_exact_beam_2d.jpg",
+      "source_png": "/tmp/exudyn_batch132_captures/l_shape_geom_exact_beam_2d.png",
+      "file": "l_shape_geom_exact_beam_2d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "laser_scanner_test",
+      "thumb": "thumbs/laser_scanner_test.jpg",
+      "source_png": "/tmp/exudyn_batch104_captures/laser_scanner_test.png",
+      "file": "laser_scanner_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "laval_rotor_2d_test",
+      "thumb": "thumbs/laval_rotor_2d_test.jpg",
+      "source_png": "/tmp/exudyn_batch24_captures/laval_rotor_2d_test.png",
+      "file": "laval_rotor_2d_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "legged_robot",
+      "thumb": "thumbs/legged_robot.jpg",
+      "source_png": "/tmp/exudyn_batch59_captures/legged_robot.png",
+      "file": "legged_robot.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "lie_group_integration_unit_tests",
+      "thumb": "thumbs/lie_group_integration_unit_tests.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/lie_group_integration_unit_tests.png",
+      "file": "lie_group_integration_unit_tests.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "linear_fem_generic_ode2",
+      "thumb": "thumbs/linear_fem_generic_ode2.jpg",
+      "source_png": "/tmp/exudyn_batch129_captures/linear_fem_generic_ode2.png",
+      "file": "linear_fem_generic_ode2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "linear_fem_generic_ode2_test",
+      "thumb": "thumbs/linear_fem_generic_ode2_test.jpg",
+      "source_png": "/tmp/exudyn_batch129_captures/linear_fem_generic_ode2_test.png",
+      "file": "linear_fem_generic_ode2_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "load_user_function_test",
+      "thumb": "thumbs/load_user_function_test.jpg",
+      "source_png": "/tmp/exudyn_batch94_captures/load_user_function_test.png",
+      "file": "load_user_function_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "lugre_friction_ode1",
+      "thumb": "thumbs/lugre_friction_ode1.jpg",
+      "source_png": "/tmp/exudyn_batch99_captures/lugre_friction_ode1.png",
+      "file": "lugre_friction_ode1.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "lugre_friction_test",
+      "thumb": "thumbs/lugre_friction_test.jpg",
+      "source_png": "/tmp/exudyn_batch101_captures/lugre_friction_test.png",
+      "file": "lugre_friction_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "main_system_extensions_tests",
+      "thumb": "thumbs/main_system_extensions_tests.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/main_system_extensions_tests.png",
+      "file": "main_system_extensions_tests.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "main_system_user_functions_test",
+      "thumb": "thumbs/main_system_user_functions_test.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/main_system_user_functions_test.png",
+      "file": "main_system_user_functions_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "manual_explicit_integrator",
+      "thumb": "thumbs/manual_explicit_integrator.jpg",
+      "source_png": "/tmp/exudyn_batch115_captures/manual_explicit_integrator.png",
+      "file": "manual_explicit_integrator.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "marker_super_element_position",
+      "thumb": "thumbs/marker_super_element_position.jpg",
+      "source_png": "/tmp/exudyn_batch104_captures/marker_super_element_position.png",
+      "file": "marker_super_element_position.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mass_point_force",
+      "thumb": "thumbs/mass_point_force.jpg",
+      "source_png": "/tmp/exudyn_gallery_standalone_captures/mass_point_force.png",
+      "file": "mass_point_force.py",
+      "kind": "standalone_capture"
+    },
+    {
+      "name": "mass_spring_friction_interactive",
+      "thumb": "thumbs/mass_spring_friction_interactive.jpg",
+      "source_png": "/tmp/exudyn_batch138_captures/mass_spring_friction_interactive.png",
+      "file": "mass_spring_friction_interactive.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "matrix_container_test",
+      "thumb": "thumbs/matrix_container_test.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/matrix_container_test.png",
+      "file": "matrix_container_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mecanum_wheel_rolling_disc_test",
+      "thumb": "thumbs/mecanum_wheel_rolling_disc_test.jpg",
+      "source_png": "/tmp/exudyn_batch55_captures/mecanum_wheel_rolling_disc_test.png",
+      "file": "mecanum_wheel_rolling_disc_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_ancf_thin_plate",
+      "thumb": "thumbs/mini_ancf_thin_plate.jpg",
+      "source_png": "/tmp/exudyn_batch105_captures/mini_ancf_thin_plate.png",
+      "file": "mini_ancf_thin_plate.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_cartesian_spring_damper",
+      "thumb": "thumbs/mini_cartesian_spring_damper.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_cartesian_spring_damper.png",
+      "file": "mini_cartesian_spring_damper.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_coordinate_constraint",
+      "thumb": "thumbs/mini_coordinate_constraint.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_coordinate_constraint.png",
+      "file": "mini_coordinate_constraint.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_coordinate_spring_damper",
+      "thumb": "thumbs/mini_coordinate_spring_damper.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_coordinate_spring_damper.png",
+      "file": "mini_coordinate_spring_damper.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_distance_constraint",
+      "thumb": "thumbs/mini_distance_constraint.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_distance_constraint.png",
+      "file": "mini_distance_constraint.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_examples_file_list",
+      "thumb": "thumbs/mini_examples_file_list.jpg",
+      "source_png": "/tmp/exudyn_batch105_captures/mini_examples_file_list.png",
+      "file": "mini_examples_file_list.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_gravity_orbit",
+      "thumb": "thumbs/mini_gravity_orbit.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_gravity_orbit.png",
+      "file": "mini_gravity_orbit.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_linear_spring_damper",
+      "thumb": "thumbs/mini_linear_spring_damper.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_linear_spring_damper.png",
+      "file": "mini_linear_spring_damper.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_load_mass_proportional",
+      "thumb": "thumbs/mini_load_mass_proportional.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_load_mass_proportional.png",
+      "file": "mini_load_mass_proportional.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_mass_1d",
+      "thumb": "thumbs/mini_mass_1d.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_mass_1d.png",
+      "file": "mini_mass_1d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_mass_point",
+      "thumb": "thumbs/mini_mass_point.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_mass_point.png",
+      "file": "mini_mass_point.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_mass_point_2d",
+      "thumb": "thumbs/mini_mass_point_2d.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_mass_point_2d.png",
+      "file": "mini_mass_point_2d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_object_ancf_cable",
+      "thumb": "thumbs/mini_object_ancf_cable.jpg",
+      "source_png": "/tmp/exudyn_batch103_captures/mini_object_ancf_cable.png",
+      "file": "mini_object_ancf_cable.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_object_ancf_cable_2d",
+      "thumb": "thumbs/mini_object_ancf_cable_2d.jpg",
+      "source_png": "/tmp/exudyn_batch103_captures/mini_object_ancf_cable_2d.png",
+      "file": "mini_object_ancf_cable_2d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_object_kinematic_tree",
+      "thumb": "thumbs/mini_object_kinematic_tree.jpg",
+      "source_png": "/tmp/exudyn_batch74_captures/mini_object_kinematic_tree.png",
+      "file": "mini_object_kinematic_tree.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_revolute_z",
+      "thumb": "thumbs/mini_revolute_z.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_revolute_z.png",
+      "file": "mini_revolute_z.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_rigid_body_2d",
+      "thumb": "thumbs/mini_rigid_body_2d.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_rigid_body_2d.png",
+      "file": "mini_rigid_body_2d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_rigid_body_spring_damper",
+      "thumb": "thumbs/mini_rigid_body_spring_damper.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_rigid_body_spring_damper.png",
+      "file": "mini_rigid_body_spring_damper.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_rotational_mass_1d",
+      "thumb": "thumbs/mini_rotational_mass_1d.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_rotational_mass_1d.png",
+      "file": "mini_rotational_mass_1d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_spring_damper",
+      "thumb": "thumbs/mini_spring_damper.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_spring_damper.png",
+      "file": "mini_spring_damper.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mini_torsional_spring_damper",
+      "thumb": "thumbs/mini_torsional_spring_damper.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/mini_torsional_spring_damper.png",
+      "file": "mini_torsional_spring_damper.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "minimize_example",
+      "thumb": "thumbs/minimize_example.jpg",
+      "source_png": "/tmp/exudyn_batch32_captures/minimize_example.png",
+      "file": "minimize_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mobile_mecanum_wheel_robot_with_lidar",
+      "thumb": "thumbs/mobile_mecanum_wheel_robot_with_lidar.jpg",
+      "source_png": "/tmp/exudyn_batch125_captures/mobile_mecanum_wheel_robot_with_lidar.png",
+      "file": "mobile_mecanum_wheel_robot_with_lidar.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "model_unit_tests",
+      "thumb": "thumbs/model_unit_tests.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/model_unit_tests.png",
+      "file": "model_unit_tests.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mouse_interaction_example",
+      "thumb": "thumbs/mouse_interaction_example.jpg",
+      "source_png": "/tmp/exudyn_batch139_captures/mouse_interaction_example.png",
+      "file": "mouse_interaction_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "moving_ground_robot_test",
+      "thumb": "thumbs/moving_ground_robot_test.jpg",
+      "source_png": "/tmp/exudyn_batch110_captures/moving_ground_robot_test.png",
+      "file": "moving_ground_robot_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "mpi4py_example",
+      "thumb": "thumbs/mpi4py_example.jpg",
+      "source_png": "/tmp/exudyn_batch139_captures/mpi4py_example.png",
+      "file": "mpi4py_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "multi_mbs_test",
+      "thumb": "thumbs/multi_mbs_test.jpg",
+      "source_png": "/tmp/exudyn_batch34_captures/multi_mbs_test.png",
+      "file": "multi_mbs_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "multiprocessing_test",
+      "thumb": "thumbs/multiprocessing_test.jpg",
+      "source_png": "/tmp/exudyn_batch139_captures/multiprocessing_test.png",
+      "file": "multiprocessing_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "n_mass_oscillator",
+      "thumb": "thumbs/n_mass_oscillator.jpg",
+      "source_png": "/tmp/exudyn_gallery_standalone_captures/n_mass_oscillator.png",
+      "file": "n_mass_oscillator.py",
+      "kind": "standalone_capture"
+    },
+    {
+      "name": "n_mass_oscillator_eigenmodes",
+      "thumb": "thumbs/n_mass_oscillator_eigenmodes.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/n_mass_oscillator_eigenmodes.png",
+      "file": "n_mass_oscillator_eigenmodes.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "n_mass_oscillator_interactive",
+      "thumb": "thumbs/n_mass_oscillator_interactive.jpg",
+      "source_png": "/tmp/exudyn_batch138_captures/n_mass_oscillator_interactive.png",
+      "file": "n_mass_oscillator_interactive.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "netgen_stl_test",
+      "thumb": "thumbs/netgen_stl_test.jpg",
+      "source_png": "/tmp/exudyn_batch140_captures/netgen_stl_test.png",
+      "file": "netgen_stl_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "newtons_cradle_restitution",
+      "thumb": "thumbs/newtons_cradle_restitution.jpg",
+      "source_png": "/tmp/exudyn_gallery_standalone_captures/newtons_cradle_restitution.png",
+      "file": "newtons_cradle_restitution.py",
+      "kind": "standalone_capture"
+    },
+    {
+      "name": "ngsolve_cms_test",
+      "thumb": "thumbs/ngsolve_cms_test.jpg",
+      "source_png": "/tmp/exudyn_batch141_captures/ngsolve_cms_test.png",
+      "file": "ngsolve_cms_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ngsolve_cms_tutorial",
+      "thumb": "thumbs/ngsolve_cms_tutorial.jpg",
+      "source_png": "/tmp/exudyn_batch141_captures/ngsolve_cms_tutorial.png",
+      "file": "ngsolve_cms_tutorial.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ngsolve_craig_bampton",
+      "thumb": "thumbs/ngsolve_craig_bampton.jpg",
+      "source_png": "/tmp/exudyn_batch141_captures/ngsolve_craig_bampton.png",
+      "file": "ngsolve_craig_bampton.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ngsolve_crankshaft_test",
+      "thumb": "thumbs/ngsolve_crankshaft_test.jpg",
+      "source_png": "/tmp/exudyn_batch143_captures2/ngsolve_crankshaft_test.png",
+      "file": "ngsolve_crankshaft_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ngsolve_ffrf",
+      "thumb": "thumbs/ngsolve_ffrf.jpg",
+      "source_png": "/tmp/exudyn_batch142_captures/ngsolve_ffrf.png",
+      "file": "ngsolve_ffrf.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ngsolve_geometry",
+      "thumb": "thumbs/ngsolve_geometry.jpg",
+      "source_png": "/tmp/exudyn_batch142_captures/ngsolve_geometry.png",
+      "file": "ngsolve_geometry.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ngsolve_linear_fem",
+      "thumb": "thumbs/ngsolve_linear_fem.jpg",
+      "source_png": "/tmp/exudyn_batch141_captures/ngsolve_linear_fem.png",
+      "file": "ngsolve_linear_fem.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ngsolve_modal_analysis",
+      "thumb": "thumbs/ngsolve_modal_analysis.jpg",
+      "source_png": "/tmp/exudyn_batch142_captures2/ngsolve_modal_analysis.png",
+      "file": "ngsolve_modal_analysis.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ngsolve_occ_geometry",
+      "thumb": "thumbs/ngsolve_occ_geometry.jpg",
+      "source_png": "/tmp/exudyn_batch142_captures/ngsolve_occ_geometry.png",
+      "file": "ngsolve_occ_geometry.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ngsolve_piston_engine",
+      "thumb": "thumbs/ngsolve_piston_engine.jpg",
+      "source_png": "/tmp/exudyn_batch143_captures/ngsolve_piston_engine.png",
+      "file": "ngsolve_piston_engine.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ngsolve_postprocessing_stresses",
+      "thumb": "thumbs/ngsolve_postprocessing_stresses.jpg",
+      "source_png": "/tmp/exudyn_batch141_captures/ngsolve_postprocessing_stresses.png",
+      "file": "ngsolve_postprocessing_stresses.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "object_ffrf_convergence_test_beam",
+      "thumb": "thumbs/object_ffrf_convergence_test_beam.jpg",
+      "source_png": "/tmp/exudyn_batch129_captures/object_ffrf_convergence_test_beam.png",
+      "file": "object_ffrf_convergence_test_beam.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "object_ffrf_convergence_test_hinge",
+      "thumb": "thumbs/object_ffrf_convergence_test_hinge.jpg",
+      "source_png": "/tmp/exudyn_batch129_captures/object_ffrf_convergence_test_hinge.png",
+      "file": "object_ffrf_convergence_test_hinge.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "object_ffrf_reduced_order_accelerations",
+      "thumb": "thumbs/object_ffrf_reduced_order_accelerations.jpg",
+      "source_png": "/tmp/exudyn_batch132_captures/object_ffrf_reduced_order_accelerations.png",
+      "file": "object_ffrf_reduced_order_accelerations.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "object_ffrf_reduced_order_netgen",
+      "thumb": "thumbs/object_ffrf_reduced_order_netgen.jpg",
+      "source_png": "/tmp/exudyn_batch140_captures2/object_ffrf_reduced_order_netgen.png",
+      "file": "object_ffrf_reduced_order_netgen.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "object_ffrf_reduced_order_show_modes",
+      "thumb": "thumbs/object_ffrf_reduced_order_show_modes.jpg",
+      "source_png": "/tmp/exudyn_batch129_captures/object_ffrf_reduced_order_show_modes.png",
+      "file": "object_ffrf_reduced_order_show_modes.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "object_ffrf_reduced_order_stress_modes_test",
+      "thumb": "thumbs/object_ffrf_reduced_order_stress_modes_test.jpg",
+      "source_png": "/tmp/exudyn_batch132_captures/object_ffrf_reduced_order_stress_modes_test.png",
+      "file": "object_ffrf_reduced_order_stress_modes_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "object_ffrf_reduced_order_test",
+      "thumb": "thumbs/object_ffrf_reduced_order_test.jpg",
+      "source_png": "/tmp/exudyn_batch129_captures/object_ffrf_reduced_order_test.png",
+      "file": "object_ffrf_reduced_order_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "object_ffrf_test",
+      "thumb": "thumbs/object_ffrf_test.jpg",
+      "source_png": "/tmp/exudyn_batch129_captures/object_ffrf_test.png",
+      "file": "object_ffrf_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "object_ffrf_test2",
+      "thumb": "thumbs/object_ffrf_test2.jpg",
+      "source_png": "/tmp/exudyn_batch129_captures/object_ffrf_test2.png",
+      "file": "object_ffrf_test2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "object_generic_ode1",
+      "thumb": "thumbs/object_generic_ode1.jpg",
+      "source_png": "/tmp/exudyn_batch95_captures/object_generic_ode1.png",
+      "file": "object_generic_ode1.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "object_generic_ode2",
+      "thumb": "thumbs/object_generic_ode2.jpg",
+      "source_png": "/tmp/exudyn_batch96_captures/object_generic_ode2.png",
+      "file": "object_generic_ode2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "object_generic_ode2_test",
+      "thumb": "thumbs/object_generic_ode2_test.jpg",
+      "source_png": "/tmp/exudyn_batch113_captures/object_generic_ode2_test.png",
+      "file": "object_generic_ode2_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "openai_gym_interface_test",
+      "thumb": "thumbs/openai_gym_interface_test.jpg",
+      "source_png": "/tmp/exudyn_batch135_captures/openai_gym_interface_test.png",
+      "file": "openai_gym_interface_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "openai_gym_nlink_advanced",
+      "thumb": "thumbs/openai_gym_nlink_advanced.jpg",
+      "source_png": "/tmp/exudyn_batch135_captures/openai_gym_nlink_advanced.png",
+      "file": "openai_gym_nlink_advanced.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "openai_gym_nlink_continuous",
+      "thumb": "thumbs/openai_gym_nlink_continuous.jpg",
+      "source_png": "/tmp/exudyn_batch135_captures/openai_gym_nlink_continuous.png",
+      "file": "openai_gym_nlink_continuous.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "openai_gym_triple_pendulum",
+      "thumb": "thumbs/openai_gym_triple_pendulum.jpg",
+      "source_png": "/tmp/exudyn_batch135_captures/openai_gym_triple_pendulum.png",
+      "file": "openai_gym_triple_pendulum.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "openvr_engine",
+      "thumb": "thumbs/openvr_engine.jpg",
+      "source_png": "/tmp/exudyn_batch139_captures/openvr_engine.png",
+      "file": "openvr_engine.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "parameter_variation_example",
+      "thumb": "thumbs/parameter_variation_example.jpg",
+      "source_png": "/tmp/exudyn_batch30_captures/parameter_variation_example.png",
+      "file": "parameter_variation_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "particle_clusters",
+      "thumb": "thumbs/particle_clusters.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/particle_clusters.png",
+      "file": "particle_clusters.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "particles_3d_box",
+      "thumb": "thumbs/particles_3d_box.jpg",
+      "source_png": "/tmp/exudyn_batch_rolling_captures/particles_3d_box.png",
+      "file": "particles_3d_box.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "particles_3d_dense",
+      "thumb": "thumbs/particles_3d_dense.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/particles_3d_dense.png",
+      "file": "particles_3d_dense.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "particles_bowl",
+      "thumb": "thumbs/particles_bowl.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/particles_bowl.png",
+      "file": "particles_bowl.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "particles_silo",
+      "thumb": "thumbs/particles_silo.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/particles_silo.png",
+      "file": "particles_silo.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "parts_ates_moving",
+      "thumb": "thumbs/parts_ates_moving.jpg",
+      "source_png": "/tmp/exudyn_batch61_captures/parts_ates_moving.png",
+      "file": "parts_ates_moving.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "pendulum_friction",
+      "thumb": "thumbs/pendulum_friction.jpg",
+      "source_png": "/tmp/exudyn_batch100_captures/pendulum_friction.png",
+      "file": "pendulum_friction.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "pendulum_geom_exact_beam_2d",
+      "thumb": "thumbs/pendulum_geom_exact_beam_2d.jpg",
+      "source_png": "/tmp/exudyn_batch131_captures/pendulum_geom_exact_beam_2d.png",
+      "file": "pendulum_geom_exact_beam_2d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "pendulum_geom_exact_beam_2d_simple",
+      "thumb": "thumbs/pendulum_geom_exact_beam_2d_simple.jpg",
+      "source_png": "/tmp/exudyn_batch131_captures/pendulum_geom_exact_beam_2d_simple.png",
+      "file": "pendulum_geom_exact_beam_2d_simple.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "pendulum_iftomm_benchmark",
+      "thumb": "thumbs/pendulum_iftomm_benchmark.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/pendulum_iftomm_benchmark.png",
+      "file": "pendulum_iftomm_benchmark.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "pendulum_verify",
+      "thumb": "thumbs/pendulum_verify.jpg",
+      "source_png": "/tmp/exudyn_batch143_captures/pendulum_verify.png",
+      "file": "pendulum_verify.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "perf_3d_rigid_bodies",
+      "thumb": "thumbs/perf_3d_rigid_bodies.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/perf_3d_rigid_bodies.png",
+      "file": "perf_3d_rigid_bodies.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "perf_object_ffrf_reduced_order",
+      "thumb": "thumbs/perf_object_ffrf_reduced_order.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/perf_object_ffrf_reduced_order.png",
+      "file": "perf_object_ffrf_reduced_order.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "perf_rigid_pendulum",
+      "thumb": "thumbs/perf_rigid_pendulum.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/perf_rigid_pendulum.png",
+      "file": "perf_rigid_pendulum.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "perf_spring_damper_explicit",
+      "thumb": "thumbs/perf_spring_damper_explicit.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/perf_spring_damper_explicit.png",
+      "file": "perf_spring_damper_explicit.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "perf_spring_damper_user_function",
+      "thumb": "thumbs/perf_spring_damper_user_function.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/perf_spring_damper_user_function.png",
+      "file": "perf_spring_damper_user_function.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "performance_multithreading_ng",
+      "thumb": "thumbs/performance_multithreading_ng.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/performance_multithreading_ng.png",
+      "file": "performance_multithreading_ng.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "pickle_copy_mbs",
+      "thumb": "thumbs/pickle_copy_mbs.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/pickle_copy_mbs.png",
+      "file": "pickle_copy_mbs.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "piston_engine",
+      "thumb": "thumbs/piston_engine.jpg",
+      "source_png": "/tmp/exudyn_batch11_captures/piston_engine.png",
+      "file": "piston_engine.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "plot_sensor_examples",
+      "thumb": "thumbs/plot_sensor_examples.jpg",
+      "source_png": "/tmp/exudyn_batch108_captures/plot_sensor_examples.png",
+      "file": "plot_sensor_examples.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "plot_sensor_test",
+      "thumb": "thumbs/plot_sensor_test.jpg",
+      "source_png": "/tmp/exudyn_batch106_captures/plot_sensor_test.png",
+      "file": "plot_sensor_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "post_newton_step_contact_test",
+      "thumb": "thumbs/post_newton_step_contact_test.jpg",
+      "source_png": "/tmp/exudyn_batch23_captures/post_newton_step_contact_test.png",
+      "file": "post_newton_step_contact_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "prismatic_joint_chain",
+      "thumb": "thumbs/prismatic_joint_chain.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/prismatic_joint_chain.png",
+      "file": "prismatic_joint_chain.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "publication_slider_crank_cms_acme",
+      "thumb": "thumbs/publication_slider_crank_cms_acme.jpg",
+      "source_png": "/tmp/exudyn_batch131_captures/publication_slider_crank_cms_acme.png",
+      "file": "publication_slider_crank_cms_acme.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "pytest_example",
+      "thumb": "thumbs/pytest_example.jpg",
+      "source_png": "/tmp/exudyn_batch145_captures/pytest_example.png",
+      "file": "pytest_example.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "reeving_system",
+      "thumb": "thumbs/reeving_system.jpg",
+      "source_png": "/tmp/exudyn_batch18_captures/reeving_system.png",
+      "file": "reeving_system.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "reeving_system_open",
+      "thumb": "thumbs/reeving_system_open.jpg",
+      "source_png": "/tmp/exudyn_batch131_captures/reeving_system_open.png",
+      "file": "reeving_system_open.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "reeving_system_springs_test",
+      "thumb": "thumbs/reeving_system_springs_test.jpg",
+      "source_png": "/tmp/exudyn_batch42_captures/reeving_system_springs_test.png",
+      "file": "reeving_system_springs_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "reinforcement_learning_robot",
+      "thumb": "thumbs/reinforcement_learning_robot.jpg",
+      "source_png": "/tmp/exudyn_batch133_captures/reinforcement_learning_robot.png",
+      "file": "reinforcement_learning_robot.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "relative_rotation_translation_mechanism",
+      "thumb": "thumbs/relative_rotation_translation_mechanism.jpg",
+      "source_png": "/tmp/exudyn_batch57_captures/relative_rotation_translation_mechanism.png",
+      "file": "relative_rotation_translation_mechanism.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "revolute_joint_chain",
+      "thumb": "thumbs/revolute_joint_chain.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/revolute_joint_chain.png",
+      "file": "revolute_joint_chain.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "revolute_prismatic_joint_test",
+      "thumb": "thumbs/revolute_prismatic_joint_test.jpg",
+      "source_png": "/tmp/exudyn_batch_rolling_captures2/revolute_prismatic_joint_test.png",
+      "file": "revolute_prismatic_joint_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "right_angle_frame",
+      "thumb": "thumbs/right_angle_frame.jpg",
+      "source_png": "/tmp/exudyn_batch110_captures/right_angle_frame.png",
+      "file": "right_angle_frame.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_3d_spring_chain",
+      "thumb": "thumbs/rigid_3d_spring_chain.jpg",
+      "source_png": "/tmp/exudyn_batch6_captures/rigid_3d_spring_chain.png",
+      "file": "rigid_3d_spring_chain.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_body_2d_test",
+      "thumb": "thumbs/rigid_body_2d_test.jpg",
+      "source_png": "/tmp/exudyn_batch21_captures/rigid_body_2d_test.png",
+      "file": "rigid_body_2d_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_body_as_user_function_test",
+      "thumb": "thumbs/rigid_body_as_user_function_test.jpg",
+      "source_png": "/tmp/exudyn_batch104_captures/rigid_body_as_user_function_test.png",
+      "file": "rigid_body_as_user_function_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_body_com_test",
+      "thumb": "thumbs/rigid_body_com_test.jpg",
+      "source_png": "/tmp/exudyn_batch103_captures/rigid_body_com_test.png",
+      "file": "rigid_body_com_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_body_imu_test",
+      "thumb": "thumbs/rigid_body_imu_test.jpg",
+      "source_png": "/tmp/exudyn_batch35_captures/rigid_body_imu_test.png",
+      "file": "rigid_body_imu_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_body_spring_damper_intrinsic",
+      "thumb": "thumbs/rigid_body_spring_damper_intrinsic.jpg",
+      "source_png": "/tmp/exudyn_batch19_captures/rigid_body_spring_damper_intrinsic.png",
+      "file": "rigid_body_spring_damper_intrinsic.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_body_tutorial",
+      "thumb": "thumbs/rigid_body_tutorial.jpg",
+      "source_png": "/tmp/exudyn_batch4_captures/rigid_body_tutorial.png",
+      "file": "rigid_body_tutorial.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_body_tutorial_2",
+      "thumb": "thumbs/rigid_body_tutorial_2.jpg",
+      "source_png": "/tmp/exudyn_batch4_captures/rigid_body_tutorial_2.png",
+      "file": "rigid_body_tutorial_2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_body_tutorial_3",
+      "thumb": "thumbs/rigid_body_tutorial_3.jpg",
+      "source_png": "/tmp/exudyn_batch5_captures/rigid_body_tutorial_3.png",
+      "file": "rigid_body_tutorial_3.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_body_tutorial_3_markers",
+      "thumb": "thumbs/rigid_body_tutorial_3_markers.jpg",
+      "source_png": "/tmp/exudyn_batch5_captures/rigid_body_tutorial_3_markers.png",
+      "file": "rigid_body_tutorial_3_markers.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_pendulum",
+      "thumb": "thumbs/rigid_pendulum.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/rigid_pendulum.png",
+      "file": "rigid_pendulum.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_rotor_3d_basic_behaviour",
+      "thumb": "thumbs/rigid_rotor_3d_basic_behaviour.jpg",
+      "source_png": "/tmp/exudyn_batch13_captures/rigid_rotor_3d_basic_behaviour.png",
+      "file": "rigid_rotor_3d_basic_behaviour.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_rotor_3d_fwbw",
+      "thumb": "thumbs/rigid_rotor_3d_fwbw.jpg",
+      "source_png": "/tmp/exudyn_batch24_captures/rigid_rotor_3d_fwbw.png",
+      "file": "rigid_rotor_3d_fwbw.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_rotor_3d_nutation",
+      "thumb": "thumbs/rigid_rotor_3d_nutation.jpg",
+      "source_png": "/tmp/exudyn_batch13_captures/rigid_rotor_3d_nutation.png",
+      "file": "rigid_rotor_3d_nutation.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rigid_rotor_3d_runup",
+      "thumb": "thumbs/rigid_rotor_3d_runup.jpg",
+      "source_png": "/tmp/exudyn_batch13_captures/rigid_rotor_3d_runup.png",
+      "file": "rigid_rotor_3d_runup.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "roller_bearing_model",
+      "thumb": "thumbs/roller_bearing_model.jpg",
+      "source_png": "/tmp/exudyn_batch14_captures/roller_bearing_model.png",
+      "file": "roller_bearing_model.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rolling_coin",
+      "thumb": "thumbs/rolling_coin.jpg",
+      "source_png": "/tmp/exudyn_batch8_captures/rolling_coin.png",
+      "file": "rolling_coin.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rolling_coin_penalty",
+      "thumb": "thumbs/rolling_coin_penalty.jpg",
+      "source_png": "/tmp/exudyn_batch5_captures/rolling_coin_penalty.png",
+      "file": "rolling_coin_penalty.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rolling_disc",
+      "thumb": "thumbs/rolling_disc.jpg",
+      "source_png": "/tmp/exudyn_batch_rolling_captures3/rolling_disc.png",
+      "file": "rolling_disc.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rolling_disc_penalty_two_wheeler",
+      "thumb": "thumbs/rolling_disc_penalty_two_wheeler.jpg",
+      "source_png": "/tmp/exudyn_batch_rolling_captures3/rolling_disc_penalty_two_wheeler.png",
+      "file": "rolling_disc_penalty_two_wheeler.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rolling_disc_tangential_forces",
+      "thumb": "thumbs/rolling_disc_tangential_forces.jpg",
+      "source_png": "/tmp/exudyn_batch8_captures/rolling_disc_tangential_forces.png",
+      "file": "rolling_disc_tangential_forces.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ros_example_mass_point",
+      "thumb": "thumbs/ros_example_mass_point.jpg",
+      "source_png": "/tmp/exudyn_batch137_captures/ros_example_mass_point.png",
+      "file": "ros_example_mass_point.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ros_example_turtle",
+      "thumb": "thumbs/ros_example_turtle.jpg",
+      "source_png": "/tmp/exudyn_batch137_captures/ros_example_turtle.png",
+      "file": "ros_example_turtle.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ros_mass_point",
+      "thumb": "thumbs/ros_mass_point.jpg",
+      "source_png": "/tmp/exudyn_batch137_captures/ros_mass_point.png",
+      "file": "ros_mass_point.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ros_mobile_manipulator",
+      "thumb": "thumbs/ros_mobile_manipulator.jpg",
+      "source_png": "/tmp/exudyn_batch137_captures/ros_mobile_manipulator.png",
+      "file": "ros_mobile_manipulator.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "ros_turtle",
+      "thumb": "thumbs/ros_turtle.jpg",
+      "source_png": "/tmp/exudyn_batch137_captures/ros_turtle.png",
+      "file": "ros_turtle.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "rotating_table_rolling_disc",
+      "thumb": "thumbs/rotating_table_rolling_disc.jpg",
+      "source_png": "/tmp/exudyn_batch_rolling_captures/rotating_table_rolling_disc.png",
+      "file": "rotating_table_rolling_disc.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "run_performance_tests",
+      "thumb": "thumbs/run_performance_tests.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/run_performance_tests.png",
+      "file": "run_performance_tests.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "run_test_examples",
+      "thumb": "thumbs/run_test_examples.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/run_test_examples.png",
+      "file": "run_test_examples.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "run_test_suite",
+      "thumb": "thumbs/run_test_suite.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/run_test_suite.png",
+      "file": "run_test_suite.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "run_test_suite_ref_sol",
+      "thumb": "thumbs/run_test_suite_ref_sol.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/run_test_suite_ref_sol.png",
+      "file": "run_test_suite_ref_sol.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "run_unit_tests",
+      "thumb": "thumbs/run_unit_tests.jpg",
+      "source_png": "/tmp/exudyn_batch144_captures/run_unit_tests.png",
+      "file": "run_unit_tests.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "scissor_prismatic_revolute_2d",
+      "thumb": "thumbs/scissor_prismatic_revolute_2d.jpg",
+      "source_png": "/tmp/exudyn_batch62_captures/scissor_prismatic_revolute_2d.png",
+      "file": "scissor_prismatic_revolute_2d.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "sensor_user_function_test",
+      "thumb": "thumbs/sensor_user_function_test.jpg",
+      "source_png": "/tmp/exudyn_batch84_captures/sensor_user_function_test.png",
+      "file": "sensor_user_function_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "serial_robot_flexible",
+      "thumb": "thumbs/serial_robot_flexible.jpg",
+      "source_png": "/tmp/exudyn_batch143_captures/serial_robot_flexible.png",
+      "file": "serial_robot_flexible.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "serial_robot_interactive_limits",
+      "thumb": "thumbs/serial_robot_interactive_limits.jpg",
+      "source_png": "/tmp/exudyn_batch138_captures/serial_robot_interactive_limits.png",
+      "file": "serial_robot_interactive_limits.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "serial_robot_inverse_kinematics",
+      "thumb": "thumbs/serial_robot_inverse_kinematics.jpg",
+      "source_png": "/tmp/exudyn_batch83_captures/serial_robot_inverse_kinematics.png",
+      "file": "serial_robot_inverse_kinematics.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "serial_robot_kinematic_tree",
+      "thumb": "thumbs/serial_robot_kinematic_tree.jpg",
+      "source_png": "/tmp/exudyn_batch80b_captures/serial_robot_kinematic_tree.png",
+      "file": "serial_robot_kinematic_tree.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "serial_robot_kinematic_tree_digging",
+      "thumb": "thumbs/serial_robot_kinematic_tree_digging.jpg",
+      "source_png": "/tmp/exudyn_batch81_captures/serial_robot_kinematic_tree_digging.png",
+      "file": "serial_robot_kinematic_tree_digging.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "serial_robot_test",
+      "thumb": "thumbs/serial_robot_test.jpg",
+      "source_png": "/tmp/exudyn_batch107_captures/serial_robot_test.png",
+      "file": "serial_robot_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "serial_robot_tsd",
+      "thumb": "thumbs/serial_robot_tsd.jpg",
+      "source_png": "/tmp/exudyn_batch102_captures/serial_robot_tsd.png",
+      "file": "serial_robot_tsd.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "serial_robot_urdf",
+      "thumb": "thumbs/serial_robot_urdf.jpg",
+      "source_png": "/tmp/exudyn_batch133_captures/serial_robot_urdf.png",
+      "file": "serial_robot_urdf.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "shape_optimization",
+      "thumb": "thumbs/shape_optimization.jpg",
+      "source_png": "/tmp/exudyn_batch128_captures/shape_optimization.png",
+      "file": "shape_optimization.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "simple_4link_pendulum_bing",
+      "thumb": "thumbs/simple_4link_pendulum_bing.jpg",
+      "source_png": "/tmp/exudyn_batch12_captures/simple_4link_pendulum_bing.png",
+      "file": "simple_4link_pendulum_bing.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "simulate_interactively",
+      "thumb": "thumbs/simulate_interactively.jpg",
+      "source_png": "/tmp/exudyn_batch138_captures/simulate_interactively.png",
+      "file": "simulate_interactively.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "simulator_coupling_two_mbs",
+      "thumb": "thumbs/simulator_coupling_two_mbs.jpg",
+      "source_png": "/tmp/exudyn_batch64_captures/simulator_coupling_two_mbs.png",
+      "file": "simulator_coupling_two_mbs.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "slider_crank",
+      "thumb": "thumbs/slider_crank.jpg",
+      "source_png": "/tmp/exudyn_gallery_standalone_captures/slider_crank.png",
+      "file": "slider_crank.py",
+      "kind": "standalone_capture"
+    },
+    {
+      "name": "slider_crank_3d_benchmark",
+      "thumb": "thumbs/slider_crank_3d_benchmark.jpg",
+      "source_png": "/tmp/exudyn_batch7_captures/slider_crank_3d_benchmark.png",
+      "file": "slider_crank_3d_benchmark.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "slider_crank_3d_test",
+      "thumb": "thumbs/slider_crank_3d_test.jpg",
+      "source_png": "/tmp/exudyn_batch7_captures/slider_crank_3d_test.png",
+      "file": "slider_crank_3d_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "slider_crank_3d_with_ancf_belt_drive",
+      "thumb": "thumbs/slider_crank_3d_with_ancf_belt_drive.jpg",
+      "source_png": "/tmp/exudyn_batch131_captures/slider_crank_3d_with_ancf_belt_drive.png",
+      "file": "slider_crank_3d_with_ancf_belt_drive.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "slider_crank_3d_with_ancf_belt_drive2",
+      "thumb": "thumbs/slider_crank_3d_with_ancf_belt_drive2.jpg",
+      "source_png": "/tmp/exudyn_batch131_captures/slider_crank_3d_with_ancf_belt_drive2.png",
+      "file": "slider_crank_3d_with_ancf_belt_drive2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "slider_crank_cms_acme",
+      "thumb": "thumbs/slider_crank_cms_acme.jpg",
+      "source_png": "/tmp/exudyn_batch131_captures/slider_crank_cms_acme.png",
+      "file": "slider_crank_cms_acme.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "slider_crank_floating_test",
+      "thumb": "thumbs/slider_crank_floating_test.jpg",
+      "source_png": "/tmp/exudyn_batch63_captures/slider_crank_floating_test.png",
+      "file": "slider_crank_floating_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "slidercrank_with_mass_spring",
+      "thumb": "thumbs/slidercrank_with_mass_spring.jpg",
+      "source_png": "/tmp/exudyn_batch6_captures/slidercrank_with_mass_spring.png",
+      "file": "slidercrank_with_mass_spring.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "solution_viewer_multiple_simulations",
+      "thumb": "thumbs/solution_viewer_multiple_simulations.jpg",
+      "source_png": "/tmp/exudyn_batch46_captures/solution_viewer_multiple_simulations.png",
+      "file": "solution_viewer_multiple_simulations.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "solution_viewer_test",
+      "thumb": "thumbs/solution_viewer_test.jpg",
+      "source_png": "/tmp/exudyn_batch45_captures/solution_viewer_test.png",
+      "file": "solution_viewer_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "solver_explicit_ode1_ode2_test",
+      "thumb": "thumbs/solver_explicit_ode1_ode2_test.jpg",
+      "source_png": "/tmp/exudyn_batch106_captures/solver_explicit_ode1_ode2_test.png",
+      "file": "solver_explicit_ode1_ode2_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "solver_functions_test_eigenvalues",
+      "thumb": "thumbs/solver_functions_test_eigenvalues.jpg",
+      "source_png": "/tmp/exudyn_batch66_captures/solver_functions_test_eigenvalues.png",
+      "file": "solver_functions_test_eigenvalues.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "sparse_matrix_spring_damper_test",
+      "thumb": "thumbs/sparse_matrix_spring_damper_test.jpg",
+      "source_png": "/tmp/exudyn_batch29_captures/sparse_matrix_spring_damper_test.png",
+      "file": "sparse_matrix_spring_damper_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "sphere_triangle_test",
+      "thumb": "thumbs/sphere_triangle_test.jpg",
+      "source_png": "/tmp/exudyn_batch26_captures/sphere_triangle_test.png",
+      "file": "sphere_triangle_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "sphere_triangle_test2",
+      "thumb": "thumbs/sphere_triangle_test2.jpg",
+      "source_png": "/tmp/exudyn_batch49_captures/sphere_triangle_test2.png",
+      "file": "sphere_triangle_test2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "spherical_joint_test",
+      "thumb": "thumbs/spherical_joint_test.jpg",
+      "source_png": "/tmp/exudyn_batch20_captures/spherical_joint_test.png",
+      "file": "spherical_joint_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "spot_model",
+      "thumb": "thumbs/spot_model.jpg",
+      "source_png": "/tmp/exudyn_batch133_captures/spot_model.png",
+      "file": "spot_model.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "spot_reinforcement_learning",
+      "thumb": "thumbs/spot_reinforcement_learning.jpg",
+      "source_png": "/tmp/exudyn_batch133_captures/spot_reinforcement_learning.png",
+      "file": "spot_reinforcement_learning.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "spring_damper_mass_user_function",
+      "thumb": "thumbs/spring_damper_mass_user_function.jpg",
+      "source_png": "/tmp/exudyn_batch92_captures/spring_damper_mass_user_function.png",
+      "file": "spring_damper_mass_user_function.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "spring_damper_masspoint_grid",
+      "thumb": "thumbs/spring_damper_masspoint_grid.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/spring_damper_masspoint_grid.png",
+      "file": "spring_damper_masspoint_grid.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "spring_damper_tutorial",
+      "thumb": "thumbs/spring_damper_tutorial.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/spring_damper_tutorial.png",
+      "file": "spring_damper_tutorial.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "spring_damper_tutorial_new",
+      "thumb": "thumbs/spring_damper_tutorial_new.jpg",
+      "source_png": "/tmp/exudyn_batch3_captures/spring_damper_tutorial_new.png",
+      "file": "spring_damper_tutorial_new.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "spring_damper_user_function_numba_jit",
+      "thumb": "thumbs/spring_damper_user_function_numba_jit.jpg",
+      "source_png": "/tmp/exudyn_batch93_captures/spring_damper_user_function_numba_jit.png",
+      "file": "spring_damper_user_function_numba_jit.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "spring_damper_user_function_test",
+      "thumb": "thumbs/spring_damper_user_function_test.jpg",
+      "source_png": "/tmp/exudyn_batch89_captures/spring_damper_user_function_test.png",
+      "file": "spring_damper_user_function_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "spring_mass_friction",
+      "thumb": "thumbs/spring_mass_friction.jpg",
+      "source_png": "/tmp/exudyn_batch90_captures/spring_mass_friction.png",
+      "file": "spring_mass_friction.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "spring_pendulum",
+      "thumb": "thumbs/spring_pendulum.jpg",
+      "source_png": "/tmp/exudyn_gallery_standalone_captures/spring_pendulum.png",
+      "file": "spring_pendulum.py",
+      "kind": "standalone_capture"
+    },
+    {
+      "name": "spring_with_constraints",
+      "thumb": "thumbs/spring_with_constraints.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/spring_with_constraints.png",
+      "file": "spring_with_constraints.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "springs_deactivate_connectors",
+      "thumb": "thumbs/springs_deactivate_connectors.jpg",
+      "source_png": "/tmp/exudyn_batch19_captures/springs_deactivate_connectors.png",
+      "file": "springs_deactivate_connectors.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "stiff_flyball_governor",
+      "thumb": "thumbs/stiff_flyball_governor.jpg",
+      "source_png": "/tmp/exudyn_batch52_captures/stiff_flyball_governor.png",
+      "file": "stiff_flyball_governor.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "stiff_flyball_governor2",
+      "thumb": "thumbs/stiff_flyball_governor2.jpg",
+      "source_png": "/tmp/exudyn_batch15_captures/stiff_flyball_governor2.png",
+      "file": "stiff_flyball_governor2.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "stiff_flyball_governor_kt",
+      "thumb": "thumbs/stiff_flyball_governor_kt.jpg",
+      "source_png": "/tmp/exudyn_batch113_captures/stiff_flyball_governor_kt.png",
+      "file": "stiff_flyball_governor_kt.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "stl_file_import",
+      "thumb": "thumbs/stl_file_import.jpg",
+      "source_png": "/tmp/exudyn_batch41_captures/stl_file_import.png",
+      "file": "stl_file_import.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "super_element_rigid_joint_test",
+      "thumb": "thumbs/super_element_rigid_joint_test.jpg",
+      "source_png": "/tmp/exudyn_batch132_captures/super_element_rigid_joint_test.png",
+      "file": "super_element_rigid_joint_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "switching_constraints_pendulum",
+      "thumb": "thumbs/switching_constraints_pendulum.jpg",
+      "source_png": "/tmp/exudyn_batch12_captures/switching_constraints_pendulum.png",
+      "file": "switching_constraints_pendulum.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "symbolic_module_test",
+      "thumb": "thumbs/symbolic_module_test.jpg",
+      "source_png": "/tmp/exudyn_batch65_captures/symbolic_module_test.png",
+      "file": "symbolic_module_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "symbolic_user_function_masses",
+      "thumb": "thumbs/symbolic_user_function_masses.jpg",
+      "source_png": "/tmp/exudyn_batch116_captures/symbolic_user_function_masses.png",
+      "file": "symbolic_user_function_masses.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "symbolic_user_function_test",
+      "thumb": "thumbs/symbolic_user_function_test.jpg",
+      "source_png": "/tmp/exudyn_batch97_captures/symbolic_user_function_test.png",
+      "file": "symbolic_user_function_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "taskmanager_test",
+      "thumb": "thumbs/taskmanager_test.jpg",
+      "source_png": "/tmp/exudyn_batch108_captures/taskmanager_test.png",
+      "file": "taskmanager_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "tcpip_client_test",
+      "thumb": "thumbs/tcpip_client_test.jpg",
+      "source_png": "/tmp/exudyn_batch136_captures/tcpip_client_test.png",
+      "file": "tcpip_client_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "tcpip_exudyn_matlab",
+      "thumb": "thumbs/tcpip_exudyn_matlab.jpg",
+      "source_png": "/tmp/exudyn_batch136_captures/tcpip_exudyn_matlab.png",
+      "file": "tcpip_exudyn_matlab.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "tcpip_server_test",
+      "thumb": "thumbs/tcpip_server_test.jpg",
+      "source_png": "/tmp/exudyn_batch136_captures/tcpip_server_test.png",
+      "file": "tcpip_server_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "test_gym_cartpole",
+      "thumb": "thumbs/test_gym_cartpole.jpg",
+      "source_png": "/tmp/exudyn_batch134_captures/test_gym_cartpole.png",
+      "file": "test_gym_cartpole.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "test_gym_cartpole_env",
+      "thumb": "thumbs/test_gym_cartpole_env.jpg",
+      "source_png": "/tmp/exudyn_batch134_captures/test_gym_cartpole_env.png",
+      "file": "test_gym_cartpole_env.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "test_gym_cartpole_env_slow",
+      "thumb": "thumbs/test_gym_cartpole_env_slow.jpg",
+      "source_png": "/tmp/exudyn_batch134_captures/test_gym_cartpole_env_slow.png",
+      "file": "test_gym_cartpole_env_slow.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "test_gym_double_pendulum",
+      "thumb": "thumbs/test_gym_double_pendulum.jpg",
+      "source_png": "/tmp/exudyn_batch134_captures/test_gym_double_pendulum.png",
+      "file": "test_gym_double_pendulum.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "test_gym_double_pendulum_env",
+      "thumb": "thumbs/test_gym_double_pendulum_env.jpg",
+      "source_png": "/tmp/exudyn_batch134_captures/test_gym_double_pendulum_env.png",
+      "file": "test_gym_double_pendulum_env.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "test_hdf5_load_save",
+      "thumb": "thumbs/test_hdf5_load_save.jpg",
+      "source_png": "/tmp/exudyn_batch67_captures/test_hdf5_load_save.png",
+      "file": "test_hdf5_load_save.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "three_springs_distance",
+      "thumb": "thumbs/three_springs_distance.jpg",
+      "source_png": "/tmp/exudyn_gallery_missing_captures/three_springs_distance.png",
+      "file": "three_springs_distance.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "tippe_top",
+      "thumb": "thumbs/tippe_top.jpg",
+      "source_png": "/tmp/exudyn_batch11_captures/tippe_top.png",
+      "file": "tippe_top.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "tutorial_neural_network",
+      "thumb": "thumbs/tutorial_neural_network.jpg",
+      "source_png": "/tmp/exudyn_batch60_captures/tutorial_neural_network.png",
+      "file": "tutorial_neural_network.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "universal_joint",
+      "thumb": "thumbs/universal_joint.jpg",
+      "source_png": "/tmp/exudyn_batch10_captures/universal_joint.png",
+      "file": "universal_joint.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "velocity_verlet_test",
+      "thumb": "thumbs/velocity_verlet_test.jpg",
+      "source_png": "/tmp/exudyn_batch3_captures/velocity_verlet_test.png",
+      "file": "velocity_verlet_test.py",
+      "kind": "module_capture"
+    },
+    {
+      "name": "x_exudyn_config_special",
+      "thumb": "thumbs/x_exudyn_config_special.jpg",
+      "source_png": "/tmp/exudyn_batch44_captures/x_exudyn_config_special.png",
+      "file": "x_exudyn_config_special.py",
+      "kind": "module_capture"
+    }
+  ]
+}

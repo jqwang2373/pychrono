@@ -1,0 +1,52 @@
+{
+  "bad_source_counts": {},
+  "code_records": 40,
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "expected_sources": 20,
+  "families": {
+    "api2nl": 40,
+    "nl2api": 40,
+    "nl2code": 40,
+    "repair": 20
+  },
+  "input_records": 140,
+  "missing_no_vis_in_code_records": [],
+  "missing_think": 0,
+  "output_records": 140,
+  "provenance_hits": 0,
+  "source_counts": {
+    "pychrono_demos/ports/ball_bearing_model.py": 7,
+    "pychrono_demos/ports/car_rolling_disc_test.py": 7,
+    "pychrono_demos/ports/contact_coordinate_test.py": 7,
+    "pychrono_demos/ports/contact_curve_example.py": 7,
+    "pychrono_demos/ports/contact_curve_polynomial.py": 7,
+    "pychrono_demos/ports/coordinate_spring_damper_ext.py": 7,
+    "pychrono_demos/ports/coordinate_vector_constraint.py": 7,
+    "pychrono_demos/ports/distance_sensor.py": 7,
+    "pychrono_demos/ports/general_contact_cylinder_trigs.py": 7,
+    "pychrono_demos/ports/general_contact_implicit_2.py": 7,
+    "pychrono_demos/ports/lugre_friction_ode1.py": 7,
+    "pychrono_demos/ports/mass_spring_friction_interactive.py": 7,
+    "pychrono_demos/ports/reeving_system.py": 7,
+    "pychrono_demos/ports/rigid_body_2d_test.py": 7,
+    "pychrono_demos/ports/rigid_rotor_3d_runup.py": 7,
+    "pychrono_demos/ports/roller_bearing_model.py": 7,
+    "pychrono_demos/ports/serial_robot_inverse_kinematics.py": 7,
+    "pychrono_demos/ports/serial_robot_kinematic_tree.py": 7,
+    "pychrono_demos/ports/sphere_triangle_test.py": 7,
+    "pychrono_demos/ports/stiff_flyball_governor.py": 7
+  },
+  "sources": 20,
+  "strengths": {
+    "mixed": 20,
+    "precise": 60,
+    "weak": 60
+  },
+  "unique_assistants": 140,
+  "unique_code_blocks": 40,
+  "unique_think_blocks": 140,
+  "unique_user_prompts": 140
+}

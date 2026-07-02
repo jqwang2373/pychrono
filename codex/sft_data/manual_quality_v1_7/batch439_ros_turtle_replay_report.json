@@ -1,0 +1,206 @@
+{
+  "batch": "batch439_ros_turtle_replay",
+  "broad": {
+    "api_mentions": 245,
+    "changed_records": 7,
+    "constant_mentions": 270,
+    "cue_mentions": 760,
+    "diagnostic_mentions": 758,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 718,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000459_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000459_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch439.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 80,
+    "visual_mentions": 923,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ros_turtle_replay_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch438.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch438.jsonl",
+  "mix": {
+    "api_mentions": 245,
+    "changed_records": 7,
+    "constant_mentions": 270,
+    "cue_mentions": 760,
+    "diagnostic_mentions": 758,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 718,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000459_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000459_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch439.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 80,
+    "visual_mentions": 923,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_turtle.py",
+          "ROS turtle constants, red turtle body, heading nose, stored track, cmd_vel arrow, ChLinkTSDA/ChVisualShapeSpring velocity coil, and ChLinkRSDA/ChVisualShapeRotSpring yaw spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, theta, desiredLinear, desiredAngularZ, saveTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000459_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_turtle.py",
+          "ROS turtle constants, red turtle body, heading nose, stored track, cmd_vel arrow, ChLinkTSDA/ChVisualShapeSpring velocity coil, and ChLinkRSDA/ChVisualShapeRotSpring yaw spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, theta, desiredLinear, desiredAngularZ, saveTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000459_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_turtle.py",
+          "ROS turtle constants, red turtle body, heading nose, stored track, cmd_vel arrow, ChLinkTSDA/ChVisualShapeSpring velocity coil, and ChLinkRSDA/ChVisualShapeRotSpring yaw spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, theta, desiredLinear, desiredAngularZ, saveTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000459_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9ff59b9a144b5fb252182fb2e2dbb6dda6667d35debd1a7ba91d9102ee010cd5"
+      ],
+      "python_hashes_before": [
+        "8ac141c2a3103c6add165eb3d8ef20f32517125b6071c24b35e01df5b20da592"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_turtle.py",
+          "ROS turtle constants, red turtle body, heading nose, stored track, cmd_vel arrow, ChLinkTSDA/ChVisualShapeSpring velocity coil, and ChLinkRSDA/ChVisualShapeRotSpring yaw spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, theta, desiredLinear, desiredAngularZ, saveTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000459_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fb4e3130cb4f7dd7216d2ae11b94c95d99141a1792908d21701679849e322245"
+      ],
+      "python_hashes_before": [
+        "8ac141c2a3103c6add165eb3d8ef20f32517125b6071c24b35e01df5b20da592"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_turtle.py",
+          "ROS turtle constants, red turtle body, heading nose, stored track, cmd_vel arrow, ChLinkTSDA/ChVisualShapeSpring velocity coil, and ChLinkRSDA/ChVisualShapeRotSpring yaw spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, theta, desiredLinear, desiredAngularZ, saveTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000459_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5076c156631a5ce3dc302679c3f8fb1ca808e6a066f28a9a09d5e070bf9d3584"
+      ],
+      "python_hashes_before": [
+        "5f14c36982417cd73289604c4869318be242c1d2af6375e5a3db7b19c178cffb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_turtle.py",
+          "ROS turtle constants, red turtle body, heading nose, stored track, cmd_vel arrow, ChLinkTSDA/ChVisualShapeSpring velocity coil, and ChLinkRSDA/ChVisualShapeRotSpring yaw spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, theta, desiredLinear, desiredAngularZ, saveTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000459_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "00f771aaced08670ad6f74e1d0771a6d403391de249133e2c3a609e6a5cc34f2"
+      ],
+      "python_hashes_before": [
+        "b11cf7e4dd998111fb991815be8d8b0b2b14b93905c1335e9ed59d1cb470f7b5"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_turtle.py",
+          "ROS turtle constants, red turtle body, heading nose, stored track, cmd_vel arrow, ChLinkTSDA/ChVisualShapeSpring velocity coil, and ChLinkRSDA/ChVisualShapeRotSpring yaw spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pos, theta, desiredLinear, desiredAngularZ, saveTrack, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000459_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ros_turtle_replay_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,1 @@
+Can you make a simple PyChrono single-pendulum demo with a visible red rod pinned to ground, and a headless check that the pivot constraint is holding?

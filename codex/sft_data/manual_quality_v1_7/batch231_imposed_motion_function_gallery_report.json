@@ -1,0 +1,204 @@
+{
+  "batch": "batch231_imposed_motion_function_gallery",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 155,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "function_mentions": 190,
+    "imposed_mentions": 142,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000231_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000231_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch231.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "setpoint_mentions": 114,
+    "spline_mentions": 96,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 107,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/imposed_motion_gallery_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch230.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch230.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 155,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "function_mentions": 190,
+    "imposed_mentions": 142,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000231_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000231_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch231.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "setpoint_mentions": 114,
+    "spline_mentions": 96,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 107,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/imposed_motion.py",
+          "four ChLinkMotionImposed function-family examples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body pose, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000231_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/imposed_motion.py",
+          "four ChLinkMotionImposed function-family examples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body pose, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000231_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/imposed_motion.py",
+          "four ChLinkMotionImposed function-family examples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body pose, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000231_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "230f82eef8c907f9f829e1f0e1b495d67a52571527566bf493130aabee1ad2e7"
+      ],
+      "python_hashes_before": [
+        "023248e1457dd511405cbe37d80d74ceff37678cc30e504805aa8d4ff517a339"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/imposed_motion.py",
+          "four ChLinkMotionImposed function-family examples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body pose, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000231_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d407d2ff2c783a6b6ca197a6535fb12df9558d160e03a1717d2dedd4bdb2666e"
+      ],
+      "python_hashes_before": [
+        "023248e1457dd511405cbe37d80d74ceff37678cc30e504805aa8d4ff517a339"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/imposed_motion.py",
+          "four ChLinkMotionImposed function-family examples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body pose, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000231_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7190ad2882ba81733a86ae49caf25ba2c437c3d3871fcb941062166216abdae1"
+      ],
+      "python_hashes_before": [
+        "09fe3c71540754295bf882e472fb0f5459bf4abee7d2f57221781a7fca19829b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/imposed_motion.py",
+          "four ChLinkMotionImposed function-family examples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body pose, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000231_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2d6fee01e422648c9553e981c169729ac5c2babd922a09e2dd0fbe2d4813d762"
+      ],
+      "python_hashes_before": [
+        "0fafb6d6c767dba759d1e446320c681aac823f1d5794dc830be1818b85dee805"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/imposed_motion.py",
+          "four ChLinkMotionImposed function-family examples preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body pose, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000231_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/imposed_motion_gallery_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

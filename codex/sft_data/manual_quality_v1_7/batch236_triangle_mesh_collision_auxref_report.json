@@ -1,0 +1,204 @@
+{
+  "batch": "batch236_triangle_mesh_collision_auxref",
+  "broad": {
+    "auxref_mentions": 142,
+    "changed_records": 7,
+    "collision_mentions": 220,
+    "diagnostic_mentions": 160,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mesh_mentions": 260,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000236_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000236_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch236.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 96,
+    "visual_mentions": 156,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/trimesh_auxref_collision_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch235.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch235.jsonl",
+  "mix": {
+    "auxref_mentions": 142,
+    "changed_records": 7,
+    "collision_mentions": 220,
+    "diagnostic_mentions": 160,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mesh_mentions": 260,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000236_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000236_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch236.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 96,
+    "visual_mentions": 156,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/collision_trimesh.py",
+          "automatic ChBodyEasyMesh and manual AuxRef triangle-mesh collision paths preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mesh, mass, frame, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000236_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/collision_trimesh.py",
+          "automatic ChBodyEasyMesh and manual AuxRef triangle-mesh collision paths preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mesh, mass, frame, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000236_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/collision_trimesh.py",
+          "automatic ChBodyEasyMesh and manual AuxRef triangle-mesh collision paths preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mesh, mass, frame, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000236_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "71303ae5222cfb8dcdb9cdd6d5fc4230ee8c853c2034b52c8bc102d3bbf09ba0"
+      ],
+      "python_hashes_before": [
+        "f0be92ed89e692532d1094fdd74153a1e5f2194b57e7ebb0afeffc3d669016fa"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/collision_trimesh.py",
+          "automatic ChBodyEasyMesh and manual AuxRef triangle-mesh collision paths preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mesh, mass, frame, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000236_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2c94698137f703c0b0f5a52d3680ead068096e85be9038c63cdbb83d3b6de94f"
+      ],
+      "python_hashes_before": [
+        "f0be92ed89e692532d1094fdd74153a1e5f2194b57e7ebb0afeffc3d669016fa"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/collision_trimesh.py",
+          "automatic ChBodyEasyMesh and manual AuxRef triangle-mesh collision paths preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mesh, mass, frame, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000236_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "bbe425e19c7769530ed664e224e3772ddd87c95e634209a7faecb38bf05c5c60"
+      ],
+      "python_hashes_before": [
+        "f20ae1d14190ecde307b9f74e8faf5f416f5655c1b8065779cb0da95c3dcf321"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/collision_trimesh.py",
+          "automatic ChBodyEasyMesh and manual AuxRef triangle-mesh collision paths preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mesh, mass, frame, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000236_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "db6f68dff230b0070c1ccb437d407ec9790b2d6cd33ac4256bf146b06c4a56ca"
+      ],
+      "python_hashes_before": [
+        "945a77af18eb24e9167bed2402ac21253f02cd87d21fdfec9fef0b7648d3548d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/collision_trimesh.py",
+          "automatic ChBodyEasyMesh and manual AuxRef triangle-mesh collision paths preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mesh, mass, frame, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000236_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/trimesh_auxref_collision_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

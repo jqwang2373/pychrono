@@ -1,0 +1,1 @@
+Can you make a small PyChrono FEA example with an ANCF cable, a load at the free end, and a rigid body attached to the cable tip?

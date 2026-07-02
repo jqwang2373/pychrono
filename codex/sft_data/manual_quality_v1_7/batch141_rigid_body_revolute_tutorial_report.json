@@ -1,0 +1,198 @@
+{
+  "batch": "batch141_rigid_body_revolute_tutorial",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 139,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000141_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000141_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch141.jsonl",
+    "records": 3451,
+    "revolute_mentions": 133,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 98,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch140.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch140.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 139,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000141_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000141_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch141.jsonl",
+    "records": 3580,
+    "revolute_mentions": 133,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 98,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial.py",
+          "revolute joint and pivot_error remain grounded in the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000141_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial.py",
+          "revolute joint and pivot_error remain grounded in the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000141_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial.py",
+          "revolute joint and pivot_error remain grounded in the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000141_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "23c0caa383852a78caff1fa1c2100aaa7f34284c06cf937208375181a80cfe24"
+      ],
+      "python_hashes_before": [
+        "c3d3b651ca25fbf0031b7a587b8af4e9b1e2ea3143dd6792e1ab7d141df189e9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial.py",
+          "revolute joint and pivot_error remain grounded in the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000141_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3277a45a0aaf6ad2b354efd602db5e4371ebfd5d4b4a3c2647a368d99eacb753"
+      ],
+      "python_hashes_before": [
+        "c3d3b651ca25fbf0031b7a587b8af4e9b1e2ea3143dd6792e1ab7d141df189e9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial.py",
+          "revolute joint and pivot_error remain grounded in the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000141_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "3a8fe99034a2456272cda459bca433d1633a7b1758e2c09ca65423b73e688e5e"
+      ],
+      "python_hashes_before": [
+        "2aa671ac700bc323d2f080808fe4b2f1371041681dddac7942fe8a20a853199c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial.py",
+          "revolute joint and pivot_error remain grounded in the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000141_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5e78fd3a2c6c3947cf32a4c25f459321291c9d57d1aac7e4b16e62f68020159f"
+      ],
+      "python_hashes_before": [
+        "fc4fbdb236b2e2b508f62aec89f200b8d057015468389b295403fec2874fcac2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial.py",
+          "revolute joint and pivot_error remain grounded in the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000141_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

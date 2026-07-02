@@ -1,0 +1,214 @@
+{
+  "batch": "batch320_slider_crank_fixed_floating",
+  "broad": {
+    "body_mentions": 309,
+    "changed_records": 7,
+    "comparison_mentions": 444,
+    "constant_mentions": 207,
+    "crank_mentions": 260,
+    "diagnostic_mentions": 266,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000320_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000320_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch320.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "slider_mentions": 309,
+    "spring_mentions": 183,
+    "support_mentions": 236,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 120,
+    "visual_mentions": 192,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/slider_crank_fixed_floating_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch319.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch319.jsonl",
+  "mix": {
+    "body_mentions": 309,
+    "changed_records": 7,
+    "comparison_mentions": 444,
+    "constant_mentions": 207,
+    "crank_mentions": 260,
+    "diagnostic_mentions": 266,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000320_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000320_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch320.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "slider_mentions": 309,
+    "spring_mentions": 183,
+    "support_mentions": 236,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 120,
+    "visual_mentions": 192,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_floating_test.py",
+          "fixed and floating slider-crank replay, visible crank/rod/slider bodies, joint markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "fixed_x, floating_x, source_sum delta, floating_base, support constants, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000320_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_floating_test.py",
+          "fixed and floating slider-crank replay, visible crank/rod/slider bodies, joint markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "fixed_x, floating_x, source_sum delta, floating_base, support constants, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000320_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_floating_test.py",
+          "fixed and floating slider-crank replay, visible crank/rod/slider bodies, joint markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "fixed_x, floating_x, source_sum delta, floating_base, support constants, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000320_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7499845e1c4638f7ff673be8c19e6a4917493aadd0d4e52a0b660f939f4c3ccb"
+      ],
+      "python_hashes_before": [
+        "bec092aca84fb518c8350a2950f50d04e7b204090e60a392b0f07ef87c0974b0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_floating_test.py",
+          "fixed and floating slider-crank replay, visible crank/rod/slider bodies, joint markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "fixed_x, floating_x, source_sum delta, floating_base, support constants, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000320_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "19a77a2e7586e0f2c5394f404ec3528ba89d09b53c583c17c6eccc8afbea8f10"
+      ],
+      "python_hashes_before": [
+        "bec092aca84fb518c8350a2950f50d04e7b204090e60a392b0f07ef87c0974b0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_floating_test.py",
+          "fixed and floating slider-crank replay, visible crank/rod/slider bodies, joint markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "fixed_x, floating_x, source_sum delta, floating_base, support constants, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000320_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5eb0512b41ef959b47b09359ee6ff36adac6a16f0d57842ba7d5c5c639312062"
+      ],
+      "python_hashes_before": [
+        "72ebedf9e72a6a81c1d66f51625969184ddde63d71f5bf7e819f6dd401e26c41"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_floating_test.py",
+          "fixed and floating slider-crank replay, visible crank/rod/slider bodies, joint markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "fixed_x, floating_x, source_sum delta, floating_base, support constants, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000320_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3ab7c28429721ec4e96a5213659b3e8d7b24a3811fd619c146334563fb9c472a"
+      ],
+      "python_hashes_before": [
+        "c04d6eb79306ae9625a5fa6aef65c0498e935e359e863b562ebd2da33844dd97"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/slider_crank_floating_test.py",
+          "fixed and floating slider-crank replay, visible crank/rod/slider bodies, joint markers, and support coils preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "fixed_x, floating_x, source_sum delta, floating_base, support constants, coil count, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000320_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/slider_crank_fixed_floating_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

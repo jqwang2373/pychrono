@@ -1,0 +1,206 @@
+{
+  "batch": "batch402_ur5_urdf_trajectory",
+  "broad": {
+    "api_mentions": 189,
+    "changed_records": 7,
+    "constant_mentions": 449,
+    "cue_mentions": 70,
+    "diagnostic_mentions": 719,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000422_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000422_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch402.jsonl",
+    "records": 3451,
+    "robot_mentions": 384,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 708,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ur5_urdf_trajectory_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch401.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch401.jsonl",
+  "mix": {
+    "api_mentions": 189,
+    "changed_records": 7,
+    "constant_mentions": 449,
+    "cue_mentions": 70,
+    "diagnostic_mentions": 719,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000422_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000422_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch402.jsonl",
+    "records": 3580,
+    "robot_mentions": 384,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 708,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_urdf.py",
+          "UR5 model identity, six-joint trajectory parameters, q-sum relation, qd-norm, TCP diagnostic frame, link chain, joint markers, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, model, nJoints, joint_count, q_sum, q_sum_source, qd_norm, tcp, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000422_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_urdf.py",
+          "UR5 model identity, six-joint trajectory parameters, q-sum relation, qd-norm, TCP diagnostic frame, link chain, joint markers, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, model, nJoints, joint_count, q_sum, q_sum_source, qd_norm, tcp, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000422_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_urdf.py",
+          "UR5 model identity, six-joint trajectory parameters, q-sum relation, qd-norm, TCP diagnostic frame, link chain, joint markers, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, model, nJoints, joint_count, q_sum, q_sum_source, qd_norm, tcp, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000422_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "726bcefd739b1d0dff92f870f087b1f0b92367ddb432b86ba42cf5c45176b200"
+      ],
+      "python_hashes_before": [
+        "730147caa7453ae6efa311f0088051a3a5047f9d2ac805c2d01144b421533cdb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_urdf.py",
+          "UR5 model identity, six-joint trajectory parameters, q-sum relation, qd-norm, TCP diagnostic frame, link chain, joint markers, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, model, nJoints, joint_count, q_sum, q_sum_source, qd_norm, tcp, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000422_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b021b54a913f929eef2d5eb9032fc5c8a8d27a7f24a088bc7731dc710a92abf8"
+      ],
+      "python_hashes_before": [
+        "730147caa7453ae6efa311f0088051a3a5047f9d2ac805c2d01144b421533cdb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_urdf.py",
+          "UR5 model identity, six-joint trajectory parameters, q-sum relation, qd-norm, TCP diagnostic frame, link chain, joint markers, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, model, nJoints, joint_count, q_sum, q_sum_source, qd_norm, tcp, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000422_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9ae2cf183cef4c2bede8d60ffc335fa4379faa6d330757d6d41e9ccbd1f3c292"
+      ],
+      "python_hashes_before": [
+        "2fa38fd94e7265c05fcad57e29bb4e1bf112c2de2456ae82d17aed659b7c5b2c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_urdf.py",
+          "UR5 model identity, six-joint trajectory parameters, q-sum relation, qd-norm, TCP diagnostic frame, link chain, joint markers, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, model, nJoints, joint_count, q_sum, q_sum_source, qd_norm, tcp, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000422_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "111101dac52a42bf8af7b845d44b0fe77e1afee0d80e8db4a1a5def27d77c086"
+      ],
+      "python_hashes_before": [
+        "9d6ee398abdfded2bd021bd6053965b7cda2ff508724deef8ce8b1392eb19698"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_urdf.py",
+          "UR5 model identity, six-joint trajectory parameters, q-sum relation, qd-norm, TCP diagnostic frame, link chain, joint markers, and tip diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, model, nJoints, joint_count, q_sum, q_sum_source, qd_norm, tcp, tip, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000422_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ur5_urdf_trajectory_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

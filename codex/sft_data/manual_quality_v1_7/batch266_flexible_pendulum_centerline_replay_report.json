@@ -1,0 +1,206 @@
+{
+  "batch": "batch266_flexible_pendulum_centerline_replay",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 283,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "flexible_mentions": 259,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 215,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000266_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000266_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch266.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "state_mentions": 278,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 156,
+    "visual_mentions": 298,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/flexible_pendulum_centerline_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch265.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch265.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 283,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "flexible_mentions": 259,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 215,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000266_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000266_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch266.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "state_mentions": 278,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 156,
+    "visual_mentions": 298,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/flexible_pendulum_ancf.py",
+          "flexible pendulum centerline replay, RK4 reduced state, and material diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, bend, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000266_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/flexible_pendulum_ancf.py",
+          "flexible pendulum centerline replay, RK4 reduced state, and material diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, bend, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000266_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/flexible_pendulum_ancf.py",
+          "flexible pendulum centerline replay, RK4 reduced state, and material diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, bend, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000266_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c5ff6bde2ad4d5b16404c1afda7a7f0f2d6c6da04d82f11788cb889ab9fc4f75"
+      ],
+      "python_hashes_before": [
+        "9161266d96ad242c02e39160dcf62762a2806259928b0a14a8b407a929ba922b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/flexible_pendulum_ancf.py",
+          "flexible pendulum centerline replay, RK4 reduced state, and material diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, bend, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000266_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ab2825f6193bee27205770dffc6199c0e23461e9cf7504df495f764913d7e50a"
+      ],
+      "python_hashes_before": [
+        "9161266d96ad242c02e39160dcf62762a2806259928b0a14a8b407a929ba922b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/flexible_pendulum_ancf.py",
+          "flexible pendulum centerline replay, RK4 reduced state, and material diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, bend, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000266_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "69a551b29b62b461e7bf093d8d38e00ebaebe1b1fb77788817d3a4e2ce80aee0"
+      ],
+      "python_hashes_before": [
+        "75fc41143baf2c1f190c6851fab599638d4c077c0088b867742a7aee50b10be1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/flexible_pendulum_ancf.py",
+          "flexible pendulum centerline replay, RK4 reduced state, and material diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, bend, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000266_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2c82f5b78ea96573373eeb29f8cb8f8d79697eb0a15dcd2c9b5a18958680f22e"
+      ],
+      "python_hashes_before": [
+        "6d2123b12c3beab42780e486cc6e278add282fb98949424824754806c3da999d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/flexible_pendulum_ancf.py",
+          "flexible pendulum centerline replay, RK4 reduced state, and material diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, bend, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000266_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/flexible_pendulum_centerline_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

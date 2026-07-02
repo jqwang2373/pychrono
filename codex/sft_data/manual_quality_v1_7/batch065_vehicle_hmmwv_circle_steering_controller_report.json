@@ -1,0 +1,306 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "controller_mentions": 181,
+    "diagnostic_mentions": 163,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 421,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch065.jsonl",
+    "path_mentions": 166,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 80,
+    "vehicle_mentions": 184,
+    "visual_mentions": 332,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "controller_mentions": 181,
+    "diagnostic_mentions": 163,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 421,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch065.jsonl",
+    "path_mentions": 166,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 80,
+    "vehicle_mentions": 184,
+    "visual_mentions": 332,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "3add23613600e71076a3b248fb01a59d9e849313",
+      "assistant_hash_before": "b2f8842452686f1d10e966db8b0aef12946fddf6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv_circle.py APIs and structure: HMMWV_Full, SMC contact, RigidTerrain, ChContactMaterialData, CirclePath, ChVisualShapeLine, ChLineBezier, ChPathSteeringController, SetLookAheadDistance, SetGains, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps controller activity explicit by advancing ChPathSteeringController and feeding clipped controller output into DriverInputs",
+          "uses sentinel and target locations as controller-level diagnostics rather than only reporting vehicle motion",
+          "keeps terrain, HMMWV, controller, and visualization advance order aligned with the source vehicle example",
+          "checks path name, path point count, vehicle pose, speed, max speed, steering, max steering, throttle, sentinel-target gap, lookahead, and gains",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path-following residue, wrong source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000065_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "780a36a22ad8e0cadb13ac9b9652dd96d88f0ceb",
+      "assistant_hash_before": "d59b26c676232426e8fcb12768469f6862cb1afe",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv_circle.py APIs and structure: HMMWV_Full, SMC contact, RigidTerrain, ChContactMaterialData, CirclePath, ChVisualShapeLine, ChLineBezier, ChPathSteeringController, SetLookAheadDistance, SetGains, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps controller activity explicit by advancing ChPathSteeringController and feeding clipped controller output into DriverInputs",
+          "uses sentinel and target locations as controller-level diagnostics rather than only reporting vehicle motion",
+          "keeps terrain, HMMWV, controller, and visualization advance order aligned with the source vehicle example",
+          "checks path name, path point count, vehicle pose, speed, max speed, steering, max steering, throttle, sentinel-target gap, lookahead, and gains",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path-following residue, wrong source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000065_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "b0765aba34edce1958690a1d2a78dfbc544a9f11",
+      "assistant_hash_before": "e746f9477159f797ba4233f16f318ee17d64dc8a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv_circle.py APIs and structure: HMMWV_Full, SMC contact, RigidTerrain, ChContactMaterialData, CirclePath, ChVisualShapeLine, ChLineBezier, ChPathSteeringController, SetLookAheadDistance, SetGains, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps controller activity explicit by advancing ChPathSteeringController and feeding clipped controller output into DriverInputs",
+          "uses sentinel and target locations as controller-level diagnostics rather than only reporting vehicle motion",
+          "keeps terrain, HMMWV, controller, and visualization advance order aligned with the source vehicle example",
+          "checks path name, path point count, vehicle pose, speed, max speed, steering, max steering, throttle, sentinel-target gap, lookahead, and gains",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path-following residue, wrong source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono HMMWV circle-controller usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000065_03_nl2api_weak",
+      "python_hashes_after": [
+        "2176f5ae3e4c43bf21965e7fdfc9ee6c4535bd42"
+      ],
+      "python_hashes_before": [
+        "6410850549814ac19a18baafd28f234646c145ad"
+      ]
+    },
+    {
+      "assistant_hash_after": "9a2f9a718fa3e2022a120a258138359dde7f1db9",
+      "assistant_hash_before": "13959d067cb38e4648dd74a53fe0ee099e0c3a05",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv_circle.py APIs and structure: HMMWV_Full, SMC contact, RigidTerrain, ChContactMaterialData, CirclePath, ChVisualShapeLine, ChLineBezier, ChPathSteeringController, SetLookAheadDistance, SetGains, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps controller activity explicit by advancing ChPathSteeringController and feeding clipped controller output into DriverInputs",
+          "uses sentinel and target locations as controller-level diagnostics rather than only reporting vehicle motion",
+          "keeps terrain, HMMWV, controller, and visualization advance order aligned with the source vehicle example",
+          "checks path name, path point count, vehicle pose, speed, max speed, steering, max steering, throttle, sentinel-target gap, lookahead, and gains",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path-following residue, wrong source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono HMMWV circle-controller usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000065_04_nl2api_precise",
+      "python_hashes_after": [
+        "2176f5ae3e4c43bf21965e7fdfc9ee6c4535bd42"
+      ],
+      "python_hashes_before": [
+        "6410850549814ac19a18baafd28f234646c145ad"
+      ]
+    },
+    {
+      "assistant_hash_after": "c9e84b6be7563e010f60d0c10b6ac7cd93bb8b5e",
+      "assistant_hash_before": "2b66c762ffa2ec021aa7f71bae5f303110ec37cb",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv_circle.py APIs and structure: HMMWV_Full, SMC contact, RigidTerrain, ChContactMaterialData, CirclePath, ChVisualShapeLine, ChLineBezier, ChPathSteeringController, SetLookAheadDistance, SetGains, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps controller activity explicit by advancing ChPathSteeringController and feeding clipped controller output into DriverInputs",
+          "uses sentinel and target locations as controller-level diagnostics rather than only reporting vehicle motion",
+          "keeps terrain, HMMWV, controller, and visualization advance order aligned with the source vehicle example",
+          "checks path name, path point count, vehicle pose, speed, max speed, steering, max steering, throttle, sentinel-target gap, lookahead, and gains",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path-following residue, wrong source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000065_05_nl2code_weak",
+      "python_hashes_after": [
+        "c1eba3d1e5eb397366b66f78e80f984c615e9b21"
+      ],
+      "python_hashes_before": [
+        "c1eba3d1e5eb397366b66f78e80f984c615e9b21"
+      ]
+    },
+    {
+      "assistant_hash_after": "418e98c403fc78dc3a84940c26426b97671306b0",
+      "assistant_hash_before": "682ac965bf14123ef6fde666ca16d0990f540a3a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv_circle.py APIs and structure: HMMWV_Full, SMC contact, RigidTerrain, ChContactMaterialData, CirclePath, ChVisualShapeLine, ChLineBezier, ChPathSteeringController, SetLookAheadDistance, SetGains, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps controller activity explicit by advancing ChPathSteeringController and feeding clipped controller output into DriverInputs",
+          "uses sentinel and target locations as controller-level diagnostics rather than only reporting vehicle motion",
+          "keeps terrain, HMMWV, controller, and visualization advance order aligned with the source vehicle example",
+          "checks path name, path point count, vehicle pose, speed, max speed, steering, max steering, throttle, sentinel-target gap, lookahead, and gains",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path-following residue, wrong source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000065_06_nl2code_precise",
+      "python_hashes_after": [
+        "096c7982318a637d26f4704750b6c77fbf0555cd"
+      ],
+      "python_hashes_before": [
+        "096c7982318a637d26f4704750b6c77fbf0555cd"
+      ]
+    },
+    {
+      "assistant_hash_after": "4532df83e79612cef3d658209d357e9df99a65fb",
+      "assistant_hash_before": "c6a72c0afa6e2784a88eb97177389db221316bb7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv_circle.py APIs and structure: HMMWV_Full, SMC contact, RigidTerrain, ChContactMaterialData, CirclePath, ChVisualShapeLine, ChLineBezier, ChPathSteeringController, SetLookAheadDistance, SetGains, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps controller activity explicit by advancing ChPathSteeringController and feeding clipped controller output into DriverInputs",
+          "uses sentinel and target locations as controller-level diagnostics rather than only reporting vehicle motion",
+          "keeps terrain, HMMWV, controller, and visualization advance order aligned with the source vehicle example",
+          "checks path name, path point count, vehicle pose, speed, max speed, steering, max steering, throttle, sentinel-target gap, lookahead, and gains",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, generic path-following residue, wrong source paths, and the generic vehicle bucket",
+          "focuses the repair on proving controller activity with no-vis steering and sentinel-target diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000065_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000065_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000065_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000065_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000065_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000065_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000065_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000065_07_repair_mixed"
+  ]
+}

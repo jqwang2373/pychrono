@@ -1,0 +1,210 @@
+{
+  "batch": "batch302_finite_segment_beam",
+  "broad": {
+    "beam_mentions": 329,
+    "changed_records": 7,
+    "constant_mentions": 254,
+    "diagnostic_mentions": 153,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "joint_mentions": 292,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000302_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000302_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch302.jsonl",
+    "records": 3451,
+    "segment_mentions": 437,
+    "self_judge_passes": 7,
+    "spring_mentions": 285,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 151,
+    "visual_mentions": 312,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/finite_segment_beam_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch301.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch301.jsonl",
+  "mix": {
+    "beam_mentions": 329,
+    "changed_records": 7,
+    "constant_mentions": 254,
+    "diagnostic_mentions": 153,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "joint_mentions": 292,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000302_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000302_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch302.jsonl",
+    "records": 3580,
+    "segment_mentions": 437,
+    "self_judge_passes": 7,
+    "spring_mentions": 285,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 151,
+    "visual_mentions": 312,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/finite_segment_method.py",
+          "finite-segment beam replay, segment boxes, joint markers, deformed/undeformed lines, gravity cue, tip trace, and coil-shaped rotational spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "segment length statistics, tip motion, stiffness/mass, spring/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000302_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/finite_segment_method.py",
+          "finite-segment beam replay, segment boxes, joint markers, deformed/undeformed lines, gravity cue, tip trace, and coil-shaped rotational spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "segment length statistics, tip motion, stiffness/mass, spring/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000302_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/finite_segment_method.py",
+          "finite-segment beam replay, segment boxes, joint markers, deformed/undeformed lines, gravity cue, tip trace, and coil-shaped rotational spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "segment length statistics, tip motion, stiffness/mass, spring/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000302_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "69a355a77a172b624fd536abc1da5f44fc8f1b001273fd62fac6080c0112526b"
+      ],
+      "python_hashes_before": [
+        "7becc2aaa9692dde4f357b1311723c968434d15ced8b2a5c8b6465f56e346983"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/finite_segment_method.py",
+          "finite-segment beam replay, segment boxes, joint markers, deformed/undeformed lines, gravity cue, tip trace, and coil-shaped rotational spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "segment length statistics, tip motion, stiffness/mass, spring/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000302_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e76d3e216e62bfd29a5171f87598975a8ec19e27e7e0b0e50493e879b814a291"
+      ],
+      "python_hashes_before": [
+        "7becc2aaa9692dde4f357b1311723c968434d15ced8b2a5c8b6465f56e346983"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/finite_segment_method.py",
+          "finite-segment beam replay, segment boxes, joint markers, deformed/undeformed lines, gravity cue, tip trace, and coil-shaped rotational spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "segment length statistics, tip motion, stiffness/mass, spring/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000302_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d8a560e1c8053e5fc54052bb1abaf80bcde4672056d22a512c35e901eb5da64e"
+      ],
+      "python_hashes_before": [
+        "826ea75a1d747d7f191b80989de63b9bdeab3fbf6ca2c749a732735fbe928f18"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/finite_segment_method.py",
+          "finite-segment beam replay, segment boxes, joint markers, deformed/undeformed lines, gravity cue, tip trace, and coil-shaped rotational spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "segment length statistics, tip motion, stiffness/mass, spring/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000302_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "07558d299630106cd5c781aa01457f1e9cad31f6d82c4c8d9d2e3c877acf2c98"
+      ],
+      "python_hashes_before": [
+        "03047e6fb56e0a216850ef1fe12bed83cdfa8ed3281b48b5eac9be5255f36b24"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/finite_segment_method.py",
+          "finite-segment beam replay, segment boxes, joint markers, deformed/undeformed lines, gravity cue, tip trace, and coil-shaped rotational spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "segment length statistics, tip motion, stiffness/mass, spring/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000302_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/finite_segment_beam_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

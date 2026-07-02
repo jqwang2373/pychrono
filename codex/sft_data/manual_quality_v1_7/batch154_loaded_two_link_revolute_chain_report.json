@@ -1,0 +1,201 @@
+{
+  "batch": "batch154_loaded_two_link_revolute_chain",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 361,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "load_mentions": 124,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000154_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000154_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch154.jsonl",
+    "records": 3451,
+    "revolute_mentions": 164,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 75,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch153.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch153.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 361,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "load_mentions": 124,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000154_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000154_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch154.jsonl",
+    "records": 3580,
+    "revolute_mentions": 164,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 75,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial_3.py",
+          "force, torque, load-scale, and revolute closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000154_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial_3.py",
+          "force, torque, load-scale, and revolute closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000154_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial_3.py",
+          "force, torque, load-scale, and revolute closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000154_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8c8fa8ee558d4209dfc7a45002b7e0dc2809c0cbddef9aa1da1e65cab6b1ce5c"
+      ],
+      "python_hashes_before": [
+        "1fe8a8bf7724b98c03d0bb844219c2b8fa4336b9948b46deef3074ddc7669b9e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial_3.py",
+          "force, torque, load-scale, and revolute closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000154_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c521b62dcc93b1275e8bdd19124504d1e0e97fcfaddba44ff8763b2b3bf8202a"
+      ],
+      "python_hashes_before": [
+        "1fe8a8bf7724b98c03d0bb844219c2b8fa4336b9948b46deef3074ddc7669b9e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial_3.py",
+          "force, torque, load-scale, and revolute closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000154_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "56bec3e6e6be0b4893f861cd97cabbcd0081322fb5bbd4da8ce73521e688ef3e"
+      ],
+      "python_hashes_before": [
+        "b175fec2f024674c11e7a2c1d92a019fe4abadc21e66de322ee54ffcecb6e17c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial_3.py",
+          "force, torque, load-scale, and revolute closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000154_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "31724462a16b00668188c7e549486a4906769fe4069fbf313fdda85475466319"
+      ],
+      "python_hashes_before": [
+        "6046594c2799a943d8567ae32d3e462fd95eb7296515508bc10b76db9fca8067"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_tutorial_3.py",
+          "force, torque, load-scale, and revolute closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000154_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/two_link_rigid_tutorial3_loads_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

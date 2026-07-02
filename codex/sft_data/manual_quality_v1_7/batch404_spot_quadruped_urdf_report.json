@@ -1,0 +1,206 @@
+{
+  "batch": "batch404_spot_quadruped_urdf",
+  "broad": {
+    "api_mentions": 189,
+    "changed_records": 7,
+    "constant_mentions": 378,
+    "cue_mentions": 71,
+    "diagnostic_mentions": 537,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000424_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000424_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch404.jsonl",
+    "records": 3451,
+    "robot_mentions": 538,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 670,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/spot_quadruped_urdf_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch403.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch403.jsonl",
+  "mix": {
+    "api_mentions": 189,
+    "changed_records": 7,
+    "constant_mentions": 378,
+    "cue_mentions": 71,
+    "diagnostic_mentions": 537,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000424_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000424_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch404.jsonl",
+    "records": 3580,
+    "robot_mentions": 538,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 670,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spot_model.py",
+          "Spot quadruped floating-base count, 12 actuated joints, initial leg angles, source contact height, q-sum, minimum foot-height relation, and foot count preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, floatingBase, actuatedJoints, legsInit, zContactSource, q_sum, minFootZ, foot_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000424_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spot_model.py",
+          "Spot quadruped floating-base count, 12 actuated joints, initial leg angles, source contact height, q-sum, minimum foot-height relation, and foot count preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, floatingBase, actuatedJoints, legsInit, zContactSource, q_sum, minFootZ, foot_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000424_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spot_model.py",
+          "Spot quadruped floating-base count, 12 actuated joints, initial leg angles, source contact height, q-sum, minimum foot-height relation, and foot count preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, floatingBase, actuatedJoints, legsInit, zContactSource, q_sum, minFootZ, foot_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000424_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "446e8b69adbab49f4301331744741fb2deed9d2457ba8b14e7dbd936c9c1bac0"
+      ],
+      "python_hashes_before": [
+        "733e30414d0ee0fb266527d6106ccaaafc80d49de088b6b94d8e0d83d12d5b8e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spot_model.py",
+          "Spot quadruped floating-base count, 12 actuated joints, initial leg angles, source contact height, q-sum, minimum foot-height relation, and foot count preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, floatingBase, actuatedJoints, legsInit, zContactSource, q_sum, minFootZ, foot_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000424_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4e282c00a2865ae3393b39d95832d1a0126315b3d8c8996ae9fa36941160f7d4"
+      ],
+      "python_hashes_before": [
+        "733e30414d0ee0fb266527d6106ccaaafc80d49de088b6b94d8e0d83d12d5b8e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spot_model.py",
+          "Spot quadruped floating-base count, 12 actuated joints, initial leg angles, source contact height, q-sum, minimum foot-height relation, and foot count preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, floatingBase, actuatedJoints, legsInit, zContactSource, q_sum, minFootZ, foot_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000424_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ae2dd46d5cb5131929725e312a2651b37e19b85df0c716a6169911c2bb7ee388"
+      ],
+      "python_hashes_before": [
+        "43422bb53eb64cc6330bb00d08355a1b2a9b391fde4188e3742c8d67337b4796"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spot_model.py",
+          "Spot quadruped floating-base count, 12 actuated joints, initial leg angles, source contact height, q-sum, minimum foot-height relation, and foot count preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, floatingBase, actuatedJoints, legsInit, zContactSource, q_sum, minFootZ, foot_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000424_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ee962632634e033ee163ce8127d9644d1ed28597a89e3c824d31537bc4e57651"
+      ],
+      "python_hashes_before": [
+        "335d80719b34d1868bb279a7f85f0a786765219560e5d4becbec31b3d0017a89"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spot_model.py",
+          "Spot quadruped floating-base count, 12 actuated joints, initial leg angles, source contact height, q-sum, minimum foot-height relation, and foot count preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, floatingBase, actuatedJoints, legsInit, zContactSource, q_sum, minFootZ, foot_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000424_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/spot_quadruped_urdf_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

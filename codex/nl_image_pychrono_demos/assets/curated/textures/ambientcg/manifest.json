@@ -1,0 +1,106 @@
+{
+  "source": "https://ambientCG.com",
+  "license": "Creative Commons CC0 1.0 Universal",
+  "license_page": "https://ambientCG.com/license",
+  "textures": {
+    "Concrete019": {
+      "recommended_for": [
+        "concrete floors",
+        "warehouse slabs",
+        "dock pavement"
+      ],
+      "download_url": "https://ambientCG.com/get?file=Concrete019_1K-JPG.zip",
+      "files": {
+        "color": "curated/textures/ambientcg/Concrete019/Concrete019_1K-JPG_Color.jpg",
+        "displacement": "curated/textures/ambientcg/Concrete019/Concrete019_1K-JPG_Displacement.jpg",
+        "normal_dx": "curated/textures/ambientcg/Concrete019/Concrete019_1K-JPG_NormalDX.jpg",
+        "normal_gl": "curated/textures/ambientcg/Concrete019/Concrete019_1K-JPG_NormalGL.jpg",
+        "roughness": "curated/textures/ambientcg/Concrete019/Concrete019_1K-JPG_Roughness.jpg",
+        "preview": "curated/textures/ambientcg/Concrete019/Concrete019.png"
+      }
+    },
+    "WoodFloor041": {
+      "recommended_for": [
+        "kitchen floors",
+        "furniture surfaces",
+        "library floors"
+      ],
+      "download_url": "https://ambientCG.com/get?file=WoodFloor041_1K-JPG.zip",
+      "files": {
+        "ambient_occlusion": "curated/textures/ambientcg/WoodFloor041/WoodFloor041_1K-JPG_AmbientOcclusion.jpg",
+        "color": "curated/textures/ambientcg/WoodFloor041/WoodFloor041_1K-JPG_Color.jpg",
+        "displacement": "curated/textures/ambientcg/WoodFloor041/WoodFloor041_1K-JPG_Displacement.jpg",
+        "normal_dx": "curated/textures/ambientcg/WoodFloor041/WoodFloor041_1K-JPG_NormalDX.jpg",
+        "normal_gl": "curated/textures/ambientcg/WoodFloor041/WoodFloor041_1K-JPG_NormalGL.jpg",
+        "roughness": "curated/textures/ambientcg/WoodFloor041/WoodFloor041_1K-JPG_Roughness.jpg",
+        "preview": "curated/textures/ambientcg/WoodFloor041/WoodFloor041.png"
+      }
+    },
+    "Metal032": {
+      "recommended_for": [
+        "industrial panels",
+        "robot props",
+        "warehouse racks"
+      ],
+      "download_url": "https://ambientCG.com/get?file=Metal032_1K-JPG.zip",
+      "files": {
+        "color": "curated/textures/ambientcg/Metal032/Metal032_1K-JPG_Color.jpg",
+        "displacement": "curated/textures/ambientcg/Metal032/Metal032_1K-JPG_Displacement.jpg",
+        "metalness": "curated/textures/ambientcg/Metal032/Metal032_1K-JPG_Metalness.jpg",
+        "normal_dx": "curated/textures/ambientcg/Metal032/Metal032_1K-JPG_NormalDX.jpg",
+        "normal_gl": "curated/textures/ambientcg/Metal032/Metal032_1K-JPG_NormalGL.jpg",
+        "roughness": "curated/textures/ambientcg/Metal032/Metal032_1K-JPG_Roughness.jpg",
+        "preview": "curated/textures/ambientcg/Metal032/Metal032.png"
+      }
+    },
+    "Road012A": {
+      "recommended_for": [
+        "city roads",
+        "parking garage",
+        "airport service lane"
+      ],
+      "download_url": "https://ambientCG.com/get?file=Road012A_1K-JPG.zip",
+      "files": {
+        "ambient_occlusion": "curated/textures/ambientcg/Road012A/Road012A_1K-JPG_AmbientOcclusion.jpg",
+        "color": "curated/textures/ambientcg/Road012A/Road012A_1K-JPG_Color.jpg",
+        "displacement": "curated/textures/ambientcg/Road012A/Road012A_1K-JPG_Displacement.jpg",
+        "normal_dx": "curated/textures/ambientcg/Road012A/Road012A_1K-JPG_NormalDX.jpg",
+        "normal_gl": "curated/textures/ambientcg/Road012A/Road012A_1K-JPG_NormalGL.jpg",
+        "roughness": "curated/textures/ambientcg/Road012A/Road012A_1K-JPG_Roughness.jpg",
+        "preview": "curated/textures/ambientcg/Road012A/Road012A.png"
+      }
+    },
+    "Tiles074": {
+      "recommended_for": [
+        "kitchen tiles",
+        "hospital floors",
+        "lab floors"
+      ],
+      "download_url": "https://ambientCG.com/get?file=Tiles074_1K-JPG.zip",
+      "files": {
+        "color": "curated/textures/ambientcg/Tiles074/Tiles074_1K-JPG_Color.jpg",
+        "displacement": "curated/textures/ambientcg/Tiles074/Tiles074_1K-JPG_Displacement.jpg",
+        "normal_dx": "curated/textures/ambientcg/Tiles074/Tiles074_1K-JPG_NormalDX.jpg",
+        "normal_gl": "curated/textures/ambientcg/Tiles074/Tiles074_1K-JPG_NormalGL.jpg",
+        "roughness": "curated/textures/ambientcg/Tiles074/Tiles074_1K-JPG_Roughness.jpg",
+        "preview": "curated/textures/ambientcg/Tiles074/Tiles074.png"
+      }
+    },
+    "Cardboard002": {
+      "recommended_for": [
+        "cartons",
+        "shipping boxes",
+        "warehouse props"
+      ],
+      "download_url": "https://ambientCG.com/get?file=Cardboard002_1K-JPG.zip",
+      "files": {
+        "color": "curated/textures/ambientcg/Cardboard002/Cardboard002_1K-JPG_Color.jpg",
+        "displacement": "curated/textures/ambientcg/Cardboard002/Cardboard002_1K-JPG_Displacement.jpg",
+        "normal_dx": "curated/textures/ambientcg/Cardboard002/Cardboard002_1K-JPG_NormalDX.jpg",
+        "normal_gl": "curated/textures/ambientcg/Cardboard002/Cardboard002_1K-JPG_NormalGL.jpg",
+        "roughness": "curated/textures/ambientcg/Cardboard002/Cardboard002_1K-JPG_Roughness.jpg",
+        "preview": "curated/textures/ambientcg/Cardboard002/Cardboard002.png"
+      }
+    }
+  }
+}

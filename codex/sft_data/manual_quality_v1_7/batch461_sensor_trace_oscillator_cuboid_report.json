@@ -1,0 +1,213 @@
+{
+  "batch": "batch461_sensor_trace_oscillator_cuboid",
+  "broad": {
+    "api_mentions": 140,
+    "changed_records": 7,
+    "constant_mentions": 1853,
+    "cue_mentions": 165,
+    "diagnostic_mentions": 548,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1057,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000481_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000481_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch461.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "visual_mentions": 988,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/sensor_trace_oscillator_cuboid_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch460.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch460.jsonl",
+  "mix": {
+    "api_mentions": 140,
+    "changed_records": 7,
+    "constant_mentions": 1853,
+    "cue_mentions": 165,
+    "diagnostic_mentions": 548,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1057,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000481_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000481_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch461.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "visual_mentions": 988,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/plot_sensor_examples.py",
+          "Sensor oscillator constants, spring-mass visuals, rotating cuboid, explicit_minus_rk, and omega diagnostics preserved",
+          "actual visible body count is corrected to 10 and actual links to 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, displacement, position_x, velocity, spring_force, explicit_minus_rk, omega, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000481_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/plot_sensor_examples.py",
+          "Sensor oscillator constants, spring-mass visuals, rotating cuboid, explicit_minus_rk, and omega diagnostics preserved",
+          "actual visible body count is corrected to 10 and actual links to 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, displacement, position_x, velocity, spring_force, explicit_minus_rk, omega, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000481_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/plot_sensor_examples.py",
+          "Sensor oscillator constants, spring-mass visuals, rotating cuboid, explicit_minus_rk, and omega diagnostics preserved",
+          "actual visible body count is corrected to 10 and actual links to 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, displacement, position_x, velocity, spring_force, explicit_minus_rk, omega, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000481_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "6747c4333f61a245f1c3aaf6370817401f91c8fe3f3d7ff92aa6fe4af002f6e8"
+      ],
+      "python_hashes_before": [
+        "7f633dae4976daa8ae3649c2901cf2e11cb85293a0afa239261e52daaade91ab"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/plot_sensor_examples.py",
+          "Sensor oscillator constants, spring-mass visuals, rotating cuboid, explicit_minus_rk, and omega diagnostics preserved",
+          "actual visible body count is corrected to 10 and actual links to 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, displacement, position_x, velocity, spring_force, explicit_minus_rk, omega, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000481_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5659ecaa2931b96ac8bc97c5add948477702ef0bd76cacb15de2c9191f606139"
+      ],
+      "python_hashes_before": [
+        "7f633dae4976daa8ae3649c2901cf2e11cb85293a0afa239261e52daaade91ab"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/plot_sensor_examples.py",
+          "Sensor oscillator constants, spring-mass visuals, rotating cuboid, explicit_minus_rk, and omega diagnostics preserved",
+          "actual visible body count is corrected to 10 and actual links to 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, displacement, position_x, velocity, spring_force, explicit_minus_rk, omega, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000481_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f884750dc941c5b0122ca9a5e85ec2ae51853e46a3a76fe94b9699200549b346"
+      ],
+      "python_hashes_before": [
+        "3c5d61430ad8981caf21235ecfdfa8cb379500c5c1d4c2b0ae4142da3411d870"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/plot_sensor_examples.py",
+          "Sensor oscillator constants, spring-mass visuals, rotating cuboid, explicit_minus_rk, and omega diagnostics preserved",
+          "actual visible body count is corrected to 10 and actual links to 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, displacement, position_x, velocity, spring_force, explicit_minus_rk, omega, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000481_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0a105156d409f46dded235ad35ec0b07537e639a5d301fb11dcb118a9560bc22"
+      ],
+      "python_hashes_before": [
+        "e7e830b02f3b128492f39d5add45bcc3acf751a0b94bdfaacf2d3a4ddc043a01"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/plot_sensor_examples.py",
+          "Sensor oscillator constants, spring-mass visuals, rotating cuboid, explicit_minus_rk, and omega diagnostics preserved",
+          "actual visible body count is corrected to 10 and actual links to 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, displacement, position_x, velocity, spring_force, explicit_minus_rk, omega, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000481_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/sensor_trace_oscillator_cuboid_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

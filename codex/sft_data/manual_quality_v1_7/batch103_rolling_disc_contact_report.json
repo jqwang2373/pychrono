@@ -1,0 +1,285 @@
+{
+  "batch": "batch103_rolling_disc_contact",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 317,
+    "diagnostic_mentions": 459,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000103_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000103_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch103.jsonl",
+    "records": 3451,
+    "rolling_mentions": 302,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visual_mentions": 234,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch102.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch102.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 317,
+    "diagnostic_mentions": 459,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000103_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000103_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch103.jsonl",
+    "records": 3580,
+    "rolling_mentions": 302,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visual_mentions": 234,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "1fee628d3294b2341dd8b9666535a0980bb35931",
+      "assistant_hash_before": "d484f882250f66f2859a53673ba499b655f52aef",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono rolling-disc contact content",
+          "uses ChSystemNSC, Bullet collision, ChBodyEasyBox ground, ChBodyEasyCylinder wheel, ChContactMaterialNSC, rolling/spinning friction, and visible spoke cues",
+          "preserves R=0.2, width=0.02, omega_x=-6*pi, omega_y=10, v_y=-R*omega_x, friction=0.9, rolling/spinning friction=0.002, restitution=0.02, and dt=0.002",
+          "checks rolling_speed=-R*omega_x and slip_error=v_y-rolling_speed instead of merely watching the cylinder move",
+          "removes plus-N template residue, stale source metadata, and generic off-mechanism contact wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000103_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "abd496c479510bc8592ea95ec9fb1ea9a5ea7653",
+      "assistant_hash_before": "2e1ce677a0b17cd7c18212fdf2ddd6e63c03f71e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono rolling-disc contact content",
+          "uses ChSystemNSC, Bullet collision, ChBodyEasyBox ground, ChBodyEasyCylinder wheel, ChContactMaterialNSC, rolling/spinning friction, and visible spoke cues",
+          "preserves R=0.2, width=0.02, omega_x=-6*pi, omega_y=10, v_y=-R*omega_x, friction=0.9, rolling/spinning friction=0.002, restitution=0.02, and dt=0.002",
+          "checks rolling_speed=-R*omega_x and slip_error=v_y-rolling_speed instead of merely watching the cylinder move",
+          "removes plus-N template residue, stale source metadata, and generic off-mechanism contact wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000103_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "7bbcea3e1dda5f7ac9ba8fbc76f5ba7dc4f41b5d",
+      "assistant_hash_before": "be2eb01da20967126dede9f938ebb857f2aee064",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono rolling-disc contact content",
+          "uses ChSystemNSC, Bullet collision, ChBodyEasyBox ground, ChBodyEasyCylinder wheel, ChContactMaterialNSC, rolling/spinning friction, and visible spoke cues",
+          "preserves R=0.2, width=0.02, omega_x=-6*pi, omega_y=10, v_y=-R*omega_x, friction=0.9, rolling/spinning friction=0.002, restitution=0.02, and dt=0.002",
+          "checks rolling_speed=-R*omega_x and slip_error=v_y-rolling_speed instead of merely watching the cylinder move",
+          "removes plus-N template residue, stale source metadata, and generic off-mechanism contact wording",
+          "includes a runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000103_03_nl2api_weak",
+      "python_hashes_after": [
+        "5fcec8765bad1bd57b8888a72ac9dfc8cf9d5d01"
+      ],
+      "python_hashes_before": [
+        "86f354121a43da93ca4384b4568816bac1906369"
+      ]
+    },
+    {
+      "assistant_hash_after": "d9847bc1db917c7241fa544f2b83f4b1f054e95e",
+      "assistant_hash_before": "631e2fcd0fa4afbe6c0343cdfbd0192e196e365c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono rolling-disc contact content",
+          "uses ChSystemNSC, Bullet collision, ChBodyEasyBox ground, ChBodyEasyCylinder wheel, ChContactMaterialNSC, rolling/spinning friction, and visible spoke cues",
+          "preserves R=0.2, width=0.02, omega_x=-6*pi, omega_y=10, v_y=-R*omega_x, friction=0.9, rolling/spinning friction=0.002, restitution=0.02, and dt=0.002",
+          "checks rolling_speed=-R*omega_x and slip_error=v_y-rolling_speed instead of merely watching the cylinder move",
+          "removes plus-N template residue, stale source metadata, and generic off-mechanism contact wording",
+          "includes a runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000103_04_nl2api_precise",
+      "python_hashes_after": [
+        "5fcec8765bad1bd57b8888a72ac9dfc8cf9d5d01"
+      ],
+      "python_hashes_before": [
+        "86f354121a43da93ca4384b4568816bac1906369"
+      ]
+    },
+    {
+      "assistant_hash_after": "1ebaf0c7311a2d8f130e2d946d95bc661005e6ad",
+      "assistant_hash_before": "0768e47d5ea36716c5d63b033aaa27fb30b93f14",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono rolling-disc contact content",
+          "uses ChSystemNSC, Bullet collision, ChBodyEasyBox ground, ChBodyEasyCylinder wheel, ChContactMaterialNSC, rolling/spinning friction, and visible spoke cues",
+          "preserves R=0.2, width=0.02, omega_x=-6*pi, omega_y=10, v_y=-R*omega_x, friction=0.9, rolling/spinning friction=0.002, restitution=0.02, and dt=0.002",
+          "checks rolling_speed=-R*omega_x and slip_error=v_y-rolling_speed instead of merely watching the cylinder move",
+          "removes plus-N template residue, stale source metadata, and generic off-mechanism contact wording",
+          "updates runnable code to print material constants and body count"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000103_05_nl2code_weak",
+      "python_hashes_after": [
+        "92083a7463285cedd59b1660ffa5b1d5b3ea0b2e"
+      ],
+      "python_hashes_before": [
+        "8c5e093674369880ac939e9cfe6d4b25cd21b7d7"
+      ]
+    },
+    {
+      "assistant_hash_after": "d04dc2c0e97e589bed78c196d4ee1da9ff060dec",
+      "assistant_hash_before": "c9d8930ea411b06bda74f511c384bd5a770f8316",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono rolling-disc contact content",
+          "uses ChSystemNSC, Bullet collision, ChBodyEasyBox ground, ChBodyEasyCylinder wheel, ChContactMaterialNSC, rolling/spinning friction, and visible spoke cues",
+          "preserves R=0.2, width=0.02, omega_x=-6*pi, omega_y=10, v_y=-R*omega_x, friction=0.9, rolling/spinning friction=0.002, restitution=0.02, and dt=0.002",
+          "checks rolling_speed=-R*omega_x and slip_error=v_y-rolling_speed instead of merely watching the cylinder move",
+          "removes plus-N template residue, stale source metadata, and generic off-mechanism contact wording",
+          "updates runnable code to print material constants and body count"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000103_06_nl2code_precise",
+      "python_hashes_after": [
+        "b2b76fd9d2c4726fdfe670cf08365fc852c7dc4f"
+      ],
+      "python_hashes_before": [
+        "d542e6bbba43fbe0f3e3bcf75f028c85e45c71b3"
+      ]
+    },
+    {
+      "assistant_hash_after": "033bac4c09a1e46f3d283d0f7523f6a08486ef25",
+      "assistant_hash_before": "ce888eb44d006868b3a0a34ea37819380b161e32",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono rolling-disc contact content",
+          "uses ChSystemNSC, Bullet collision, ChBodyEasyBox ground, ChBodyEasyCylinder wheel, ChContactMaterialNSC, rolling/spinning friction, and visible spoke cues",
+          "preserves R=0.2, width=0.02, omega_x=-6*pi, omega_y=10, v_y=-R*omega_x, friction=0.9, rolling/spinning friction=0.002, restitution=0.02, and dt=0.002",
+          "checks rolling_speed=-R*omega_x and slip_error=v_y-rolling_speed instead of merely watching the cylinder move",
+          "removes plus-N template residue, stale source metadata, and generic off-mechanism contact wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000103_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

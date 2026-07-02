@@ -1,0 +1,1 @@
+Can you make a PyChrono rolling-disc contact demo with a thin wheel on a plane and print a headless slip check?

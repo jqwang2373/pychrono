@@ -1,0 +1,214 @@
+{
+  "batch": "batch353_ngsolve_hinge_cms_tutorial",
+  "broad": {
+    "body_mentions": 314,
+    "changed_records": 7,
+    "cms_mentions": 265,
+    "constant_mentions": 436,
+    "diagnostic_mentions": 209,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 2453,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 262,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000373_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000373_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch353.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "stress_mentions": 171,
+    "support_mentions": 194,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 285,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ngsolve_hinge_cms_tutorial_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch352.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch352.jsonl",
+  "mix": {
+    "body_mentions": 314,
+    "changed_records": 7,
+    "cms_mentions": 265,
+    "constant_mentions": 436,
+    "diagnostic_mentions": 209,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 2453,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 262,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000373_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000373_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch353.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "stress_mentions": 171,
+    "support_mentions": 194,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 285,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_tutorial.py",
+          "hinge CMS tutorial replay, free-free modes, bolt/bushing surface nodes, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, boltD, bushingD, nodes, tip, maxStressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000373_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_tutorial.py",
+          "hinge CMS tutorial replay, free-free modes, bolt/bushing surface nodes, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, boltD, bushingD, nodes, tip, maxStressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000373_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_tutorial.py",
+          "hinge CMS tutorial replay, free-free modes, bolt/bushing surface nodes, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, boltD, bushingD, nodes, tip, maxStressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000373_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8fda38e804fe743d2f2756c0d370a7205cc9b3cd7432a954574545e5dbbaeced"
+      ],
+      "python_hashes_before": [
+        "51c2c1986dcc3ffbd9ec261185d4c536d620bada0449abc7b071611aad5a8092"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_tutorial.py",
+          "hinge CMS tutorial replay, free-free modes, bolt/bushing surface nodes, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, boltD, bushingD, nodes, tip, maxStressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000373_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1cff40794cb97389bc55cafbf69c9054e57360718baad4da56e965abe3434349"
+      ],
+      "python_hashes_before": [
+        "51c2c1986dcc3ffbd9ec261185d4c536d620bada0449abc7b071611aad5a8092"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_tutorial.py",
+          "hinge CMS tutorial replay, free-free modes, bolt/bushing surface nodes, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, boltD, bushingD, nodes, tip, maxStressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000373_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a05cb7c347cdf5d0358b7ec6720bdbea13c6462822925f611a4ebd713f57b37f"
+      ],
+      "python_hashes_before": [
+        "c8786f57a9359682bbdb977997c86531568f5068779feeb92b1d51365295246a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_tutorial.py",
+          "hinge CMS tutorial replay, free-free modes, bolt/bushing surface nodes, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, boltD, bushingD, nodes, tip, maxStressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000373_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "989c822fb5d933d789319fd5970b3bfc37146ce17e96772237d0ace8dabc2160"
+      ],
+      "python_hashes_before": [
+        "959ddaa8eb324fc7eec8857f63a43a31ffc8bedae32eaf14b3e51c90e9d01dbe"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_tutorial.py",
+          "hinge CMS tutorial replay, free-free modes, bolt/bushing surface nodes, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, boltD, bushingD, nodes, tip, maxStressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000373_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ngsolve_hinge_cms_tutorial_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,292 @@
+{
+  "batch": "batch110_nonlinear_coordinate_spring_damper",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 128,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000110_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000110_06_nl2code_precise"
+    ],
+    "nonlinear_mentions": 128,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch110.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 164,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch109.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch109.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 128,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000110_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000110_06_nl2code_precise"
+    ],
+    "nonlinear_mentions": 128,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch110.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 164,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "b4eda50a0d700bf06f3c6bae2e18d810317353d6",
+      "assistant_hash_before": "0512e4314b63de76cff63591922e4fe8d39d2e41",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono nonlinear coordinate spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ForceFunctor, ChForce, and ChVisualShapeSpring correctly",
+          "preserves the cubic law F=-(0.1*k*u+k*u^3+c*v) instead of simplifying to a linear TSDA coefficient",
+          "uses visible rail and mass bodies, with no hidden reference body",
+          "checks spring length, reported force, analytic force, force error, force balance, body/link counts, and visibility",
+          "removes plus-N residue, stale source metadata, and generic linear spring wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000110_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "a4f59a89f3dcbde02ba02163f3d8d7fdd06344db",
+      "assistant_hash_before": "d80a5895e59dc5ee4c226021162d494bee958c96",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono nonlinear coordinate spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ForceFunctor, ChForce, and ChVisualShapeSpring correctly",
+          "preserves the cubic law F=-(0.1*k*u+k*u^3+c*v) instead of simplifying to a linear TSDA coefficient",
+          "uses visible rail and mass bodies, with no hidden reference body",
+          "checks spring length, reported force, analytic force, force error, force balance, body/link counts, and visibility",
+          "removes plus-N residue, stale source metadata, and generic linear spring wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000110_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "49b2607ff521716f5c3ba6f1ea0aff5a1aeb848f",
+      "assistant_hash_before": "aba80e5b23c76e0fdc6cc51f1fad2dd913ecd23f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono nonlinear coordinate spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ForceFunctor, ChForce, and ChVisualShapeSpring correctly",
+          "preserves the cubic law F=-(0.1*k*u+k*u^3+c*v) instead of simplifying to a linear TSDA coefficient",
+          "uses visible rail and mass bodies, with no hidden reference body",
+          "checks spring length, reported force, analytic force, force error, force balance, body/link counts, and visibility",
+          "removes plus-N residue, stale source metadata, and generic linear spring wording",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000110_03_nl2api_weak",
+      "python_hashes_after": [
+        "9c2e052c937873ca8805b2299ae01dc1d30480b4"
+      ],
+      "python_hashes_before": [
+        "6b2a6a1872828f771ac7868a320ceb45adfe3615"
+      ]
+    },
+    {
+      "assistant_hash_after": "d81156cfc22c471800e59e50ed9b56ea837cffd9",
+      "assistant_hash_before": "3e8872f11f494bfb5f63002e7e9a65b28bd60e17",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono nonlinear coordinate spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ForceFunctor, ChForce, and ChVisualShapeSpring correctly",
+          "preserves the cubic law F=-(0.1*k*u+k*u^3+c*v) instead of simplifying to a linear TSDA coefficient",
+          "uses visible rail and mass bodies, with no hidden reference body",
+          "checks spring length, reported force, analytic force, force error, force balance, body/link counts, and visibility",
+          "removes plus-N residue, stale source metadata, and generic linear spring wording",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000110_04_nl2api_precise",
+      "python_hashes_after": [
+        "9c2e052c937873ca8805b2299ae01dc1d30480b4"
+      ],
+      "python_hashes_before": [
+        "6b2a6a1872828f771ac7868a320ceb45adfe3615"
+      ]
+    },
+    {
+      "assistant_hash_after": "ffeef53c061d4a909e49dddc990ffa3f0b8d7134",
+      "assistant_hash_before": "fe17f388a999dbd573388598cad547d53176b0c2",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono nonlinear coordinate spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ForceFunctor, ChForce, and ChVisualShapeSpring correctly",
+          "preserves the cubic law F=-(0.1*k*u+k*u^3+c*v) instead of simplifying to a linear TSDA coefficient",
+          "uses visible rail and mass bodies, with no hidden reference body",
+          "checks spring length, reported force, analytic force, force error, force balance, body/link counts, and visibility",
+          "removes plus-N residue, stale source metadata, and generic linear spring wording",
+          "the runnable code exposes nonlinear force diagnostics and visible-body diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000110_05_nl2code_weak",
+      "python_hashes_after": [
+        "661427b1d4e83b35dbe092e08862f44a4f468268"
+      ],
+      "python_hashes_before": [
+        "d8c8486cec6e38092e64074861f9a008dfa58863"
+      ]
+    },
+    {
+      "assistant_hash_after": "d3f5be685840043ffd83fa82abd4d939e67d1e84",
+      "assistant_hash_before": "73e72c569d32b9f040bc2af4b44b8d842d5f0886",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono nonlinear coordinate spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ForceFunctor, ChForce, and ChVisualShapeSpring correctly",
+          "preserves the cubic law F=-(0.1*k*u+k*u^3+c*v) instead of simplifying to a linear TSDA coefficient",
+          "uses visible rail and mass bodies, with no hidden reference body",
+          "checks spring length, reported force, analytic force, force error, force balance, body/link counts, and visibility",
+          "removes plus-N residue, stale source metadata, and generic linear spring wording",
+          "the runnable code exposes nonlinear force diagnostics and visible-body diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000110_06_nl2code_precise",
+      "python_hashes_after": [
+        "8fc89d6244bf7bac9be6d08c34fa28ebe22f0a8d"
+      ],
+      "python_hashes_before": [
+        "eebde5250c50b7195b36e6ea41f74d1c62a1fd1c"
+      ]
+    },
+    {
+      "assistant_hash_after": "c809550935d7c32242bb7696acb0525975e99e87",
+      "assistant_hash_before": "06aee07d19f081005c7364c4e9e6fc46dae206d9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono nonlinear coordinate spring-damper",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLinkLockPrismatic, ChLinkTSDA, ForceFunctor, ChForce, and ChVisualShapeSpring correctly",
+          "preserves the cubic law F=-(0.1*k*u+k*u^3+c*v) instead of simplifying to a linear TSDA coefficient",
+          "uses visible rail and mass bodies, with no hidden reference body",
+          "checks spring length, reported force, analytic force, force error, force balance, body/link counts, and visibility",
+          "removes plus-N residue, stale source metadata, and generic linear spring wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000110_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

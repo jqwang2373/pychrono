@@ -1,0 +1,213 @@
+{
+  "batch": "batch458_four_piston_engine_room",
+  "broad": {
+    "api_mentions": 109,
+    "changed_records": 7,
+    "constant_mentions": 722,
+    "cue_mentions": 144,
+    "diagnostic_mentions": 441,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1087,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000478_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000478_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch458.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 68,
+    "visual_mentions": 862,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/four_piston_engine_room_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch457.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch457.jsonl",
+  "mix": {
+    "api_mentions": 109,
+    "changed_records": 7,
+    "constant_mentions": 722,
+    "cue_mentions": 144,
+    "diagnostic_mentions": 441,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1087,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000478_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000478_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch458.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 68,
+    "visual_mentions": 862,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openvr_engine.py",
+          "Four-piston engine constants, crank phase offsets, piston/rod visuals, and engine-room diagnostics preserved",
+          "visualized slider-crank relationships are represented by visible rod segment bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pistons, crankAngles, omegaDrive, useOpenVR, window, engineLength, crankAngle, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000478_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openvr_engine.py",
+          "Four-piston engine constants, crank phase offsets, piston/rod visuals, and engine-room diagnostics preserved",
+          "visualized slider-crank relationships are represented by visible rod segment bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pistons, crankAngles, omegaDrive, useOpenVR, window, engineLength, crankAngle, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000478_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openvr_engine.py",
+          "Four-piston engine constants, crank phase offsets, piston/rod visuals, and engine-room diagnostics preserved",
+          "visualized slider-crank relationships are represented by visible rod segment bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pistons, crankAngles, omegaDrive, useOpenVR, window, engineLength, crankAngle, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000478_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "39b7665903afff6e06f1aecd9339e8811eb56dee0eec5f3a0c6e4a8f63a99e75"
+      ],
+      "python_hashes_before": [
+        "88b8e2db7504d1d6b35455ae9683dc8816aa26e2ec8cbeae3a1ba586a01b8848"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openvr_engine.py",
+          "Four-piston engine constants, crank phase offsets, piston/rod visuals, and engine-room diagnostics preserved",
+          "visualized slider-crank relationships are represented by visible rod segment bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pistons, crankAngles, omegaDrive, useOpenVR, window, engineLength, crankAngle, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000478_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3299f2a267f132ee5673413eec9c270d7b03cbce2661ba0b58aeca43e4680c05"
+      ],
+      "python_hashes_before": [
+        "88b8e2db7504d1d6b35455ae9683dc8816aa26e2ec8cbeae3a1ba586a01b8848"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openvr_engine.py",
+          "Four-piston engine constants, crank phase offsets, piston/rod visuals, and engine-room diagnostics preserved",
+          "visualized slider-crank relationships are represented by visible rod segment bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pistons, crankAngles, omegaDrive, useOpenVR, window, engineLength, crankAngle, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000478_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "aadddd39cfbb847e638a1c15d4b5e922bd48eb0cd88a979cf1fb3500975fc7cd"
+      ],
+      "python_hashes_before": [
+        "90055b877c1eed45b48714d4977d1e2fdf053fc3c96ec4f3a8819b6d1dfe6fac"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openvr_engine.py",
+          "Four-piston engine constants, crank phase offsets, piston/rod visuals, and engine-room diagnostics preserved",
+          "visualized slider-crank relationships are represented by visible rod segment bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pistons, crankAngles, omegaDrive, useOpenVR, window, engineLength, crankAngle, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000478_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ee96fe5180c38b11e44f6b7f0a4571450e8f190966d7481b14551d270d7aedf3"
+      ],
+      "python_hashes_before": [
+        "98802ac36ad424beb89ae15ff201a1b3fccb7fb43426aca82bac6bbd108b55d2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openvr_engine.py",
+          "Four-piston engine constants, crank phase offsets, piston/rod visuals, and engine-room diagnostics preserved",
+          "visualized slider-crank relationships are represented by visible rod segment bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pistons, crankAngles, omegaDrive, useOpenVR, window, engineLength, crankAngle, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000478_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/four_piston_engine_room_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

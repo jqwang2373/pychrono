@@ -1,0 +1,208 @@
+{
+  "batch": "batch290_ffrf_reduced_rotor_perf",
+  "broad": {
+    "changed_records": 7,
+    "coil_mentions": 107,
+    "diagnostic_mentions": 144,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000290_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000290_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch290.jsonl",
+    "records": 3451,
+    "rotor_mentions": 149,
+    "self_judge_passes": 7,
+    "state_mentions": 285,
+    "support_mentions": 108,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 197,
+    "visual_mentions": 562,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ffrf_reduced_rotor_perf_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch289.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch289.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "coil_mentions": 107,
+    "diagnostic_mentions": 144,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000290_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000290_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch290.jsonl",
+    "records": 3580,
+    "rotor_mentions": 149,
+    "self_judge_passes": 7,
+    "state_mentions": 285,
+    "support_mentions": 108,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 197,
+    "visual_mentions": 562,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_object_ffrf_reduced_order.py",
+          "8-mode rotor label, 50 Hz spinning disc, modal node spheres, twisted shaft centerline, and support coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "twist, disc pose, node-radius statistics, mode/spin/support constants, visible-coil, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000290_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_object_ffrf_reduced_order.py",
+          "8-mode rotor label, 50 Hz spinning disc, modal node spheres, twisted shaft centerline, and support coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "twist, disc pose, node-radius statistics, mode/spin/support constants, visible-coil, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000290_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_object_ffrf_reduced_order.py",
+          "8-mode rotor label, 50 Hz spinning disc, modal node spheres, twisted shaft centerline, and support coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "twist, disc pose, node-radius statistics, mode/spin/support constants, visible-coil, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000290_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "1e1f240a16588afadfc43ec06cb164799d73179f91aedd0fafe336c4ed599a0c"
+      ],
+      "python_hashes_before": [
+        "9c7acddd47006aa80639fd5cb837ffd781effeee739f82e40f16568fa076a791"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_object_ffrf_reduced_order.py",
+          "8-mode rotor label, 50 Hz spinning disc, modal node spheres, twisted shaft centerline, and support coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "twist, disc pose, node-radius statistics, mode/spin/support constants, visible-coil, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000290_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d8380959f1fa99b0a348f6d7f4eb7c75219a5f7e56d48a73796b069b3944a6ba"
+      ],
+      "python_hashes_before": [
+        "9c7acddd47006aa80639fd5cb837ffd781effeee739f82e40f16568fa076a791"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_object_ffrf_reduced_order.py",
+          "8-mode rotor label, 50 Hz spinning disc, modal node spheres, twisted shaft centerline, and support coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "twist, disc pose, node-radius statistics, mode/spin/support constants, visible-coil, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000290_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "48e7f3590526f9153608e35be8da3969d61b1663c9760389a2c4c952e5768da0"
+      ],
+      "python_hashes_before": [
+        "5d222010008a97829e7c89be16eb7801de48d72f425877fab363e0242b44594a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_object_ffrf_reduced_order.py",
+          "8-mode rotor label, 50 Hz spinning disc, modal node spheres, twisted shaft centerline, and support coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "twist, disc pose, node-radius statistics, mode/spin/support constants, visible-coil, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000290_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "cb5bcb092a7c6facbb2e8cb4058b0299ae40c98a97e6a56d90e71162bcf42781"
+      ],
+      "python_hashes_before": [
+        "c285693b34f3cc2871eef1281aec7df1d9334d6e8957d5c5b84f4d10707d9b5e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_object_ffrf_reduced_order.py",
+          "8-mode rotor label, 50 Hz spinning disc, modal node spheres, twisted shaft centerline, and support coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "twist, disc pose, node-radius statistics, mode/spin/support constants, visible-coil, reference-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000290_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ffrf_reduced_rotor_perf_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

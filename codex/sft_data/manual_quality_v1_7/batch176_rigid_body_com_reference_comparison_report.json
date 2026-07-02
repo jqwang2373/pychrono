@@ -1,0 +1,204 @@
+{
+  "batch": "batch176_rigid_body_com_reference_comparison",
+  "broad": {
+    "changed_records": 7,
+    "com_mentions": 476,
+    "diagnostic_mentions": 237,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "joint_mentions": 404,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000176_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000176_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch176.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 106,
+    "visual_mentions": 249,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/rigid_body_comparison_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch175.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch175.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "com_mentions": 476,
+    "diagnostic_mentions": 237,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "joint_mentions": 404,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000176_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000176_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch176.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 106,
+    "visual_mentions": 249,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_com_test.py",
+          "offset reference kept visual-only while COM dynamics stay identical",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for non-abstract visual bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000176_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_com_test.py",
+          "offset reference kept visual-only while COM dynamics stay identical",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for non-abstract visual bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000176_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_com_test.py",
+          "offset reference kept visual-only while COM dynamics stay identical",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for non-abstract visual bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000176_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5542f2fbd5b93e61dd3c45a7f4b75b2a0ced080e77c3464b7e21d66b63fd7d10"
+      ],
+      "python_hashes_before": [
+        "59b8fb1c1f2837e6a36838da8adedd0aadd97e805585c9253a0e8fe5d2a5ecbf"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_com_test.py",
+          "offset reference kept visual-only while COM dynamics stay identical",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for non-abstract visual bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000176_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9690692f77f9a56403215ca8d7fc91edbcf1e06ddf320def97b6a1c6dedc6cb3"
+      ],
+      "python_hashes_before": [
+        "59b8fb1c1f2837e6a36838da8adedd0aadd97e805585c9253a0e8fe5d2a5ecbf"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_com_test.py",
+          "offset reference kept visual-only while COM dynamics stay identical",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for non-abstract visual bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000176_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "2c258d78578dbf18ea7d09b8c3d408a1137ebc7afe903f6a3c6ce7f22050e3d6"
+      ],
+      "python_hashes_before": [
+        "ffcba88e382548450df1b9baf7793bf773fe6bf0cc7cc81c3f4b5dd6423591ff"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_com_test.py",
+          "offset reference kept visual-only while COM dynamics stay identical",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for non-abstract visual bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000176_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5bb6351518983584a94b25aa18402dcaabb6bef327ca1ce4fcd1fbaf480e8e52"
+      ],
+      "python_hashes_before": [
+        "60d1e6685c4801275eabdb0c82dd725fc919089aa1c84684c254ebd311040ea7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_body_com_test.py",
+          "offset reference kept visual-only while COM dynamics stay identical",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for non-abstract visual bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000176_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/rigid_body_comparison_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

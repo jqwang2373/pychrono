@@ -1,0 +1,33 @@
+<mujoco model="robot_dog_asset_import">
+  <compiler angle="degree" meshdir="meshes"/>
+  <asset>
+    <mesh name="robot_dog_torso" file="robot_dog_torso.obj" scale="0.32 0.16 0.12"/>
+    <material name="body_cyan" rgba="0.14 0.58 0.62 0.72"/>
+    <material name="joint_gold" rgba="0.95 0.66 0.08 1"/>
+    <material name="foot_dark" rgba="0.04 0.04 0.05 1"/>
+  </asset>
+  <worldbody>
+    <geom name="floor" type="plane" size="1.7 0.9 0.02" rgba="0.72 0.72 0.68 0.45"/>
+    <body name="robot_dog" pos="0 0 0.05">
+      <geom name="torso_mesh" type="mesh" mesh="robot_dog_torso" pos="0 0 0.58" euler="0 2 0" material="body_cyan"/>
+      <geom name="head_box" type="box" size="0.13 0.10 0.08" pos="0.46 0 0.61" euler="0 -6 0" rgba="0.10 0.10 0.12 1"/>
+      <geom name="imu_box" type="box" size="0.05 0.04 0.025" pos="0.05 0 0.72" rgba="0.02 0.02 0.024 1"/>
+      <geom name="fl_hip" type="sphere" size="0.040" pos="0.28 0.15 0.52" material="joint_gold"/>
+      <geom name="fr_hip" type="sphere" size="0.040" pos="0.28 -0.15 0.52" material="joint_gold"/>
+      <geom name="rl_hip" type="sphere" size="0.040" pos="-0.28 0.15 0.52" material="joint_gold"/>
+      <geom name="rr_hip" type="sphere" size="0.040" pos="-0.28 -0.15 0.52" material="joint_gold"/>
+      <geom name="fl_upper" type="capsule" size="0.025" fromto="0.28 0.15 0.50 0.20 0.15 0.28" rgba="0.12 0.30 0.82 1"/>
+      <geom name="fl_lower" type="capsule" size="0.022" fromto="0.20 0.15 0.28 0.34 0.15 0.07" rgba="0.82 0.82 0.78 1"/>
+      <geom name="fr_upper" type="capsule" size="0.025" fromto="0.28 -0.15 0.50 0.20 -0.15 0.28" rgba="0.12 0.30 0.82 1"/>
+      <geom name="fr_lower" type="capsule" size="0.022" fromto="0.20 -0.15 0.28 0.34 -0.15 0.07" rgba="0.82 0.82 0.78 1"/>
+      <geom name="rl_upper" type="capsule" size="0.025" fromto="-0.28 0.15 0.50 -0.36 0.15 0.28" rgba="0.12 0.30 0.82 1"/>
+      <geom name="rl_lower" type="capsule" size="0.022" fromto="-0.36 0.15 0.28 -0.22 0.15 0.07" rgba="0.82 0.82 0.78 1"/>
+      <geom name="rr_upper" type="capsule" size="0.025" fromto="-0.28 -0.15 0.50 -0.36 -0.15 0.28" rgba="0.12 0.30 0.82 1"/>
+      <geom name="rr_lower" type="capsule" size="0.022" fromto="-0.36 -0.15 0.28 -0.22 -0.15 0.07" rgba="0.82 0.82 0.78 1"/>
+      <geom name="fl_foot" type="sphere" size="0.040" pos="0.34 0.15 0.055" material="foot_dark"/>
+      <geom name="fr_foot" type="sphere" size="0.040" pos="0.34 -0.15 0.055" material="foot_dark"/>
+      <geom name="rl_foot" type="sphere" size="0.040" pos="-0.22 0.15 0.055" material="foot_dark"/>
+      <geom name="rr_foot" type="sphere" size="0.040" pos="-0.22 -0.15 0.055" material="foot_dark"/>
+    </body>
+  </worldbody>
+</mujoco>

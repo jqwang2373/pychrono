@@ -1,0 +1,293 @@
+{
+  "batch": "batch130_global_axis_revolute_joint_chain",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 182,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "joint_mentions": 124,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000130_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000130_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch130.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 143,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch129.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch129.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 182,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "joint_mentions": 124,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000130_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000130_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch130.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 143,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "875314d28e82f76e1835b0b5d0e78c4391f984c1",
+      "assistant_hash_before": "ef6cceb9ab1f228b42e47b3859fad290c726983d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono global-axis revolute joint chain",
+          "uses ChSystemNSC, ChBodyEasyBox, ChBodyEasySphere, ChLinkLockRevolute, QuatFromAngleAxis, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "constructs revolute frames from requested global axes rather than using visual-only end-to-end boxes",
+          "keeps links and joint markers visible",
+          "checks last position, tip position, per-joint gaps, max gap, counts, marker count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000130_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "9fcc2b1021c5bbda67e3b6a225030e753a71277e",
+      "assistant_hash_before": "51233cca2418955532dfb30ab06c7f958c567041",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono global-axis revolute joint chain",
+          "uses ChSystemNSC, ChBodyEasyBox, ChBodyEasySphere, ChLinkLockRevolute, QuatFromAngleAxis, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "constructs revolute frames from requested global axes rather than using visual-only end-to-end boxes",
+          "keeps links and joint markers visible",
+          "checks last position, tip position, per-joint gaps, max gap, counts, marker count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000130_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "36b8b8858dfa1412c15f89830e9fe8c77fdf25b7",
+      "assistant_hash_before": "174b79294ce413add79cfbaabed5a377ceaca58a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono global-axis revolute joint chain",
+          "uses ChSystemNSC, ChBodyEasyBox, ChBodyEasySphere, ChLinkLockRevolute, QuatFromAngleAxis, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "constructs revolute frames from requested global axes rather than using visual-only end-to-end boxes",
+          "keeps links and joint markers visible",
+          "checks last position, tip position, per-joint gaps, max gap, counts, marker count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000130_03_nl2api_weak",
+      "python_hashes_after": [
+        "9779a46e01a862acd2c7820f1cc241ebf2bd5643"
+      ],
+      "python_hashes_before": [
+        "6ccac76af81c557d884bad97d625914992e258d6"
+      ]
+    },
+    {
+      "assistant_hash_after": "e16a5910d8fab29402f7277fc458baf83cee8a95",
+      "assistant_hash_before": "4429f02997da90c13ad6b51c04e0e8a2b17a62ea",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono global-axis revolute joint chain",
+          "uses ChSystemNSC, ChBodyEasyBox, ChBodyEasySphere, ChLinkLockRevolute, QuatFromAngleAxis, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "constructs revolute frames from requested global axes rather than using visual-only end-to-end boxes",
+          "keeps links and joint markers visible",
+          "checks last position, tip position, per-joint gaps, max gap, counts, marker count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000130_04_nl2api_precise",
+      "python_hashes_after": [
+        "9779a46e01a862acd2c7820f1cc241ebf2bd5643"
+      ],
+      "python_hashes_before": [
+        "6ccac76af81c557d884bad97d625914992e258d6"
+      ]
+    },
+    {
+      "assistant_hash_after": "87275cf07e4955f061682882fbbd4656aa767faf",
+      "assistant_hash_before": "875df89c22612f01a0101899aa9aea610b7e10ff",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono global-axis revolute joint chain",
+          "uses ChSystemNSC, ChBodyEasyBox, ChBodyEasySphere, ChLinkLockRevolute, QuatFromAngleAxis, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "constructs revolute frames from requested global axes rather than using visual-only end-to-end boxes",
+          "keeps links and joint markers visible",
+          "checks last position, tip position, per-joint gaps, max gap, counts, marker count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches",
+          "the runnable code exposes closure-gap diagnostics for all revolute joints"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000130_05_nl2code_weak",
+      "python_hashes_after": [
+        "9d593aa6ff9fad2499a27fffaef83d7cd4d7fb2a"
+      ],
+      "python_hashes_before": [
+        "9fea3c040c4a9fd8b9ddd7751a0eee16988332b7"
+      ]
+    },
+    {
+      "assistant_hash_after": "7100ec76e84433747258b2dee48b6076d7ffc010",
+      "assistant_hash_before": "79b8d46597c6e4b9b6d6d29f7cffa9f7ea8a096f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono global-axis revolute joint chain",
+          "uses ChSystemNSC, ChBodyEasyBox, ChBodyEasySphere, ChLinkLockRevolute, QuatFromAngleAxis, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "constructs revolute frames from requested global axes rather than using visual-only end-to-end boxes",
+          "keeps links and joint markers visible",
+          "checks last position, tip position, per-joint gaps, max gap, counts, marker count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches",
+          "the runnable code exposes closure-gap diagnostics for all revolute joints"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000130_06_nl2code_precise",
+      "python_hashes_after": [
+        "3984bbbf33d14b271a008f4872c96f5ee47f35c0"
+      ],
+      "python_hashes_before": [
+        "ab9997ce8fd987f9f0ff1611b8f8a899e52f7e5c"
+      ]
+    },
+    {
+      "assistant_hash_after": "c7fa1f8ca1471778f93d17286f3838d31e63d724",
+      "assistant_hash_before": "dd289806d2065fe5409dfbf669e792363f7cecec",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono global-axis revolute joint chain",
+          "uses ChSystemNSC, ChBodyEasyBox, ChBodyEasySphere, ChLinkLockRevolute, QuatFromAngleAxis, TransformPointLocalToParent, and ChVisualSystemIrrlicht correctly",
+          "constructs revolute frames from requested global axes rather than using visual-only end-to-end boxes",
+          "keeps links and joint markers visible",
+          "checks last position, tip position, per-joint gaps, max gap, counts, marker count, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic hinge wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000130_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

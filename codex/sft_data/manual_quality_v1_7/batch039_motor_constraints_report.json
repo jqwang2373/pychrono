@@ -1,0 +1,307 @@
+{
+  "broad": {
+    "angle_setter_mentions": 23,
+    "changed_records": 7,
+    "com_only_rejection_mentions": 9,
+    "diagnostic_mentions": 119,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "frame_orientation_mentions": 42,
+    "function_mentions": 83,
+    "getter_mentions": 113,
+    "guide_slider_mentions": 269,
+    "lin_pos_motor_mentions": 25,
+    "lin_speed_motor_mentions": 25,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motion_setter_mentions": 23,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch039.jsonl",
+    "records": 3451,
+    "rot_angle_motor_mentions": 25,
+    "rot_speed_motor_mentions": 25,
+    "rotor_stator_mentions": 250,
+    "self_judge_passes": 7,
+    "speed_setter_mentions": 39,
+    "system_mentions": 22,
+    "template_residue_mentions": 0,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "angle_setter_mentions": 23,
+    "changed_records": 7,
+    "com_only_rejection_mentions": 9,
+    "diagnostic_mentions": 119,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "frame_orientation_mentions": 42,
+    "function_mentions": 83,
+    "getter_mentions": 113,
+    "guide_slider_mentions": 269,
+    "lin_pos_motor_mentions": 25,
+    "lin_speed_motor_mentions": 25,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motion_setter_mentions": 23,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch039.jsonl",
+    "records": 3580,
+    "rot_angle_motor_mentions": 25,
+    "rot_speed_motor_mentions": 25,
+    "rotor_stator_mentions": 250,
+    "self_judge_passes": 7,
+    "speed_setter_mentions": 39,
+    "system_mentions": 22,
+    "template_residue_mentions": 0,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "f805a0d756a8f4368602d9727ce1ca969f787463",
+      "assistant_hash_before": "939a7da479f5bf09d3301beaca566c81b7db0015",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "uses the exact motor class for each command type",
+          "uses SetSpeedFunction, SetAngleFunction, or SetMotionFunction consistently with the motor API",
+          "orients linear motors with Q_ROTATE_Z_TO_X for guide-axis travel",
+          "keeps visible stator/rotor and guide/slider geometry tied to the simulated motors",
+          "validates motor states against ChFunction.GetVal(t)"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000039_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "08b5db1e4fc349c03ea4ada3281e4aa956062f2b",
+      "assistant_hash_before": "fe36b5ccd17ca070ebade33e6349398167b9d4b1",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "uses the exact motor class for each command type",
+          "uses SetSpeedFunction, SetAngleFunction, or SetMotionFunction consistently with the motor API",
+          "orients linear motors with Q_ROTATE_Z_TO_X for guide-axis travel",
+          "keeps visible stator/rotor and guide/slider geometry tied to the simulated motors",
+          "validates motor states against ChFunction.GetVal(t)"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000039_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "c5987ff1bcbfc08f177bf21e77af34c608c131f5",
+      "assistant_hash_before": "9cdd2062336d3eaacf1b128e91825a4a440bd871",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "uses the exact motor class for each command type",
+          "uses SetSpeedFunction, SetAngleFunction, or SetMotionFunction consistently with the motor API",
+          "orients linear motors with Q_ROTATE_Z_TO_X for guide-axis travel",
+          "keeps visible stator/rotor and guide/slider geometry tied to the simulated motors",
+          "validates motor states against ChFunction.GetVal(t)",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000039_03_nl2api_weak",
+      "python_hashes_after": [
+        "9452c40f0b7f148b36f8d93db26d590ed1155500"
+      ],
+      "python_hashes_before": [
+        "e8394d6a7708f933015c667727ac23c4e1c8d707"
+      ]
+    },
+    {
+      "assistant_hash_after": "c5987ff1bcbfc08f177bf21e77af34c608c131f5",
+      "assistant_hash_before": "16bf70788a0c1d6b12050058e5f0d6d7f93eaadf",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "uses the exact motor class for each command type",
+          "uses SetSpeedFunction, SetAngleFunction, or SetMotionFunction consistently with the motor API",
+          "orients linear motors with Q_ROTATE_Z_TO_X for guide-axis travel",
+          "keeps visible stator/rotor and guide/slider geometry tied to the simulated motors",
+          "validates motor states against ChFunction.GetVal(t)",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000039_04_nl2api_precise",
+      "python_hashes_after": [
+        "9452c40f0b7f148b36f8d93db26d590ed1155500"
+      ],
+      "python_hashes_before": [
+        "e8394d6a7708f933015c667727ac23c4e1c8d707"
+      ]
+    },
+    {
+      "assistant_hash_after": "ecdb675595b529207e167bdeddc88249892b4a74",
+      "assistant_hash_before": "a3620b5a2e366e559cbcb5aa43b7d09e03581216",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "uses the exact motor class for each command type",
+          "uses SetSpeedFunction, SetAngleFunction, or SetMotionFunction consistently with the motor API",
+          "orients linear motors with Q_ROTATE_Z_TO_X for guide-axis travel",
+          "keeps visible stator/rotor and guide/slider geometry tied to the simulated motors",
+          "validates motor states against ChFunction.GetVal(t)",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000039_05_nl2code_weak",
+      "python_hashes_after": [
+        "407e85a5d695d808d33304c9657f612fe982210b"
+      ],
+      "python_hashes_before": [
+        "407e85a5d695d808d33304c9657f612fe982210b"
+      ]
+    },
+    {
+      "assistant_hash_after": "24d88263d88f687869512ad151084a7128f5366b",
+      "assistant_hash_before": "dc898024f64ed3d30a31117bfc55a4d65f5130b0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "uses the exact motor class for each command type",
+          "uses SetSpeedFunction, SetAngleFunction, or SetMotionFunction consistently with the motor API",
+          "orients linear motors with Q_ROTATE_Z_TO_X for guide-axis travel",
+          "keeps visible stator/rotor and guide/slider geometry tied to the simulated motors",
+          "validates motor states against ChFunction.GetVal(t)",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000039_06_nl2code_precise",
+      "python_hashes_after": [
+        "7177d77e6cf46a62062fca44f88362970601d02c"
+      ],
+      "python_hashes_before": [
+        "7177d77e6cf46a62062fca44f88362970601d02c"
+      ]
+    },
+    {
+      "assistant_hash_after": "fe0a356dbdcc7f8c47bdb485eae5168348ce650a",
+      "assistant_hash_before": "62c2d92de830c5bbaa1cf255d71c1dd870038c3d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "uses the exact motor class for each command type",
+          "uses SetSpeedFunction, SetAngleFunction, or SetMotionFunction consistently with the motor API",
+          "orients linear motors with Q_ROTATE_Z_TO_X for guide-axis travel",
+          "keeps visible stator/rotor and guide/slider geometry tied to the simulated motors",
+          "validates motor states against ChFunction.GetVal(t)"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000039_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000039_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000039_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000039_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000039_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000039_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000039_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000039_07_repair_mixed"
+  ]
+}

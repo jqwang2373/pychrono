@@ -1,0 +1,206 @@
+{
+  "batch": "batch262_three_sheave_reeving_spring_system",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 169,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "line_mentions": 53,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000262_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000262_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch262.jsonl",
+    "records": 3451,
+    "reeving_mentions": 519,
+    "self_judge_passes": 7,
+    "spring_mentions": 140,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 206,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/three_sheave_reeving_springs_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch261.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch261.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 169,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "line_mentions": 53,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000262_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000262_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch262.jsonl",
+    "records": 3580,
+    "reeving_mentions": 519,
+    "self_judge_passes": 7,
+    "spring_mentions": 140,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 206,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_springs_test.py",
+          "three sheaves, TSDA spring supports, coil visuals, and mutable rope path preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rope-length, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000262_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_springs_test.py",
+          "three sheaves, TSDA spring supports, coil visuals, and mutable rope path preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rope-length, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000262_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_springs_test.py",
+          "three sheaves, TSDA spring supports, coil visuals, and mutable rope path preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rope-length, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000262_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "874051f75d8530d39c694e8125ad17d8c7cebbdcf1934b4f39bc88ea22addd4e"
+      ],
+      "python_hashes_before": [
+        "c9c1478eeb12095c4e7b1aa42afe749533cc907ee142662c4e45c2f87dd58951"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_springs_test.py",
+          "three sheaves, TSDA spring supports, coil visuals, and mutable rope path preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rope-length, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000262_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6bbecc30591148c2d995258d1e8b3b991bb7be283ad3fa50178dd5b72f8f66f7"
+      ],
+      "python_hashes_before": [
+        "c9c1478eeb12095c4e7b1aa42afe749533cc907ee142662c4e45c2f87dd58951"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_springs_test.py",
+          "three sheaves, TSDA spring supports, coil visuals, and mutable rope path preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rope-length, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000262_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "75783fbd7ebc7bc31550f75a480085ccb4239f00ae5ea7c7e6de9cee554f30dc"
+      ],
+      "python_hashes_before": [
+        "4555ffe1113f232f28678bf7982d963d917544a1256baffed576c232d886b924"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_springs_test.py",
+          "three sheaves, TSDA spring supports, coil visuals, and mutable rope path preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rope-length, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000262_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fe8dedb5517253f4f19b18e541f9f208d539ea9772714dbd7c403d570a18a102"
+      ],
+      "python_hashes_before": [
+        "24cdac9902c5879cfe6024783d950413e5be8e4eb096d416786bd1f78ee4f25f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_springs_test.py",
+          "three sheaves, TSDA spring supports, coil visuals, and mutable rope path preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rope-length, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000262_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/three_sheave_reeving_springs_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

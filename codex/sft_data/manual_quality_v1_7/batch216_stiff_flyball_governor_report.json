@@ -1,0 +1,204 @@
+{
+  "batch": "batch216_stiff_flyball_governor",
+  "broad": {
+    "bushing_mentions": 174,
+    "changed_records": 7,
+    "diagnostic_mentions": 156,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "flyball_mentions": 332,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000216_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000216_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch216.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 591,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 164,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch215.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch215.jsonl",
+  "mix": {
+    "bushing_mentions": 174,
+    "changed_records": 7,
+    "diagnostic_mentions": 156,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "flyball_mentions": 332,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000216_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000216_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch216.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 591,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 164,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor.py",
+          "compliant ChLinkBushing/ChMatrix66d joints and governor ChLinkTSDA springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "flyball, bushing, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000216_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor.py",
+          "compliant ChLinkBushing/ChMatrix66d joints and governor ChLinkTSDA springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "flyball, bushing, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000216_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor.py",
+          "compliant ChLinkBushing/ChMatrix66d joints and governor ChLinkTSDA springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "flyball, bushing, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000216_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ace35910738e2e1f24f555852d059b0eecaea6dcedff8ef0bddb7d7a655e6e8c"
+      ],
+      "python_hashes_before": [
+        "892b3115a888d3af3a4b94d9f56ffb336abba0d58edb811aec07b37cb98c21ae"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor.py",
+          "compliant ChLinkBushing/ChMatrix66d joints and governor ChLinkTSDA springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "flyball, bushing, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000216_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "59288b14526f3184e279ebf4eb2eab90a716d515537644ff0187358cb8a5f16c"
+      ],
+      "python_hashes_before": [
+        "892b3115a888d3af3a4b94d9f56ffb336abba0d58edb811aec07b37cb98c21ae"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor.py",
+          "compliant ChLinkBushing/ChMatrix66d joints and governor ChLinkTSDA springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "flyball, bushing, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000216_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e4e3501ea9f9cb6e19781a9784c326530ea51aaf759a618254c7eb14202e71f6"
+      ],
+      "python_hashes_before": [
+        "b98c9bdadc3be3dbefde3a499955e1027c8b91b4a43f5f386fbd8cefdcb55846"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor.py",
+          "compliant ChLinkBushing/ChMatrix66d joints and governor ChLinkTSDA springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "flyball, bushing, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000216_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6d2e1a1fe70e3ad73685c86a6f9a6c4ec42f267ca18d31dd870ac50290e857f2"
+      ],
+      "python_hashes_before": [
+        "61e44bb4b7e688fb2cdf7b7371a123a23b044ed3ac3d3a5db97ecee7244f5a89"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor.py",
+          "compliant ChLinkBushing/ChMatrix66d joints and governor ChLinkTSDA springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "flyball, bushing, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000216_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/stiff_flyball_governor_records.jsonl",
+  "source_code": "codex/exudyn_ports/ports/stiff_flyball_governor.py",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,201 @@
+{
+  "batch": "batch152_spherical_joint_chain",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 263,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000152_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000152_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch152.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spherical_mentions": 77,
+    "support_mentions": 79,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 86,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch151.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch151.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 263,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000152_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000152_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch152.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spherical_mentions": 77,
+    "support_mentions": 79,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 86,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spherical_joint_test.py",
+          "point-line support and spherical joint closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000152_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spherical_joint_test.py",
+          "point-line support and spherical joint closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000152_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spherical_joint_test.py",
+          "point-line support and spherical joint closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000152_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "24dec8c9bfa6b6655fde0fb1b435364ce7a2183550dc947a8b3187fefd6deaf6"
+      ],
+      "python_hashes_before": [
+        "e76982886ce51d1eeabfd5375f8ae0e2eb0400c1a1f573f6af37af812157b626"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spherical_joint_test.py",
+          "point-line support and spherical joint closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000152_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2963b4d48f4e15e8bf23cca6642830568b5c3f6be58c52e6337254587a17976a"
+      ],
+      "python_hashes_before": [
+        "e76982886ce51d1eeabfd5375f8ae0e2eb0400c1a1f573f6af37af812157b626"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spherical_joint_test.py",
+          "point-line support and spherical joint closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000152_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "fa0af9120be5b9fcadb8062294b173363df3c8efe96de952d96dd1d770b2ec3f"
+      ],
+      "python_hashes_before": [
+        "f9a87e5cf6aeb362ed41e25ae6c9a6b757f3319dee3fa809cdc9780193c3ae55"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spherical_joint_test.py",
+          "point-line support and spherical joint closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000152_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "37185231acfa3f82de72957d71ea8f891c7f46b8e4d482eb713b303536f58a75"
+      ],
+      "python_hashes_before": [
+        "e335e07af87842f6caa8136e05cb4ecdf1e9639058aa3b5578f3871605e20fe4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spherical_joint_test.py",
+          "point-line support and spherical joint closure diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000152_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/spherical_joint_chain_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,301 @@
+{
+  "batch": "batch106_coordinate_motor_offset",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 257,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "motor_mentions": 195,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000106_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000106_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch106.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tracking_mentions": 143,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 417,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch105.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch105.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 257,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "motor_mentions": 195,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000106_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000106_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch106.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tracking_mentions": 143,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 417,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "a526c956e827fdfbfa5a48a593cb490f6dd2e848",
+      "assistant_hash_before": "57a0606e8907ab77946d579b20a4cd92bad5390a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono x-position motor",
+          "uses ChSystemNSC, visible ChBodyEasyBox rail, visible ChBodyEasySphere mass, ChLinkMotorLinearPosition, and ChFunctionInterp",
+          "uses the visible fixed rail itself as the motor reference body, avoiding a hidden ground body",
+          "preserves zero gravity, mass=5, offset amplitude=0.1, dt=0.001, Q_ROTATE_Z_TO_X, and the half-cosine command",
+          "checks tracking_error and speed_error against the same command used by the motor",
+          "reports body/link counts, visible_bodies, gravity, motor/function names, axis, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and force-only wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000106_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "f7700a4d13997641efadd420ca82bf1d13a61c48",
+      "assistant_hash_before": "33af4527162e2266b5c26151b3d0050eeb01ab31",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono x-position motor",
+          "uses ChSystemNSC, visible ChBodyEasyBox rail, visible ChBodyEasySphere mass, ChLinkMotorLinearPosition, and ChFunctionInterp",
+          "uses the visible fixed rail itself as the motor reference body, avoiding a hidden ground body",
+          "preserves zero gravity, mass=5, offset amplitude=0.1, dt=0.001, Q_ROTATE_Z_TO_X, and the half-cosine command",
+          "checks tracking_error and speed_error against the same command used by the motor",
+          "reports body/link counts, visible_bodies, gravity, motor/function names, axis, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and force-only wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000106_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "d1733d0e403671ddd4f3ad2ab6711412e7eae809",
+      "assistant_hash_before": "e8230feaa4fe7a434d84c84cdc812c6397d79ddf",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono x-position motor",
+          "uses ChSystemNSC, visible ChBodyEasyBox rail, visible ChBodyEasySphere mass, ChLinkMotorLinearPosition, and ChFunctionInterp",
+          "uses the visible fixed rail itself as the motor reference body, avoiding a hidden ground body",
+          "preserves zero gravity, mass=5, offset amplitude=0.1, dt=0.001, Q_ROTATE_Z_TO_X, and the half-cosine command",
+          "checks tracking_error and speed_error against the same command used by the motor",
+          "reports body/link counts, visible_bodies, gravity, motor/function names, axis, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and force-only wording",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000106_03_nl2api_weak",
+      "python_hashes_after": [
+        "b0afb6a9e5717f309d101fccaab3db015d7e2b4e"
+      ],
+      "python_hashes_before": [
+        "2887fa841436be4fed7325ff6e224639f217d42e"
+      ]
+    },
+    {
+      "assistant_hash_after": "8c5e97c1252a5e825f092c0b0303cd40bc3080cc",
+      "assistant_hash_before": "d1a8ff0c9f5cce56b683b00c5dc3d425b545ce5a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono x-position motor",
+          "uses ChSystemNSC, visible ChBodyEasyBox rail, visible ChBodyEasySphere mass, ChLinkMotorLinearPosition, and ChFunctionInterp",
+          "uses the visible fixed rail itself as the motor reference body, avoiding a hidden ground body",
+          "preserves zero gravity, mass=5, offset amplitude=0.1, dt=0.001, Q_ROTATE_Z_TO_X, and the half-cosine command",
+          "checks tracking_error and speed_error against the same command used by the motor",
+          "reports body/link counts, visible_bodies, gravity, motor/function names, axis, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and force-only wording",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000106_04_nl2api_precise",
+      "python_hashes_after": [
+        "b0afb6a9e5717f309d101fccaab3db015d7e2b4e"
+      ],
+      "python_hashes_before": [
+        "2887fa841436be4fed7325ff6e224639f217d42e"
+      ]
+    },
+    {
+      "assistant_hash_after": "e17a6515e162ceeb4fedefd521601de014e16930",
+      "assistant_hash_before": "0aba18509cb581da931050ed25fcf798ede7556b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono x-position motor",
+          "uses ChSystemNSC, visible ChBodyEasyBox rail, visible ChBodyEasySphere mass, ChLinkMotorLinearPosition, and ChFunctionInterp",
+          "uses the visible fixed rail itself as the motor reference body, avoiding a hidden ground body",
+          "preserves zero gravity, mass=5, offset amplitude=0.1, dt=0.001, Q_ROTATE_Z_TO_X, and the half-cosine command",
+          "checks tracking_error and speed_error against the same command used by the motor",
+          "reports body/link counts, visible_bodies, gravity, motor/function names, axis, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and force-only wording",
+          "the runnable code exposes position and speed tracking diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000106_05_nl2code_weak",
+      "python_hashes_after": [
+        "253b0fc07d2057f5230ac246ae7bb35fa5fedd05"
+      ],
+      "python_hashes_before": [
+        "5dc65de0cc2324329e29afa4ac948f79afa77b94"
+      ]
+    },
+    {
+      "assistant_hash_after": "953023ab6e05147ca67c2be596c945a72fb90e77",
+      "assistant_hash_before": "3c23725c9814cbab404f3c8f46f70a805b678d49",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono x-position motor",
+          "uses ChSystemNSC, visible ChBodyEasyBox rail, visible ChBodyEasySphere mass, ChLinkMotorLinearPosition, and ChFunctionInterp",
+          "uses the visible fixed rail itself as the motor reference body, avoiding a hidden ground body",
+          "preserves zero gravity, mass=5, offset amplitude=0.1, dt=0.001, Q_ROTATE_Z_TO_X, and the half-cosine command",
+          "checks tracking_error and speed_error against the same command used by the motor",
+          "reports body/link counts, visible_bodies, gravity, motor/function names, axis, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and force-only wording",
+          "the runnable code exposes position and speed tracking diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000106_06_nl2code_precise",
+      "python_hashes_after": [
+        "c44db6944ab235f6eadfe7b0a4dae74d318421dc"
+      ],
+      "python_hashes_before": [
+        "7237d2657cf8a4d77bc216d8671d0b1ee4970930"
+      ]
+    },
+    {
+      "assistant_hash_after": "76e0834b390c0242f8af575e7035f59f852edb25",
+      "assistant_hash_before": "d7060d09f08c05a416bda8d800a0f9a48c5b0af4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono x-position motor",
+          "uses ChSystemNSC, visible ChBodyEasyBox rail, visible ChBodyEasySphere mass, ChLinkMotorLinearPosition, and ChFunctionInterp",
+          "uses the visible fixed rail itself as the motor reference body, avoiding a hidden ground body",
+          "preserves zero gravity, mass=5, offset amplitude=0.1, dt=0.001, Q_ROTATE_Z_TO_X, and the half-cosine command",
+          "checks tracking_error and speed_error against the same command used by the motor",
+          "reports body/link counts, visible_bodies, gravity, motor/function names, axis, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and force-only wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000106_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

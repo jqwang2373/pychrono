@@ -1,0 +1,214 @@
+{
+  "batch": "batch338_ancf_switching_sliding_joint",
+  "broad": {
+    "body_mentions": 485,
+    "cable_mentions": 372,
+    "changed_records": 7,
+    "constant_mentions": 157,
+    "diagnostic_mentions": 448,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 295,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 260,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000338_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000338_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch338.jsonl",
+    "records": 3451,
+    "reset_mentions": 366,
+    "self_judge_passes": 7,
+    "sliding_mentions": 542,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 123,
+    "visual_mentions": 463,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_switching_sliding_joint_2d_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch337.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch337.jsonl",
+  "mix": {
+    "body_mentions": 485,
+    "cable_mentions": 372,
+    "changed_records": 7,
+    "constant_mentions": 157,
+    "diagnostic_mentions": 448,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 295,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 260,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000338_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000338_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch338.jsonl",
+    "records": 3580,
+    "reset_mentions": 366,
+    "self_judge_passes": 7,
+    "sliding_mentions": 542,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 123,
+    "visual_mentions": 463,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_switching_sliding_joint_2d.py",
+          "switching sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root/right-tip geometry, reset cue, velocity cue, and right-end spring cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, reset count, active local marker, support and rigid-center positions, cable length, right-end spring constants, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000338_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_switching_sliding_joint_2d.py",
+          "switching sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root/right-tip geometry, reset cue, velocity cue, and right-end spring cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, reset count, active local marker, support and rigid-center positions, cable length, right-end spring constants, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000338_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_switching_sliding_joint_2d.py",
+          "switching sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root/right-tip geometry, reset cue, velocity cue, and right-end spring cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, reset count, active local marker, support and rigid-center positions, cable length, right-end spring constants, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000338_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "869c28d4dc394e576f233dc6f5f72c98833345f673b28f79b6f93de054a85370"
+      ],
+      "python_hashes_before": [
+        "ef926e46d7eac0ee9802ac30e23f72d496a341d5ec7a3c9ffa20b5a395b1fa20"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_switching_sliding_joint_2d.py",
+          "switching sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root/right-tip geometry, reset cue, velocity cue, and right-end spring cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, reset count, active local marker, support and rigid-center positions, cable length, right-end spring constants, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000338_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e8bfb38325f9daf5494730df53ce086a665f22939e7410443f708876a79d9a58"
+      ],
+      "python_hashes_before": [
+        "ef926e46d7eac0ee9802ac30e23f72d496a341d5ec7a3c9ffa20b5a395b1fa20"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_switching_sliding_joint_2d.py",
+          "switching sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root/right-tip geometry, reset cue, velocity cue, and right-end spring cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, reset count, active local marker, support and rigid-center positions, cable length, right-end spring constants, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000338_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7fd1c99c65124f269737731ede8d6235c27405f34c832b763a7316432e27b350"
+      ],
+      "python_hashes_before": [
+        "ce92df2bb6e1b73c5c4913d35c79841a2008442946245cdd0cd706259020cdb2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_switching_sliding_joint_2d.py",
+          "switching sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root/right-tip geometry, reset cue, velocity cue, and right-end spring cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, reset count, active local marker, support and rigid-center positions, cable length, right-end spring constants, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000338_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a2c3da30de9253538db3f88f17fc8dcda2e2a3a3b9319feb60773690e1efeb03"
+      ],
+      "python_hashes_before": [
+        "b20f38504c3bbc3cd572ad7bfe5135702bf67d3443984423e98f2d3944eca7d2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_switching_sliding_joint_2d.py",
+          "switching sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root/right-tip geometry, reset cue, velocity cue, and right-end spring cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, reset count, active local marker, support and rigid-center positions, cable length, right-end spring constants, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000338_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_switching_sliding_joint_2d_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

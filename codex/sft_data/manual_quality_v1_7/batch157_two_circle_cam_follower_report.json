@@ -1,0 +1,201 @@
+{
+  "batch": "batch157_two_circle_cam_follower",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 695,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000157_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000157_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch157.jsonl",
+    "profile_mentions": 179,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 140,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 85,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch156.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch156.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 695,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000157_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000157_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch157.jsonl",
+    "profile_mentions": 179,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 140,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 85,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cam_follower_example.py",
+          "two-circle cam profile and TSDA spring-force diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000157_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cam_follower_example.py",
+          "two-circle cam profile and TSDA spring-force diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000157_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cam_follower_example.py",
+          "two-circle cam profile and TSDA spring-force diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000157_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a5126ac92024488c7278656af485f9c4f1596984b62d61fce992c4825dfd7d08"
+      ],
+      "python_hashes_before": [
+        "6cf6f9f483d433c25add6ce32f82450a22b2307a65fa6bd32cd48d19eab93608"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cam_follower_example.py",
+          "two-circle cam profile and TSDA spring-force diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000157_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "71377e90341eef3aab45cc6101e97630852af24145ca7d129219b559de990305"
+      ],
+      "python_hashes_before": [
+        "6cf6f9f483d433c25add6ce32f82450a22b2307a65fa6bd32cd48d19eab93608"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cam_follower_example.py",
+          "two-circle cam profile and TSDA spring-force diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000157_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "603e8b6b40fe46ccd04e7ce5e9f060ab57cdef58bad51e3b15ffbadd91d8cf18"
+      ],
+      "python_hashes_before": [
+        "cc1625708f4df15a89acf140580262925e1a0224a7b789eb1467534636a38a5c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cam_follower_example.py",
+          "two-circle cam profile and TSDA spring-force diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000157_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "eb0ff69a27ee789a735aba699da77cd10724aed4ed1c701f51abb9823d7c2bd4"
+      ],
+      "python_hashes_before": [
+        "43be70d03e865f6f95a8f676502348bc91a29d87cb304e5cc78712f0118ff3fd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cam_follower_example.py",
+          "two-circle cam profile and TSDA spring-force diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000157_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/cam_follower_two_circle_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

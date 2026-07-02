@@ -1,0 +1,205 @@
+{
+  "batch": "batch169_distance_constraint_pendulum",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 160,
+    "distance_mentions": 268,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motion_mentions": 313,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000169_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000169_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch169.jsonl",
+    "pendulum_mentions": 248,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 140,
+    "visual_mentions": 147,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch168.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch168.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 160,
+    "distance_mentions": 268,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 10,
+    "manual_batch_records": 7,
+    "motion_mentions": 313,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000169_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000169_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch169.jsonl",
+    "pendulum_mentions": 248,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 140,
+    "visual_mentions": 147,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "port_source": "codex/exudyn_ports/ports/distance_constraint_pendulum.py",
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/distance_constraint_pendulum.py",
+          "fixed-length ChLinkDistance relation preserved with LENGTH=0.8 and MASS=2.5",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mutable segment visualization and visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000169_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/distance_constraint_pendulum.py",
+          "fixed-length ChLinkDistance relation preserved with LENGTH=0.8 and MASS=2.5",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mutable segment visualization and visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000169_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/distance_constraint_pendulum.py",
+          "fixed-length ChLinkDistance relation preserved with LENGTH=0.8 and MASS=2.5",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mutable segment visualization and visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000169_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ac5292894eda7a2f497b7d4b32b2bfd7a842493e32130c64bf3c0f209f7e3806"
+      ],
+      "python_hashes_before": [
+        "95ee5cb958402a8d5e5c8a9d6b59b4644ed53b4ea866caa3c201ae3b6d6525b6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/distance_constraint_pendulum.py",
+          "fixed-length ChLinkDistance relation preserved with LENGTH=0.8 and MASS=2.5",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mutable segment visualization and visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000169_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e98b2a7534c857551997c1c2b8b04a77022514da050605f6e72c6133b4582a09"
+      ],
+      "python_hashes_before": [
+        "95ee5cb958402a8d5e5c8a9d6b59b4644ed53b4ea866caa3c201ae3b6d6525b6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/distance_constraint_pendulum.py",
+          "fixed-length ChLinkDistance relation preserved with LENGTH=0.8 and MASS=2.5",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mutable segment visualization and visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000169_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "91f9dc24e33ea52ebb4a82d07bd92b515df43fc48f0ff48375d66280ad469399"
+      ],
+      "python_hashes_before": [
+        "e30af396980586cc73e6f5bede0b140e24ab192ef977db4648bcbf4b67d8f32a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/distance_constraint_pendulum.py",
+          "fixed-length ChLinkDistance relation preserved with LENGTH=0.8 and MASS=2.5",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mutable segment visualization and visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000169_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "f5371b5b35145db1bb39106f41c05e8657c531a28448764c9d8e91ab11542076"
+      ],
+      "python_hashes_before": [
+        "65d2a50dc258249b7b2205efca2b45e05bdebd2965ec1e19b813563f6b954c2c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/distance_constraint_pendulum.py",
+          "fixed-length ChLinkDistance relation preserved with LENGTH=0.8 and MASS=2.5",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mutable segment visualization and visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000169_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

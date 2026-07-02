@@ -1,0 +1,214 @@
+{
+  "batch": "batch314_spring_mass_grid",
+  "broad": {
+    "body_mentions": 227,
+    "category_mentions": 224,
+    "changed_records": 7,
+    "constant_mentions": 246,
+    "diagnostic_mentions": 205,
+    "dynamic_mentions": 173,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "grid_mentions": 106,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000314_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000314_06_nl2code_precise"
+    ],
+    "node_mentions": 231,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch314.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 415,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 127,
+    "visual_mentions": 173,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/spring_damper_masspoint_grid_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch313.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch313.jsonl",
+  "mix": {
+    "body_mentions": 227,
+    "category_mentions": 224,
+    "changed_records": 7,
+    "constant_mentions": 246,
+    "diagnostic_mentions": 205,
+    "dynamic_mentions": 173,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "grid_mentions": 106,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000314_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000314_06_nl2code_precise"
+    ],
+    "node_mentions": 231,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch314.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 415,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 127,
+    "visual_mentions": 173,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_masspoint_grid.py",
+          "6x4 grid, fixed side columns, horizontal/vertical/diagonal TSDA spring families, node spheres, support rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node counts, spring-family counts, free-node sag/speed, spring length/force ranges, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000314_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_masspoint_grid.py",
+          "6x4 grid, fixed side columns, horizontal/vertical/diagonal TSDA spring families, node spheres, support rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node counts, spring-family counts, free-node sag/speed, spring length/force ranges, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000314_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_masspoint_grid.py",
+          "6x4 grid, fixed side columns, horizontal/vertical/diagonal TSDA spring families, node spheres, support rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node counts, spring-family counts, free-node sag/speed, spring length/force ranges, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000314_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a178f22733c969937623f3c329d6c41c30c3467dcd93dd27277eb4588da278df"
+      ],
+      "python_hashes_before": [
+        "4432678e90f5baca1ff3278f88f7a358437efa73a70fe271fa3626d417826d0a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_masspoint_grid.py",
+          "6x4 grid, fixed side columns, horizontal/vertical/diagonal TSDA spring families, node spheres, support rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node counts, spring-family counts, free-node sag/speed, spring length/force ranges, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000314_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "26c22026d3622581023f3bdcc127a8d5023925086b9f3623487c8ea90149129e"
+      ],
+      "python_hashes_before": [
+        "4432678e90f5baca1ff3278f88f7a358437efa73a70fe271fa3626d417826d0a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_masspoint_grid.py",
+          "6x4 grid, fixed side columns, horizontal/vertical/diagonal TSDA spring families, node spheres, support rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node counts, spring-family counts, free-node sag/speed, spring length/force ranges, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000314_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ef56c71a6e27a0e1d843241e2d7965b80a0421a2ef73a2cc90dea6acd1ec9e54"
+      ],
+      "python_hashes_before": [
+        "d5911c03d5546083bff231c8e4e0b29511fc500192708529ad686b941d58b460"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_masspoint_grid.py",
+          "6x4 grid, fixed side columns, horizontal/vertical/diagonal TSDA spring families, node spheres, support rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node counts, spring-family counts, free-node sag/speed, spring length/force ranges, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000314_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a377a2a9a63672dd19aad7c6629b2e52e671b9a6533ead29c1acd27219721174"
+      ],
+      "python_hashes_before": [
+        "14c54f56f99fe219d03c3b8653eba1e6c26f555d2d3dff04aa112660b40be935"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/spring_damper_masspoint_grid.py",
+          "6x4 grid, fixed side columns, horizontal/vertical/diagonal TSDA spring families, node spheres, support rail, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node counts, spring-family counts, free-node sag/speed, spring length/force ranges, constants, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000314_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/spring_damper_masspoint_grid_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

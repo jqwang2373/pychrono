@@ -1,0 +1,1 @@
+Build a PyChrono single-pendulum demo with gravity [0,-9.81,0], a 1 kg visible red rod of length 2.0 m, COM initially at [1,0,1], and a `ChLinkLockRevolute` pivot at [0,0,1]. Support `--no-vis --duration --step` and print angle, omega_z, position, velocity, pivot_error, max_pivot_error, y_range, energy_proxy, and energy_drift.

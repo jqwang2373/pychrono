@@ -1,0 +1,204 @@
+{
+  "batch": "batch174_ideal_tilted_rolling_coin",
+  "broad": {
+    "changed_records": 7,
+    "coin_mentions": 365,
+    "diagnostic_mentions": 240,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "kinematic_mentions": 279,
+    "local_source_mentions": 25,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000174_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000174_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch174.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 122,
+    "visual_mentions": 139,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ideal_rolling_coin_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch173.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch173.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "coin_mentions": 365,
+    "diagnostic_mentions": 240,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "kinematic_mentions": 279,
+    "local_source_mentions": 25,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000174_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000174_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch174.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 122,
+    "visual_mentions": 139,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_coin.py",
+          "ideal rolling kinematic equations preserved without claiming contact-force validation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for the coin and reference ground visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000174_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_coin.py",
+          "ideal rolling kinematic equations preserved without claiming contact-force validation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for the coin and reference ground visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000174_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_coin.py",
+          "ideal rolling kinematic equations preserved without claiming contact-force validation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for the coin and reference ground visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000174_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "679ed137115a765b2dd6fe6b297ea8cfc2b413644f08ab2411aa650889b2ecb9"
+      ],
+      "python_hashes_before": [
+        "28f90ec4ad037a91a2d8bcb2cebe6c914eca89f15a2d661bd34fcd360a1c12f3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_coin.py",
+          "ideal rolling kinematic equations preserved without claiming contact-force validation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for the coin and reference ground visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000174_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5a6d7e996a19d96c45af97e2a24172013205a017770e83c9d36659e72829630c"
+      ],
+      "python_hashes_before": [
+        "28f90ec4ad037a91a2d8bcb2cebe6c914eca89f15a2d661bd34fcd360a1c12f3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_coin.py",
+          "ideal rolling kinematic equations preserved without claiming contact-force validation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for the coin and reference ground visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000174_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e636767784b99034e9fbc253b665f08e2565dad920cf1f13e434d57bd4955fe6"
+      ],
+      "python_hashes_before": [
+        "188406179519065bc873c1232d051c21af71b1a2933a5a66c897f18c34dccd12"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_coin.py",
+          "ideal rolling kinematic equations preserved without claiming contact-force validation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for the coin and reference ground visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000174_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b4bc03c1aa8707575363e4ad6c797e9d237dc381a3f47b9b5fa59fe379a48f58"
+      ],
+      "python_hashes_before": [
+        "289b988f55908e0200a7c3fddf6e889c422ae10e7106241f41f2d786d8811ad6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_coin.py",
+          "ideal rolling kinematic equations preserved without claiming contact-force validation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for the coin and reference ground visuals"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000174_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ideal_rolling_coin_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

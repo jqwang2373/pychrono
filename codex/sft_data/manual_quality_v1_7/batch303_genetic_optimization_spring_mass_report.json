@@ -1,0 +1,210 @@
+{
+  "batch": "batch303_genetic_optimization_spring_mass",
+  "broad": {
+    "changed_records": 7,
+    "constant_mentions": 124,
+    "diagnostic_mentions": 129,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 228,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000303_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000303_06_nl2code_precise"
+    ],
+    "optimizer_mentions": 321,
+    "oscillator_mentions": 127,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch303.jsonl",
+    "records": 3451,
+    "search_mentions": 131,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 188,
+    "visual_mentions": 213,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/genetic_optimization_spring_mass_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch302.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch302.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "constant_mentions": 124,
+    "diagnostic_mentions": 129,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 228,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000303_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000303_06_nl2code_precise"
+    ],
+    "optimizer_mentions": 321,
+    "oscillator_mentions": 127,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch303.jsonl",
+    "records": 3580,
+    "search_mentions": 131,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 188,
+    "visual_mentions": 213,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_test.py",
+          "spring-mass parameter search, visible prismatic slider, TSDA coil, constant force, candidate cloud, and best markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "best parameter/error, expected scalar, oscillator constant, candidate-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000303_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_test.py",
+          "spring-mass parameter search, visible prismatic slider, TSDA coil, constant force, candidate cloud, and best markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "best parameter/error, expected scalar, oscillator constant, candidate-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000303_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_test.py",
+          "spring-mass parameter search, visible prismatic slider, TSDA coil, constant force, candidate cloud, and best markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "best parameter/error, expected scalar, oscillator constant, candidate-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000303_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "857ce46761e24cfa93804f732b389bd0d8a7e6d391aca9f47f0e1d3f1af2d7fa"
+      ],
+      "python_hashes_before": [
+        "31917a1640867ba76732e30744d757f303991d5924055af7ff30606ffaaf38ce"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_test.py",
+          "spring-mass parameter search, visible prismatic slider, TSDA coil, constant force, candidate cloud, and best markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "best parameter/error, expected scalar, oscillator constant, candidate-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000303_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "048101385ed7bb776d4affd0b3342d8a9ff5fcb675c0711c5621c445e2242dde"
+      ],
+      "python_hashes_before": [
+        "31917a1640867ba76732e30744d757f303991d5924055af7ff30606ffaaf38ce"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_test.py",
+          "spring-mass parameter search, visible prismatic slider, TSDA coil, constant force, candidate cloud, and best markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "best parameter/error, expected scalar, oscillator constant, candidate-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000303_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ffd100a914e6d9588013c922b10fe4a7752706cbb267ba12c1fc433c5b539e56"
+      ],
+      "python_hashes_before": [
+        "2b42b0b8aa38ae5056d790def3d2d67bc35478c4a36a5ee3d350b95a924d97ec"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_test.py",
+          "spring-mass parameter search, visible prismatic slider, TSDA coil, constant force, candidate cloud, and best markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "best parameter/error, expected scalar, oscillator constant, candidate-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000303_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fa0f8760bc4997303018284309df076287ebe157c5d85c1965be62756a954453"
+      ],
+      "python_hashes_before": [
+        "3233a885980394f4dfa47086be73a3740a69532f4c41b564cecc4e07f63363f4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_test.py",
+          "spring-mass parameter search, visible prismatic slider, TSDA coil, constant force, candidate cloud, and best markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "best parameter/error, expected scalar, oscillator constant, candidate-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000303_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/genetic_optimization_spring_mass_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,294 @@
+{
+  "batch": "batch104_four_bar_linkage_3d",
+  "broad": {
+    "changed_records": 7,
+    "closure_mentions": 182,
+    "diagnostic_mentions": 235,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000104_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000104_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch104.jsonl",
+    "records": 3451,
+    "revolute_mentions": 140,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 295,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch103.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch103.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "closure_mentions": 182,
+    "diagnostic_mentions": 235,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000104_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000104_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch104.jsonl",
+    "records": 3580,
+    "revolute_mentions": 140,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 295,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "c930f098117fe0bf04ba22d6a1d82ce8b5b38d50",
+      "assistant_hash_before": "9859cf01cd588ff8dc05531b265fa26f12008372",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono 3D four-bar linkage",
+          "uses ChSystemNSC, four visible ChBodyEasyBox links, four ChLinkLockRevolute joints, and visible ChBodyEasySphere pin markers",
+          "uses the visible fixed ground link itself as the fixed joint body, avoiding a hidden reference body",
+          "preserves L=1.0, width=0.1, density=5000, gravity=(0.1,-9.81,0), pin coordinates, and dt=0.001",
+          "checks closure by transforming local endpoints and reporting all four pin gaps plus max_pin_gap",
+          "removes plus-N template residue, stale source metadata, and off-mechanism wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000104_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "b56c85e773b527d60e95522f43063c110486c90d",
+      "assistant_hash_before": "7118a666dc0faac752036d3389c1ecb096273145",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono 3D four-bar linkage",
+          "uses ChSystemNSC, four visible ChBodyEasyBox links, four ChLinkLockRevolute joints, and visible ChBodyEasySphere pin markers",
+          "uses the visible fixed ground link itself as the fixed joint body, avoiding a hidden reference body",
+          "preserves L=1.0, width=0.1, density=5000, gravity=(0.1,-9.81,0), pin coordinates, and dt=0.001",
+          "checks closure by transforming local endpoints and reporting all four pin gaps plus max_pin_gap",
+          "removes plus-N template residue, stale source metadata, and off-mechanism wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000104_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "bba9a9c552d3e4c83c45b01331cb8a4e8f44219b",
+      "assistant_hash_before": "df635f44a8664eb37438d61d1a8562cc10c4d6a7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono 3D four-bar linkage",
+          "uses ChSystemNSC, four visible ChBodyEasyBox links, four ChLinkLockRevolute joints, and visible ChBodyEasySphere pin markers",
+          "uses the visible fixed ground link itself as the fixed joint body, avoiding a hidden reference body",
+          "preserves L=1.0, width=0.1, density=5000, gravity=(0.1,-9.81,0), pin coordinates, and dt=0.001",
+          "checks closure by transforming local endpoints and reporting all four pin gaps plus max_pin_gap",
+          "removes plus-N template residue, stale source metadata, and off-mechanism wording",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000104_03_nl2api_weak",
+      "python_hashes_after": [
+        "bb1d21fa17521e15eba6b00ee6d0ba711bd69961"
+      ],
+      "python_hashes_before": [
+        "8da7b70ee109ae458af03d99e83329694b11af49"
+      ]
+    },
+    {
+      "assistant_hash_after": "223eabe7c7bbc451e4d02b664d0ef2e0a772e953",
+      "assistant_hash_before": "20fa94ccfb922c15df56d5e7d8733232c7b2ffde",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono 3D four-bar linkage",
+          "uses ChSystemNSC, four visible ChBodyEasyBox links, four ChLinkLockRevolute joints, and visible ChBodyEasySphere pin markers",
+          "uses the visible fixed ground link itself as the fixed joint body, avoiding a hidden reference body",
+          "preserves L=1.0, width=0.1, density=5000, gravity=(0.1,-9.81,0), pin coordinates, and dt=0.001",
+          "checks closure by transforming local endpoints and reporting all four pin gaps plus max_pin_gap",
+          "removes plus-N template residue, stale source metadata, and off-mechanism wording",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000104_04_nl2api_precise",
+      "python_hashes_after": [
+        "bb1d21fa17521e15eba6b00ee6d0ba711bd69961"
+      ],
+      "python_hashes_before": [
+        "8da7b70ee109ae458af03d99e83329694b11af49"
+      ]
+    },
+    {
+      "assistant_hash_after": "5a466a57d07a466e38bc3b88f786c97f00a20548",
+      "assistant_hash_before": "0924d3ba5368677788f7849f55e28601fbfbcd6e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono 3D four-bar linkage",
+          "uses ChSystemNSC, four visible ChBodyEasyBox links, four ChLinkLockRevolute joints, and visible ChBodyEasySphere pin markers",
+          "uses the visible fixed ground link itself as the fixed joint body, avoiding a hidden reference body",
+          "preserves L=1.0, width=0.1, density=5000, gravity=(0.1,-9.81,0), pin coordinates, and dt=0.001",
+          "checks closure by transforming local endpoints and reporting all four pin gaps plus max_pin_gap",
+          "removes plus-N template residue, stale source metadata, and off-mechanism wording",
+          "the runnable code exposes body visibility, body counts, joint counts, and closure diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000104_05_nl2code_weak",
+      "python_hashes_after": [
+        "e005b889e21bcbe245f7954767b422a2e30da016"
+      ],
+      "python_hashes_before": [
+        "95394ce922f792c5096344f089d96faf364f2251"
+      ]
+    },
+    {
+      "assistant_hash_after": "b2e7671537107b546be1042f999c6a42f4504749",
+      "assistant_hash_before": "4b14abe5fcac7760d85c3fb7e34a392d637c1df3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono 3D four-bar linkage",
+          "uses ChSystemNSC, four visible ChBodyEasyBox links, four ChLinkLockRevolute joints, and visible ChBodyEasySphere pin markers",
+          "uses the visible fixed ground link itself as the fixed joint body, avoiding a hidden reference body",
+          "preserves L=1.0, width=0.1, density=5000, gravity=(0.1,-9.81,0), pin coordinates, and dt=0.001",
+          "checks closure by transforming local endpoints and reporting all four pin gaps plus max_pin_gap",
+          "removes plus-N template residue, stale source metadata, and off-mechanism wording",
+          "the runnable code exposes body visibility, body counts, joint counts, and closure diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000104_06_nl2code_precise",
+      "python_hashes_after": [
+        "bf0485e97ab314ce63d7b9df6780ca8205f130c9"
+      ],
+      "python_hashes_before": [
+        "2b3b1392f2a43016e53cb80c166c63e4df8175a1"
+      ]
+    },
+    {
+      "assistant_hash_after": "6ee01c67649357faabcb0b3ff33584e454ec93a2",
+      "assistant_hash_before": "995281301cd69f8b9c61d12952496a3557c42576",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono 3D four-bar linkage",
+          "uses ChSystemNSC, four visible ChBodyEasyBox links, four ChLinkLockRevolute joints, and visible ChBodyEasySphere pin markers",
+          "uses the visible fixed ground link itself as the fixed joint body, avoiding a hidden reference body",
+          "preserves L=1.0, width=0.1, density=5000, gravity=(0.1,-9.81,0), pin coordinates, and dt=0.001",
+          "checks closure by transforming local endpoints and reporting all four pin gaps plus max_pin_gap",
+          "removes plus-N template residue, stale source metadata, and off-mechanism wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000104_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

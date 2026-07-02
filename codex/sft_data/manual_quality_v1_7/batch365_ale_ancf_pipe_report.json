@@ -1,0 +1,210 @@
+{
+  "batch": "batch365_ale_ancf_pipe",
+  "broad": {
+    "ale_mentions": 381,
+    "api_mentions": 175,
+    "changed_records": 7,
+    "constant_mentions": 256,
+    "diagnostic_mentions": 294,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000385_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000385_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch365.jsonl",
+    "pipe_mentions": 216,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "sensor_mentions": 235,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 80,
+    "visual_mentions": 213,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ale_ancf_pipe_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch364.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch364.jsonl",
+  "mix": {
+    "ale_mentions": 381,
+    "api_mentions": 175,
+    "changed_records": 7,
+    "constant_mentions": 256,
+    "diagnostic_mentions": 294,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000385_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000385_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch365.jsonl",
+    "pipe_mentions": 216,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "sensor_mentions": 235,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 80,
+    "visual_mentions": 213,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ale_ancf_pipe.py",
+          "ALE ANCF pipe constants, ALE coordinate, mid-sensor, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, vALE, ale_coordinate, mid_sensor, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000385_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ale_ancf_pipe.py",
+          "ALE ANCF pipe constants, ALE coordinate, mid-sensor, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, vALE, ale_coordinate, mid_sensor, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000385_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ale_ancf_pipe.py",
+          "ALE ANCF pipe constants, ALE coordinate, mid-sensor, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, vALE, ale_coordinate, mid_sensor, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000385_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5ef714cc24e0fcfdbbc15ddd358f0c88a2f1184cc2ab6f1062315b345bae8bf9"
+      ],
+      "python_hashes_before": [
+        "64c3761f48430f0d7a06f217b509dd04e47ef78fbd30dec3c0ee4a9a31764d54"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ale_ancf_pipe.py",
+          "ALE ANCF pipe constants, ALE coordinate, mid-sensor, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, vALE, ale_coordinate, mid_sensor, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000385_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "19bd85af90acb4d3e61ff8fc1dc46cfdebd28926115351241a8b4e8431c61d1d"
+      ],
+      "python_hashes_before": [
+        "64c3761f48430f0d7a06f217b509dd04e47ef78fbd30dec3c0ee4a9a31764d54"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ale_ancf_pipe.py",
+          "ALE ANCF pipe constants, ALE coordinate, mid-sensor, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, vALE, ale_coordinate, mid_sensor, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000385_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0305a83a4a66cffe6358e88a256fed67edf6f0edce099b8f463485b8c09291db"
+      ],
+      "python_hashes_before": [
+        "f3914726844cf701ee5e4b64c0ddaf2d3edf88eadb86a8a8f8f972381df5d348"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ale_ancf_pipe.py",
+          "ALE ANCF pipe constants, ALE coordinate, mid-sensor, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, vALE, ale_coordinate, mid_sensor, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000385_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "70eba6ad23122ef4e2721ef5199fd8665f8fb46aebbadd6fcffc4c78252c0059"
+      ],
+      "python_hashes_before": [
+        "4e2b05227a37297430f22983c790d54a9428db590efdf38d7d1dc3fca63ee2fb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ale_ancf_pipe.py",
+          "ALE ANCF pipe constants, ALE coordinate, mid-sensor, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, vALE, ale_coordinate, mid_sensor, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000385_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ale_ancf_pipe_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

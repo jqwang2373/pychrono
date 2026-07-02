@@ -1,0 +1,213 @@
+{
+  "batch": "batch478_cantilever_solution_stack",
+  "broad": {
+    "api_mentions": 83,
+    "changed_records": 7,
+    "constant_mentions": 247,
+    "cue_mentions": 121,
+    "diagnostic_mentions": 582,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 431,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000498_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000498_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch478.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 52,
+    "visual_mentions": 445,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/cantilever_solution_stack_viewer_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch477.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch477.jsonl",
+  "mix": {
+    "api_mentions": 83,
+    "changed_records": 7,
+    "constant_mentions": 247,
+    "cue_mentions": 121,
+    "diagnostic_mentions": 582,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 431,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000498_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000498_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch478.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 52,
+    "visual_mentions": 445,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_multiple_simulations.py",
+          "Cantilever solution-stack constants, segment-curve visuals, reference plate, and active-tip diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, active_step, load, tip, EI, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000498_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_multiple_simulations.py",
+          "Cantilever solution-stack constants, segment-curve visuals, reference plate, and active-tip diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, active_step, load, tip, EI, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000498_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_multiple_simulations.py",
+          "Cantilever solution-stack constants, segment-curve visuals, reference plate, and active-tip diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, active_step, load, tip, EI, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000498_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a07eb84b1e408b0f626f37a96d22ca1ded436252091bba44ae721f3665706a75"
+      ],
+      "python_hashes_before": [
+        "882fcf78458aba7cdcc031e844aa9c895da6e766b04ba1d2196dc30e147a3d33"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_multiple_simulations.py",
+          "Cantilever solution-stack constants, segment-curve visuals, reference plate, and active-tip diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, active_step, load, tip, EI, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000498_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "febb280c7dc2ebc658c056c1dc4cbca55a011e6433786f4e774e139912719bcb"
+      ],
+      "python_hashes_before": [
+        "882fcf78458aba7cdcc031e844aa9c895da6e766b04ba1d2196dc30e147a3d33"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_multiple_simulations.py",
+          "Cantilever solution-stack constants, segment-curve visuals, reference plate, and active-tip diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, active_step, load, tip, EI, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000498_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "66116bc39cc22e29af3c81192483eaa38c20e13cceeea87775beeb39c758129b"
+      ],
+      "python_hashes_before": [
+        "83f928970a7cc89ec154d3cd50c8b59fde510f78db9afe23e57d69ba60f99774"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_multiple_simulations.py",
+          "Cantilever solution-stack constants, segment-curve visuals, reference plate, and active-tip diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, active_step, load, tip, EI, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000498_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1ff000f9f89fe976b68ebe23df9104e96d4203091281048cccfc3d38f8af54b2"
+      ],
+      "python_hashes_before": [
+        "1cfa9990662aaeed430e61e58045a9a55b8ad74ee2d70c4d6b21289fb7f2e538"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/solution_viewer_multiple_simulations.py",
+          "Cantilever solution-stack constants, segment-curve visuals, reference plate, and active-tip diagnostics preserved",
+          "actual visible body count resolved to 27 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, active_step, load, tip, EI, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000498_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/cantilever_solution_stack_viewer_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

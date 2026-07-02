@@ -1,0 +1,208 @@
+{
+  "batch": "batch407_sliding_ale_joint_legacy_name",
+  "broad": {
+    "api_mentions": 187,
+    "cable_mentions": 341,
+    "changed_records": 7,
+    "constant_mentions": 866,
+    "cue_mentions": 49,
+    "diagnostic_mentions": 962,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000427_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000427_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch407.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "sliding_ale_mentions": 278,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 110,
+    "visual_mentions": 803,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/sliding_ale_joint_legacy_name_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch406.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch406.jsonl",
+  "mix": {
+    "api_mentions": 187,
+    "cable_mentions": 341,
+    "changed_records": 7,
+    "constant_mentions": 866,
+    "cue_mentions": 49,
+    "diagnostic_mentions": 962,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000427_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000427_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch407.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "sliding_ale_mentions": 278,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 110,
+    "visual_mentions": 803,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acnf_sliding_and_ale_joint_test.py",
+          "legacy-spelling sliding/ALE joint constants, static/dynamic reference relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrier_contact_segments, static_reference, dynamic_reference, testResult, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000427_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acnf_sliding_and_ale_joint_test.py",
+          "legacy-spelling sliding/ALE joint constants, static/dynamic reference relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrier_contact_segments, static_reference, dynamic_reference, testResult, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000427_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acnf_sliding_and_ale_joint_test.py",
+          "legacy-spelling sliding/ALE joint constants, static/dynamic reference relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrier_contact_segments, static_reference, dynamic_reference, testResult, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000427_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7f4afac4076ac5900634c295aefec853f4ff1044c2861b7379a84e2f83345982"
+      ],
+      "python_hashes_before": [
+        "4c0bd78d352c823077a2799fb5ccda2086bfe6a6ea44a0a209736ee6d31432eb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acnf_sliding_and_ale_joint_test.py",
+          "legacy-spelling sliding/ALE joint constants, static/dynamic reference relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrier_contact_segments, static_reference, dynamic_reference, testResult, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000427_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0f9be87f9df349d27a63a3010b7b655e865b05750709dc06db427b60d973be20"
+      ],
+      "python_hashes_before": [
+        "4c0bd78d352c823077a2799fb5ccda2086bfe6a6ea44a0a209736ee6d31432eb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acnf_sliding_and_ale_joint_test.py",
+          "legacy-spelling sliding/ALE joint constants, static/dynamic reference relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrier_contact_segments, static_reference, dynamic_reference, testResult, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000427_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "fa92ee20478c41f2a84fc904f7eb19595af513fb3f39a0adae9f097e9714bca7"
+      ],
+      "python_hashes_before": [
+        "22fc7449c7ec8a74e453bca3d9acbd9210fa5283b27b7df73bdc5c57988ef459"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acnf_sliding_and_ale_joint_test.py",
+          "legacy-spelling sliding/ALE joint constants, static/dynamic reference relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrier_contact_segments, static_reference, dynamic_reference, testResult, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000427_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "42fce97f3a87cb23c18dffa47047f3aef2a1f5c3b24752303fdef1337cf9c14e"
+      ],
+      "python_hashes_before": [
+        "187a46e933f0d246ee3793c94cd7d20f160383104d94f9bbe442b5c0e9d2b318"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acnf_sliding_and_ale_joint_test.py",
+          "legacy-spelling sliding/ALE joint constants, static/dynamic reference relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrier_contact_segments, static_reference, dynamic_reference, testResult, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000427_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/sliding_ale_joint_legacy_name_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

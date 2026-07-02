@@ -1,0 +1,4956 @@
+{
+  "genesis_root": "external/genesis-world",
+  "genesis_commit": "616b583ef222bb4eb7b95782126d3e4003dc9b70",
+  "example_count": 116,
+  "records": [
+    {
+      "example_id": "IPC_Solver__ipc_momentum",
+      "relative_path": "examples/IPC_Solver/ipc_momentum.py",
+      "category": "IPC_Solver",
+      "stem": "ipc_momentum",
+      "sha256_12": "d23311046154",
+      "line_count": 267,
+      "imports": [
+        "argparse",
+        "genesis",
+        "matplotlib",
+        "numpy",
+        "os",
+        "uipc"
+      ],
+      "morphs": [
+        "Box",
+        "Sphere"
+      ],
+      "materials": [
+        "gs.materials.FEM.Elastic",
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "IPCCouplerOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Plastic"
+      ],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "IPC_Solver__ipc_objects_falling",
+      "relative_path": "examples/IPC_Solver/ipc_objects_falling.py",
+      "category": "IPC_Solver",
+      "stem": "ipc_objects_falling",
+      "sha256_12": "a9c0bf803f93",
+      "line_count": 113,
+      "imports": [
+        "argparse",
+        "genesis",
+        "huggingface_hub",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Mesh",
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [
+        "gs.materials.FEM.Cloth",
+        "gs.materials.FEM.Elastic",
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "IPCCouplerOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Plastic"
+      ],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "batched_envs",
+        "mesh_or_stage_asset",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "IPC_Solver__ipc_robot_cloth_teleop",
+      "relative_path": "examples/IPC_Solver/ipc_robot_cloth_teleop.py",
+      "category": "IPC_Solver",
+      "stem": "ipc_robot_cloth_teleop",
+      "sha256_12": "2b35e71162f2",
+      "line_count": 266,
+      "imports": [
+        "argparse",
+        "genesis",
+        "huggingface_hub",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF",
+        "Mesh",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.FEM.Cloth",
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "IPCCouplerOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Plastic"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda_non_overlap.xml"
+      ],
+      "flags": [
+        "interactive_control",
+        "mesh_or_stage_asset",
+        "mjcf_asset",
+        "mjcf_file_ref",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "IPC_Solver__ipc_robot_grasp_cube",
+      "relative_path": "examples/IPC_Solver/ipc_robot_grasp_cube.py",
+      "category": "IPC_Solver",
+      "stem": "ipc_robot_grasp_cube",
+      "sha256_12": "dca1f8545899",
+      "line_count": 124,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.FEM.Elastic",
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "IPCCouplerOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Plastic"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda_non_overlap.xml"
+      ],
+      "flags": [
+        "mjcf_asset",
+        "mjcf_file_ref",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "collision__contype",
+      "relative_path": "examples/collision/contype.py",
+      "category": "collision",
+      "stem": "contype",
+      "sha256_12": "a62926ec55a9",
+      "line_count": 89,
+      "imports": [
+        "argparse",
+        "genesis"
+      ],
+      "morphs": [
+        "Box",
+        "Mesh",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/dragon/dragon.obj"
+      ],
+      "flags": [
+        "mesh_or_stage_asset"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "collision__pyramid",
+      "relative_path": "examples/collision/pyramid.py",
+      "category": "collision",
+      "stem": "pyramid",
+      "sha256_12": "7dd60d55651e",
+      "line_count": 53,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "Box",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "gpu_or_multi_env"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "collision__tower",
+      "relative_path": "examples/collision/tower.py",
+      "category": "collision",
+      "stem": "tower",
+      "sha256_12": "74a78e005c4d",
+      "line_count": 89,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Cylinder",
+        "Mesh",
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "meshes/duck.obj"
+      ],
+      "flags": [
+        "mesh_or_stage_asset"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "coupling__cloth_attached_to_rigid",
+      "relative_path": "examples/coupling/cloth_attached_to_rigid.py",
+      "category": "coupling",
+      "stem": "cloth_attached_to_rigid",
+      "sha256_12": "52255a090580",
+      "line_count": 89,
+      "imports": [
+        "argparse",
+        "genesis",
+        "math",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Mesh",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.PBD.Cloth",
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "PBDOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/cloth.obj"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "coupling__cloth_on_rigid",
+      "relative_path": "examples/coupling/cloth_on_rigid.py",
+      "category": "coupling",
+      "stem": "cloth_on_rigid",
+      "sha256_12": "b1061f48f136",
+      "line_count": 79,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Mesh",
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [
+        "gs.materials.PBD.Cloth",
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "PBDOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/cloth.obj"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "coupling__cut_dragon",
+      "relative_path": "examples/coupling/cut_dragon.py",
+      "category": "coupling",
+      "stem": "cut_dragon",
+      "sha256_12": "cd3cad468d4f",
+      "line_count": 76,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Mesh",
+        "URDF"
+      ],
+      "materials": [
+        "gs.materials.MPM.Elastic",
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "MPMOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Iron",
+        "Rough"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/cross_cutter.obj",
+        "meshes/dragon/dragon.obj",
+        "urdf/plane/plane.urdf"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "mesh_or_stage_asset",
+        "soft_fluid_or_deformable",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "coupling__fem_cube_linked_with_arm",
+      "relative_path": "examples/coupling/fem_cube_linked_with_arm.py",
+      "category": "coupling",
+      "stem": "fem_cube_linked_with_arm",
+      "sha256_12": "6c3e4ba34b62",
+      "line_count": 156,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os",
+        "tqdm"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.FEM.Elastic"
+      ],
+      "options": [
+        "FEMOptions",
+        "ProfilingOptions",
+        "SimOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "camera_or_rendering",
+        "gpu_or_multi_env",
+        "interactive_control",
+        "mjcf_asset",
+        "mjcf_file_ref",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "coupling__flush_cubes",
+      "relative_path": "examples/coupling/flush_cubes.py",
+      "category": "coupling",
+      "stem": "flush_cubes",
+      "sha256_12": "ef328a865fde",
+      "line_count": 113,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Cylinder",
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [
+        "gs.materials.MPM.Elastic",
+        "gs.materials.MPM.Liquid"
+      ],
+      "options": [
+        "MPMOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Rough"
+      ],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "coupling__grasp_soft_cube",
+      "relative_path": "examples/coupling/grasp_soft_cube.py",
+      "category": "coupling",
+      "stem": "grasp_soft_cube",
+      "sha256_12": "9e3a76a90828",
+      "line_count": 112,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.MPM.Elastic",
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "MPMOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "coupling__rigid_mpm_attachment",
+      "relative_path": "examples/coupling/rigid_mpm_attachment.py",
+      "category": "coupling",
+      "stem": "rigid_mpm_attachment",
+      "sha256_12": "9713935079f8",
+      "line_count": 66,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os",
+        "torch"
+      ],
+      "morphs": [
+        "Box",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.MPM.Elastic"
+      ],
+      "options": [
+        "MPMOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "gpu_or_multi_env",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "coupling__sand_wheel",
+      "relative_path": "examples/coupling/sand_wheel.py",
+      "category": "coupling",
+      "stem": "sand_wheel",
+      "sha256_12": "afe8f5e00f26",
+      "line_count": 123,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "URDF"
+      ],
+      "materials": [
+        "gs.materials.MPM.Sand",
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "MPMOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Rough"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "urdf/plane/plane.urdf",
+        "urdf/wheel/wheel.urdf"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "soft_fluid_or_deformable",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "coupling__sph_mpm",
+      "relative_path": "examples/coupling/sph_mpm.py",
+      "category": "coupling",
+      "stem": "sph_mpm",
+      "sha256_12": "3c7eff3440be",
+      "line_count": 82,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Mesh"
+      ],
+      "materials": [
+        "gs.materials.MPM.Elastic",
+        "gs.materials.SPH.Liquid"
+      ],
+      "options": [
+        "MPMOptions",
+        "SPHOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/duck.obj"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "mesh_or_stage_asset",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "coupling__sph_rigid",
+      "relative_path": "examples/coupling/sph_rigid.py",
+      "category": "coupling",
+      "stem": "sph_rigid",
+      "sha256_12": "5d80a05e579c",
+      "line_count": 74,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.Rigid",
+        "gs.materials.SPH.Liquid"
+      ],
+      "options": [
+        "SPHOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "camera_or_rendering",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "coupling__water_wheel",
+      "relative_path": "examples/coupling/water_wheel.py",
+      "category": "coupling",
+      "stem": "water_wheel",
+      "sha256_12": "b03b5c1093f8",
+      "line_count": 83,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Plane",
+        "URDF"
+      ],
+      "materials": [
+        "gs.materials"
+      ],
+      "options": [
+        "MPMOptions",
+        "PBDOptions",
+        "SPHOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Glass"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "urdf/wheel/fancy_wheel.urdf"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "direct_or_partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Import URDF via pychrono.parsers where possible, otherwise reproduce the articulated robot with PyChrono primitives.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "Use ChParserURDF when runtime libraries are available; keep a manual semantic fallback."
+      ]
+    },
+    {
+      "example_id": "ddp_multi_gpu",
+      "relative_path": "examples/ddp_multi_gpu.py",
+      "category": "root",
+      "stem": "ddp_multi_gpu",
+      "sha256_12": "82bcce35caaf",
+      "line_count": 111,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os",
+        "torch"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "differentiable_push",
+      "relative_path": "examples/differentiable_push.py",
+      "category": "root",
+      "stem": "differentiable_push",
+      "sha256_12": "e22929c6054e",
+      "line_count": 148,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os",
+        "torch"
+      ],
+      "morphs": [
+        "Box",
+        "Mesh",
+        "URDF"
+      ],
+      "materials": [
+        "gs.materials.MPM.Elastic",
+        "gs.materials.Tool"
+      ],
+      "options": [
+        "MPMOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/duck.obj",
+        "meshes/stirrer.obj",
+        "urdf/plane/plane.urdf"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "differentiable",
+        "mesh_or_stage_asset",
+        "soft_fluid_or_deformable",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "drone__fly",
+      "relative_path": "examples/drone/fly.py",
+      "category": "drone",
+      "stem": "fly",
+      "sha256_12": "4bc3d3a79f25",
+      "line_count": 211,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "Drone",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/drones/cf2x.urdf"
+      ],
+      "flags": [
+        "drone_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "drone_force_dynamics_port",
+      "pychrono_strategy": "Build a PyChrono multibody or single-body quadrotor surrogate with rotor thrust forces and trajectory diagnostics.",
+      "verification_gate": "static_plus_headless_dynamics_gate",
+      "limitations": [
+        "Genesis drone propeller RPM API maps to PyChrono body forces/torques, not a native Drone morph."
+      ]
+    },
+    {
+      "example_id": "drone__fly_route",
+      "relative_path": "examples/drone/fly_route.py",
+      "category": "drone",
+      "stem": "fly_route",
+      "sha256_12": "d5c7fea30114",
+      "line_count": 103,
+      "imports": [
+        "genesis",
+        "math",
+        "quadcopter_controller",
+        "typing"
+      ],
+      "morphs": [
+        "Drone",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "SimOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/drones/cf2x.urdf"
+      ],
+      "flags": [
+        "camera_or_rendering",
+        "drone_asset",
+        "gpu_or_multi_env",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "drone_force_dynamics_port",
+      "pychrono_strategy": "Build a PyChrono multibody or single-body quadrotor surrogate with rotor thrust forces and trajectory diagnostics.",
+      "verification_gate": "static_plus_headless_dynamics_gate",
+      "limitations": [
+        "Genesis drone propeller RPM API maps to PyChrono body forces/torques, not a native Drone morph."
+      ]
+    },
+    {
+      "example_id": "drone__hover_env",
+      "relative_path": "examples/drone/hover_env.py",
+      "category": "drone",
+      "stem": "hover_env",
+      "sha256_12": "f7e837fb307b",
+      "line_count": 271,
+      "imports": [
+        "copy",
+        "genesis",
+        "math",
+        "tensordict",
+        "torch"
+      ],
+      "morphs": [
+        "Drone",
+        "Mesh",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Rough"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/sphere.obj",
+        "urdf/drones/cf2x.urdf"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "drone_asset",
+        "mesh_or_stage_asset",
+        "rl_or_training_harness",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "drone_force_dynamics_port",
+      "pychrono_strategy": "Build a PyChrono multibody or single-body quadrotor surrogate with rotor thrust forces and trajectory diagnostics.",
+      "verification_gate": "static_plus_headless_dynamics_gate",
+      "limitations": [
+        "RL/training policy, logs, rewards, or batched harness are not ported; the underlying physical scene is converted as a PyChrono semantic port.",
+        "Genesis drone propeller RPM API maps to PyChrono body forces/torques, not a native Drone morph."
+      ]
+    },
+    {
+      "example_id": "drone__hover_eval",
+      "relative_path": "examples/drone/hover_eval.py",
+      "category": "drone",
+      "stem": "hover_eval",
+      "sha256_12": "6fd1337b9389",
+      "line_count": 82,
+      "imports": [
+        "argparse",
+        "genesis",
+        "hover_env",
+        "importlib",
+        "os",
+        "pickle",
+        "rsl_rl",
+        "torch"
+      ],
+      "morphs": [],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "camera_or_rendering",
+        "rl_or_training_harness"
+      ],
+      "portability": "partial",
+      "conversion_action": "drone_force_dynamics_port",
+      "pychrono_strategy": "Build a PyChrono multibody or single-body quadrotor surrogate with rotor thrust forces and trajectory diagnostics.",
+      "verification_gate": "static_plus_headless_dynamics_gate",
+      "limitations": [
+        "RL/training policy, logs, rewards, or batched harness are not ported; the underlying physical scene is converted as a PyChrono semantic port.",
+        "Genesis drone propeller RPM API maps to PyChrono body forces/torques, not a native Drone morph."
+      ]
+    },
+    {
+      "example_id": "drone__hover_train",
+      "relative_path": "examples/drone/hover_train.py",
+      "category": "drone",
+      "stem": "hover_train",
+      "sha256_12": "e2c2165addbd",
+      "line_count": 160,
+      "imports": [
+        "argparse",
+        "genesis",
+        "hover_env",
+        "importlib",
+        "os",
+        "pickle",
+        "rsl_rl",
+        "shutil"
+      ],
+      "morphs": [],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "gpu_or_multi_env",
+        "rl_or_training_harness"
+      ],
+      "portability": "partial",
+      "conversion_action": "drone_force_dynamics_port",
+      "pychrono_strategy": "Build a PyChrono multibody or single-body quadrotor surrogate with rotor thrust forces and trajectory diagnostics.",
+      "verification_gate": "static_plus_headless_dynamics_gate",
+      "limitations": [
+        "RL/training policy, logs, rewards, or batched harness are not ported; the underlying physical scene is converted as a PyChrono semantic port.",
+        "Genesis drone propeller RPM API maps to PyChrono body forces/torques, not a native Drone morph."
+      ]
+    },
+    {
+      "example_id": "drone__interactive_drone",
+      "relative_path": "examples/drone/interactive_drone.py",
+      "category": "drone",
+      "stem": "interactive_drone",
+      "sha256_12": "051af02f4962",
+      "line_count": 140,
+      "imports": [
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Drone",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/drones/cf2x.urdf"
+      ],
+      "flags": [
+        "drone_asset",
+        "interactive_control",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "drone_force_dynamics_port",
+      "pychrono_strategy": "Build a PyChrono multibody or single-body quadrotor surrogate with rotor thrust forces and trajectory diagnostics.",
+      "verification_gate": "static_plus_headless_dynamics_gate",
+      "limitations": [
+        "Genesis drone propeller RPM API maps to PyChrono body forces/torques, not a native Drone morph."
+      ]
+    },
+    {
+      "example_id": "drone__quadcopter_controller",
+      "relative_path": "examples/drone/quadcopter_controller.py",
+      "category": "drone",
+      "stem": "quadcopter_controller",
+      "sha256_12": "b7523345453b",
+      "line_count": 95,
+      "imports": [
+        "genesis",
+        "numpy",
+        "torch",
+        "typing"
+      ],
+      "morphs": [],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [],
+      "portability": "partial",
+      "conversion_action": "drone_force_dynamics_port",
+      "pychrono_strategy": "Build a PyChrono multibody or single-body quadrotor surrogate with rotor thrust forces and trajectory diagnostics.",
+      "verification_gate": "static_plus_headless_dynamics_gate",
+      "limitations": [
+        "Genesis drone propeller RPM API maps to PyChrono body forces/torques, not a native Drone morph."
+      ]
+    },
+    {
+      "example_id": "elastic_dragon",
+      "relative_path": "examples/elastic_dragon.py",
+      "category": "root",
+      "stem": "elastic_dragon",
+      "sha256_12": "ede40df7323b",
+      "line_count": 59,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Mesh"
+      ],
+      "materials": [
+        "gs.materials.PBD.Elastic"
+      ],
+      "options": [
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/dragon/dragon.obj"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "fem_hard_and_soft_constraint",
+      "relative_path": "examples/fem_hard_and_soft_constraint.py",
+      "category": "root",
+      "stem": "fem_hard_and_soft_constraint",
+      "sha256_12": "7861f6106dd1",
+      "line_count": 141,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os",
+        "torch",
+        "tqdm"
+      ],
+      "morphs": [
+        "Box",
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [
+        "gs.materials.FEM.Elastic"
+      ],
+      "options": [
+        "FEMOptions",
+        "ProfilingOptions",
+        "SimOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "camera_or_rendering",
+        "gpu_or_multi_env",
+        "interactive_control",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "gui__imgui_joint_control",
+      "relative_path": "examples/gui/imgui_joint_control.py",
+      "category": "gui",
+      "stem": "imgui_joint_control",
+      "sha256_12": "2818e7e2e051",
+      "line_count": 70,
+      "imports": [
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "camera_or_rendering",
+        "interactive_control",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "hibernation",
+      "relative_path": "examples/hibernation.py",
+      "category": "root",
+      "stem": "hibernation",
+      "sha256_12": "4517ec4ff6ac",
+      "line_count": 126,
+      "imports": [
+        "argparse",
+        "genesis",
+        "time"
+      ],
+      "morphs": [
+        "Box",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "camera_or_rendering",
+        "gpu_or_multi_env"
+      ],
+      "portability": "partial",
+      "conversion_action": "visual_scene_port",
+      "pychrono_strategy": "Port the rigid scene and replace camera/rendering calls with Irrlicht visualization and capture hooks.",
+      "verification_gate": "static_plus_headless_visual_gate",
+      "limitations": [
+        "Rendering API is not a physics requirement; verify via visual capture only after the physics gate passes."
+      ]
+    },
+    {
+      "example_id": "keyboard_teleop",
+      "relative_path": "examples/keyboard_teleop.py",
+      "category": "root",
+      "stem": "keyboard_teleop",
+      "sha256_12": "e10529de0490",
+      "line_count": 176,
+      "imports": [
+        "genesis",
+        "numpy",
+        "os",
+        "random"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF",
+        "Mesh",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "ProfilingOptions",
+        "RigidOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/axis.obj",
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "interactive_control",
+        "mesh_or_stage_asset",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "kinematic__go2_kinematic",
+      "relative_path": "examples/kinematic/go2_kinematic.py",
+      "category": "kinematic",
+      "stem": "go2_kinematic",
+      "sha256_12": "5faa9874a985",
+      "line_count": 103,
+      "imports": [
+        "argparse",
+        "genesis",
+        "math",
+        "os"
+      ],
+      "morphs": [
+        "Plane",
+        "URDF"
+      ],
+      "materials": [
+        "gs.materials.Kinematic"
+      ],
+      "options": [],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "urdf/go2/urdf/go2.urdf"
+      ],
+      "flags": [
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "direct_or_partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Import URDF via pychrono.parsers where possible, otherwise reproduce the articulated robot with PyChrono primitives.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "Use ChParserURDF when runtime libraries are available; keep a manual semantic fallback."
+      ]
+    },
+    {
+      "example_id": "locomotion__go2_backflip",
+      "relative_path": "examples/locomotion/go2_backflip.py",
+      "category": "locomotion",
+      "stem": "go2_backflip",
+      "sha256_12": "3cf87e899f0b",
+      "line_count": 150,
+      "imports": [
+        "argparse",
+        "genesis",
+        "go2_env",
+        "torch"
+      ],
+      "morphs": [],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "rl_or_training_harness"
+      ],
+      "portability": "partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Reproduce the quadruped scene with PyChrono primitives and gait/contact diagnostics; use URDF import only when runtime support is available.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "RL/training policy, logs, rewards, or batched harness are not ported; the underlying physical scene is converted as a PyChrono semantic port.",
+        "Genesis locomotion policy execution is not ported; the robot body and gait proxy are represented in PyChrono."
+      ]
+    },
+    {
+      "example_id": "locomotion__go2_env",
+      "relative_path": "examples/locomotion/go2_env.py",
+      "category": "locomotion",
+      "stem": "go2_env",
+      "sha256_12": "d835249d1356",
+      "line_count": 305,
+      "imports": [
+        "genesis",
+        "math",
+        "tensordict",
+        "torch"
+      ],
+      "morphs": [
+        "URDF"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/go2/urdf/go2.urdf",
+        "urdf/plane/plane.urdf"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "rl_or_training_harness",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Reproduce the quadruped scene with PyChrono primitives and gait/contact diagnostics; use URDF import only when runtime support is available.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "RL/training policy, logs, rewards, or batched harness are not ported; the underlying physical scene is converted as a PyChrono semantic port.",
+        "Genesis locomotion policy execution is not ported; the robot body and gait proxy are represented in PyChrono."
+      ]
+    },
+    {
+      "example_id": "locomotion__go2_eval",
+      "relative_path": "examples/locomotion/go2_eval.py",
+      "category": "locomotion",
+      "stem": "go2_eval",
+      "sha256_12": "6c0c9fb34865",
+      "line_count": 60,
+      "imports": [
+        "argparse",
+        "genesis",
+        "go2_env",
+        "importlib",
+        "os",
+        "pickle",
+        "rsl_rl",
+        "torch"
+      ],
+      "morphs": [],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "rl_or_training_harness"
+      ],
+      "portability": "partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Reproduce the quadruped scene with PyChrono primitives and gait/contact diagnostics; use URDF import only when runtime support is available.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "RL/training policy, logs, rewards, or batched harness are not ported; the underlying physical scene is converted as a PyChrono semantic port.",
+        "Genesis locomotion policy execution is not ported; the robot body and gait proxy are represented in PyChrono."
+      ]
+    },
+    {
+      "example_id": "locomotion__go2_train",
+      "relative_path": "examples/locomotion/go2_train.py",
+      "category": "locomotion",
+      "stem": "go2_train",
+      "sha256_12": "941eef2fb420",
+      "line_count": 179,
+      "imports": [
+        "argparse",
+        "genesis",
+        "go2_env",
+        "importlib",
+        "os",
+        "pickle",
+        "rsl_rl",
+        "shutil"
+      ],
+      "morphs": [],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "gpu_or_multi_env",
+        "rl_or_training_harness"
+      ],
+      "portability": "partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Reproduce the quadruped scene with PyChrono primitives and gait/contact diagnostics; use URDF import only when runtime support is available.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "RL/training policy, logs, rewards, or batched harness are not ported; the underlying physical scene is converted as a PyChrono semantic port.",
+        "Genesis locomotion policy execution is not ported; the robot body and gait proxy are represented in PyChrono."
+      ]
+    },
+    {
+      "example_id": "manipulation__behavior_cloning",
+      "relative_path": "examples/manipulation/behavior_cloning.py",
+      "category": "manipulation",
+      "stem": "behavior_cloning",
+      "sha256_12": "cd59e5845e0e",
+      "line_count": 407,
+      "imports": [
+        "collections",
+        "numpy",
+        "os",
+        "time",
+        "torch"
+      ],
+      "morphs": [],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "rl_or_training_harness"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the manipulator scene with MJCF asset import where possible, otherwise use a PyChrono serial-arm fallback.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "RL/training policy, logs, rewards, or batched harness are not ported; the underlying physical scene is converted as a PyChrono semantic port.",
+        "Genesis manipulation policy/data-loading harness is not ported; the robot/object scene is represented as a PyChrono semantic robot port."
+      ]
+    },
+    {
+      "example_id": "manipulation__grasp_env",
+      "relative_path": "examples/manipulation/grasp_env.py",
+      "category": "manipulation",
+      "stem": "grasp_env",
+      "sha256_12": "25ef8934c6f2",
+      "line_count": 576,
+      "imports": [
+        "functools",
+        "genesis",
+        "gs_madrona",
+        "math",
+        "tensordict",
+        "torch",
+        "typing"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF",
+        "Plane",
+        "URDF"
+      ],
+      "materials": [
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "ProfilingOptions",
+        "RigidOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Rough"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "urdf/plane/plane.urdf",
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "mjcf_asset",
+        "mjcf_file_ref",
+        "rl_or_training_harness",
+        "sensor_model",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the manipulator scene with MJCF asset import where possible, otherwise use a PyChrono serial-arm fallback.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "RL/training policy, logs, rewards, or batched harness are not ported; the underlying physical scene is converted as a PyChrono semantic port.",
+        "Genesis manipulation policy/data-loading harness is not ported; the robot/object scene is represented as a PyChrono semantic robot port."
+      ]
+    },
+    {
+      "example_id": "manipulation__grasp_eval",
+      "relative_path": "examples/manipulation/grasp_eval.py",
+      "category": "manipulation",
+      "stem": "grasp_eval",
+      "sha256_12": "ca62ba14605d",
+      "line_count": 140,
+      "imports": [
+        "argparse",
+        "behavior_cloning",
+        "genesis",
+        "grasp_env",
+        "importlib",
+        "pathlib",
+        "pickle",
+        "re",
+        "rsl_rl",
+        "torch"
+      ],
+      "morphs": [],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "rl_or_training_harness"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the manipulator scene with MJCF asset import where possible, otherwise use a PyChrono serial-arm fallback.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "RL/training policy, logs, rewards, or batched harness are not ported; the underlying physical scene is converted as a PyChrono semantic port.",
+        "Genesis manipulation policy/data-loading harness is not ported; the robot/object scene is represented as a PyChrono semantic robot port."
+      ]
+    },
+    {
+      "example_id": "manipulation__grasp_train",
+      "relative_path": "examples/manipulation/grasp_train.py",
+      "category": "manipulation",
+      "stem": "grasp_train",
+      "sha256_12": "6dacb22fd1ed",
+      "line_count": 214,
+      "imports": [
+        "argparse",
+        "behavior_cloning",
+        "genesis",
+        "grasp_env",
+        "importlib",
+        "pathlib",
+        "pickle",
+        "re",
+        "rsl_rl"
+      ],
+      "morphs": [],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "gpu_or_multi_env",
+        "rl_or_training_harness"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the manipulator scene with MJCF asset import where possible, otherwise use a PyChrono serial-arm fallback.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "RL/training policy, logs, rewards, or batched harness are not ported; the underlying physical scene is converted as a PyChrono semantic port.",
+        "Genesis manipulation policy/data-loading harness is not ported; the robot/object scene is represented as a PyChrono semantic robot port."
+      ]
+    },
+    {
+      "example_id": "pbd_liquid",
+      "relative_path": "examples/pbd_liquid.py",
+      "category": "root",
+      "stem": "pbd_liquid",
+      "sha256_12": "2311ff7327ff",
+      "line_count": 54,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Box"
+      ],
+      "materials": [
+        "gs.materials.PBD.Liquid"
+      ],
+      "options": [
+        "PBDOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "batched_envs",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "render_async",
+      "relative_path": "examples/render_async.py",
+      "category": "root",
+      "stem": "render_async",
+      "sha256_12": "afef86231e40",
+      "line_count": 51,
+      "imports": [
+        "genesis",
+        "os",
+        "threading"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rendering__demo",
+      "relative_path": "examples/rendering/demo.py",
+      "category": "rendering",
+      "stem": "demo",
+      "sha256_12": "4fa23c4a6e9e",
+      "line_count": 162,
+      "imports": [
+        "genesis"
+      ],
+      "morphs": [
+        "Mesh",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Aluminium",
+        "Emission",
+        "Glass",
+        "Gold",
+        "Iron",
+        "Rough",
+        "Smooth"
+      ],
+      "renderers": [
+        "RayTracer"
+      ],
+      "file_refs": [
+        "meshes/sphere.obj",
+        "meshes/wooden_sphere_OBJ/wooden_sphere.obj"
+      ],
+      "flags": [
+        "camera_or_rendering",
+        "mesh_or_stage_asset"
+      ],
+      "portability": "partial",
+      "conversion_action": "visual_scene_port",
+      "pychrono_strategy": "Port the rigid scene and replace camera/rendering calls with Irrlicht visualization and capture hooks.",
+      "verification_gate": "static_plus_headless_visual_gate",
+      "limitations": [
+        "Rendering API is not a physics requirement; verify via visual capture only after the physics gate passes."
+      ]
+    },
+    {
+      "example_id": "rendering__follow_entity",
+      "relative_path": "examples/rendering/follow_entity.py",
+      "category": "rendering",
+      "stem": "follow_entity",
+      "sha256_12": "6eaf5ceffe61",
+      "line_count": 50,
+      "imports": [
+        "argparse",
+        "genesis"
+      ],
+      "morphs": [
+        "Box",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "ProfilingOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "camera_or_rendering"
+      ],
+      "portability": "partial",
+      "conversion_action": "visual_scene_port",
+      "pychrono_strategy": "Port the rigid scene and replace camera/rendering calls with Irrlicht visualization and capture hooks.",
+      "verification_gate": "static_plus_headless_visual_gate",
+      "limitations": [
+        "Rendering API is not a physics requirement; verify via visual capture only after the physics gate passes."
+      ]
+    },
+    {
+      "example_id": "rendering__moving_camera",
+      "relative_path": "examples/rendering/moving_camera.py",
+      "category": "rendering",
+      "stem": "moving_camera",
+      "sha256_12": "010648d2a3f6",
+      "line_count": 55,
+      "imports": [
+        "argparse",
+        "genesis"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "camera_or_rendering",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rendering__speed_test",
+      "relative_path": "examples/rendering/speed_test.py",
+      "category": "rendering",
+      "stem": "speed_test",
+      "sha256_12": "918315b82475",
+      "line_count": 57,
+      "imports": [
+        "argparse",
+        "genesis",
+        "time"
+      ],
+      "morphs": [
+        "Box",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "camera_or_rendering",
+        "gpu_or_multi_env"
+      ],
+      "portability": "partial",
+      "conversion_action": "visual_scene_port",
+      "pychrono_strategy": "Port the rigid scene and replace camera/rendering calls with Irrlicht visualization and capture hooks.",
+      "verification_gate": "static_plus_headless_visual_gate",
+      "limitations": [
+        "Rendering API is not a physics requirement; verify via visual capture only after the physics gate passes."
+      ]
+    },
+    {
+      "example_id": "rigid__accelerometer_duck",
+      "relative_path": "examples/rigid/accelerometer_duck.py",
+      "category": "rigid",
+      "stem": "accelerometer_duck",
+      "sha256_12": "2ef867e1bfd2",
+      "line_count": 78,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "Mesh",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "meshes/duck.obj"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "rigid__accelerometer_franka",
+      "relative_path": "examples/rigid/accelerometer_franka.py",
+      "category": "rigid",
+      "stem": "accelerometer_franka",
+      "sha256_12": "0d13e147272a",
+      "line_count": 87,
+      "imports": [
+        "argparse",
+        "genesis"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__apply_external_force_torque",
+      "relative_path": "examples/rigid/apply_external_force_torque.py",
+      "category": "rigid",
+      "stem": "apply_external_force_torque",
+      "sha256_12": "ba5563e4b974",
+      "line_count": 59,
+      "imports": [
+        "argparse",
+        "genesis"
+      ],
+      "morphs": [
+        "Box",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "rigid__authored_decomp",
+      "relative_path": "examples/rigid/authored_decomp.py",
+      "category": "rigid",
+      "stem": "authored_decomp",
+      "sha256_12": "bc4fe2e9cc37",
+      "line_count": 114,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Plane",
+        "URDF"
+      ],
+      "materials": [
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "RigidOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "tower/ball.urdf",
+        "tower/base_pole.urdf"
+      ],
+      "flags": [
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "direct_or_partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Import URDF via pychrono.parsers where possible, otherwise reproduce the articulated robot with PyChrono primitives.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "Use ChParserURDF when runtime libraries are available; keep a manual semantic fallback."
+      ]
+    },
+    {
+      "example_id": "rigid__bolt_nut_self_screw",
+      "relative_path": "examples/rigid/bolt_nut_self_screw.py",
+      "category": "rigid",
+      "stem": "bolt_nut_self_screw",
+      "sha256_12": "49890a82f99e",
+      "line_count": 116,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Mesh",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "RigidOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "meshes/bolt_nut/bolt.stl",
+        "meshes/bolt_nut/nut.stl"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "rigid__closed_loop",
+      "relative_path": "examples/rigid/closed_loop.py",
+      "category": "rigid",
+      "stem": "closed_loop",
+      "sha256_12": "74a35e43b62c",
+      "line_count": 57,
+      "imports": [
+        "argparse",
+        "genesis",
+        "time"
+      ],
+      "morphs": [
+        "MJCF"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/four_bar_linkage.xml",
+        "xml/four_bar_linkage_weld.xml"
+      ],
+      "flags": [
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__control_franka",
+      "relative_path": "examples/rigid/control_franka.py",
+      "category": "rigid",
+      "stem": "control_franka",
+      "sha256_12": "1a20b88b4f00",
+      "line_count": 120,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__control_mesh",
+      "relative_path": "examples/rigid/control_mesh.py",
+      "category": "rigid",
+      "stem": "control_mesh",
+      "sha256_12": "06d2770b8ab6",
+      "line_count": 58,
+      "imports": [
+        "argparse",
+        "genesis"
+      ],
+      "morphs": [
+        "Mesh"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "meshes/duck.obj"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "rigid__convex_decomposition",
+      "relative_path": "examples/rigid/convex_decomposition.py",
+      "category": "rigid",
+      "stem": "convex_decomposition",
+      "sha256_12": "e5a2797d4507",
+      "line_count": 65,
+      "imports": [
+        "argparse",
+        "genesis",
+        "huggingface_hub",
+        "os"
+      ],
+      "morphs": [
+        "MJCF",
+        "Mesh"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "meshes/tank.obj"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset",
+        "mjcf_asset"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__diffik_controller",
+      "relative_path": "examples/rigid/diffik_controller.py",
+      "category": "rigid",
+      "stem": "diffik_controller",
+      "sha256_12": "3c0bb0f9f7ec",
+      "line_count": 102,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "MJCF",
+        "Mesh",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/axis.obj"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset",
+        "mjcf_asset"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__domain_randomization",
+      "relative_path": "examples/rigid/domain_randomization.py",
+      "category": "rigid",
+      "stem": "domain_randomization",
+      "sha256_12": "f1019b14898c",
+      "line_count": 98,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "torch"
+      ],
+      "morphs": [
+        "Plane",
+        "URDF"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/go2/urdf/go2.urdf"
+      ],
+      "flags": [
+        "batched_envs",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "direct_or_partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Import URDF via pychrono.parsers where possible, otherwise reproduce the articulated robot with PyChrono primitives.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "Use ChParserURDF when runtime libraries are available; keep a manual semantic fallback."
+      ]
+    },
+    {
+      "example_id": "rigid__franka_cube",
+      "relative_path": "examples/rigid/franka_cube.py",
+      "category": "rigid",
+      "stem": "franka_cube",
+      "sha256_12": "e2afc2adbf7e",
+      "line_count": 93,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__grasp_bottle",
+      "relative_path": "examples/rigid/grasp_bottle.py",
+      "category": "rigid",
+      "stem": "grasp_bottle",
+      "sha256_12": "f50bd421b9f1",
+      "line_count": 123,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "MJCF",
+        "URDF"
+      ],
+      "materials": [
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/3763/mobility_vhacd.urdf",
+        "urdf/plane/plane.urdf",
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__gravity_compensation",
+      "relative_path": "examples/rigid/gravity_compensation.py",
+      "category": "rigid",
+      "stem": "gravity_compensation",
+      "sha256_12": "04f01c577c58",
+      "line_count": 51,
+      "imports": [
+        "argparse",
+        "genesis"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__heterogeneous_simulation",
+      "relative_path": "examples/rigid/heterogeneous_simulation.py",
+      "category": "rigid",
+      "stem": "heterogeneous_simulation",
+      "sha256_12": "2a9f80cbf268",
+      "line_count": 129,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF",
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__ik_custom_chain",
+      "relative_path": "examples/rigid/ik_custom_chain.py",
+      "category": "rigid",
+      "stem": "ik_custom_chain",
+      "sha256_12": "52f064fefeef",
+      "line_count": 85,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "Mesh",
+        "URDF"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default",
+        "Reflective"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/axis.obj",
+        "urdf/shadow_hand/shadow_hand.urdf"
+      ],
+      "flags": [
+        "mesh_or_stage_asset",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "direct_or_partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Import URDF via pychrono.parsers where possible, otherwise reproduce the articulated robot with PyChrono primitives.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "Use ChParserURDF when runtime libraries are available; keep a manual semantic fallback."
+      ]
+    },
+    {
+      "example_id": "rigid__ik_duck",
+      "relative_path": "examples/rigid/ik_duck.py",
+      "category": "rigid",
+      "stem": "ik_duck",
+      "sha256_12": "232619b72d22",
+      "line_count": 80,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "Mesh"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/axis.obj",
+        "meshes/duck.obj"
+      ],
+      "flags": [
+        "mesh_or_stage_asset"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "rigid__ik_franka",
+      "relative_path": "examples/rigid/ik_franka.py",
+      "category": "rigid",
+      "stem": "ik_franka",
+      "sha256_12": "652742011599",
+      "line_count": 76,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "MJCF",
+        "Mesh"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/axis.obj",
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "mesh_or_stage_asset",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__ik_franka_batched",
+      "relative_path": "examples/rigid/ik_franka_batched.py",
+      "category": "rigid",
+      "stem": "ik_franka_batched",
+      "sha256_12": "07889828e3a4",
+      "line_count": 80,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "MJCF",
+        "Mesh",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/axis.obj",
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "batched_envs",
+        "mesh_or_stage_asset",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__ik_shadow_hand",
+      "relative_path": "examples/rigid/ik_shadow_hand.py",
+      "category": "rigid",
+      "stem": "ik_shadow_hand",
+      "sha256_12": "958bb6f6aa6e",
+      "line_count": 95,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "Mesh",
+        "URDF"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default",
+        "Reflective"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/axis.obj",
+        "urdf/shadow_hand/shadow_hand.urdf"
+      ],
+      "flags": [
+        "mesh_or_stage_asset",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "direct_or_partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Import URDF via pychrono.parsers where possible, otherwise reproduce the articulated robot with PyChrono primitives.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "Use ChParserURDF when runtime libraries are available; keep a manual semantic fallback."
+      ]
+    },
+    {
+      "example_id": "rigid__merge_entities",
+      "relative_path": "examples/rigid/merge_entities.py",
+      "category": "rigid",
+      "stem": "merge_entities",
+      "sha256_12": "61856169a02f",
+      "line_count": 165,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane",
+        "URDF"
+      ],
+      "materials": [],
+      "options": [
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/panda_bullet/hand.urdf",
+        "urdf/panda_bullet/panda_nohand.urdf",
+        "xml/franka_emika_panda/hand.xml",
+        "xml/franka_emika_panda/panda_nohand.xml"
+      ],
+      "flags": [
+        "mjcf_asset",
+        "mjcf_file_ref",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__multi_gpu",
+      "relative_path": "examples/rigid/multi_gpu.py",
+      "category": "rigid",
+      "stem": "multi_gpu",
+      "sha256_12": "0398359f06f8",
+      "line_count": 67,
+      "imports": [
+        "argparse",
+        "genesis",
+        "multiprocessing",
+        "os",
+        "torch"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__nonconvex_mesh",
+      "relative_path": "examples/rigid/nonconvex_mesh.py",
+      "category": "rigid",
+      "stem": "nonconvex_mesh",
+      "sha256_12": "0d0d3997dacd",
+      "line_count": 51,
+      "imports": [
+        "argparse",
+        "genesis"
+      ],
+      "morphs": [
+        "Mesh",
+        "Sphere"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "meshes/tank.obj"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "rigid__set_phys_attr",
+      "relative_path": "examples/rigid/set_phys_attr.py",
+      "category": "rigid",
+      "stem": "set_phys_attr",
+      "sha256_12": "e95517dfaa98",
+      "line_count": 222,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__single_franka",
+      "relative_path": "examples/rigid/single_franka.py",
+      "category": "rigid",
+      "stem": "single_franka",
+      "sha256_12": "9b0d8dc26539",
+      "line_count": 54,
+      "imports": [
+        "argparse",
+        "genesis"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "camera_or_rendering",
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__single_franka_batch_render",
+      "relative_path": "examples/rigid/single_franka_batch_render.py",
+      "category": "rigid",
+      "stem": "single_franka_batch_render",
+      "sha256_12": "c28c85a2c3b0",
+      "line_count": 132,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "VisOptions",
+        "renderers"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__single_franka_envs",
+      "relative_path": "examples/rigid/single_franka_envs.py",
+      "category": "rigid",
+      "stem": "single_franka_envs",
+      "sha256_12": "645b4274c502",
+      "line_count": 76,
+      "imports": [
+        "argparse",
+        "genesis"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__suction_cup",
+      "relative_path": "examples/rigid/suction_cup.py",
+      "category": "rigid",
+      "stem": "suction_cup",
+      "sha256_12": "6d0c3e441c1d",
+      "line_count": 130,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "SimOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Plastic"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "rigid__terrain_from_mesh",
+      "relative_path": "examples/rigid/terrain_from_mesh.py",
+      "category": "rigid",
+      "stem": "terrain_from_mesh",
+      "sha256_12": "b0218588fafd",
+      "line_count": 63,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Sphere",
+        "Terrain"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "rigid__terrain_height_field",
+      "relative_path": "examples/rigid/terrain_height_field.py",
+      "category": "rigid",
+      "stem": "terrain_height_field",
+      "sha256_12": "d33b17cc6d92",
+      "line_count": 66,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "torch"
+      ],
+      "morphs": [
+        "Terrain"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "rigid__terrain_subterrain",
+      "relative_path": "examples/rigid/terrain_subterrain.py",
+      "category": "rigid",
+      "stem": "terrain_subterrain",
+      "sha256_12": "221094546543",
+      "line_count": 72,
+      "imports": [
+        "argparse",
+        "genesis",
+        "torch"
+      ],
+      "morphs": [
+        "Sphere",
+        "Terrain"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "sap_coupling__fem_fixed_constraint",
+      "relative_path": "examples/sap_coupling/fem_fixed_constraint.py",
+      "category": "sap_coupling",
+      "stem": "fem_fixed_constraint",
+      "sha256_12": "efd9125b726a",
+      "line_count": 76,
+      "imports": [
+        "argparse",
+        "genesis",
+        "huggingface_hub",
+        "math",
+        "os",
+        "sys",
+        "torch"
+      ],
+      "morphs": [
+        "Mesh"
+      ],
+      "materials": [
+        "gs.materials.FEM.Elastic"
+      ],
+      "options": [
+        "FEMOptions",
+        "SAPCouplerOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "sap_coupling__fem_sphere_and_cube",
+      "relative_path": "examples/sap_coupling/fem_sphere_and_cube.py",
+      "category": "sap_coupling",
+      "stem": "fem_sphere_and_cube",
+      "sha256_12": "dcefa978f076",
+      "line_count": 69,
+      "imports": [
+        "argparse",
+        "genesis",
+        "huggingface_hub",
+        "os",
+        "sys"
+      ],
+      "morphs": [
+        "Mesh",
+        "Sphere"
+      ],
+      "materials": [
+        "gs.materials.FEM.Elastic"
+      ],
+      "options": [
+        "FEMOptions",
+        "SAPCouplerOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "gpu_or_multi_env",
+        "mesh_or_stage_asset",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "sap_coupling__franka_grasp_fem_sphere",
+      "relative_path": "examples/sap_coupling/franka_grasp_fem_sphere.py",
+      "category": "sap_coupling",
+      "stem": "franka_grasp_fem_sphere",
+      "sha256_12": "07b3cabc1d25",
+      "line_count": 99,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os",
+        "sys"
+      ],
+      "morphs": [
+        "MJCF",
+        "Sphere"
+      ],
+      "materials": [
+        "gs.materials.FEM.Elastic",
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "FEMOptions",
+        "RigidOptions",
+        "SAPCouplerOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "sap_coupling__franka_grasp_rigid_cube",
+      "relative_path": "examples/sap_coupling/franka_grasp_rigid_cube.py",
+      "category": "sap_coupling",
+      "stem": "franka_grasp_rigid_cube",
+      "sha256_12": "859fd90567e7",
+      "line_count": 92,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "sys"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF"
+      ],
+      "materials": [
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "RigidOptions",
+        "SAPCouplerOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "sensors__camera_as_sensor",
+      "relative_path": "examples/sensors/camera_as_sensor.py",
+      "category": "sensors",
+      "stem": "camera_as_sensor",
+      "sha256_12": "80edbddb9e26",
+      "line_count": 275,
+      "imports": [
+        "LuisaRenderPy",
+        "genesis",
+        "gs_madrona",
+        "matplotlib",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [
+        "Emission",
+        "Rough",
+        "Smooth"
+      ],
+      "renderers": [
+        "Rasterizer",
+        "RayTracer"
+      ],
+      "file_refs": [],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "gpu_or_multi_env",
+        "sensor_model"
+      ],
+      "portability": "partial",
+      "conversion_action": "sensor_diagnostic_port",
+      "pychrono_strategy": "Port the physical scene and emit PyChrono-derived proxy sensor diagnostics.",
+      "verification_gate": "static_plus_headless_sensor_gate",
+      "limitations": [
+        "Genesis sensor APIs need PyChrono diagnostic or visualization probes rather than exact sensor parity."
+      ]
+    },
+    {
+      "example_id": "sensors__contact_force_go2",
+      "relative_path": "examples/sensors/contact_force_go2.py",
+      "category": "sensors",
+      "stem": "contact_force_go2",
+      "sha256_12": "76f378bbf862",
+      "line_count": 102,
+      "imports": [
+        "argparse",
+        "genesis",
+        "os",
+        "tqdm"
+      ],
+      "morphs": [
+        "Plane",
+        "URDF"
+      ],
+      "materials": [],
+      "options": [
+        "ProfilingOptions",
+        "RigidOptions",
+        "SimOptions",
+        "VisOptions"
+      ],
+      "sensors": [
+        "Contact",
+        "ContactForce"
+      ],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/go2/urdf/go2.urdf"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "interactive_control",
+        "sensor_model",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "sensor_diagnostic_port",
+      "pychrono_strategy": "Port the physical scene and emit PyChrono-derived proxy sensor diagnostics.",
+      "verification_gate": "static_plus_headless_sensor_gate",
+      "limitations": [
+        "Genesis sensor APIs need PyChrono diagnostic or visualization probes rather than exact sensor parity."
+      ]
+    },
+    {
+      "example_id": "sensors__depth_camera_custom_vverts",
+      "relative_path": "examples/sensors/depth_camera_custom_vverts.py",
+      "category": "sensors",
+      "stem": "depth_camera_custom_vverts",
+      "sha256_12": "2fe7649b475b",
+      "line_count": 216,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "pathlib",
+        "torch",
+        "trimesh"
+      ],
+      "morphs": [
+        "MeshSet",
+        "Plane",
+        "URDF"
+      ],
+      "materials": [
+        "gs.materials.Kinematic"
+      ],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [
+        "DepthCamera",
+        "DepthCameraPattern"
+      ],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "urdf/go2/urdf/go2.urdf"
+      ],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env",
+        "interactive_control",
+        "sensor_model",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "sensor_diagnostic_port",
+      "pychrono_strategy": "Port the physical scene and emit PyChrono-derived proxy sensor diagnostics.",
+      "verification_gate": "static_plus_headless_sensor_gate",
+      "limitations": [
+        "Genesis sensor APIs need PyChrono diagnostic or visualization probes rather than exact sensor parity."
+      ]
+    },
+    {
+      "example_id": "sensors__imu_franka",
+      "relative_path": "examples/sensors/imu_franka.py",
+      "category": "sensors",
+      "stem": "imu_franka",
+      "sha256_12": "275f9d459d3b",
+      "line_count": 149,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os",
+        "tqdm"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "ProfilingOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [
+        "IMU"
+      ],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "interactive_control",
+        "mjcf_asset",
+        "mjcf_file_ref",
+        "sensor_model"
+      ],
+      "portability": "partial",
+      "conversion_action": "sensor_diagnostic_port",
+      "pychrono_strategy": "Port the physical scene and emit PyChrono-derived proxy sensor diagnostics.",
+      "verification_gate": "static_plus_headless_sensor_gate",
+      "limitations": [
+        "Genesis sensor APIs need PyChrono diagnostic or visualization probes rather than exact sensor parity."
+      ]
+    },
+    {
+      "example_id": "sensors__lidar_teleop",
+      "relative_path": "examples/sensors/lidar_teleop.py",
+      "category": "sensors",
+      "stem": "lidar_teleop",
+      "sha256_12": "575b6b6e4f0f",
+      "line_count": 193,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Cylinder",
+        "Plane",
+        "URDF"
+      ],
+      "materials": [],
+      "options": [
+        "ProfilingOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [
+        "DepthCamera",
+        "DepthCameraPattern",
+        "GridPattern",
+        "Lidar",
+        "SphericalPattern"
+      ],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/go2/urdf/go2.urdf"
+      ],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env",
+        "interactive_control",
+        "sensor_model",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "sensor_diagnostic_port",
+      "pychrono_strategy": "Port the physical scene and emit PyChrono-derived proxy sensor diagnostics.",
+      "verification_gate": "static_plus_headless_sensor_gate",
+      "limitations": [
+        "Genesis sensor APIs need PyChrono diagnostic or visualization probes rather than exact sensor parity."
+      ]
+    },
+    {
+      "example_id": "sensors__surface_distance_shadowhand",
+      "relative_path": "examples/sensors/surface_distance_shadowhand.py",
+      "category": "sensors",
+      "stem": "surface_distance_shadowhand",
+      "sha256_12": "20dd684d3574",
+      "line_count": 182,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Mesh",
+        "URDF"
+      ],
+      "materials": [
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [
+        "SurfaceDistanceProbe"
+      ],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/duck.obj",
+        "urdf/shadow_hand/shadow_hand.urdf"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "interactive_control",
+        "mesh_or_stage_asset",
+        "sensor_model",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "sensor_diagnostic_port",
+      "pychrono_strategy": "Port the physical scene and emit PyChrono-derived proxy sensor diagnostics.",
+      "verification_gate": "static_plus_headless_sensor_gate",
+      "limitations": [
+        "Genesis sensor APIs need PyChrono diagnostic or visualization probes rather than exact sensor parity."
+      ]
+    },
+    {
+      "example_id": "sensors__tactile_franka",
+      "relative_path": "examples/sensors/tactile_franka.py",
+      "category": "sensors",
+      "stem": "tactile_franka",
+      "sha256_12": "bd44320b7bba",
+      "line_count": 333,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os",
+        "typing"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF",
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "ProfilingOptions",
+        "RigidOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [
+        "ContactDepthProbe",
+        "ElastomerTaxel",
+        "KinematicTaxel",
+        "ProximityTaxel"
+      ],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "interactive_control",
+        "mjcf_asset",
+        "mjcf_file_ref",
+        "sensor_model"
+      ],
+      "portability": "partial",
+      "conversion_action": "sensor_diagnostic_port",
+      "pychrono_strategy": "Port the physical scene and emit PyChrono-derived proxy sensor diagnostics.",
+      "verification_gate": "static_plus_headless_sensor_gate",
+      "limitations": [
+        "Genesis sensor APIs need PyChrono diagnostic or visualization probes rather than exact sensor parity."
+      ]
+    },
+    {
+      "example_id": "sensors__tactile_sandbox",
+      "relative_path": "examples/sensors/tactile_sandbox.py",
+      "category": "sensors",
+      "stem": "tactile_sandbox",
+      "sha256_12": "15e3fae55b33",
+      "line_count": 426,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os",
+        "tempfile",
+        "torch",
+        "trimesh",
+        "typing"
+      ],
+      "morphs": [
+        "Box",
+        "Mesh",
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "ProfilingOptions",
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [
+        "ContactDepthProbe",
+        "ElastomerTaxel",
+        "KinematicTaxel",
+        "ProximityTaxel"
+      ],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/dragon/dragon.obj",
+        "meshes/duck.obj"
+      ],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env",
+        "interactive_control",
+        "mesh_or_stage_asset",
+        "sensor_model"
+      ],
+      "portability": "partial",
+      "conversion_action": "sensor_diagnostic_port",
+      "pychrono_strategy": "Port the physical scene and emit PyChrono-derived proxy sensor diagnostics.",
+      "verification_gate": "static_plus_headless_sensor_gate",
+      "limitations": [
+        "Genesis sensor APIs need PyChrono diagnostic or visualization probes rather than exact sensor parity."
+      ]
+    },
+    {
+      "example_id": "sensors__temperature_grid",
+      "relative_path": "examples/sensors/temperature_grid.py",
+      "category": "sensors",
+      "stem": "temperature_grid",
+      "sha256_12": "5a9d806d49a4",
+      "line_count": 253,
+      "imports": [
+        "argparse",
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Cylinder",
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "ProfilingOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [
+        "TemperatureGrid",
+        "TemperatureProperties"
+      ],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "gpu_or_multi_env",
+        "interactive_control",
+        "sensor_model"
+      ],
+      "portability": "partial",
+      "conversion_action": "sensor_diagnostic_port",
+      "pychrono_strategy": "Port the physical scene and emit PyChrono-derived proxy sensor diagnostics.",
+      "verification_gate": "static_plus_headless_sensor_gate",
+      "limitations": [
+        "Genesis sensor APIs need PyChrono diagnostic or visualization probes rather than exact sensor parity."
+      ]
+    },
+    {
+      "example_id": "smoke",
+      "relative_path": "examples/smoke.py",
+      "category": "root",
+      "stem": "smoke",
+      "sha256_12": "88fa7af1aea2",
+      "line_count": 147,
+      "imports": [
+        "argparse",
+        "cv2",
+        "genesis",
+        "math",
+        "numpy",
+        "os",
+        "pathlib",
+        "quadrants"
+      ],
+      "morphs": [],
+      "materials": [],
+      "options": [
+        "SFOptions",
+        "SimOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "gpu_or_multi_env"
+      ],
+      "portability": "review",
+      "conversion_action": "manual_source_card_first",
+      "pychrono_strategy": "Write a source card, then decide between exact PyChrono dynamics, semantic surrogate, or metadata-only record.",
+      "verification_gate": "static_catalog_gate",
+      "limitations": [
+        "Needs manual review because the API pattern is not covered by the current rule set."
+      ]
+    },
+    {
+      "example_id": "speed_benchmark__anymal_c",
+      "relative_path": "examples/speed_benchmark/anymal_c.py",
+      "category": "speed_benchmark",
+      "stem": "anymal_c",
+      "sha256_12": "2737cfb820ad",
+      "line_count": 54,
+      "imports": [
+        "genesis",
+        "numpy"
+      ],
+      "morphs": [
+        "Plane",
+        "URDF"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/anymal_c/urdf/anymal_c.urdf"
+      ],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "direct_or_partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Import URDF via pychrono.parsers where possible, otherwise reproduce the articulated robot with PyChrono primitives.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "Use ChParserURDF when runtime libraries are available; keep a manual semantic fallback."
+      ]
+    },
+    {
+      "example_id": "speed_benchmark__franka",
+      "relative_path": "examples/speed_benchmark/franka.py",
+      "category": "speed_benchmark",
+      "stem": "franka",
+      "sha256_12": "37985842d7c5",
+      "line_count": 46,
+      "imports": [
+        "genesis",
+        "torch"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "speed_benchmark__timers",
+      "relative_path": "examples/speed_benchmark/timers.py",
+      "category": "speed_benchmark",
+      "stem": "timers",
+      "sha256_12": "b378104afe79",
+      "line_count": 100,
+      "imports": [
+        "argparse",
+        "contextlib",
+        "genesis",
+        "os",
+        "plotext",
+        "torch"
+      ],
+      "morphs": [
+        "Plane",
+        "URDF"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "SimOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/go2/urdf/go2.urdf"
+      ],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "direct_or_partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Import URDF via pychrono.parsers where possible, otherwise reproduce the articulated robot with PyChrono primitives.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "Use ChParserURDF when runtime libraries are available; keep a manual semantic fallback."
+      ]
+    },
+    {
+      "example_id": "tutorials__IK_motion_planning_grasp",
+      "relative_path": "examples/tutorials/IK_motion_planning_grasp.py",
+      "category": "tutorials",
+      "stem": "IK_motion_planning_grasp",
+      "sha256_12": "87408e4ecf43",
+      "line_count": 110,
+      "imports": [
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "tutorials__advanced_IK_multilink",
+      "relative_path": "examples/tutorials/advanced_IK_multilink.py",
+      "category": "tutorials",
+      "stem": "advanced_IK_multilink",
+      "sha256_12": "8f89a2d53116",
+      "line_count": 79,
+      "imports": [
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "tutorials__advanced_hybrid_robot",
+      "relative_path": "examples/tutorials/advanced_hybrid_robot.py",
+      "category": "tutorials",
+      "stem": "advanced_hybrid_robot",
+      "sha256_12": "58c3307c3953",
+      "line_count": 88,
+      "imports": [
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Plane",
+        "Sphere",
+        "URDF"
+      ],
+      "materials": [
+        "gs.materials.Hybrid",
+        "gs.materials.MPM.Muscle",
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "MPMOptions",
+        "RigidOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/simple/two_link_arm.urdf"
+      ],
+      "flags": [
+        "soft_fluid_or_deformable",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "tutorials__advanced_muscle",
+      "relative_path": "examples/tutorials/advanced_muscle.py",
+      "category": "tutorials",
+      "stem": "advanced_muscle",
+      "sha256_12": "603268aa4501",
+      "line_count": 79,
+      "imports": [
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [
+        "gs.materials.FEM.Muscle",
+        "gs.materials.MPM.Muscle"
+      ],
+      "options": [
+        "FEMOptions",
+        "MPMOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "batched_envs",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "tutorials__advanced_worm",
+      "relative_path": "examples/tutorials/advanced_worm.py",
+      "category": "tutorials",
+      "stem": "advanced_worm",
+      "sha256_12": "82874b6af4d4",
+      "line_count": 102,
+      "imports": [
+        "genesis",
+        "math",
+        "os",
+        "torch"
+      ],
+      "morphs": [
+        "Mesh",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.FEM.Muscle",
+        "gs.materials.MPM.Muscle",
+        "gs.materials.Rigid"
+      ],
+      "options": [
+        "MPMOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/worm/worm.obj"
+      ],
+      "flags": [
+        "batched_envs",
+        "mesh_or_stage_asset",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "tutorials__batched_IK",
+      "relative_path": "examples/tutorials/batched_IK.py",
+      "category": "tutorials",
+      "stem": "batched_IK",
+      "sha256_12": "ac850ae0c5fb",
+      "line_count": 55,
+      "imports": [
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "batched_envs",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "tutorials__control_your_robot",
+      "relative_path": "examples/tutorials/control_your_robot.py",
+      "category": "tutorials",
+      "stem": "control_your_robot",
+      "sha256_12": "e39105bf71fa",
+      "line_count": 117,
+      "imports": [
+        "genesis",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "tutorials__draw_debug",
+      "relative_path": "examples/tutorials/draw_debug.py",
+      "category": "tutorials",
+      "stem": "draw_debug",
+      "sha256_12": "fe46c5a82b82",
+      "line_count": 75,
+      "imports": [
+        "genesis",
+        "numpy",
+        "os",
+        "time"
+      ],
+      "morphs": [
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    },
+    {
+      "example_id": "tutorials__entity_name",
+      "relative_path": "examples/tutorials/entity_name.py",
+      "category": "tutorials",
+      "stem": "entity_name",
+      "sha256_12": "82a1942367c4",
+      "line_count": 50,
+      "imports": [
+        "argparse",
+        "genesis"
+      ],
+      "morphs": [
+        "Box",
+        "Plane",
+        "Sphere",
+        "URDF"
+      ],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/go2/urdf/go2.urdf"
+      ],
+      "flags": [
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "direct_or_partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Import URDF via pychrono.parsers where possible, otherwise reproduce the articulated robot with PyChrono primitives.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "Use ChParserURDF when runtime libraries are available; keep a manual semantic fallback."
+      ]
+    },
+    {
+      "example_id": "tutorials__hello_genesis",
+      "relative_path": "examples/tutorials/hello_genesis.py",
+      "category": "tutorials",
+      "stem": "hello_genesis",
+      "sha256_12": "5652ca236354",
+      "line_count": 21,
+      "imports": [
+        "genesis"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane",
+        "URDF"
+      ],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "urdf/panda_bullet/panda.urdf",
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "mjcf_asset",
+        "mjcf_file_ref",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "tutorials__interactive_debugging",
+      "relative_path": "examples/tutorials/interactive_debugging.py",
+      "category": "tutorials",
+      "stem": "interactive_debugging",
+      "sha256_12": "6fb75ff94298",
+      "line_count": 19,
+      "imports": [
+        "IPython",
+        "genesis"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "camera_or_rendering",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "tutorials__mpm",
+      "relative_path": "examples/tutorials/mpm.py",
+      "category": "tutorials",
+      "stem": "mpm",
+      "sha256_12": "27e67f333c41",
+      "line_count": 76,
+      "imports": [
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [
+        "gs.materials.MPM.Elastic",
+        "gs.materials.MPM.ElastoPlastic",
+        "gs.materials.MPM.Liquid"
+      ],
+      "options": [
+        "MPMOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "tutorials__parallel_simulation",
+      "relative_path": "examples/tutorials/parallel_simulation.py",
+      "category": "tutorials",
+      "stem": "parallel_simulation",
+      "sha256_12": "3ea5374a1ba4",
+      "line_count": 48,
+      "imports": [
+        "genesis",
+        "torch"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "RigidOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "batched_envs",
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "tutorials__pbd_cloth",
+      "relative_path": "examples/tutorials/pbd_cloth.py",
+      "category": "tutorials",
+      "stem": "pbd_cloth",
+      "sha256_12": "69bb4c7e6e21",
+      "line_count": 67,
+      "imports": [
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Mesh",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.PBD.Cloth"
+      ],
+      "options": [
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [
+        "meshes/cloth.obj"
+      ],
+      "flags": [
+        "mesh_or_stage_asset",
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "tutorials__position_control_comparison",
+      "relative_path": "examples/tutorials/position_control_comparison.py",
+      "category": "tutorials",
+      "stem": "position_control_comparison",
+      "sha256_12": "13006b37acde",
+      "line_count": 129,
+      "imports": [
+        "argparse",
+        "genesis",
+        "math",
+        "matplotlib"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "SimOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "gpu_or_multi_env",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "tutorials__selecting_rendered_envs",
+      "relative_path": "examples/tutorials/selecting_rendered_envs.py",
+      "category": "tutorials",
+      "stem": "selecting_rendered_envs",
+      "sha256_12": "fbc5cc1014af",
+      "line_count": 33,
+      "imports": [
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "batched_envs",
+        "camera_or_rendering",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "tutorials__sph_liquid",
+      "relative_path": "examples/tutorials/sph_liquid.py",
+      "category": "tutorials",
+      "stem": "sph_liquid",
+      "sha256_12": "03fccf00b7a5",
+      "line_count": 55,
+      "imports": [
+        "genesis",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Plane"
+      ],
+      "materials": [
+        "gs.materials.SPH.Liquid"
+      ],
+      "options": [
+        "SPHOptions",
+        "SimOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [
+        "Default"
+      ],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "soft_fluid_or_deformable"
+      ],
+      "portability": "surrogate",
+      "conversion_action": "semantic_surrogate_port",
+      "pychrono_strategy": "Create a PyChrono surrogate with rigid particles, FEA markers, or contact proxies; preserve scene intent and diagnostics.",
+      "verification_gate": "static_plus_headless_surrogate_gate",
+      "limitations": [
+        "Genesis soft/fluid/deformable solver semantics are not directly equivalent to core PyChrono rigid-body examples."
+      ]
+    },
+    {
+      "example_id": "tutorials__visualization",
+      "relative_path": "examples/tutorials/visualization.py",
+      "category": "tutorials",
+      "stem": "visualization",
+      "sha256_12": "5e2419ea75d4",
+      "line_count": 58,
+      "imports": [
+        "genesis",
+        "math",
+        "os"
+      ],
+      "morphs": [
+        "MJCF",
+        "Plane"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [
+        "Rasterizer",
+        "RayTracer"
+      ],
+      "file_refs": [
+        "xml/franka_emika_panda/panda.xml"
+      ],
+      "flags": [
+        "camera_or_rendering",
+        "mjcf_asset",
+        "mjcf_file_ref"
+      ],
+      "portability": "partial",
+      "conversion_action": "mjcf_semantic_robot_port",
+      "pychrono_strategy": "Recreate the referenced robot or rigid scene with PyChrono bodies, joints, motors, and contact diagnostics.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "PyChrono does not provide a direct MJCF scene loader in this environment; use semantic robot/rigid port."
+      ]
+    },
+    {
+      "example_id": "usd__import_stage",
+      "relative_path": "examples/usd/import_stage.py",
+      "category": "usd",
+      "stem": "import_stage",
+      "sha256_12": "27e342a29f08",
+      "line_count": 90,
+      "imports": [
+        "argparse",
+        "genesis",
+        "huggingface_hub",
+        "numpy",
+        "os"
+      ],
+      "morphs": [
+        "Plane",
+        "USD"
+      ],
+      "materials": [],
+      "options": [
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "mesh_or_stage_asset"
+      ],
+      "portability": "review",
+      "conversion_action": "manual_source_card_first",
+      "pychrono_strategy": "Write a source card, then decide between exact PyChrono dynamics, semantic surrogate, or metadata-only record.",
+      "verification_gate": "static_catalog_gate",
+      "limitations": [
+        "Needs manual review because the API pattern is not covered by the current rule set."
+      ]
+    },
+    {
+      "example_id": "viewer_plugin__mesh_point_selector",
+      "relative_path": "examples/viewer_plugin/mesh_point_selector.py",
+      "category": "viewer_plugin",
+      "stem": "mesh_point_selector",
+      "sha256_12": "39a263b1036a",
+      "line_count": 290,
+      "imports": [
+        "csv",
+        "genesis",
+        "numpy",
+        "os",
+        "typing",
+        "typing_extensions"
+      ],
+      "morphs": [
+        "URDF"
+      ],
+      "materials": [],
+      "options": [
+        "ProfilingOptions",
+        "SimOptions",
+        "ViewerOptions",
+        "VisOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [
+        "selected_points.csv",
+        "urdf/shadow_hand/shadow_hand.urdf"
+      ],
+      "flags": [
+        "camera_or_rendering",
+        "gpu_or_multi_env",
+        "interactive_control",
+        "urdf_asset",
+        "urdf_file_ref"
+      ],
+      "portability": "direct_or_partial",
+      "conversion_action": "urdf_import_or_semantic_port",
+      "pychrono_strategy": "Import URDF via pychrono.parsers where possible, otherwise reproduce the articulated robot with PyChrono primitives.",
+      "verification_gate": "static_plus_headless_robot_gate",
+      "limitations": [
+        "Use ChParserURDF when runtime libraries are available; keep a manual semantic fallback."
+      ]
+    },
+    {
+      "example_id": "viewer_plugin__mouse_interaction",
+      "relative_path": "examples/viewer_plugin/mouse_interaction.py",
+      "category": "viewer_plugin",
+      "stem": "mouse_interaction",
+      "sha256_12": "bd24276debd3",
+      "line_count": 77,
+      "imports": [
+        "argparse",
+        "genesis",
+        "math",
+        "os"
+      ],
+      "morphs": [
+        "Box",
+        "Plane",
+        "Sphere"
+      ],
+      "materials": [],
+      "options": [
+        "ProfilingOptions",
+        "ViewerOptions"
+      ],
+      "sensors": [],
+      "surfaces": [],
+      "renderers": [],
+      "file_refs": [],
+      "flags": [
+        "batched_envs",
+        "interactive_control"
+      ],
+      "portability": "direct",
+      "conversion_action": "rigid_contact_dynamics_port",
+      "pychrono_strategy": "Translate Genesis primitive rigid bodies, gravity, contact, joints, and forces into PyChrono NSC dynamics.",
+      "verification_gate": "static_plus_headless_contact_gate",
+      "limitations": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "domains": {
+    "distance_constraint_mass": 1,
+    "free_mass_point_constant_velocity": 1,
+    "linear_tsda_spring_mass": 1,
+    "mass_proportional_gravity_load": 1,
+    "planar_mass_point_2d": 1,
+    "planar_rigid_body_2d": 1,
+    "prismatic_linear_spring_damper": 1,
+    "prismatic_mass_1d": 1,
+    "revolute_z_torque": 1,
+    "shaft_rotational_mass_1d": 1
+  },
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "families": {
+    "nl2code": 10
+  },
+  "missing_code": 0,
+  "missing_duration": [],
+  "missing_no_vis": [],
+  "missing_step": [],
+  "missing_think": 0,
+  "prompt_strengths": {
+    "precise": 10
+  },
+  "records": 10,
+  "source_files": [
+    "pychrono_demos/ports/mini_spring_damper.py",
+    "pychrono_demos/ports/mini_distance_constraint.py",
+    "pychrono_demos/ports/mini_revolute_z.py",
+    "pychrono_demos/ports/mini_mass_point.py",
+    "pychrono_demos/ports/mini_mass_1d.py",
+    "pychrono_demos/ports/mini_rotational_mass_1d.py",
+    "pychrono_demos/ports/mini_load_mass_proportional.py",
+    "pychrono_demos/ports/mini_mass_point_2d.py",
+    "pychrono_demos/ports/mini_rigid_body_2d.py",
+    "pychrono_demos/ports/mini_linear_spring_damper.py"
+  ],
+  "task_family": "nl2code"
+}

@@ -1,0 +1,299 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "constraint_mentions": 277,
+    "cylindrical_mentions": 159,
+    "diagnostic_mentions": 336,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 9,
+    "manual_batch_records": 7,
+    "motor_mentions": 169,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch083.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "shaft_mentions": 474,
+    "template_residue_mentions": 0,
+    "universal_mentions": 284,
+    "visualization_mentions": 335,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "constraint_mentions": 277,
+    "cylindrical_mentions": 159,
+    "diagnostic_mentions": 336,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 9,
+    "manual_batch_records": 7,
+    "motor_mentions": 169,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch083.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "shaft_mentions": 474,
+    "template_residue_mentions": 0,
+    "universal_mentions": 284,
+    "visualization_mentions": 335,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "dc820341fe6b6394086a0495b92abe4f0a09edcd",
+      "assistant_hash_before": "0c6ff83cc0d004cfc80c433a6f61480d89b4944c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono body/link universal-joint content",
+          "uses the local ujoint.py structure: ChSystemNSC, zero gravity, ChBody ground and shaft bodies, ChLinkMotorRotationAngle, ChFunctionRamp, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeBox, ChVisualShapeCylinder, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves half length, bend angle, motor frame, output support frame, universal joint frame, body mass/inertia, ramp rate, and step size",
+          "keeps visualization tied to the mechanism: support cylinders, shaft boxes, colored cross cylinders, viewer camera, logo, skybox, and lights",
+          "checks motor angle, local angular velocities, speed delta, universal constraint count, universal residual, cylindrical residual, maximum residuals, link types, and ramp rate",
+          "removes unrelated scalar-shaft API language, torque-equation language, trajectory-tracking residue, placeholder motor sketch, old provenance, stale domain bucket, and generic graph wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000083_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "e4f3102f3dfba6f621d0c5051b85a8474dbcb6b3",
+      "assistant_hash_before": "c5fb9c091c93148075d895ba8413d7ae8ae3b381",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono body/link universal-joint content",
+          "uses the local ujoint.py structure: ChSystemNSC, zero gravity, ChBody ground and shaft bodies, ChLinkMotorRotationAngle, ChFunctionRamp, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeBox, ChVisualShapeCylinder, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves half length, bend angle, motor frame, output support frame, universal joint frame, body mass/inertia, ramp rate, and step size",
+          "keeps visualization tied to the mechanism: support cylinders, shaft boxes, colored cross cylinders, viewer camera, logo, skybox, and lights",
+          "checks motor angle, local angular velocities, speed delta, universal constraint count, universal residual, cylindrical residual, maximum residuals, link types, and ramp rate",
+          "removes unrelated scalar-shaft API language, torque-equation language, trajectory-tracking residue, placeholder motor sketch, old provenance, stale domain bucket, and generic graph wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000083_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "6b7a1b427a8279448e90daa394b90d3635b036ae",
+      "assistant_hash_before": "59283592645ab5d7842568091730dd41dfd08647",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono body/link universal-joint content",
+          "uses the local ujoint.py structure: ChSystemNSC, zero gravity, ChBody ground and shaft bodies, ChLinkMotorRotationAngle, ChFunctionRamp, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeBox, ChVisualShapeCylinder, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves half length, bend angle, motor frame, output support frame, universal joint frame, body mass/inertia, ramp rate, and step size",
+          "keeps visualization tied to the mechanism: support cylinders, shaft boxes, colored cross cylinders, viewer camera, logo, skybox, and lights",
+          "checks motor angle, local angular velocities, speed delta, universal constraint count, universal residual, cylindrical residual, maximum residuals, link types, and ramp rate",
+          "removes unrelated scalar-shaft API language, torque-equation language, trajectory-tracking residue, placeholder motor sketch, old provenance, stale domain bucket, and generic graph wording",
+          "includes a runnable PyChrono universal-joint usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000083_03_nl2api_weak",
+      "python_hashes_after": [
+        "15b311dc598fe42db682b9a49262f7e9340bc4a5"
+      ],
+      "python_hashes_before": [
+        "5cb663cf8e66c51ff64712e78f9e4aa17d9247f9"
+      ]
+    },
+    {
+      "assistant_hash_after": "08e1384f0b00534adbbba8157dc0005546a2095b",
+      "assistant_hash_before": "12881e7dc47c4ad50057a97ffd2614a9ef46c831",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono body/link universal-joint content",
+          "uses the local ujoint.py structure: ChSystemNSC, zero gravity, ChBody ground and shaft bodies, ChLinkMotorRotationAngle, ChFunctionRamp, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeBox, ChVisualShapeCylinder, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves half length, bend angle, motor frame, output support frame, universal joint frame, body mass/inertia, ramp rate, and step size",
+          "keeps visualization tied to the mechanism: support cylinders, shaft boxes, colored cross cylinders, viewer camera, logo, skybox, and lights",
+          "checks motor angle, local angular velocities, speed delta, universal constraint count, universal residual, cylindrical residual, maximum residuals, link types, and ramp rate",
+          "removes unrelated scalar-shaft API language, torque-equation language, trajectory-tracking residue, placeholder motor sketch, old provenance, stale domain bucket, and generic graph wording",
+          "includes a runnable PyChrono universal-joint usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000083_04_nl2api_precise",
+      "python_hashes_after": [
+        "15b311dc598fe42db682b9a49262f7e9340bc4a5"
+      ],
+      "python_hashes_before": [
+        "5cb663cf8e66c51ff64712e78f9e4aa17d9247f9"
+      ]
+    },
+    {
+      "assistant_hash_after": "e5a512b9f543120ea69ccd24335a9117238b7d74",
+      "assistant_hash_before": "244ac58220536559ced2ff66f3f24c10689a5881",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono body/link universal-joint content",
+          "uses the local ujoint.py structure: ChSystemNSC, zero gravity, ChBody ground and shaft bodies, ChLinkMotorRotationAngle, ChFunctionRamp, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeBox, ChVisualShapeCylinder, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves half length, bend angle, motor frame, output support frame, universal joint frame, body mass/inertia, ramp rate, and step size",
+          "keeps visualization tied to the mechanism: support cylinders, shaft boxes, colored cross cylinders, viewer camera, logo, skybox, and lights",
+          "checks motor angle, local angular velocities, speed delta, universal constraint count, universal residual, cylindrical residual, maximum residuals, link types, and ramp rate",
+          "removes unrelated scalar-shaft API language, torque-equation language, trajectory-tracking residue, placeholder motor sketch, old provenance, stale domain bucket, and generic graph wording",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000083_05_nl2code_weak",
+      "python_hashes_after": [
+        "858999d59e6c4f83f8581a229763918d5e4f1413"
+      ],
+      "python_hashes_before": [
+        "858999d59e6c4f83f8581a229763918d5e4f1413"
+      ]
+    },
+    {
+      "assistant_hash_after": "9f84e0c920cf3b57fa05bbd2a30368b62defdb37",
+      "assistant_hash_before": "0c1f91bb9ff1e33f1451deaba5635aa30e497f4a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono body/link universal-joint content",
+          "uses the local ujoint.py structure: ChSystemNSC, zero gravity, ChBody ground and shaft bodies, ChLinkMotorRotationAngle, ChFunctionRamp, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeBox, ChVisualShapeCylinder, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves half length, bend angle, motor frame, output support frame, universal joint frame, body mass/inertia, ramp rate, and step size",
+          "keeps visualization tied to the mechanism: support cylinders, shaft boxes, colored cross cylinders, viewer camera, logo, skybox, and lights",
+          "checks motor angle, local angular velocities, speed delta, universal constraint count, universal residual, cylindrical residual, maximum residuals, link types, and ramp rate",
+          "removes unrelated scalar-shaft API language, torque-equation language, trajectory-tracking residue, placeholder motor sketch, old provenance, stale domain bucket, and generic graph wording",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000083_06_nl2code_precise",
+      "python_hashes_after": [
+        "ef49eeb5ee0c7d8cfd180162e8c0626449d70826"
+      ],
+      "python_hashes_before": [
+        "ef49eeb5ee0c7d8cfd180162e8c0626449d70826"
+      ]
+    },
+    {
+      "assistant_hash_after": "a6f49c9be595203b5b7f6668a1eb6ce73713e6aa",
+      "assistant_hash_before": "f208d153a65cf8b689c64987e28262c8146281be",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono body/link universal-joint content",
+          "uses the local ujoint.py structure: ChSystemNSC, zero gravity, ChBody ground and shaft bodies, ChLinkMotorRotationAngle, ChFunctionRamp, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeBox, ChVisualShapeCylinder, ChVisualSystemIrrlicht, logo, skybox, camera, and lights",
+          "preserves half length, bend angle, motor frame, output support frame, universal joint frame, body mass/inertia, ramp rate, and step size",
+          "keeps visualization tied to the mechanism: support cylinders, shaft boxes, colored cross cylinders, viewer camera, logo, skybox, and lights",
+          "checks motor angle, local angular velocities, speed delta, universal constraint count, universal residual, cylindrical residual, maximum residuals, link types, and ramp rate",
+          "removes unrelated scalar-shaft API language, torque-equation language, trajectory-tracking residue, placeholder motor sketch, old provenance, stale domain bucket, and generic graph wording",
+          "focuses the repair on real ChLinkUniversal, ChLinkMotorRotationAngle, ChLinkLockCylindrical, visualization, and no-vis residual diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000083_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000083_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000083_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000083_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000083_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000083_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000083_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000083_07_repair_mixed"
+  ]
+}

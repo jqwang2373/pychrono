@@ -1,0 +1,206 @@
+{
+  "batch": "batch417_lie_group_two_body_mbs",
+  "broad": {
+    "api_mentions": 169,
+    "changed_records": 7,
+    "constant_mentions": 306,
+    "cue_mentions": 565,
+    "diagnostic_mentions": 395,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "lie_mentions": 821,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000437_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000437_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch417.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 94,
+    "visual_mentions": 430,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/lie_group_two_body_mbs_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch416.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch416.jsonl",
+  "mix": {
+    "api_mentions": 169,
+    "changed_records": 7,
+    "constant_mentions": 306,
+    "cue_mentions": 565,
+    "diagnostic_mentions": 395,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "lie_mentions": 821,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000437_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000437_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch417.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 94,
+    "visual_mentions": 430,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_mbs_test.py",
+          "two-body constants, spring length/force relation, rigid bodies, endpoints, connector, coil spring, and gravity cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000437_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_mbs_test.py",
+          "two-body constants, spring length/force relation, rigid bodies, endpoints, connector, coil spring, and gravity cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000437_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_mbs_test.py",
+          "two-body constants, spring length/force relation, rigid bodies, endpoints, connector, coil spring, and gravity cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000437_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "550c3f1acb41e9b4c2a03d5170782d588f8aed8f21ae809778dbaebd5bdae650"
+      ],
+      "python_hashes_before": [
+        "b0c9fceb1fe6277a068851eebc3ba7d962c6a41aeff9d1d1eda10fa950892a00"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_mbs_test.py",
+          "two-body constants, spring length/force relation, rigid bodies, endpoints, connector, coil spring, and gravity cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000437_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "073a3cc0e495d6be2f58167f8c60460d54dec8a3f9512e288e8f707afa743436"
+      ],
+      "python_hashes_before": [
+        "b0c9fceb1fe6277a068851eebc3ba7d962c6a41aeff9d1d1eda10fa950892a00"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_mbs_test.py",
+          "two-body constants, spring length/force relation, rigid bodies, endpoints, connector, coil spring, and gravity cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000437_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7751cbb4e930a09b69d759921279bf5ad628fefef1d82843ac9718e91044608f"
+      ],
+      "python_hashes_before": [
+        "67ecffd36dcfecdfcdd5a8a0d64d73cc00eb21af36ba7fce6f1b761157991de9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_mbs_test.py",
+          "two-body constants, spring length/force relation, rigid bodies, endpoints, connector, coil spring, and gravity cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000437_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "7016d7947f81398a66d4453798616306ff26885fc7e5042b84ba7cf0d03d78a1"
+      ],
+      "python_hashes_before": [
+        "3df9c96b93e319b271582988842464a1e20a47e15d1fd0dd885fc3654070e447"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_mbs_test.py",
+          "two-body constants, spring length/force relation, rigid bodies, endpoints, connector, coil spring, and gravity cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000437_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/lie_group_two_body_mbs_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

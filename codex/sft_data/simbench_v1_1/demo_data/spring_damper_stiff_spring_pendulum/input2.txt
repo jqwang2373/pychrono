@@ -1,0 +1,1 @@
+Build a PyChrono spring pendulum under gravity 9.81 m/s^2 with a visible 2.5 kg bob attached to a fixed anchor by `ChLinkTSDA`. Use rest length 0.8 m, spring coefficient 4000 N/m, damping 200 Ns/m, and render the compliant element with `ChVisualShapeSpring` as a coil. Support `--no-vis --duration --step` and print spring length, stretch, spring force, bob position, and speed.

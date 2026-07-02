@@ -1,0 +1,1 @@
+Create a zero-gravity PyChrono prismatic slider: a visible box constrained along x by `ChLinkLockPrismatic`, attached to ground by a `ChLinkTSDA` with k=2000 N/m and c=20 Ns/m, rendered with `ChVisualShapeSpring`, and pulled by a 1 N x load. Support `--no-vis --duration --step` and print x, vx, spring length, spring force, static_x=F/k, body count, and link count.

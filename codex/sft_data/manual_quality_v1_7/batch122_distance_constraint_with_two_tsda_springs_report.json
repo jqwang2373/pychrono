@@ -1,0 +1,293 @@
+{
+  "batch": "batch122_distance_constraint_with_two_tsda_springs",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 161,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000122_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000122_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch122.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_distance_mentions": 181,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 172,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch121.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch121.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 161,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000122_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000122_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch122.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_distance_mentions": 181,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 172,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "76ffd49eed974c530b9bf30dac1beb5c9ba19396",
+      "assistant_hash_before": "f9dc64e9b72e231718d676f47086f0cccec6c43d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono three-anchor mass with one exact distance constraint and two TSDA springs",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkDistance, ChLinkTSDA, ChVisualShapeSpring, ChForce, and ChVisualSystemIrrlicht correctly",
+          "models one hard distance constraint plus two elastic spring-dampers rather than three decorative rods or three unconstrained springs",
+          "renders each TSDA as a coil spring and keeps anchors plus mass visible",
+          "checks position, velocity, distance, imposed distance, distance error, max distance error, spring lengths, spring forces, max spring force, applied force, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic spring-chain wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000122_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "2993a3c13c6bc5fa20039d6e35c51a5c38a1132d",
+      "assistant_hash_before": "ffe8ad59a8306d551c67474a3bbc2d02ba63bbd8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono three-anchor mass with one exact distance constraint and two TSDA springs",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkDistance, ChLinkTSDA, ChVisualShapeSpring, ChForce, and ChVisualSystemIrrlicht correctly",
+          "models one hard distance constraint plus two elastic spring-dampers rather than three decorative rods or three unconstrained springs",
+          "renders each TSDA as a coil spring and keeps anchors plus mass visible",
+          "checks position, velocity, distance, imposed distance, distance error, max distance error, spring lengths, spring forces, max spring force, applied force, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic spring-chain wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000122_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "ca8b50deeccaabad6bd73f95b7d5b60c52094b09",
+      "assistant_hash_before": "e057a5dcf82bc638d2f753846f0d792dbe681d14",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono three-anchor mass with one exact distance constraint and two TSDA springs",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkDistance, ChLinkTSDA, ChVisualShapeSpring, ChForce, and ChVisualSystemIrrlicht correctly",
+          "models one hard distance constraint plus two elastic spring-dampers rather than three decorative rods or three unconstrained springs",
+          "renders each TSDA as a coil spring and keeps anchors plus mass visible",
+          "checks position, velocity, distance, imposed distance, distance error, max distance error, spring lengths, spring forces, max spring force, applied force, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic spring-chain wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000122_03_nl2api_weak",
+      "python_hashes_after": [
+        "6baf83649d102c598984e28cc9a8e66220d53bd0"
+      ],
+      "python_hashes_before": [
+        "3dc60ed9cc45039a8256f121f2d04e46848ec022"
+      ]
+    },
+    {
+      "assistant_hash_after": "e275cbb00c72236126e728d4a1bdd7e8d34cb6f7",
+      "assistant_hash_before": "345872cb14fa76113f979f2a2f16c6c6d59f00fc",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono three-anchor mass with one exact distance constraint and two TSDA springs",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkDistance, ChLinkTSDA, ChVisualShapeSpring, ChForce, and ChVisualSystemIrrlicht correctly",
+          "models one hard distance constraint plus two elastic spring-dampers rather than three decorative rods or three unconstrained springs",
+          "renders each TSDA as a coil spring and keeps anchors plus mass visible",
+          "checks position, velocity, distance, imposed distance, distance error, max distance error, spring lengths, spring forces, max spring force, applied force, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic spring-chain wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000122_04_nl2api_precise",
+      "python_hashes_after": [
+        "6baf83649d102c598984e28cc9a8e66220d53bd0"
+      ],
+      "python_hashes_before": [
+        "3dc60ed9cc45039a8256f121f2d04e46848ec022"
+      ]
+    },
+    {
+      "assistant_hash_after": "41c2234ec4a4003ab53d4c354244ce2d640f1f87",
+      "assistant_hash_before": "0d988cf02cf59687fe2a5c473db074d12707d066",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono three-anchor mass with one exact distance constraint and two TSDA springs",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkDistance, ChLinkTSDA, ChVisualShapeSpring, ChForce, and ChVisualSystemIrrlicht correctly",
+          "models one hard distance constraint plus two elastic spring-dampers rather than three decorative rods or three unconstrained springs",
+          "renders each TSDA as a coil spring and keeps anchors plus mass visible",
+          "checks position, velocity, distance, imposed distance, distance error, max distance error, spring lengths, spring forces, max spring force, applied force, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic spring-chain wording, and placeholder NL2API sketches",
+          "the runnable code exposes both constraint-error and TSDA-force diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000122_05_nl2code_weak",
+      "python_hashes_after": [
+        "e756edd92842711eb0ed3c64747ddafbd9ad6722"
+      ],
+      "python_hashes_before": [
+        "5e8e70766e5eedc15ccade64ea237f1bea5f8734"
+      ]
+    },
+    {
+      "assistant_hash_after": "95a6acd1bb5e4b3b977975e1d75012303c1a63f4",
+      "assistant_hash_before": "7b5863b99657ab1c3a0983e042f7875376c18376",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono three-anchor mass with one exact distance constraint and two TSDA springs",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkDistance, ChLinkTSDA, ChVisualShapeSpring, ChForce, and ChVisualSystemIrrlicht correctly",
+          "models one hard distance constraint plus two elastic spring-dampers rather than three decorative rods or three unconstrained springs",
+          "renders each TSDA as a coil spring and keeps anchors plus mass visible",
+          "checks position, velocity, distance, imposed distance, distance error, max distance error, spring lengths, spring forces, max spring force, applied force, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic spring-chain wording, and placeholder NL2API sketches",
+          "the runnable code exposes both constraint-error and TSDA-force diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000122_06_nl2code_precise",
+      "python_hashes_after": [
+        "e167449e3b744a94ea751db6473108fb78949f69"
+      ],
+      "python_hashes_before": [
+        "3cacf2516dad37d97c7c3a483725928dd1fcde4a"
+      ]
+    },
+    {
+      "assistant_hash_after": "74b872ec83ff75162d21bdcf51d5f8dfd91b21d2",
+      "assistant_hash_before": "8d2dfde561a9c0d2cfc5d29056f4ebd127822827",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono three-anchor mass with one exact distance constraint and two TSDA springs",
+          "uses ChSystemNSC, ChBodyEasySphere, ChLinkDistance, ChLinkTSDA, ChVisualShapeSpring, ChForce, and ChVisualSystemIrrlicht correctly",
+          "models one hard distance constraint plus two elastic spring-dampers rather than three decorative rods or three unconstrained springs",
+          "renders each TSDA as a coil spring and keeps anchors plus mass visible",
+          "checks position, velocity, distance, imposed distance, distance error, max distance error, spring lengths, spring forces, max spring force, applied force, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic spring-chain wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000122_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

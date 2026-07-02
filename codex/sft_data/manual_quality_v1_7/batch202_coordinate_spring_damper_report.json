@@ -1,0 +1,204 @@
+{
+  "batch": "batch202_coordinate_spring_damper",
+  "broad": {
+    "analytic_mentions": 104,
+    "changed_records": 7,
+    "diagnostic_mentions": 143,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000202_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000202_06_nl2code_precise"
+    ],
+    "oscillator_mentions": 124,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch202.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 256,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 122,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/coordinate_spring_damper_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch201.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch201.jsonl",
+  "mix": {
+    "analytic_mentions": 104,
+    "changed_records": 7,
+    "diagnostic_mentions": 143,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000202_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000202_06_nl2code_precise"
+    ],
+    "oscillator_mentions": 124,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch202.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 256,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 122,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper.py",
+          "coordinate spring-damper constants, prismatic guide, TSDA coil, constant force, and analytic reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic-error, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000202_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper.py",
+          "coordinate spring-damper constants, prismatic guide, TSDA coil, constant force, and analytic reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic-error, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000202_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper.py",
+          "coordinate spring-damper constants, prismatic guide, TSDA coil, constant force, and analytic reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic-error, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000202_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "021ba8c1e97987ba1053dff5d4c668a79b09128f7523431bb314b9595edc81a8"
+      ],
+      "python_hashes_before": [
+        "46f0dec5052f5beebdbf8b765c96d1eac8b9487ca9a8c390c5597712705de5b5"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper.py",
+          "coordinate spring-damper constants, prismatic guide, TSDA coil, constant force, and analytic reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic-error, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000202_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e142b9011fd055def8e5210df03c6713f26caa2118aa56cb0b2b0b16a3cd3d01"
+      ],
+      "python_hashes_before": [
+        "46f0dec5052f5beebdbf8b765c96d1eac8b9487ca9a8c390c5597712705de5b5"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper.py",
+          "coordinate spring-damper constants, prismatic guide, TSDA coil, constant force, and analytic reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic-error, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000202_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c54166fd2802dde5452c565359ac4d3558fb419736d2e15c2bdfba76d1663457"
+      ],
+      "python_hashes_before": [
+        "fc8d15edb243475dd9e42f291df3577a94368706d0df3cd357205c6c91e0fd90"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper.py",
+          "coordinate spring-damper constants, prismatic guide, TSDA coil, constant force, and analytic reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic-error, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000202_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "43d09a28795c2592fd643dc242e9ab72a37ef41a86e987c60cea64b61c297908"
+      ],
+      "python_hashes_before": [
+        "422d3e7667112afefcb34454dd8617b8918b5f49078f1fc5051fb3c7c3aa46b4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/coordinate_spring_damper.py",
+          "coordinate spring-damper constants, prismatic guide, TSDA coil, constant force, and analytic reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "analytic-error, spring-force, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000202_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/coordinate_spring_damper_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

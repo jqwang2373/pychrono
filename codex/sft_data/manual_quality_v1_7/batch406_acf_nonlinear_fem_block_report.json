@@ -1,0 +1,206 @@
+{
+  "batch": "batch406_acf_nonlinear_fem_block",
+  "broad": {
+    "api_mentions": 191,
+    "changed_records": 7,
+    "constant_mentions": 891,
+    "cue_mentions": 91,
+    "diagnostic_mentions": 775,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "fem_mentions": 546,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000426_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000426_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch406.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 108,
+    "visual_mentions": 794,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/acf_nonlinear_fem_block_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch405.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch405.jsonl",
+  "mix": {
+    "api_mentions": 191,
+    "changed_records": 7,
+    "constant_mentions": 891,
+    "cue_mentions": 91,
+    "diagnostic_mentions": 775,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "fem_mentions": 546,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000426_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000426_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch406.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 108,
+    "visual_mentions": 794,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acf_test.py",
+          "ACF constants, left clamp, 117 visible nodes, tip relation, warped centerline, distributed load arrows, and tip sensor preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, wy, wz, meshOrder, force, spectralRadius, visibleNodes, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000426_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acf_test.py",
+          "ACF constants, left clamp, 117 visible nodes, tip relation, warped centerline, distributed load arrows, and tip sensor preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, wy, wz, meshOrder, force, spectralRadius, visibleNodes, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000426_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acf_test.py",
+          "ACF constants, left clamp, 117 visible nodes, tip relation, warped centerline, distributed load arrows, and tip sensor preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, wy, wz, meshOrder, force, spectralRadius, visibleNodes, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000426_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "3a192fb19818428486d0bd43a8a96ff005c159914e5a1b14c3a24ed2747477c4"
+      ],
+      "python_hashes_before": [
+        "4364e4887ae7543d4c69ad9b26f5dbbc8d7d104322a31369122e749840e1b506"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acf_test.py",
+          "ACF constants, left clamp, 117 visible nodes, tip relation, warped centerline, distributed load arrows, and tip sensor preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, wy, wz, meshOrder, force, spectralRadius, visibleNodes, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000426_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4b478ed543840ed91c89238c043bc0f63a051bd3989b389026f3d9bc08ca7475"
+      ],
+      "python_hashes_before": [
+        "4364e4887ae7543d4c69ad9b26f5dbbc8d7d104322a31369122e749840e1b506"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acf_test.py",
+          "ACF constants, left clamp, 117 visible nodes, tip relation, warped centerline, distributed load arrows, and tip sensor preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, wy, wz, meshOrder, force, spectralRadius, visibleNodes, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000426_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ba025d649158b06f5b6c507e9a9ed2a2bcb7f465ba6488c15343651708a68612"
+      ],
+      "python_hashes_before": [
+        "0e36a0330c26c0414837b6edfb6d7e66fbf717c78578967d18b4936ff45f4907"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acf_test.py",
+          "ACF constants, left clamp, 117 visible nodes, tip relation, warped centerline, distributed load arrows, and tip sensor preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, wy, wz, meshOrder, force, spectralRadius, visibleNodes, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000426_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3559c11699bd4518c26d422e8779c2f108c1949e40abce691e5140311cad4ca2"
+      ],
+      "python_hashes_before": [
+        "8794552ae11f6b8308cf2ee5c1d81cde9d7f141036f2e11b7430cd4117d62dfd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/acf_test.py",
+          "ACF constants, left clamp, 117 visible nodes, tip relation, warped centerline, distributed load arrows, and tip sensor preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, wy, wz, meshOrder, force, spectralRadius, visibleNodes, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000426_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/acf_nonlinear_fem_block_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

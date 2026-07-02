@@ -1,0 +1,206 @@
+{
+  "batch": "batch242_n_mass_eigenmode_chain",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 127,
+    "eigen_mentions": 226,
+    "energy_mentions": 149,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "mass_chain_mentions": 239,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000242_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000242_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch242.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 260,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 125,
+    "visual_mentions": 120,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/n_mass_eigenmode_chain_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch241.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch241.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 127,
+    "eigen_mentions": 226,
+    "energy_mentions": 149,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "mass_chain_mentions": 239,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000242_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000242_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch242.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 260,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 125,
+    "visual_mentions": 120,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass eigenmode replay mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, mode-shape, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000242_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass eigenmode replay mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, mode-shape, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000242_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass eigenmode replay mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, mode-shape, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000242_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b0777c0a1b3cfa92ebee127375d8b41901d7e88ed4765ca8bf1119a686a52e85"
+      ],
+      "python_hashes_before": [
+        "0c07cbe10ef48c8375d25b1397acb3e8cf8d06f1063bbbc2693b21d854e05f7b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass eigenmode replay mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, mode-shape, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000242_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6581b228fc861ff434292c3ddcfbe6cce29e67f332825aa950605294ce8443b5"
+      ],
+      "python_hashes_before": [
+        "0c07cbe10ef48c8375d25b1397acb3e8cf8d06f1063bbbc2693b21d854e05f7b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass eigenmode replay mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, mode-shape, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000242_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "07896e001f008e5764a0deba3b0505f215e4c29ae34db460d12890adcee26c60"
+      ],
+      "python_hashes_before": [
+        "b4ad8b67c6553573911829f08945872fe1974ed115cec7d595cb382ac483a517"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass eigenmode replay mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, mode-shape, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000242_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "329b3d915ed96b20f3e1e809c5bdc6caea6eacd3a14c194322748725b1295624"
+      ],
+      "python_hashes_before": [
+        "a9aa9e7be46ab8445757dee0a7302e99f9cca5757afe01711d2d870c8ffd81c3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass eigenmode replay mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, mode-shape, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000242_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/n_mass_eigenmode_chain_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

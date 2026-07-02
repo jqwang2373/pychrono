@@ -1,0 +1,210 @@
+{
+  "batch": "batch366_ale_discrete_masses",
+  "broad": {
+    "ale_mentions": 515,
+    "api_mentions": 171,
+    "changed_records": 7,
+    "constant_mentions": 211,
+    "diagnostic_mentions": 338,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "flow_mentions": 143,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mass_mentions": 411,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000386_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000386_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch366.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 80,
+    "visual_mentions": 215,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ale_discrete_masses_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch365.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch365.jsonl",
+  "mix": {
+    "ale_mentions": 515,
+    "api_mentions": 171,
+    "changed_records": 7,
+    "constant_mentions": 211,
+    "diagnostic_mentions": 338,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "flow_mentions": 143,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mass_mentions": 411,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000386_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000386_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch366.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 80,
+    "visual_mentions": 215,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/fixed_fixed_ancf_ale_discrete_masses.py",
+          "ALE discrete-mass constants, vALE_now, sALE, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, nElements, nMasses, vALE_target, vALE_now, sALE, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000386_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/fixed_fixed_ancf_ale_discrete_masses.py",
+          "ALE discrete-mass constants, vALE_now, sALE, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, nElements, nMasses, vALE_target, vALE_now, sALE, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000386_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/fixed_fixed_ancf_ale_discrete_masses.py",
+          "ALE discrete-mass constants, vALE_now, sALE, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, nElements, nMasses, vALE_target, vALE_now, sALE, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000386_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e6316fc2969f96bbb977cc7d1bcb5673886c062be83cd242ea945e7e7a75d0eb"
+      ],
+      "python_hashes_before": [
+        "3aa3088f9d05d6de357f659b88137451788a59829cf1c24729e3d50c47153728"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/fixed_fixed_ancf_ale_discrete_masses.py",
+          "ALE discrete-mass constants, vALE_now, sALE, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, nElements, nMasses, vALE_target, vALE_now, sALE, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000386_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c14284715425239cda5c1b0aeab50a92890b1ddba0aed84652ddef168235cd0f"
+      ],
+      "python_hashes_before": [
+        "3aa3088f9d05d6de357f659b88137451788a59829cf1c24729e3d50c47153728"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/fixed_fixed_ancf_ale_discrete_masses.py",
+          "ALE discrete-mass constants, vALE_now, sALE, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, nElements, nMasses, vALE_target, vALE_now, sALE, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000386_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "307bc73f13e2e5e664ce91118db571a7fbff263d1da29f73bbffcf340f97aa47"
+      ],
+      "python_hashes_before": [
+        "835e292dc517f65ca4193a2bd33c43c9f105ad756b503ecd2f88ff83e8a5ce56"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/fixed_fixed_ancf_ale_discrete_masses.py",
+          "ALE discrete-mass constants, vALE_now, sALE, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, nElements, nMasses, vALE_target, vALE_now, sALE, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000386_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c0a076f12355483796b7aa2d7c0a14194e0901e34953cd661961afbe11222200"
+      ],
+      "python_hashes_before": [
+        "1b6a9c28fdd5404c5138d45921b4687d042cec3c07a698ec21dc9d3f9683232e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/fixed_fixed_ancf_ale_discrete_masses.py",
+          "ALE discrete-mass constants, vALE_now, sALE, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, nElements, nMasses, vALE_target, vALE_now, sALE, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000386_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ale_discrete_masses_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

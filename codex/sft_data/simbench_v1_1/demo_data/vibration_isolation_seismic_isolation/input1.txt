@@ -1,0 +1,1 @@
+Can you make a PyChrono seismic-isolation comparison with one stiff structure and one softer isolated structure on the same shaking base input?

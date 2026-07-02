@@ -1,0 +1,1 @@
+Can you make a PyChrono rigid-body bushing demo where a box is launched fast in y and the bushing force is checked headlessly?

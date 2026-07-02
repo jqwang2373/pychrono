@@ -1,0 +1,52 @@
+{
+  "bad_source_counts": {},
+  "code_records": 40,
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "expected_sources": 20,
+  "families": {
+    "api2nl": 40,
+    "nl2api": 40,
+    "nl2code": 40,
+    "repair": 20
+  },
+  "input_records": 140,
+  "missing_no_vis_in_code_records": [],
+  "missing_think": 0,
+  "output_records": 140,
+  "provenance_hits": 0,
+  "source_counts": {
+    "pychrono_demos/ports/coordinate_vector_constraint_generic_ode2.py": 7,
+    "pychrono_demos/ports/create_functions_test.py": 7,
+    "pychrono_demos/ports/create_kinematic_tree_test.py": 7,
+    "pychrono_demos/ports/flexible_pendulum_ancf.py": 7,
+    "pychrono_demos/ports/flexible_rotor_3d_test.py": 7,
+    "pychrono_demos/ports/four_bar_kinematic_tree_load_dep.py": 7,
+    "pychrono_demos/ports/four_bar_kinematic_tree_robot.py": 7,
+    "pychrono_demos/ports/generic_ode2_test.py": 7,
+    "pychrono_demos/ports/laval_rotor_2d_test.py": 7,
+    "pychrono_demos/ports/linear_fem_generic_ode2_test.py": 7,
+    "pychrono_demos/ports/load_user_function_test.py": 7,
+    "pychrono_demos/ports/lugre_friction_test.py": 7,
+    "pychrono_demos/ports/main_system_user_functions_test.py": 7,
+    "pychrono_demos/ports/manual_explicit_integrator.py": 7,
+    "pychrono_demos/ports/n_mass_oscillator_eigenmodes.py": 7,
+    "pychrono_demos/ports/object_generic_ode1.py": 7,
+    "pychrono_demos/ports/object_generic_ode2.py": 7,
+    "pychrono_demos/ports/object_generic_ode2_test.py": 7,
+    "pychrono_demos/ports/perf_spring_damper_user_function.py": 7,
+    "pychrono_demos/ports/rigid_rotor_3d_fwbw.py": 7
+  },
+  "sources": 20,
+  "strengths": {
+    "mixed": 20,
+    "precise": 60,
+    "weak": 60
+  },
+  "unique_assistants": 140,
+  "unique_code_blocks": 40,
+  "unique_think_blocks": 140,
+  "unique_user_prompts": 140
+}

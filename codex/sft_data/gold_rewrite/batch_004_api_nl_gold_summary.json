@@ -1,0 +1,23 @@
+{
+  "domains": {
+    "distance_constraint_pendulum": 4,
+    "fea_ancf_cable": 4,
+    "kinematic_linkage": 4,
+    "linear_tsda_spring_mass": 4,
+    "vehicle_hmmwv_tire_model_choice": 4
+  },
+  "duplicate_assistants": 0,
+  "duplicate_user_prompts": 0,
+  "missing_think": [],
+  "nl2api_json_errors": [],
+  "nl2api_python_errors": [],
+  "prompt_strengths": {
+    "precise": 10,
+    "weak": 10
+  },
+  "records": 20,
+  "task_families": {
+    "api2nl": 10,
+    "nl2api": 10
+  }
+}

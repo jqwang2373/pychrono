@@ -1,0 +1,214 @@
+{
+  "batch": "batch351_hcb_hinge_convergence",
+  "broad": {
+    "body_mentions": 314,
+    "changed_records": 7,
+    "constant_mentions": 4234,
+    "convergence_mentions": 217,
+    "diagnostic_mentions": 264,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 4211,
+    "hinge_mentions": 329,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 290,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000371_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000371_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch351.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "support_mentions": 232,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 147,
+    "visual_mentions": 280,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/hcb_hinge_convergence_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch350.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch350.jsonl",
+  "mix": {
+    "body_mentions": 314,
+    "changed_records": 7,
+    "constant_mentions": 4234,
+    "convergence_mentions": 217,
+    "diagnostic_mentions": 264,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 4211,
+    "hinge_mentions": 329,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 290,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000371_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000371_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch351.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "support_mentions": 232,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 147,
+    "visual_mentions": 280,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_hinge.py",
+          "HCB hinge convergence replay, bolt/bushing boundary rings, source position reference, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, w, h, d, D, reference, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000371_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_hinge.py",
+          "HCB hinge convergence replay, bolt/bushing boundary rings, source position reference, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, w, h, d, D, reference, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000371_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_hinge.py",
+          "HCB hinge convergence replay, bolt/bushing boundary rings, source position reference, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, w, h, d, D, reference, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000371_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "faf97ddbea65b9df65eba0d0efd93bec5cdaa0fb820b7b1d055e8fc4732c6dc4"
+      ],
+      "python_hashes_before": [
+        "3990b8df260e2e451882e258c478bc7fb5178b16d2fcafd50ff129ab142704c9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_hinge.py",
+          "HCB hinge convergence replay, bolt/bushing boundary rings, source position reference, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, w, h, d, D, reference, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000371_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fe3b86188189224222e19a550a1eee307307e1f5555abddfe71730296fefab39"
+      ],
+      "python_hashes_before": [
+        "3990b8df260e2e451882e258c478bc7fb5178b16d2fcafd50ff129ab142704c9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_hinge.py",
+          "HCB hinge convergence replay, bolt/bushing boundary rings, source position reference, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, w, h, d, D, reference, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000371_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "dd30edc30712c07191b7a189af83dfb338ec2bafd861c554b94a15e860efc574"
+      ],
+      "python_hashes_before": [
+        "467818fbfc3dc201007308e91983c968afde44adab2d9ea708137903481e3d89"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_hinge.py",
+          "HCB hinge convergence replay, bolt/bushing boundary rings, source position reference, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, w, h, d, D, reference, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000371_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ebaaf4131eeb83c0ab29fecbe44ff39b03396ef97cb1695b4a642c5842321c1f"
+      ],
+      "python_hashes_before": [
+        "4b29d0b7f96ba5282c78ee89540f382e7dba8d0e6c3db6a9f6b1250fdcfb7a51"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_hinge.py",
+          "HCB hinge convergence replay, bolt/bushing boundary rings, source position reference, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, w, h, d, D, reference, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000371_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/hcb_hinge_convergence_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,212 @@
+{
+  "batch": "batch334_ancf_ale_moving_gondola",
+  "broad": {
+    "ale_mentions": 273,
+    "body_mentions": 386,
+    "changed_records": 7,
+    "constant_mentions": 209,
+    "diagnostic_mentions": 164,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 235,
+    "gondola_mentions": 290,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 197,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000334_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000334_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch334.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 123,
+    "visual_mentions": 360,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_moving_rigidbody_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch333.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch333.jsonl",
+  "mix": {
+    "ale_mentions": 273,
+    "body_mentions": 386,
+    "changed_records": 7,
+    "constant_mentions": 209,
+    "diagnostic_mentions": 164,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 235,
+    "gondola_mentions": 290,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 197,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000334_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000334_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch334.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 123,
+    "visual_mentions": 360,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_moving_rigidbody.py",
+          "ANCF ALE cable moving-gondola replay, cable centerline, support marker, gondola body, cable nodes, material-flow markers, frame/reference geometry, and gravity/support arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, ALE speed, support coordinate, gondola center/rotation, rigid mass/inertia, cable length, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000334_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_moving_rigidbody.py",
+          "ANCF ALE cable moving-gondola replay, cable centerline, support marker, gondola body, cable nodes, material-flow markers, frame/reference geometry, and gravity/support arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, ALE speed, support coordinate, gondola center/rotation, rigid mass/inertia, cable length, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000334_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_moving_rigidbody.py",
+          "ANCF ALE cable moving-gondola replay, cable centerline, support marker, gondola body, cable nodes, material-flow markers, frame/reference geometry, and gravity/support arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, ALE speed, support coordinate, gondola center/rotation, rigid mass/inertia, cable length, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000334_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c3d5cc480017bd9bc433ba481aad765c165208a9acc2ad7ddecf2ea72f7e4dfb"
+      ],
+      "python_hashes_before": [
+        "da64d199d6544f448d6f6ada32ace506c5dc7fdf126cd1603a8697dea164c049"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_moving_rigidbody.py",
+          "ANCF ALE cable moving-gondola replay, cable centerline, support marker, gondola body, cable nodes, material-flow markers, frame/reference geometry, and gravity/support arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, ALE speed, support coordinate, gondola center/rotation, rigid mass/inertia, cable length, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000334_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ac950d968ab765aa77648fe7976144476025fa5a3ba3d7282a4b6135821b39e3"
+      ],
+      "python_hashes_before": [
+        "da64d199d6544f448d6f6ada32ace506c5dc7fdf126cd1603a8697dea164c049"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_moving_rigidbody.py",
+          "ANCF ALE cable moving-gondola replay, cable centerline, support marker, gondola body, cable nodes, material-flow markers, frame/reference geometry, and gravity/support arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, ALE speed, support coordinate, gondola center/rotation, rigid mass/inertia, cable length, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000334_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f9d10e60133d77bb6cba05f4485604755983fb47cf09ec72ec277f67d4927b8f"
+      ],
+      "python_hashes_before": [
+        "aec2626555572fc31ca6c480b73f19e9c5e62321d689c68c462d8c0cf2811161"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_moving_rigidbody.py",
+          "ANCF ALE cable moving-gondola replay, cable centerline, support marker, gondola body, cable nodes, material-flow markers, frame/reference geometry, and gravity/support arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, ALE speed, support coordinate, gondola center/rotation, rigid mass/inertia, cable length, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000334_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1bf762837655d2e3981b3c8fa6bb02ffbb100a8405c1cc423cfdb47a56cffa0e"
+      ],
+      "python_hashes_before": [
+        "34060f26ec7d008388f6bf3537006aeff543322b08b8b17e35acbb6e9f322cb3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_moving_rigidbody.py",
+          "ANCF ALE cable moving-gondola replay, cable centerline, support marker, gondola body, cable nodes, material-flow markers, frame/reference geometry, and gravity/support arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, ALE speed, support coordinate, gondola center/rotation, rigid mass/inertia, cable length, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000334_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_moving_rigidbody_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

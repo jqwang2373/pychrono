@@ -1,0 +1,204 @@
+{
+  "batch": "batch243_marker_style_two_link_revolute_chain",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 113,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gap_mentions": 168,
+    "link_mentions": 672,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000243_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000243_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch243.jsonl",
+    "records": 3451,
+    "revolute_mentions": 92,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 114,
+    "visual_mentions": 115,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/marker_two_link_chain_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch242.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch242.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 113,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gap_mentions": 168,
+    "link_mentions": 672,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000243_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000243_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch243.jsonl",
+    "records": 3580,
+    "revolute_mentions": 92,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 114,
+    "visual_mentions": 115,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/rigid_body_marker_two_link.py",
+          "marker-style two-link revolute chain preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "link pose, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000243_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/rigid_body_marker_two_link.py",
+          "marker-style two-link revolute chain preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "link pose, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000243_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/rigid_body_marker_two_link.py",
+          "marker-style two-link revolute chain preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "link pose, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000243_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d1bc6249e96777a526933a66b46b0f35a2163c22b1c778dc672c995c3a7cfdf4"
+      ],
+      "python_hashes_before": [
+        "372a03c0c99c762e5e3a099eb51e4c1d0730eb9e91dad2cebf9d3cc6c8a43496"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/rigid_body_marker_two_link.py",
+          "marker-style two-link revolute chain preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "link pose, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000243_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "cc315463b1d266588f88422926039b3d024c810da2d3b6656ba2cd667ab29d8f"
+      ],
+      "python_hashes_before": [
+        "372a03c0c99c762e5e3a099eb51e4c1d0730eb9e91dad2cebf9d3cc6c8a43496"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/rigid_body_marker_two_link.py",
+          "marker-style two-link revolute chain preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "link pose, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000243_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "cc8744821f8e6d74059088248daf8ff38f2c27323d3d3f62e6267db3aa51501c"
+      ],
+      "python_hashes_before": [
+        "00de8e30b8008c0644e85b09a2118db1a30a9ba4afb43e1f1ecaebeac22d2cce"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/rigid_body_marker_two_link.py",
+          "marker-style two-link revolute chain preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "link pose, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000243_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "32a34463c1e6f8bbb6acf80a71eb23da5be9a3e5128c02672b541beaf8d8a6c1"
+      ],
+      "python_hashes_before": [
+        "bc2692b3949ac15e35837f63f643fe685d8d1d9d4b7bb31e958ebd0bbe9eb7ed"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to standalone_pychrono_ports/rigid_body_marker_two_link.py",
+          "marker-style two-link revolute chain preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "link pose, joint-gap, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000243_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/marker_two_link_chain_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

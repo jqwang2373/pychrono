@@ -1,0 +1,210 @@
+{
+  "batch": "batch333_ancf_contact_circle_cable",
+  "broad": {
+    "body_mentions": 307,
+    "changed_records": 7,
+    "circle_mentions": 46,
+    "constant_mentions": 374,
+    "contact_mentions": 779,
+    "diagnostic_mentions": 237,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 209,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000333_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000333_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch333.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 123,
+    "visual_mentions": 442,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_contact_circle_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch332.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch332.jsonl",
+  "mix": {
+    "body_mentions": 307,
+    "changed_records": 7,
+    "circle_mentions": 46,
+    "constant_mentions": 374,
+    "contact_mentions": 779,
+    "diagnostic_mentions": 237,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 209,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000333_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000333_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch333.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 123,
+    "visual_mentions": 442,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_test.py",
+          "ANCF cable contact-circle replay, cable centerline, two obstacle outlines, clamp/frame, visible nodes, active contact markers, and gap normals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, contact gaps, contact stiffness/damping, wrapper reference value, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000333_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_test.py",
+          "ANCF cable contact-circle replay, cable centerline, two obstacle outlines, clamp/frame, visible nodes, active contact markers, and gap normals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, contact gaps, contact stiffness/damping, wrapper reference value, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000333_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_test.py",
+          "ANCF cable contact-circle replay, cable centerline, two obstacle outlines, clamp/frame, visible nodes, active contact markers, and gap normals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, contact gaps, contact stiffness/damping, wrapper reference value, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000333_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "08073c760e8f742dea2662ce83d226482f32ed56f2a73562bf959420db0c6be2"
+      ],
+      "python_hashes_before": [
+        "d2254cdfcb98ed541658a02271b5c63b5c1673cda9ffb38481d303efe6659a28"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_test.py",
+          "ANCF cable contact-circle replay, cable centerline, two obstacle outlines, clamp/frame, visible nodes, active contact markers, and gap normals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, contact gaps, contact stiffness/damping, wrapper reference value, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000333_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0b30e4a769e4d09861a3f2b306c3ac94cd7c3b1351e1a7d9bd0f5ee0dde2ebee"
+      ],
+      "python_hashes_before": [
+        "d2254cdfcb98ed541658a02271b5c63b5c1673cda9ffb38481d303efe6659a28"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_test.py",
+          "ANCF cable contact-circle replay, cable centerline, two obstacle outlines, clamp/frame, visible nodes, active contact markers, and gap normals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, contact gaps, contact stiffness/damping, wrapper reference value, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000333_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "dbf1dc1bd8093e50fc3c23d93f0f571624af1f73a46aaad33eabb87c0404dd7b"
+      ],
+      "python_hashes_before": [
+        "6630be66234bca1b7a7e459628a4cbe5677d8ab2d73945fb8bb247ae3f8e3211"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_test.py",
+          "ANCF cable contact-circle replay, cable centerline, two obstacle outlines, clamp/frame, visible nodes, active contact markers, and gap normals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, contact gaps, contact stiffness/damping, wrapper reference value, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000333_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "49907235b226952fb1a7b4dcb888f81f6267e942f3a3b8b56f8a828adf831221"
+      ],
+      "python_hashes_before": [
+        "76a9ed0e7ec0e734b24760126e87483ffbc1777928c9c915d7ba2dcf1e2a23a2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_circle_test.py",
+          "ANCF cable contact-circle replay, cable centerline, two obstacle outlines, clamp/frame, visible nodes, active contact markers, and gap normals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, contact gaps, contact stiffness/damping, wrapper reference value, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000333_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_contact_circle_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

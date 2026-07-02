@@ -1,0 +1,205 @@
+{
+  "batch": "batch161_visual_chain_drive_support_spring",
+  "broad": {
+    "chain_mentions": 245,
+    "changed_records": 7,
+    "diagnostic_mentions": 125,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000161_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000161_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch161.jsonl",
+    "pitch_mentions": 154,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 84,
+    "template_residue_mentions": 0,
+    "torsion_mentions": 53,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 87,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch160.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch160.jsonl",
+  "mix": {
+    "chain_mentions": 245,
+    "changed_records": 7,
+    "diagnostic_mentions": 125,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000161_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000161_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch161.jsonl",
+    "pitch_mentions": 154,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 84,
+    "template_residue_mentions": 0,
+    "torsion_mentions": 53,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 87,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chain_drive_example.py",
+          "chain path, sprockets, support spring, torsional damper, and pitch diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000161_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chain_drive_example.py",
+          "chain path, sprockets, support spring, torsional damper, and pitch diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000161_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chain_drive_example.py",
+          "chain path, sprockets, support spring, torsional damper, and pitch diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000161_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "6b8f5caa746c788d97c45fbc6a820ef6271e960869887d01af9f652bfe70414c"
+      ],
+      "python_hashes_before": [
+        "8801ba4baed3019df9b77684aefb50028ec618c11aeaa74e05add1b5f1a16e75"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chain_drive_example.py",
+          "chain path, sprockets, support spring, torsional damper, and pitch diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000161_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a2220383652556dbe6c22c66fb969baa044c6992e6423c1eda825e1a10b400cb"
+      ],
+      "python_hashes_before": [
+        "8801ba4baed3019df9b77684aefb50028ec618c11aeaa74e05add1b5f1a16e75"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chain_drive_example.py",
+          "chain path, sprockets, support spring, torsional damper, and pitch diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000161_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "14c19afbb9d7779827581797a37af617e7a078e7b70ca01aab2307a6270af39e"
+      ],
+      "python_hashes_before": [
+        "bfd86b148ebfcdfb10cfa6b090c382ee6627d951cabb5a5731998990a1e34931"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chain_drive_example.py",
+          "chain path, sprockets, support spring, torsional damper, and pitch diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000161_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d59fa23d672583924bfcd7341f9fb5b5bda847c2f4135f9dc18b35a29b88054a"
+      ],
+      "python_hashes_before": [
+        "8f16306adcecf1d80fad1f977dee9f0aeeb861c248bd81afde994eb5baf7d0f8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/chain_drive_example.py",
+          "chain path, sprockets, support spring, torsional damper, and pitch diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000161_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/chain_drive_visual_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

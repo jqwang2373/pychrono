@@ -1,0 +1,1 @@
+Can you make a PyChrono demo where a motorized gear drives an epicyclic gear train and a side bevel gear without using tooth collision?

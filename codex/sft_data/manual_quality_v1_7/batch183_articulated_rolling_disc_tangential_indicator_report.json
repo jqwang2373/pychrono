@@ -1,0 +1,202 @@
+{
+  "batch": "batch183_articulated_rolling_disc_tangential_indicator",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 99,
+    "diagnostic_mentions": 128,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000183_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000183_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch183.jsonl",
+    "records": 3451,
+    "rolling_mentions": 121,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 85,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/articulated_rolling_disc_tangential_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch182.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch182.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 99,
+    "diagnostic_mentions": 128,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000183_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000183_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch183.jsonl",
+    "records": 3580,
+    "rolling_mentions": 121,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 85,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all created bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000183_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all created bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000183_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all created bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000183_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "54db1ce353ca0d661d17c8d986fbb33cd01845eedee468db6caa1bee8933cc94"
+      ],
+      "python_hashes_before": [
+        "11c217fe06bc09090ae031852b071eb8075609e204cc1418c084da9aa08bce2e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all created bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000183_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "683212baf6752f1dc18e836267c207bd43f588c720751dcd91f81d2560b3a3e8"
+      ],
+      "python_hashes_before": [
+        "11c217fe06bc09090ae031852b071eb8075609e204cc1418c084da9aa08bce2e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all created bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000183_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "97f025d084f9ed7086f3439b8b0fcfd3d4ec9ab600efa13539336624ae6e78d9"
+      ],
+      "python_hashes_before": [
+        "f473dc3c39ac377dfc66513d74550cfc5395e831225152007e0c6bea0d529704"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all created bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000183_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c67cd6f6182fa63edc8d8eba18143995f0410ba0f12f14cf0b341bc9cafbd1ea"
+      ],
+      "python_hashes_before": [
+        "3846c26976387b80153ea30c1e8533608f3b6da0c1f5e57d1399874b01456b17"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rolling_disc_tangential_forces.py",
+          "contact and rolling diagnostics stay aligned with the curated demo",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added for all created bodies"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000183_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/articulated_rolling_disc_tangential_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

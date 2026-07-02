@@ -1,0 +1,214 @@
+{
+  "batch": "batch352_ngsolve_cms_load_save_beam",
+  "broad": {
+    "body_mentions": 305,
+    "changed_records": 7,
+    "cms_mentions": 285,
+    "constant_mentions": 412,
+    "diagnostic_mentions": 266,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 3926,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 275,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000372_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000372_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch352.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "stress_mentions": 219,
+    "support_mentions": 219,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 282,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ngsolve_cms_load_save_beam_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch351.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch351.jsonl",
+  "mix": {
+    "body_mentions": 305,
+    "changed_records": 7,
+    "cms_mentions": 285,
+    "constant_mentions": 412,
+    "diagnostic_mentions": 266,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 3926,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 275,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000372_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000372_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch352.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "stress_mentions": 219,
+    "support_mentions": 219,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 282,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_test.py",
+          "CMS load/save beam replay, coarse mesh, left HCB boundary, target tip, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, targetTipY, support, nodes, tip, stressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000372_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_test.py",
+          "CMS load/save beam replay, coarse mesh, left HCB boundary, target tip, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, targetTipY, support, nodes, tip, stressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000372_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_test.py",
+          "CMS load/save beam replay, coarse mesh, left HCB boundary, target tip, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, targetTipY, support, nodes, tip, stressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000372_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5b7a76f38f9b5068f2a5aa89cb657f0bcb47da08f7bd9d3b499f85c24947a3e5"
+      ],
+      "python_hashes_before": [
+        "567b7139b21496879b573112381790d12284a6303299d1e7bb95ea703f7a9236"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_test.py",
+          "CMS load/save beam replay, coarse mesh, left HCB boundary, target tip, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, targetTipY, support, nodes, tip, stressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000372_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e572f56d86d2252393b4c872355deeceb572cd202ff4ac4351d83c0d3c7de8d1"
+      ],
+      "python_hashes_before": [
+        "567b7139b21496879b573112381790d12284a6303299d1e7bb95ea703f7a9236"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_test.py",
+          "CMS load/save beam replay, coarse mesh, left HCB boundary, target tip, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, targetTipY, support, nodes, tip, stressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000372_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ae28e9cb818e40975ed1a16e040f80cd66ad2e5c9223c74c54a8d4174eeda412"
+      ],
+      "python_hashes_before": [
+        "028669118ccf3cb89b4b15637c90957a794d057a7f8e041bc03ed1d0be9c53b9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_test.py",
+          "CMS load/save beam replay, coarse mesh, left HCB boundary, target tip, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, targetTipY, support, nodes, tip, stressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000372_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b440e8401c4bd4f2d0fc56c8e2c1b7753fe8947d05c3240826271f7f29b38c1f"
+      ],
+      "python_hashes_before": [
+        "80e1f534c8a40e58410b080d2c2ce9d76d6120a9f9d9d47302177e1e046f145e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_cms_test.py",
+          "CMS load/save beam replay, coarse mesh, left HCB boundary, target tip, and stress-proxy diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, targetTipY, support, nodes, tip, stressProxy, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000372_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ngsolve_cms_load_save_beam_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,312 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "collision_mentions": 56,
+    "diagnostic_mentions": 347,
+    "driver_mentions": 76,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch058.jsonl",
+    "profile_mentions": 231,
+    "records": 3451,
+    "robot_mentions": 216,
+    "self_judge_passes": 7,
+    "steering_mentions": 223,
+    "system_mentions": 39,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 101,
+    "update_mentions": 50,
+    "visual_mentions": 89,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "collision_mentions": 56,
+    "diagnostic_mentions": 347,
+    "driver_mentions": 76,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch058.jsonl",
+    "profile_mentions": 231,
+    "records": 3580,
+    "robot_mentions": 216,
+    "self_judge_passes": 7,
+    "steering_mentions": 223,
+    "system_mentions": 39,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 101,
+    "update_mentions": 50,
+    "visual_mentions": 89,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "a4470e4708774c497d547087799b9c982b4ebdd0",
+      "assistant_hash_before": "eedad417853073e56a697a41deb995981612e694",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local viper_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Viper, ViperDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short steering schedule so a 0.2 second no-vis run reaches pi/6 and returns to zero",
+          "uses the real Viper rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering profile",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000058_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "f37a1161642bd14fdeaeb496a948254e29ed623b",
+      "assistant_hash_before": "cbc04ae2a44659e23844429310bbcc7b36c828ce",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local viper_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Viper, ViperDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short steering schedule so a 0.2 second no-vis run reaches pi/6 and returns to zero",
+          "uses the real Viper rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering profile",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000058_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "b7213d636fbc3b9c4db5e3c5745d55a3be46da19",
+      "assistant_hash_before": "39a50a922d3e232253aa283b5ee5c25e987a8d2d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local viper_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Viper, ViperDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short steering schedule so a 0.2 second no-vis run reaches pi/6 and returns to zero",
+          "uses the real Viper rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering profile",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket",
+          "includes a runnable PyChrono Viper usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000058_03_nl2api_weak",
+      "python_hashes_after": [
+        "4292b9857953dbc55bd42d139cf9ad54f9d6dd32"
+      ],
+      "python_hashes_before": [
+        "7affdc221957c72de3bdfd267906369a03055a77"
+      ]
+    },
+    {
+      "assistant_hash_after": "80f080d1dee0375c4788e9ece7b91d7c45ccca88",
+      "assistant_hash_before": "2254529f95a0185aaad11dd5bf01d15530b52d1f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local viper_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Viper, ViperDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short steering schedule so a 0.2 second no-vis run reaches pi/6 and returns to zero",
+          "uses the real Viper rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering profile",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket",
+          "includes a runnable PyChrono Viper usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000058_04_nl2api_precise",
+      "python_hashes_after": [
+        "4292b9857953dbc55bd42d139cf9ad54f9d6dd32"
+      ],
+      "python_hashes_before": [
+        "7affdc221957c72de3bdfd267906369a03055a77"
+      ]
+    },
+    {
+      "assistant_hash_after": "f9c4173b1b98a23ad11c6b189b33cb2533a9e125",
+      "assistant_hash_before": "46d0b15b2f7d15f886cb7d7a23f39e6b84f209d2",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local viper_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Viper, ViperDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short steering schedule so a 0.2 second no-vis run reaches pi/6 and returns to zero",
+          "uses the real Viper rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering profile",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000058_05_nl2code_weak",
+      "python_hashes_after": [
+        "314321cb33c3b7d8af5b9ffa2bd6d3c6bb35cc0b"
+      ],
+      "python_hashes_before": [
+        "314321cb33c3b7d8af5b9ffa2bd6d3c6bb35cc0b"
+      ]
+    },
+    {
+      "assistant_hash_after": "b142041d14517813bb54be656410e1f7549f1513",
+      "assistant_hash_before": "a96fa56413113714765c720d4bddf598477731d3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local viper_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Viper, ViperDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short steering schedule so a 0.2 second no-vis run reaches pi/6 and returns to zero",
+          "uses the real Viper rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering profile",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000058_06_nl2code_precise",
+      "python_hashes_after": [
+        "47643c1c031ee286d4cc6681a8798bfa91ef0809"
+      ],
+      "python_hashes_before": [
+        "47643c1c031ee286d4cc6681a8798bfa91ef0809"
+      ]
+    },
+    {
+      "assistant_hash_after": "dd6ab6de9ae070d5b65d82de8ef23ebbd5e96f2e",
+      "assistant_hash_before": "e88c33a54a10c1888542cea31ebe15860a9c356d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local viper_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.Viper, ViperDCMotorControl, SetSteering, Update, GetChassisPos, GetChassisVel, GetWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short steering schedule so a 0.2 second no-vis run reaches pi/6 and returns to zero",
+          "uses the real Viper rover driver API rather than placeholder boxes, fake bodies, or generic motor links",
+          "keeps the floor fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, chassis pose, chassis speed, max chassis speed, current steering, max steering, wheel-0 angular velocity norm, rover mass, and steering profile",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, wrong source paths, and the generic robotics bucket",
+          "focuses the repair on named steering_profile logic, control/update order, shared terrain, and measurable no-vis diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000058_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000058_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000058_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000058_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000058_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000058_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000058_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000058_07_repair_mixed"
+  ]
+}

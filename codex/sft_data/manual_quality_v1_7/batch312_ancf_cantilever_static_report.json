@@ -1,0 +1,214 @@
+{
+  "batch": "batch312_ancf_cantilever_static",
+  "broad": {
+    "ancf_mentions": 225,
+    "body_mentions": 209,
+    "changed_records": 7,
+    "constant_mentions": 103,
+    "diagnostic_mentions": 192,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "fea_mentions": 185,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 295,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000312_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000312_06_nl2code_precise"
+    ],
+    "node_mentions": 389,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch312.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "static_mentions": 221,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 186,
+    "visual_mentions": 423,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_cantilever_static_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch311.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch311.jsonl",
+  "mix": {
+    "ancf_mentions": 225,
+    "body_mentions": 209,
+    "changed_records": 7,
+    "constant_mentions": 103,
+    "diagnostic_mentions": 192,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "fea_mentions": 185,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 295,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000312_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000312_06_nl2code_precise"
+    ],
+    "node_mentions": 389,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch312.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "static_mentions": 221,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 186,
+    "visual_mentions": 423,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_cantilever_test.py",
+          "static ANCF cable mesh, fixed root, tip force, sparse-QR nonlinear static solve, FEA visuals, node markers, clamp, reference beam, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node/element counts, tip load, tip displacement, reference error, material constants, marker/arrow counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000312_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_cantilever_test.py",
+          "static ANCF cable mesh, fixed root, tip force, sparse-QR nonlinear static solve, FEA visuals, node markers, clamp, reference beam, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node/element counts, tip load, tip displacement, reference error, material constants, marker/arrow counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000312_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_cantilever_test.py",
+          "static ANCF cable mesh, fixed root, tip force, sparse-QR nonlinear static solve, FEA visuals, node markers, clamp, reference beam, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node/element counts, tip load, tip displacement, reference error, material constants, marker/arrow counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000312_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9d1c469d210c0d3125cb22091ea3b5026ddf9d1343f92e7d1e9eaa094b3cb2da"
+      ],
+      "python_hashes_before": [
+        "b07c0d17b91c5293c8c5866baff99db471651571b19aab2c0257b2641f7904cd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_cantilever_test.py",
+          "static ANCF cable mesh, fixed root, tip force, sparse-QR nonlinear static solve, FEA visuals, node markers, clamp, reference beam, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node/element counts, tip load, tip displacement, reference error, material constants, marker/arrow counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000312_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "06a0048af4cbf07ab225cb9fe118e4016607ec33971decffc6c9cf54e610af55"
+      ],
+      "python_hashes_before": [
+        "b07c0d17b91c5293c8c5866baff99db471651571b19aab2c0257b2641f7904cd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_cantilever_test.py",
+          "static ANCF cable mesh, fixed root, tip force, sparse-QR nonlinear static solve, FEA visuals, node markers, clamp, reference beam, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node/element counts, tip load, tip displacement, reference error, material constants, marker/arrow counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000312_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "83524d7e44509dee88eb0fad94c41e92169b98818e6d5c46c34a84e599784149"
+      ],
+      "python_hashes_before": [
+        "844c5bf466aed0773dd899194d556554ecbaf9e76ea0f254627b9ece13e17a37"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_cantilever_test.py",
+          "static ANCF cable mesh, fixed root, tip force, sparse-QR nonlinear static solve, FEA visuals, node markers, clamp, reference beam, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node/element counts, tip load, tip displacement, reference error, material constants, marker/arrow counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000312_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d4d6fe954bcd5f5fdae00bfa099f76fe65b93ecc39e6f59e67f173e9a0ca24b1"
+      ],
+      "python_hashes_before": [
+        "5132cf0e19a5c1e9526467cd12f79258ee3a485a1f3c7f639cc764ef7ddea724"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_cantilever_test.py",
+          "static ANCF cable mesh, fixed root, tip force, sparse-QR nonlinear static solve, FEA visuals, node markers, clamp, reference beam, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "node/element counts, tip load, tip displacement, reference error, material constants, marker/arrow counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000312_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_cantilever_static_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,208 @@
+{
+  "batch": "batch286_explicit_euler_linear_spring_damper",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 201,
+    "euler_mentions": 153,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 220,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000286_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000286_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch286.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 393,
+    "state_mentions": 155,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 189,
+    "visual_mentions": 297,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/explicit_spring_damper_perf_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch285.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch285.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 201,
+    "euler_mentions": 153,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 220,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000286_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000286_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch286.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 393,
+    "state_mentions": 155,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 189,
+    "visual_mentions": 297,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_spring_damper_explicit.py",
+          "explicit Euler update, linear spring-damper law, constant load, coil TSDA visual, guide, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, displacement, velocity, load, spring/total force, acceleration, max displacement/force, solver, visible-coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000286_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_spring_damper_explicit.py",
+          "explicit Euler update, linear spring-damper law, constant load, coil TSDA visual, guide, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, displacement, velocity, load, spring/total force, acceleration, max displacement/force, solver, visible-coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000286_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_spring_damper_explicit.py",
+          "explicit Euler update, linear spring-damper law, constant load, coil TSDA visual, guide, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, displacement, velocity, load, spring/total force, acceleration, max displacement/force, solver, visible-coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000286_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b47de4b1947a9c5e44b13faf9b813d7d8edcbe564c3b8a5951614882c0419fd8"
+      ],
+      "python_hashes_before": [
+        "89e8032b871be05390ea8f3bb20d284686540503b9978cf07fa6bac10de54c6c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_spring_damper_explicit.py",
+          "explicit Euler update, linear spring-damper law, constant load, coil TSDA visual, guide, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, displacement, velocity, load, spring/total force, acceleration, max displacement/force, solver, visible-coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000286_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "134453aed0bcc7565e54c86cb9d7a05e65002978c96cf32fa98dfee6950723ac"
+      ],
+      "python_hashes_before": [
+        "89e8032b871be05390ea8f3bb20d284686540503b9978cf07fa6bac10de54c6c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_spring_damper_explicit.py",
+          "explicit Euler update, linear spring-damper law, constant load, coil TSDA visual, guide, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, displacement, velocity, load, spring/total force, acceleration, max displacement/force, solver, visible-coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000286_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "91ce89245479b460ec3c294db3810c55b6a94cdf2bc3498bb151c203ea89ffea"
+      ],
+      "python_hashes_before": [
+        "dfad5d7cabdb0581b21eb83c343970d3e895dcbaabe3cbbee755e8ce5abab779"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_spring_damper_explicit.py",
+          "explicit Euler update, linear spring-damper law, constant load, coil TSDA visual, guide, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, displacement, velocity, load, spring/total force, acceleration, max displacement/force, solver, visible-coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000286_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0017ce59a2358e216324a016bf5eec6273ed3f8d50a9f2ad19e4f9a0f606117b"
+      ],
+      "python_hashes_before": [
+        "81a6a6a1e39e5210d23e3d093050a7277a7b103ae0eab752a794300102b16502"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/perf_spring_damper_explicit.py",
+          "explicit Euler update, linear spring-damper law, constant load, coil TSDA visual, guide, and load arrow preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, displacement, velocity, load, spring/total force, acceleration, max displacement/force, solver, visible-coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000286_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/explicit_spring_damper_perf_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

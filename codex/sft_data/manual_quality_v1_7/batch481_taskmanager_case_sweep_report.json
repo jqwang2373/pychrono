@@ -1,0 +1,213 @@
+{
+  "batch": "batch481_taskmanager_case_sweep",
+  "broad": {
+    "api_mentions": 137,
+    "changed_records": 7,
+    "constant_mentions": 842,
+    "cue_mentions": 125,
+    "diagnostic_mentions": 518,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 160,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000501_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000501_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch481.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 52,
+    "visual_mentions": 733,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/taskmanager_case_sweep_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch480.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch480.jsonl",
+  "mix": {
+    "api_mentions": 137,
+    "changed_records": 7,
+    "constant_mentions": 842,
+    "cue_mentions": 125,
+    "diagnostic_mentions": 518,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 160,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000501_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000501_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch481.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 52,
+    "visual_mentions": 733,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/taskmanager_test.py",
+          "task-manager case-sweep constants, case-grid visuals, and native spring cue diagnostics preserved",
+          "actual visible body count resolved to 33 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, total_cases, ode1_cases, static_cases, explicit_cases, constraint_cases, source_style_result, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000501_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/taskmanager_test.py",
+          "task-manager case-sweep constants, case-grid visuals, and native spring cue diagnostics preserved",
+          "actual visible body count resolved to 33 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, total_cases, ode1_cases, static_cases, explicit_cases, constraint_cases, source_style_result, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000501_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/taskmanager_test.py",
+          "task-manager case-sweep constants, case-grid visuals, and native spring cue diagnostics preserved",
+          "actual visible body count resolved to 33 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, total_cases, ode1_cases, static_cases, explicit_cases, constraint_cases, source_style_result, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000501_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "4593cd233e1b9f6ba5c70b8ccca882344b9743e40daadb57a66b6dc3ae437294"
+      ],
+      "python_hashes_before": [
+        "6d625b476dd38cca08448c265694897fb0545c681e5a2bcd1740dd7b16c09203"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/taskmanager_test.py",
+          "task-manager case-sweep constants, case-grid visuals, and native spring cue diagnostics preserved",
+          "actual visible body count resolved to 33 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, total_cases, ode1_cases, static_cases, explicit_cases, constraint_cases, source_style_result, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000501_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5ab022531d2382afd4a1b33a3feae1a9111883ca0438caba87732becbbb7c219"
+      ],
+      "python_hashes_before": [
+        "6d625b476dd38cca08448c265694897fb0545c681e5a2bcd1740dd7b16c09203"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/taskmanager_test.py",
+          "task-manager case-sweep constants, case-grid visuals, and native spring cue diagnostics preserved",
+          "actual visible body count resolved to 33 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, total_cases, ode1_cases, static_cases, explicit_cases, constraint_cases, source_style_result, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000501_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "2bde61a9cee8052fead6ab1f571c60def0cecaf494d8de61ba01b43b67a183b9"
+      ],
+      "python_hashes_before": [
+        "19dee7fb22464cdd5160976e5033d541ae2ce88d8df23fa2ed5cbc20e738ddd2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/taskmanager_test.py",
+          "task-manager case-sweep constants, case-grid visuals, and native spring cue diagnostics preserved",
+          "actual visible body count resolved to 33 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, total_cases, ode1_cases, static_cases, explicit_cases, constraint_cases, source_style_result, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000501_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "f411cd70e8cd0a93438fe7b4282831a4b99b9ac592f772224d236cdeedd3f4f8"
+      ],
+      "python_hashes_before": [
+        "9743174210e2ce21bbcbc3aeb0418f3f88a2a9c2d4be30ca7efac2c2db2090c2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/taskmanager_test.py",
+          "task-manager case-sweep constants, case-grid visuals, and native spring cue diagnostics preserved",
+          "actual visible body count resolved to 33 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, total_cases, ode1_cases, static_cases, explicit_cases, constraint_cases, source_style_result, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000501_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/taskmanager_case_sweep_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

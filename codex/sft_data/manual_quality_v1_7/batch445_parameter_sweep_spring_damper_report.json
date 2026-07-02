@@ -1,0 +1,206 @@
+{
+  "batch": "batch445_parameter_sweep_spring_damper",
+  "broad": {
+    "api_mentions": 111,
+    "changed_records": 7,
+    "constant_mentions": 623,
+    "cue_mentions": 1014,
+    "diagnostic_mentions": 344,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 859,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000465_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000465_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch445.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 74,
+    "visual_mentions": 1159,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/parameter_variation_spring_sweep_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch444.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch444.jsonl",
+  "mix": {
+    "api_mentions": 111,
+    "changed_records": 7,
+    "constant_mentions": 623,
+    "cue_mentions": 1014,
+    "diagnostic_mentions": 344,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 859,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000465_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000465_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch445.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 74,
+    "visual_mentions": 1159,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/dispy_parameter_variation_example.py",
+          "Parameter sweep constants, task grid, coordinate masses, TSDA coils, endpoint bodies, and error bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, variations, default_mass, default_spring, errorNorms, refForce, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000465_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/dispy_parameter_variation_example.py",
+          "Parameter sweep constants, task grid, coordinate masses, TSDA coils, endpoint bodies, and error bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, variations, default_mass, default_spring, errorNorms, refForce, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000465_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/dispy_parameter_variation_example.py",
+          "Parameter sweep constants, task grid, coordinate masses, TSDA coils, endpoint bodies, and error bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, variations, default_mass, default_spring, errorNorms, refForce, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000465_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "2c2d6374c24d16acdd9e22e567564bc2437db06eee8573472c0730c18d465af8"
+      ],
+      "python_hashes_before": [
+        "4c7bca113e5e10f89bcd319f339897b7704fe94531dd3fb2140cf2b19cb1348e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/dispy_parameter_variation_example.py",
+          "Parameter sweep constants, task grid, coordinate masses, TSDA coils, endpoint bodies, and error bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, variations, default_mass, default_spring, errorNorms, refForce, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000465_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "106a5004fb14ab458789d3b5cd6f8c975ce624011d1d1c5825688ac0d42bd8df"
+      ],
+      "python_hashes_before": [
+        "4c7bca113e5e10f89bcd319f339897b7704fe94531dd3fb2140cf2b19cb1348e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/dispy_parameter_variation_example.py",
+          "Parameter sweep constants, task grid, coordinate masses, TSDA coils, endpoint bodies, and error bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, variations, default_mass, default_spring, errorNorms, refForce, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000465_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "431d4a13962396fc1f25ded6d5354777624c900e989809cb3674178d620f2aa3"
+      ],
+      "python_hashes_before": [
+        "e01caae53a31a952c21c7f141a687ff7917ef56b177f089b0b3bf8a36a844508"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/dispy_parameter_variation_example.py",
+          "Parameter sweep constants, task grid, coordinate masses, TSDA coils, endpoint bodies, and error bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, variations, default_mass, default_spring, errorNorms, refForce, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000465_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5afe5f57136e72d102009e2a109780db2545b7543ff668a206efa1ed26db3e3e"
+      ],
+      "python_hashes_before": [
+        "5ee09a3d03afe326e18aaf399b3a64d6498fa84b0ec4d071443c2ce3931278ea"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/dispy_parameter_variation_example.py",
+          "Parameter sweep constants, task grid, coordinate masses, TSDA coils, endpoint bodies, and error bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, variations, default_mass, default_spring, errorNorms, refForce, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000465_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/parameter_variation_spring_sweep_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

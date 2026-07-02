@@ -1,0 +1,301 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 409,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 302,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch075.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "solver_mentions": 85,
+    "subsystem_mentions": 381,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 118,
+    "tracked_mentions": 184,
+    "vehicle_mentions": 173,
+    "visual_mentions": 202,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 409,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 302,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch075.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "solver_mentions": 85,
+    "subsystem_mentions": 381,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 118,
+    "tracked_mentions": 184,
+    "vehicle_mentions": 173,
+    "visual_mentions": 202,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "6c3673bbe1c15611ac0cf28497e729967a2a504c",
+      "assistant_hash_before": "3f49d8dcde962fc639353c05877d1e5cadde79e8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono tracked-vehicle simulation content",
+          "uses the local m113.py structure: M113, SMC contact, single-pin track shoes, BDS driveline, shafts engine, automatic shafts transmission, simple brakes, RigidTerrain, ChContactMaterialSMC, Barzilai-Borwein solver, DriverInputs, and ChTrackedVehicleVisualSystemIrrlicht",
+          "keeps tracked contact counts and tracked subsystem labels as the main training signal",
+          "keeps visualization tied to real M113 tracked components: primitive chassis, mesh sprockets, idlers, suspension, road wheels, track shoes, tracked viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, track shoe, driveline, engine, transmission, brake, solver, and contact type",
+          "removes placeholder API sketches, old provenance, generic vehicle wording, stale domain labeling, and incomplete diagnostic wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000075_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "7dadf4c96a8fd7f2c1b464c52d330931b0ef2849",
+      "assistant_hash_before": "b5194dcb8eec9bcc3e59e8648f7bd8f0c526a3f7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono tracked-vehicle simulation content",
+          "uses the local m113.py structure: M113, SMC contact, single-pin track shoes, BDS driveline, shafts engine, automatic shafts transmission, simple brakes, RigidTerrain, ChContactMaterialSMC, Barzilai-Borwein solver, DriverInputs, and ChTrackedVehicleVisualSystemIrrlicht",
+          "keeps tracked contact counts and tracked subsystem labels as the main training signal",
+          "keeps visualization tied to real M113 tracked components: primitive chassis, mesh sprockets, idlers, suspension, road wheels, track shoes, tracked viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, track shoe, driveline, engine, transmission, brake, solver, and contact type",
+          "removes placeholder API sketches, old provenance, generic vehicle wording, stale domain labeling, and incomplete diagnostic wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000075_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "8bc468dd7113b75cd067119d96b6bfeaf9a3f07a",
+      "assistant_hash_before": "a3cb63007064585495f30492ad18a989ab9296dd",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono tracked-vehicle simulation content",
+          "uses the local m113.py structure: M113, SMC contact, single-pin track shoes, BDS driveline, shafts engine, automatic shafts transmission, simple brakes, RigidTerrain, ChContactMaterialSMC, Barzilai-Borwein solver, DriverInputs, and ChTrackedVehicleVisualSystemIrrlicht",
+          "keeps tracked contact counts and tracked subsystem labels as the main training signal",
+          "keeps visualization tied to real M113 tracked components: primitive chassis, mesh sprockets, idlers, suspension, road wheels, track shoes, tracked viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, track shoe, driveline, engine, transmission, brake, solver, and contact type",
+          "removes placeholder API sketches, old provenance, generic vehicle wording, stale domain labeling, and incomplete diagnostic wording",
+          "includes a runnable PyChrono M113 usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000075_03_nl2api_weak",
+      "python_hashes_after": [
+        "0b93e2e1e66d7812d3d42b986741f974dcb74dc2"
+      ],
+      "python_hashes_before": [
+        "bc97517b40c3b034f3fa0de75a095e623271ab49"
+      ]
+    },
+    {
+      "assistant_hash_after": "253ba9122cd666db644a7974093e8d55cb52136e",
+      "assistant_hash_before": "a3cb63007064585495f30492ad18a989ab9296dd",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono tracked-vehicle simulation content",
+          "uses the local m113.py structure: M113, SMC contact, single-pin track shoes, BDS driveline, shafts engine, automatic shafts transmission, simple brakes, RigidTerrain, ChContactMaterialSMC, Barzilai-Borwein solver, DriverInputs, and ChTrackedVehicleVisualSystemIrrlicht",
+          "keeps tracked contact counts and tracked subsystem labels as the main training signal",
+          "keeps visualization tied to real M113 tracked components: primitive chassis, mesh sprockets, idlers, suspension, road wheels, track shoes, tracked viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, track shoe, driveline, engine, transmission, brake, solver, and contact type",
+          "removes placeholder API sketches, old provenance, generic vehicle wording, stale domain labeling, and incomplete diagnostic wording",
+          "includes a runnable PyChrono M113 usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000075_04_nl2api_precise",
+      "python_hashes_after": [
+        "0b93e2e1e66d7812d3d42b986741f974dcb74dc2"
+      ],
+      "python_hashes_before": [
+        "bc97517b40c3b034f3fa0de75a095e623271ab49"
+      ]
+    },
+    {
+      "assistant_hash_after": "995286be22c3e1bf223c43639c9743fdff143824",
+      "assistant_hash_before": "495d07c1d74e897519e6e40318e83be853b30c94",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono tracked-vehicle simulation content",
+          "uses the local m113.py structure: M113, SMC contact, single-pin track shoes, BDS driveline, shafts engine, automatic shafts transmission, simple brakes, RigidTerrain, ChContactMaterialSMC, Barzilai-Borwein solver, DriverInputs, and ChTrackedVehicleVisualSystemIrrlicht",
+          "keeps tracked contact counts and tracked subsystem labels as the main training signal",
+          "keeps visualization tied to real M113 tracked components: primitive chassis, mesh sprockets, idlers, suspension, road wheels, track shoes, tracked viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, track shoe, driveline, engine, transmission, brake, solver, and contact type",
+          "removes placeholder API sketches, old provenance, generic vehicle wording, stale domain labeling, and incomplete diagnostic wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000075_05_nl2code_weak",
+      "python_hashes_after": [
+        "a64c12726be80ab2943334f107c59145b7217c68"
+      ],
+      "python_hashes_before": [
+        "a64c12726be80ab2943334f107c59145b7217c68"
+      ]
+    },
+    {
+      "assistant_hash_after": "5b7ae27563b5d5184cc8bf2c5997763a8630a0a2",
+      "assistant_hash_before": "95596a5e33ed4e472740f88c52837116e160321f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono tracked-vehicle simulation content",
+          "uses the local m113.py structure: M113, SMC contact, single-pin track shoes, BDS driveline, shafts engine, automatic shafts transmission, simple brakes, RigidTerrain, ChContactMaterialSMC, Barzilai-Borwein solver, DriverInputs, and ChTrackedVehicleVisualSystemIrrlicht",
+          "keeps tracked contact counts and tracked subsystem labels as the main training signal",
+          "keeps visualization tied to real M113 tracked components: primitive chassis, mesh sprockets, idlers, suspension, road wheels, track shoes, tracked viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, track shoe, driveline, engine, transmission, brake, solver, and contact type",
+          "removes placeholder API sketches, old provenance, generic vehicle wording, stale domain labeling, and incomplete diagnostic wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000075_06_nl2code_precise",
+      "python_hashes_after": [
+        "cdec4b3dd5932db7e83d54c86f29ad39ecd0c7a2"
+      ],
+      "python_hashes_before": [
+        "cdec4b3dd5932db7e83d54c86f29ad39ecd0c7a2"
+      ]
+    },
+    {
+      "assistant_hash_after": "588fa097802a9362b6257f5ce442a1989e1a5b37",
+      "assistant_hash_before": "3500e8389f4d89630691c2b14e45262d01731f73",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono tracked-vehicle simulation content",
+          "uses the local m113.py structure: M113, SMC contact, single-pin track shoes, BDS driveline, shafts engine, automatic shafts transmission, simple brakes, RigidTerrain, ChContactMaterialSMC, Barzilai-Borwein solver, DriverInputs, and ChTrackedVehicleVisualSystemIrrlicht",
+          "keeps tracked contact counts and tracked subsystem labels as the main training signal",
+          "keeps visualization tied to real M113 tracked components: primitive chassis, mesh sprockets, idlers, suspension, road wheels, track shoes, tracked viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, track shoe, driveline, engine, transmission, brake, solver, and contact type",
+          "removes placeholder API sketches, old provenance, generic vehicle wording, stale domain labeling, and incomplete diagnostic wording",
+          "focuses the repair on preserving tracked visualization, tracked subsystem choices, solver, and contact-count diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000075_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000075_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000075_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000075_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000075_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000075_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000075_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000075_07_repair_mixed"
+  ]
+}

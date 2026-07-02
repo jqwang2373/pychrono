@@ -1,0 +1,650 @@
+{
+  "root": "/mnt/c/Users/jingquanw/pychrono-examples/codex/nl_image_pychrono_demos/assets",
+  "license_policy": "Kenney packages are Creative Commons Zero (CC0); retain License.txt copies for provenance.",
+  "packs": {
+    "factory-kit": {
+      "source_page": "https://kenney.nl/assets/factory-kit",
+      "download_url": "https://kenney.nl/media/pages/assets/factory-kit/edaac9d4f6-1777639602/kenney_factory-kit_3.0.zip",
+      "license": "Creative Commons Zero (CC0)",
+      "license_file": "curated/kenney/factory-kit/License.txt",
+      "recommended_for": [
+        "warehouse",
+        "factory",
+        "airport baggage",
+        "port crane",
+        "robotic workcell"
+      ],
+      "models": {
+        "box-large": {
+          "obj": "curated/kenney/factory-kit/box-large/box-large.obj",
+          "mtl": "curated/kenney/factory-kit/box-large/box-large.mtl",
+          "glb": "curated/kenney/factory-kit/box-large/box-large.glb",
+          "texture_dir": "curated/kenney/factory-kit/box-large/Textures"
+        },
+        "box-small": {
+          "obj": "curated/kenney/factory-kit/box-small/box-small.obj",
+          "mtl": "curated/kenney/factory-kit/box-small/box-small.mtl",
+          "glb": "curated/kenney/factory-kit/box-small/box-small.glb",
+          "texture_dir": "curated/kenney/factory-kit/box-small/Textures"
+        },
+        "box-wide": {
+          "obj": "curated/kenney/factory-kit/box-wide/box-wide.obj",
+          "mtl": "curated/kenney/factory-kit/box-wide/box-wide.mtl",
+          "glb": "curated/kenney/factory-kit/box-wide/box-wide.glb",
+          "texture_dir": "curated/kenney/factory-kit/box-wide/Textures"
+        },
+        "cone": {
+          "obj": "curated/kenney/factory-kit/cone/cone.obj",
+          "mtl": "curated/kenney/factory-kit/cone/cone.mtl",
+          "glb": "curated/kenney/factory-kit/cone/cone.glb",
+          "texture_dir": "curated/kenney/factory-kit/cone/Textures"
+        },
+        "conveyor": {
+          "obj": "curated/kenney/factory-kit/conveyor/conveyor.obj",
+          "mtl": "curated/kenney/factory-kit/conveyor/conveyor.mtl",
+          "glb": "curated/kenney/factory-kit/conveyor/conveyor.glb",
+          "texture_dir": "curated/kenney/factory-kit/conveyor/Textures"
+        },
+        "conveyor-long": {
+          "obj": "curated/kenney/factory-kit/conveyor-long/conveyor-long.obj",
+          "mtl": "curated/kenney/factory-kit/conveyor-long/conveyor-long.mtl",
+          "glb": "curated/kenney/factory-kit/conveyor-long/conveyor-long.glb",
+          "texture_dir": "curated/kenney/factory-kit/conveyor-long/Textures"
+        },
+        "conveyor-corner": {
+          "obj": "curated/kenney/factory-kit/conveyor-corner/conveyor-corner.obj",
+          "mtl": "curated/kenney/factory-kit/conveyor-corner/conveyor-corner.mtl",
+          "glb": "curated/kenney/factory-kit/conveyor-corner/conveyor-corner.glb",
+          "texture_dir": "curated/kenney/factory-kit/conveyor-corner/Textures"
+        },
+        "conveyor-stripe": {
+          "obj": "curated/kenney/factory-kit/conveyor-stripe/conveyor-stripe.obj",
+          "mtl": "curated/kenney/factory-kit/conveyor-stripe/conveyor-stripe.mtl",
+          "glb": "curated/kenney/factory-kit/conveyor-stripe/conveyor-stripe.glb",
+          "texture_dir": "curated/kenney/factory-kit/conveyor-stripe/Textures"
+        },
+        "crane": {
+          "obj": "curated/kenney/factory-kit/crane/crane.obj",
+          "mtl": "curated/kenney/factory-kit/crane/crane.mtl",
+          "glb": "curated/kenney/factory-kit/crane/crane.glb",
+          "texture_dir": "curated/kenney/factory-kit/crane/Textures"
+        },
+        "crane-lift": {
+          "obj": "curated/kenney/factory-kit/crane-lift/crane-lift.obj",
+          "mtl": "curated/kenney/factory-kit/crane-lift/crane-lift.mtl",
+          "glb": "curated/kenney/factory-kit/crane-lift/crane-lift.glb",
+          "texture_dir": "curated/kenney/factory-kit/crane-lift/Textures"
+        },
+        "crane-magnet": {
+          "obj": "curated/kenney/factory-kit/crane-magnet/crane-magnet.obj",
+          "mtl": "curated/kenney/factory-kit/crane-magnet/crane-magnet.mtl",
+          "glb": "curated/kenney/factory-kit/crane-magnet/crane-magnet.glb",
+          "texture_dir": "curated/kenney/factory-kit/crane-magnet/Textures"
+        },
+        "machine": {
+          "obj": "curated/kenney/factory-kit/machine/machine.obj",
+          "mtl": "curated/kenney/factory-kit/machine/machine.mtl",
+          "glb": "curated/kenney/factory-kit/machine/machine.glb",
+          "texture_dir": "curated/kenney/factory-kit/machine/Textures"
+        },
+        "pipe-large-long": {
+          "obj": "curated/kenney/factory-kit/pipe-large-long/pipe-large-long.obj",
+          "mtl": "curated/kenney/factory-kit/pipe-large-long/pipe-large-long.mtl",
+          "glb": "curated/kenney/factory-kit/pipe-large-long/pipe-large-long.glb",
+          "texture_dir": "curated/kenney/factory-kit/pipe-large-long/Textures"
+        },
+        "robot-arm-a": {
+          "obj": "curated/kenney/factory-kit/robot-arm-a/robot-arm-a.obj",
+          "mtl": "curated/kenney/factory-kit/robot-arm-a/robot-arm-a.mtl",
+          "glb": "curated/kenney/factory-kit/robot-arm-a/robot-arm-a.glb",
+          "texture_dir": "curated/kenney/factory-kit/robot-arm-a/Textures"
+        },
+        "robot-arm-b": {
+          "obj": "curated/kenney/factory-kit/robot-arm-b/robot-arm-b.obj",
+          "mtl": "curated/kenney/factory-kit/robot-arm-b/robot-arm-b.mtl",
+          "glb": "curated/kenney/factory-kit/robot-arm-b/robot-arm-b.glb",
+          "texture_dir": "curated/kenney/factory-kit/robot-arm-b/Textures"
+        },
+        "scanner-high": {
+          "obj": "curated/kenney/factory-kit/scanner-high/scanner-high.obj",
+          "mtl": "curated/kenney/factory-kit/scanner-high/scanner-high.mtl",
+          "glb": "curated/kenney/factory-kit/scanner-high/scanner-high.glb",
+          "texture_dir": "curated/kenney/factory-kit/scanner-high/Textures"
+        },
+        "screen-flat": {
+          "obj": "curated/kenney/factory-kit/screen-flat/screen-flat.obj",
+          "mtl": "curated/kenney/factory-kit/screen-flat/screen-flat.mtl",
+          "glb": "curated/kenney/factory-kit/screen-flat/screen-flat.glb",
+          "texture_dir": "curated/kenney/factory-kit/screen-flat/Textures"
+        }
+      },
+      "missing_requested_models": []
+    },
+    "furniture-kit": {
+      "source_page": "https://kenney.nl/assets/furniture-kit",
+      "download_url": "https://kenney.nl/media/pages/assets/furniture-kit/440e0608a4-1677580847/kenney_furniture-kit.zip",
+      "license": "Creative Commons Zero (CC0)",
+      "license_file": "curated/kenney/furniture-kit/License.txt",
+      "recommended_for": [
+        "kitchen",
+        "restaurant",
+        "hospital room",
+        "library",
+        "office",
+        "lab"
+      ],
+      "models": {
+        "bookcaseOpen": {
+          "obj": "curated/kenney/furniture-kit/bookcaseOpen/bookcaseOpen.obj",
+          "mtl": "curated/kenney/furniture-kit/bookcaseOpen/bookcaseOpen.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/bookcaseOpen/Textures"
+        },
+        "books": {
+          "obj": "curated/kenney/furniture-kit/books/books.obj",
+          "mtl": "curated/kenney/furniture-kit/books/books.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/books/Textures"
+        },
+        "cardboardBoxClosed": {
+          "obj": "curated/kenney/furniture-kit/cardboardBoxClosed/cardboardBoxClosed.obj",
+          "mtl": "curated/kenney/furniture-kit/cardboardBoxClosed/cardboardBoxClosed.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/cardboardBoxClosed/Textures"
+        },
+        "chair": {
+          "obj": "curated/kenney/furniture-kit/chair/chair.obj",
+          "mtl": "curated/kenney/furniture-kit/chair/chair.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/chair/Textures"
+        },
+        "computerScreen": {
+          "obj": "curated/kenney/furniture-kit/computerScreen/computerScreen.obj",
+          "mtl": "curated/kenney/furniture-kit/computerScreen/computerScreen.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/computerScreen/Textures"
+        },
+        "desk": {
+          "obj": "curated/kenney/furniture-kit/desk/desk.obj",
+          "mtl": "curated/kenney/furniture-kit/desk/desk.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/desk/Textures"
+        },
+        "kitchenBar": {
+          "obj": "curated/kenney/furniture-kit/kitchenBar/kitchenBar.obj",
+          "mtl": "curated/kenney/furniture-kit/kitchenBar/kitchenBar.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/kitchenBar/Textures"
+        },
+        "kitchenBlender": {
+          "obj": "curated/kenney/furniture-kit/kitchenBlender/kitchenBlender.obj",
+          "mtl": "curated/kenney/furniture-kit/kitchenBlender/kitchenBlender.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/kitchenBlender/Textures"
+        },
+        "kitchenCabinet": {
+          "obj": "curated/kenney/furniture-kit/kitchenCabinet/kitchenCabinet.obj",
+          "mtl": "curated/kenney/furniture-kit/kitchenCabinet/kitchenCabinet.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/kitchenCabinet/Textures"
+        },
+        "kitchenCabinetDrawer": {
+          "obj": "curated/kenney/furniture-kit/kitchenCabinetDrawer/kitchenCabinetDrawer.obj",
+          "mtl": "curated/kenney/furniture-kit/kitchenCabinetDrawer/kitchenCabinetDrawer.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/kitchenCabinetDrawer/Textures"
+        },
+        "kitchenCabinetUpper": {
+          "obj": "curated/kenney/furniture-kit/kitchenCabinetUpper/kitchenCabinetUpper.obj",
+          "mtl": "curated/kenney/furniture-kit/kitchenCabinetUpper/kitchenCabinetUpper.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/kitchenCabinetUpper/Textures"
+        },
+        "kitchenCoffeeMachine": {
+          "obj": "curated/kenney/furniture-kit/kitchenCoffeeMachine/kitchenCoffeeMachine.obj",
+          "mtl": "curated/kenney/furniture-kit/kitchenCoffeeMachine/kitchenCoffeeMachine.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/kitchenCoffeeMachine/Textures"
+        },
+        "kitchenFridgeLarge": {
+          "obj": "curated/kenney/furniture-kit/kitchenFridgeLarge/kitchenFridgeLarge.obj",
+          "mtl": "curated/kenney/furniture-kit/kitchenFridgeLarge/kitchenFridgeLarge.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/kitchenFridgeLarge/Textures"
+        },
+        "kitchenMicrowave": {
+          "obj": "curated/kenney/furniture-kit/kitchenMicrowave/kitchenMicrowave.obj",
+          "mtl": "curated/kenney/furniture-kit/kitchenMicrowave/kitchenMicrowave.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/kitchenMicrowave/Textures"
+        },
+        "kitchenSink": {
+          "obj": "curated/kenney/furniture-kit/kitchenSink/kitchenSink.obj",
+          "mtl": "curated/kenney/furniture-kit/kitchenSink/kitchenSink.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/kitchenSink/Textures"
+        },
+        "kitchenStove": {
+          "obj": "curated/kenney/furniture-kit/kitchenStove/kitchenStove.obj",
+          "mtl": "curated/kenney/furniture-kit/kitchenStove/kitchenStove.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/kitchenStove/Textures"
+        },
+        "plantSmall1": {
+          "obj": "curated/kenney/furniture-kit/plantSmall1/plantSmall1.obj",
+          "mtl": "curated/kenney/furniture-kit/plantSmall1/plantSmall1.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/plantSmall1/Textures"
+        },
+        "pottedPlant": {
+          "obj": "curated/kenney/furniture-kit/pottedPlant/pottedPlant.obj",
+          "mtl": "curated/kenney/furniture-kit/pottedPlant/pottedPlant.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/pottedPlant/Textures"
+        },
+        "table": {
+          "obj": "curated/kenney/furniture-kit/table/table.obj",
+          "mtl": "curated/kenney/furniture-kit/table/table.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/table/Textures"
+        },
+        "toaster": {
+          "obj": "curated/kenney/furniture-kit/toaster/toaster.obj",
+          "mtl": "curated/kenney/furniture-kit/toaster/toaster.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/toaster/Textures"
+        },
+        "trashcan": {
+          "obj": "curated/kenney/furniture-kit/trashcan/trashcan.obj",
+          "mtl": "curated/kenney/furniture-kit/trashcan/trashcan.mtl",
+          "glb": null,
+          "texture_dir": "curated/kenney/furniture-kit/trashcan/Textures"
+        }
+      },
+      "missing_requested_models": []
+    },
+    "food-kit": {
+      "source_page": "https://kenney.nl/assets/food-kit",
+      "download_url": "https://kenney.nl/media/pages/assets/food-kit/83086fa91c-1719418518/kenney_food-kit.zip",
+      "license": "Creative Commons Zero (CC0)",
+      "license_file": "curated/kenney/food-kit/License.txt",
+      "recommended_for": [
+        "kitchen",
+        "restaurant",
+        "supermarket",
+        "bakery"
+      ],
+      "models": {
+        "apple": {
+          "obj": "curated/kenney/food-kit/apple/apple.obj",
+          "mtl": "curated/kenney/food-kit/apple/apple.mtl",
+          "glb": "curated/kenney/food-kit/apple/apple.glb",
+          "texture_dir": "curated/kenney/food-kit/apple/Textures"
+        },
+        "banana": {
+          "obj": "curated/kenney/food-kit/banana/banana.obj",
+          "mtl": "curated/kenney/food-kit/banana/banana.mtl",
+          "glb": "curated/kenney/food-kit/banana/banana.glb",
+          "texture_dir": "curated/kenney/food-kit/banana/Textures"
+        },
+        "barrel": {
+          "obj": "curated/kenney/food-kit/barrel/barrel.obj",
+          "mtl": "curated/kenney/food-kit/barrel/barrel.mtl",
+          "glb": "curated/kenney/food-kit/barrel/barrel.glb",
+          "texture_dir": "curated/kenney/food-kit/barrel/Textures"
+        },
+        "bread": {
+          "obj": "curated/kenney/food-kit/bread/bread.obj",
+          "mtl": "curated/kenney/food-kit/bread/bread.mtl",
+          "glb": "curated/kenney/food-kit/bread/bread.glb",
+          "texture_dir": "curated/kenney/food-kit/bread/Textures"
+        },
+        "carrot": {
+          "obj": "curated/kenney/food-kit/carrot/carrot.obj",
+          "mtl": "curated/kenney/food-kit/carrot/carrot.mtl",
+          "glb": "curated/kenney/food-kit/carrot/carrot.glb",
+          "texture_dir": "curated/kenney/food-kit/carrot/Textures"
+        },
+        "carton": {
+          "obj": "curated/kenney/food-kit/carton/carton.obj",
+          "mtl": "curated/kenney/food-kit/carton/carton.mtl",
+          "glb": "curated/kenney/food-kit/carton/carton.glb",
+          "texture_dir": "curated/kenney/food-kit/carton/Textures"
+        },
+        "carton-small": {
+          "obj": "curated/kenney/food-kit/carton-small/carton-small.obj",
+          "mtl": "curated/kenney/food-kit/carton-small/carton-small.mtl",
+          "glb": "curated/kenney/food-kit/carton-small/carton-small.glb",
+          "texture_dir": "curated/kenney/food-kit/carton-small/Textures"
+        },
+        "cheese": {
+          "obj": "curated/kenney/food-kit/cheese/cheese.obj",
+          "mtl": "curated/kenney/food-kit/cheese/cheese.mtl",
+          "glb": "curated/kenney/food-kit/cheese/cheese.glb",
+          "texture_dir": "curated/kenney/food-kit/cheese/Textures"
+        },
+        "croissant": {
+          "obj": "curated/kenney/food-kit/croissant/croissant.obj",
+          "mtl": "curated/kenney/food-kit/croissant/croissant.mtl",
+          "glb": "curated/kenney/food-kit/croissant/croissant.glb",
+          "texture_dir": "curated/kenney/food-kit/croissant/Textures"
+        },
+        "donut": {
+          "obj": "curated/kenney/food-kit/donut/donut.obj",
+          "mtl": "curated/kenney/food-kit/donut/donut.mtl",
+          "glb": "curated/kenney/food-kit/donut/donut.glb",
+          "texture_dir": "curated/kenney/food-kit/donut/Textures"
+        },
+        "maki-vegetable": {
+          "obj": "curated/kenney/food-kit/maki-vegetable/maki-vegetable.obj",
+          "mtl": "curated/kenney/food-kit/maki-vegetable/maki-vegetable.mtl",
+          "glb": "curated/kenney/food-kit/maki-vegetable/maki-vegetable.glb",
+          "texture_dir": "curated/kenney/food-kit/maki-vegetable/Textures"
+        },
+        "pizza": {
+          "obj": "curated/kenney/food-kit/pizza/pizza.obj",
+          "mtl": "curated/kenney/food-kit/pizza/pizza.mtl",
+          "glb": "curated/kenney/food-kit/pizza/pizza.glb",
+          "texture_dir": "curated/kenney/food-kit/pizza/Textures"
+        },
+        "pizza-box": {
+          "obj": "curated/kenney/food-kit/pizza-box/pizza-box.obj",
+          "mtl": "curated/kenney/food-kit/pizza-box/pizza-box.mtl",
+          "glb": "curated/kenney/food-kit/pizza-box/pizza-box.glb",
+          "texture_dir": "curated/kenney/food-kit/pizza-box/Textures"
+        },
+        "skewer-vegetables": {
+          "obj": "curated/kenney/food-kit/skewer-vegetables/skewer-vegetables.obj",
+          "mtl": "curated/kenney/food-kit/skewer-vegetables/skewer-vegetables.mtl",
+          "glb": "curated/kenney/food-kit/skewer-vegetables/skewer-vegetables.glb",
+          "texture_dir": "curated/kenney/food-kit/skewer-vegetables/Textures"
+        }
+      },
+      "missing_requested_models": []
+    },
+    "car-kit": {
+      "source_page": "https://kenney.nl/assets/car-kit",
+      "download_url": "https://kenney.nl/media/pages/assets/car-kit/1a312ec241-1775131960/kenney_car-kit.zip",
+      "license": "Creative Commons Zero (CC0)",
+      "license_file": "curated/kenney/car-kit/License.txt",
+      "recommended_for": [
+        "parking garage",
+        "city intersection",
+        "warehouse yard",
+        "airport ground vehicles"
+      ],
+      "models": {
+        "ambulance": {
+          "obj": "curated/kenney/car-kit/ambulance/ambulance.obj",
+          "mtl": "curated/kenney/car-kit/ambulance/ambulance.mtl",
+          "glb": "curated/kenney/car-kit/ambulance/ambulance.glb",
+          "texture_dir": "curated/kenney/car-kit/ambulance/Textures"
+        },
+        "box": {
+          "obj": "curated/kenney/car-kit/box/box.obj",
+          "mtl": "curated/kenney/car-kit/box/box.mtl",
+          "glb": "curated/kenney/car-kit/box/box.glb",
+          "texture_dir": "curated/kenney/car-kit/box/Textures"
+        },
+        "delivery": {
+          "obj": "curated/kenney/car-kit/delivery/delivery.obj",
+          "mtl": "curated/kenney/car-kit/delivery/delivery.mtl",
+          "glb": "curated/kenney/car-kit/delivery/delivery.glb",
+          "texture_dir": "curated/kenney/car-kit/delivery/Textures"
+        },
+        "delivery-flat": {
+          "obj": "curated/kenney/car-kit/delivery-flat/delivery-flat.obj",
+          "mtl": "curated/kenney/car-kit/delivery-flat/delivery-flat.mtl",
+          "glb": "curated/kenney/car-kit/delivery-flat/delivery-flat.glb",
+          "texture_dir": "curated/kenney/car-kit/delivery-flat/Textures"
+        },
+        "firetruck": {
+          "obj": "curated/kenney/car-kit/firetruck/firetruck.obj",
+          "mtl": "curated/kenney/car-kit/firetruck/firetruck.mtl",
+          "glb": "curated/kenney/car-kit/firetruck/firetruck.glb",
+          "texture_dir": "curated/kenney/car-kit/firetruck/Textures"
+        },
+        "garbage-truck": {
+          "obj": "curated/kenney/car-kit/garbage-truck/garbage-truck.obj",
+          "mtl": "curated/kenney/car-kit/garbage-truck/garbage-truck.mtl",
+          "glb": "curated/kenney/car-kit/garbage-truck/garbage-truck.glb",
+          "texture_dir": "curated/kenney/car-kit/garbage-truck/Textures"
+        },
+        "sedan": {
+          "obj": "curated/kenney/car-kit/sedan/sedan.obj",
+          "mtl": "curated/kenney/car-kit/sedan/sedan.mtl",
+          "glb": "curated/kenney/car-kit/sedan/sedan.glb",
+          "texture_dir": "curated/kenney/car-kit/sedan/Textures"
+        },
+        "sedan-sports": {
+          "obj": "curated/kenney/car-kit/sedan-sports/sedan-sports.obj",
+          "mtl": "curated/kenney/car-kit/sedan-sports/sedan-sports.mtl",
+          "glb": "curated/kenney/car-kit/sedan-sports/sedan-sports.glb",
+          "texture_dir": "curated/kenney/car-kit/sedan-sports/Textures"
+        },
+        "suv": {
+          "obj": "curated/kenney/car-kit/suv/suv.obj",
+          "mtl": "curated/kenney/car-kit/suv/suv.mtl",
+          "glb": "curated/kenney/car-kit/suv/suv.glb",
+          "texture_dir": "curated/kenney/car-kit/suv/Textures"
+        },
+        "taxi": {
+          "obj": "curated/kenney/car-kit/taxi/taxi.obj",
+          "mtl": "curated/kenney/car-kit/taxi/taxi.mtl",
+          "glb": "curated/kenney/car-kit/taxi/taxi.glb",
+          "texture_dir": "curated/kenney/car-kit/taxi/Textures"
+        },
+        "truck": {
+          "obj": "curated/kenney/car-kit/truck/truck.obj",
+          "mtl": "curated/kenney/car-kit/truck/truck.mtl",
+          "glb": "curated/kenney/car-kit/truck/truck.glb",
+          "texture_dir": "curated/kenney/car-kit/truck/Textures"
+        },
+        "truck-flat": {
+          "obj": "curated/kenney/car-kit/truck-flat/truck-flat.obj",
+          "mtl": "curated/kenney/car-kit/truck-flat/truck-flat.mtl",
+          "glb": "curated/kenney/car-kit/truck-flat/truck-flat.glb",
+          "texture_dir": "curated/kenney/car-kit/truck-flat/Textures"
+        },
+        "van": {
+          "obj": "curated/kenney/car-kit/van/van.obj",
+          "mtl": "curated/kenney/car-kit/van/van.mtl",
+          "glb": "curated/kenney/car-kit/van/van.glb",
+          "texture_dir": "curated/kenney/car-kit/van/Textures"
+        },
+        "wheel-default": {
+          "obj": "curated/kenney/car-kit/wheel-default/wheel-default.obj",
+          "mtl": "curated/kenney/car-kit/wheel-default/wheel-default.mtl",
+          "glb": "curated/kenney/car-kit/wheel-default/wheel-default.glb",
+          "texture_dir": "curated/kenney/car-kit/wheel-default/Textures"
+        },
+        "wheel-truck": {
+          "obj": "curated/kenney/car-kit/wheel-truck/wheel-truck.obj",
+          "mtl": "curated/kenney/car-kit/wheel-truck/wheel-truck.mtl",
+          "glb": "curated/kenney/car-kit/wheel-truck/wheel-truck.glb",
+          "texture_dir": "curated/kenney/car-kit/wheel-truck/Textures"
+        }
+      },
+      "missing_requested_models": []
+    },
+    "modular-space-kit": {
+      "source_page": "https://kenney.nl/assets/modular-space-kit",
+      "download_url": "https://kenney.nl/media/pages/assets/modular-space-kit/8261428a47-1771146076/kenney_modular-space-kit_1.0.zip",
+      "license": "Creative Commons Zero (CC0)",
+      "license_file": "curated/kenney/modular-space-kit/License.txt",
+      "recommended_for": [
+        "space station",
+        "cargo bay",
+        "rover base"
+      ],
+      "models": {
+        "cables": {
+          "obj": "curated/kenney/modular-space-kit/cables/cables.obj",
+          "mtl": "curated/kenney/modular-space-kit/cables/cables.mtl",
+          "glb": "curated/kenney/modular-space-kit/cables/cables.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/cables/Textures"
+        },
+        "corridor": {
+          "obj": "curated/kenney/modular-space-kit/corridor/corridor.obj",
+          "mtl": "curated/kenney/modular-space-kit/corridor/corridor.mtl",
+          "glb": "curated/kenney/modular-space-kit/corridor/corridor.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/corridor/Textures"
+        },
+        "corridor-corner": {
+          "obj": "curated/kenney/modular-space-kit/corridor-corner/corridor-corner.obj",
+          "mtl": "curated/kenney/modular-space-kit/corridor-corner/corridor-corner.mtl",
+          "glb": "curated/kenney/modular-space-kit/corridor-corner/corridor-corner.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/corridor-corner/Textures"
+        },
+        "corridor-wide": {
+          "obj": "curated/kenney/modular-space-kit/corridor-wide/corridor-wide.obj",
+          "mtl": "curated/kenney/modular-space-kit/corridor-wide/corridor-wide.mtl",
+          "glb": "curated/kenney/modular-space-kit/corridor-wide/corridor-wide.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/corridor-wide/Textures"
+        },
+        "gate": {
+          "obj": "curated/kenney/modular-space-kit/gate/gate.obj",
+          "mtl": "curated/kenney/modular-space-kit/gate/gate.mtl",
+          "glb": "curated/kenney/modular-space-kit/gate/gate.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/gate/Textures"
+        },
+        "gate-door": {
+          "obj": "curated/kenney/modular-space-kit/gate-door/gate-door.obj",
+          "mtl": "curated/kenney/modular-space-kit/gate-door/gate-door.mtl",
+          "glb": "curated/kenney/modular-space-kit/gate-door/gate-door.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/gate-door/Textures"
+        },
+        "room-large": {
+          "obj": "curated/kenney/modular-space-kit/room-large/room-large.obj",
+          "mtl": "curated/kenney/modular-space-kit/room-large/room-large.mtl",
+          "glb": "curated/kenney/modular-space-kit/room-large/room-large.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/room-large/Textures"
+        },
+        "room-small": {
+          "obj": "curated/kenney/modular-space-kit/room-small/room-small.obj",
+          "mtl": "curated/kenney/modular-space-kit/room-small/room-small.mtl",
+          "glb": "curated/kenney/modular-space-kit/room-small/room-small.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/room-small/Textures"
+        },
+        "room-wide": {
+          "obj": "curated/kenney/modular-space-kit/room-wide/room-wide.obj",
+          "mtl": "curated/kenney/modular-space-kit/room-wide/room-wide.mtl",
+          "glb": "curated/kenney/modular-space-kit/room-wide/room-wide.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/room-wide/Textures"
+        },
+        "stairs": {
+          "obj": "curated/kenney/modular-space-kit/stairs/stairs.obj",
+          "mtl": "curated/kenney/modular-space-kit/stairs/stairs.mtl",
+          "glb": "curated/kenney/modular-space-kit/stairs/stairs.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/stairs/Textures"
+        },
+        "template-floor": {
+          "obj": "curated/kenney/modular-space-kit/template-floor/template-floor.obj",
+          "mtl": "curated/kenney/modular-space-kit/template-floor/template-floor.mtl",
+          "glb": "curated/kenney/modular-space-kit/template-floor/template-floor.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/template-floor/Textures"
+        },
+        "template-floor-big": {
+          "obj": "curated/kenney/modular-space-kit/template-floor-big/template-floor-big.obj",
+          "mtl": "curated/kenney/modular-space-kit/template-floor-big/template-floor-big.mtl",
+          "glb": "curated/kenney/modular-space-kit/template-floor-big/template-floor-big.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/template-floor-big/Textures"
+        },
+        "template-wall": {
+          "obj": "curated/kenney/modular-space-kit/template-wall/template-wall.obj",
+          "mtl": "curated/kenney/modular-space-kit/template-wall/template-wall.mtl",
+          "glb": "curated/kenney/modular-space-kit/template-wall/template-wall.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/template-wall/Textures"
+        },
+        "template-wall-corner": {
+          "obj": "curated/kenney/modular-space-kit/template-wall-corner/template-wall-corner.obj",
+          "mtl": "curated/kenney/modular-space-kit/template-wall-corner/template-wall-corner.mtl",
+          "glb": "curated/kenney/modular-space-kit/template-wall-corner/template-wall-corner.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/template-wall-corner/Textures"
+        },
+        "template-wall-half": {
+          "obj": "curated/kenney/modular-space-kit/template-wall-half/template-wall-half.obj",
+          "mtl": "curated/kenney/modular-space-kit/template-wall-half/template-wall-half.mtl",
+          "glb": "curated/kenney/modular-space-kit/template-wall-half/template-wall-half.glb",
+          "texture_dir": "curated/kenney/modular-space-kit/template-wall-half/Textures"
+        }
+      },
+      "missing_requested_models": []
+    },
+    "pirate-kit": {
+      "source_page": "https://kenney.nl/assets/pirate-kit",
+      "download_url": "https://kenney.nl/media/pages/assets/pirate-kit/e6d4bb1525-1771333093/kenney_pirate-kit.zip",
+      "license": "Creative Commons Zero (CC0)",
+      "license_file": "curated/kenney/pirate-kit/License.txt",
+      "recommended_for": [
+        "dock",
+        "ship deck",
+        "marine lab",
+        "harbor"
+      ],
+      "models": {
+        "barrel": {
+          "obj": "curated/kenney/pirate-kit/barrel/barrel.obj",
+          "mtl": "curated/kenney/pirate-kit/barrel/barrel.mtl",
+          "glb": "curated/kenney/pirate-kit/barrel/barrel.glb",
+          "texture_dir": "curated/kenney/pirate-kit/barrel/Textures"
+        },
+        "boat-row-large": {
+          "obj": "curated/kenney/pirate-kit/boat-row-large/boat-row-large.obj",
+          "mtl": "curated/kenney/pirate-kit/boat-row-large/boat-row-large.mtl",
+          "glb": "curated/kenney/pirate-kit/boat-row-large/boat-row-large.glb",
+          "texture_dir": "curated/kenney/pirate-kit/boat-row-large/Textures"
+        },
+        "crate": {
+          "obj": "curated/kenney/pirate-kit/crate/crate.obj",
+          "mtl": "curated/kenney/pirate-kit/crate/crate.mtl",
+          "glb": "curated/kenney/pirate-kit/crate/crate.glb",
+          "texture_dir": "curated/kenney/pirate-kit/crate/Textures"
+        },
+        "crate-bottles": {
+          "obj": "curated/kenney/pirate-kit/crate-bottles/crate-bottles.obj",
+          "mtl": "curated/kenney/pirate-kit/crate-bottles/crate-bottles.mtl",
+          "glb": "curated/kenney/pirate-kit/crate-bottles/crate-bottles.glb",
+          "texture_dir": "curated/kenney/pirate-kit/crate-bottles/Textures"
+        },
+        "structure-platform-dock": {
+          "obj": "curated/kenney/pirate-kit/structure-platform-dock/structure-platform-dock.obj",
+          "mtl": "curated/kenney/pirate-kit/structure-platform-dock/structure-platform-dock.mtl",
+          "glb": "curated/kenney/pirate-kit/structure-platform-dock/structure-platform-dock.glb",
+          "texture_dir": "curated/kenney/pirate-kit/structure-platform-dock/Textures"
+        },
+        "structure-platform-dock-small": {
+          "obj": "curated/kenney/pirate-kit/structure-platform-dock-small/structure-platform-dock-small.obj",
+          "mtl": "curated/kenney/pirate-kit/structure-platform-dock-small/structure-platform-dock-small.mtl",
+          "glb": "curated/kenney/pirate-kit/structure-platform-dock-small/structure-platform-dock-small.glb",
+          "texture_dir": "curated/kenney/pirate-kit/structure-platform-dock-small/Textures"
+        },
+        "ship-large": {
+          "obj": "curated/kenney/pirate-kit/ship-large/ship-large.obj",
+          "mtl": "curated/kenney/pirate-kit/ship-large/ship-large.mtl",
+          "glb": "curated/kenney/pirate-kit/ship-large/ship-large.glb",
+          "texture_dir": "curated/kenney/pirate-kit/ship-large/Textures"
+        },
+        "ship-medium": {
+          "obj": "curated/kenney/pirate-kit/ship-medium/ship-medium.obj",
+          "mtl": "curated/kenney/pirate-kit/ship-medium/ship-medium.mtl",
+          "glb": "curated/kenney/pirate-kit/ship-medium/ship-medium.glb",
+          "texture_dir": "curated/kenney/pirate-kit/ship-medium/Textures"
+        },
+        "ship-small": {
+          "obj": "curated/kenney/pirate-kit/ship-small/ship-small.obj",
+          "mtl": "curated/kenney/pirate-kit/ship-small/ship-small.mtl",
+          "glb": "curated/kenney/pirate-kit/ship-small/ship-small.glb",
+          "texture_dir": "curated/kenney/pirate-kit/ship-small/Textures"
+        },
+        "ship-wreck": {
+          "obj": "curated/kenney/pirate-kit/ship-wreck/ship-wreck.obj",
+          "mtl": "curated/kenney/pirate-kit/ship-wreck/ship-wreck.mtl",
+          "glb": "curated/kenney/pirate-kit/ship-wreck/ship-wreck.glb",
+          "texture_dir": "curated/kenney/pirate-kit/ship-wreck/Textures"
+        }
+      },
+      "missing_requested_models": []
+    }
+  }
+}

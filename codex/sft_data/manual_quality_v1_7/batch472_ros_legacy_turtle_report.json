@@ -1,0 +1,213 @@
+{
+  "batch": "batch472_ros_legacy_turtle",
+  "broad": {
+    "api_mentions": 140,
+    "changed_records": 7,
+    "constant_mentions": 1364,
+    "cue_mentions": 120,
+    "diagnostic_mentions": 584,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 505,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000492_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000492_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch472.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 52,
+    "visual_mentions": 654,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ros_legacy_turtle_replay_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch471.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch471.jsonl",
+  "mix": {
+    "api_mentions": 140,
+    "changed_records": 7,
+    "constant_mentions": 1364,
+    "cue_mentions": 120,
+    "diagnostic_mentions": 584,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 505,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000492_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000492_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch472.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 52,
+    "visual_mentions": 654,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_turtle.py",
+          "ROS turtle node, topic lists, body dimensions, saved track, velocity coil, and desired command diagnostics preserved",
+          "actual visible body count kept at 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, box, theta, desiredLinear, desiredAngularZ, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000492_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_turtle.py",
+          "ROS turtle node, topic lists, body dimensions, saved track, velocity coil, and desired command diagnostics preserved",
+          "actual visible body count kept at 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, box, theta, desiredLinear, desiredAngularZ, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000492_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_turtle.py",
+          "ROS turtle node, topic lists, body dimensions, saved track, velocity coil, and desired command diagnostics preserved",
+          "actual visible body count kept at 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, box, theta, desiredLinear, desiredAngularZ, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000492_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d46398e2c21ec83ed3342565e263926c0c3c64edd5a0eb5d7d10d5eff6346e29"
+      ],
+      "python_hashes_before": [
+        "1748d72a24973cd5c73be6c44b5a2886d03181185b4fc6f332571f83aa276e94"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_turtle.py",
+          "ROS turtle node, topic lists, body dimensions, saved track, velocity coil, and desired command diagnostics preserved",
+          "actual visible body count kept at 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, box, theta, desiredLinear, desiredAngularZ, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000492_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b4509c3cab0aec7adaf04d7d1a76a77da98da3c4d114436d7e3d841a2fcc18c1"
+      ],
+      "python_hashes_before": [
+        "1748d72a24973cd5c73be6c44b5a2886d03181185b4fc6f332571f83aa276e94"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_turtle.py",
+          "ROS turtle node, topic lists, body dimensions, saved track, velocity coil, and desired command diagnostics preserved",
+          "actual visible body count kept at 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, box, theta, desiredLinear, desiredAngularZ, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000492_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "1271990d50b016ca16e03a96de03625c00db4c906e8e165ae278c08896835322"
+      ],
+      "python_hashes_before": [
+        "5e1c320bda6f9335e1c6b23a61a7e2ba625430b1faf1680d816e3ffc4ad5c8b4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_turtle.py",
+          "ROS turtle node, topic lists, body dimensions, saved track, velocity coil, and desired command diagnostics preserved",
+          "actual visible body count kept at 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, box, theta, desiredLinear, desiredAngularZ, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000492_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "463445af0324e7e19388376492d9636c8a62f60021b4119c08dcf1331db23871"
+      ],
+      "python_hashes_before": [
+        "a735d38f87481e85ac893ca6cbb6bdbb990f85375b93ef77e7426243bb2487b5"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ros_example_turtle.py",
+          "ROS turtle node, topic lists, body dimensions, saved track, velocity coil, and desired command diagnostics preserved",
+          "actual visible body count kept at 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, node, topicsPub, topicsSub, box, theta, desiredLinear, desiredAngularZ, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000492_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ros_legacy_turtle_replay_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

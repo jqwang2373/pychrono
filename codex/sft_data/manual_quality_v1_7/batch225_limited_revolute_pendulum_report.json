@@ -1,0 +1,202 @@
+{
+  "batch": "batch225_limited_revolute_pendulum",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 137,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "limit_mentions": 277,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000225_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000225_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch225.jsonl",
+    "pendulum_mentions": 358,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 104,
+    "visual_mentions": 115,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/limited_revolute_pendulum_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch224.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch224.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 137,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "limit_mentions": 277,
+    "local_source_mentions": 17,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000225_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000225_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch225.jsonl",
+    "pendulum_mentions": 358,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 104,
+    "visual_mentions": 115,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/rev_limits.py",
+          "active ChLinkLockRevolute LimitRz stops, pendulum visuals, and limit rays preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, violation, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000225_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/rev_limits.py",
+          "active ChLinkLockRevolute LimitRz stops, pendulum visuals, and limit rays preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, violation, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000225_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/rev_limits.py",
+          "active ChLinkLockRevolute LimitRz stops, pendulum visuals, and limit rays preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, violation, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000225_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "224ced0c0ae3be77e1b29c9343bd40eab8753c09caaebceb878c7fa8c4c3e826"
+      ],
+      "python_hashes_before": [
+        "78e85f61708ed2759f137489e64843c2c5119e6a54b8e831bc7d8f6d6f87966d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/rev_limits.py",
+          "active ChLinkLockRevolute LimitRz stops, pendulum visuals, and limit rays preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, violation, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000225_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3f829d6cef1e011b0214c78c24e709b79922492d13ecc52c9658f8807e94ed28"
+      ],
+      "python_hashes_before": [
+        "78e85f61708ed2759f137489e64843c2c5119e6a54b8e831bc7d8f6d6f87966d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/rev_limits.py",
+          "active ChLinkLockRevolute LimitRz stops, pendulum visuals, and limit rays preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, violation, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000225_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "12bd722795c41138551ac98a29996b679ffea7920ca9994665afd64bf7d5d99b"
+      ],
+      "python_hashes_before": [
+        "75b01558a08f15f814b9986ade757aeb63251f2e52835a2130dbf34a703ca2a6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/rev_limits.py",
+          "active ChLinkLockRevolute LimitRz stops, pendulum visuals, and limit rays preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, violation, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000225_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "cbed57fea6fc1c33dee57eb380265b07a4972c5a7b9f1f66cb35feea77e1e9cf"
+      ],
+      "python_hashes_before": [
+        "6d6747c5c5d41804cce3bc84c54ca68779a94b17a1a85bb42eaf999810292bb3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source retained as mbs/misc/rev_limits.py",
+          "active ChLinkLockRevolute LimitRz stops, pendulum visuals, and limit rays preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, violation, speed, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000225_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/limited_revolute_pendulum_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

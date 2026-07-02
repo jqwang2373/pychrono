@@ -1,0 +1,1 @@
+Can you make a PyChrono double-pendulum demo with two visible rods and a no-vis check for both revolute joints?

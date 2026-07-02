@@ -1,0 +1,202 @@
+{
+  "batch": "batch209_contact_coordinate_stop",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 267,
+    "diagnostic_mentions": 210,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000209_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000209_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch209.jsonl",
+    "penetration_mentions": 201,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 115,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/contact_coordinate_stop_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch208.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch208.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 267,
+    "diagnostic_mentions": 210,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000209_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000209_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch209.jsonl",
+    "penetration_mentions": 201,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 115,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_coordinate_test.py",
+          "SMC material, falling sphere, stiff floor, height guide, and penetration diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "penetration, normal-force, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000209_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_coordinate_test.py",
+          "SMC material, falling sphere, stiff floor, height guide, and penetration diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "penetration, normal-force, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000209_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_coordinate_test.py",
+          "SMC material, falling sphere, stiff floor, height guide, and penetration diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "penetration, normal-force, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000209_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "090efa7b6cd2d0e10e527ef46a2a69c61b84a293b305b20f79cf9c292ee19daa"
+      ],
+      "python_hashes_before": [
+        "1eac1a7f39a07382ebd1841740027445ccb2d9a394c42cd58db95912e046d7bf"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_coordinate_test.py",
+          "SMC material, falling sphere, stiff floor, height guide, and penetration diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "penetration, normal-force, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000209_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ee4e5a8dc8ffab26100c37630e6012ddb54ef8842f7e97dc956d0665d3b47886"
+      ],
+      "python_hashes_before": [
+        "1eac1a7f39a07382ebd1841740027445ccb2d9a394c42cd58db95912e046d7bf"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_coordinate_test.py",
+          "SMC material, falling sphere, stiff floor, height guide, and penetration diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "penetration, normal-force, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000209_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "54d8c362674f84ab69e1af8bb96a37b37ee63a764a70fbdf9ffce660550db8c4"
+      ],
+      "python_hashes_before": [
+        "8ce8b2c8d6438829ebe54176350f2c600cd14182ddf06e5503d5f6ec891bb6b4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_coordinate_test.py",
+          "SMC material, falling sphere, stiff floor, height guide, and penetration diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "penetration, normal-force, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000209_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "03a24e3df2d368f284f804406e4dd6b8a312880719f7d4e07754beb92590d0c6"
+      ],
+      "python_hashes_before": [
+        "894a5e35b68b19becd2f54a8a7ad5a02b0a5bbd7d34f03cea513069f4b5a423a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_coordinate_test.py",
+          "SMC material, falling sphere, stiff floor, height guide, and penetration diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "penetration, normal-force, contact-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000209_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/contact_coordinate_stop_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

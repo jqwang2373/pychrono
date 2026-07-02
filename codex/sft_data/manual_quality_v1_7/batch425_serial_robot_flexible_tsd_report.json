@@ -1,0 +1,206 @@
+{
+  "batch": "batch425_serial_robot_flexible_tsd",
+  "broad": {
+    "api_mentions": 158,
+    "changed_records": 7,
+    "constant_mentions": 791,
+    "cue_mentions": 186,
+    "diagnostic_mentions": 816,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 692,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000445_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000445_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch425.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 94,
+    "visual_mentions": 1260,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/serial_robot_flexible_tsd_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch424.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch424.jsonl",
+  "mix": {
+    "api_mentions": 158,
+    "changed_records": 7,
+    "constant_mentions": 791,
+    "cue_mentions": 186,
+    "diagnostic_mentions": 816,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 692,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000445_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000445_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch425.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 94,
+    "visual_mentions": 1260,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_flexible.py",
+          "serial robot constants, forward-kinematics TCP relation, torsional damping demand, link segments, joint markers, TCP target, and six RSDA spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, q, TCP, damping demand, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000445_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_flexible.py",
+          "serial robot constants, forward-kinematics TCP relation, torsional damping demand, link segments, joint markers, TCP target, and six RSDA spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, q, TCP, damping demand, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000445_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_flexible.py",
+          "serial robot constants, forward-kinematics TCP relation, torsional damping demand, link segments, joint markers, TCP target, and six RSDA spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, q, TCP, damping demand, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000445_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b3a3f6707fa7a55b00d9cc8f2d75eb7920e9af3bcaded16118e9cc01e6e7c72e"
+      ],
+      "python_hashes_before": [
+        "62355a67fe10f90fbea3d41538022208bc7a6611a45d07321b75f0bf16fb7b4e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_flexible.py",
+          "serial robot constants, forward-kinematics TCP relation, torsional damping demand, link segments, joint markers, TCP target, and six RSDA spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, q, TCP, damping demand, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000445_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "514430e63c0e2258911b63c8de265ca5101f6cc76b6511110409bc9650c7f900"
+      ],
+      "python_hashes_before": [
+        "62355a67fe10f90fbea3d41538022208bc7a6611a45d07321b75f0bf16fb7b4e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_flexible.py",
+          "serial robot constants, forward-kinematics TCP relation, torsional damping demand, link segments, joint markers, TCP target, and six RSDA spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, q, TCP, damping demand, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000445_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f2ac01db00427ee321a5af35a05aaf1094f749a3f15103270600f675701d610e"
+      ],
+      "python_hashes_before": [
+        "b9d704c59f841a5583ad006dc3e4b35ed4f04af443c652515a73fd1ed7cfd95f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_flexible.py",
+          "serial robot constants, forward-kinematics TCP relation, torsional damping demand, link segments, joint markers, TCP target, and six RSDA spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, q, TCP, damping demand, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000445_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a5c47f1c5188fecad89eaa62babfc5a7fb91737ad7d64fb0fe420f5f8d84048f"
+      ],
+      "python_hashes_before": [
+        "bee79e2bc09d6b515379e9329556d8128ba764c3218718c0bbfd2044bf3e6689"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_flexible.py",
+          "serial robot constants, forward-kinematics TCP relation, torsional damping demand, link segments, joint markers, TCP target, and six RSDA spring cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, q, TCP, damping demand, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000445_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/serial_robot_flexible_tsd_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

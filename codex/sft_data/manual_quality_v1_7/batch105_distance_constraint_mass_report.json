@@ -1,0 +1,301 @@
+{
+  "batch": "batch105_distance_constraint_mass",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 228,
+    "distance_mentions": 507,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000105_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000105_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch105.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_false_mentions": 40,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 357,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch104.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch104.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 228,
+    "distance_mentions": 507,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000105_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000105_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch105.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_false_mentions": 40,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 357,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "69b9cbb2ea082d7882947a2d1507d8792db36170",
+      "assistant_hash_before": "42ef88b86e08c6a64875b18523064ce5d25f3350",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono distance-constrained mass",
+          "uses ChSystemNSC, visible ChBodyEasySphere anchor, visible ChBodyEasySphere mass, and ChLinkDistance",
+          "uses the visible fixed anchor sphere itself as the fixed endpoint, avoiding a hidden ground body",
+          "preserves L=1.0, mass=50, gravity=(0,-9.81,0), dt=0.001, anchor radius 0.045, and mass radius 0.07",
+          "visualizes the distance with guide beads while keeping ChLinkDistance as the physical constraint",
+          "checks length_error, radius_error, distance_range, body/link counts, visible_bodies, spring=False, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and stretchable-spring wording from the target mechanism"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000105_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "e9a1ea2e3d83bf0b2342b2ef28dc62ef8444f3ea",
+      "assistant_hash_before": "3a06e74a4245c459c5d1c8f134b518a02f8ae905",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono distance-constrained mass",
+          "uses ChSystemNSC, visible ChBodyEasySphere anchor, visible ChBodyEasySphere mass, and ChLinkDistance",
+          "uses the visible fixed anchor sphere itself as the fixed endpoint, avoiding a hidden ground body",
+          "preserves L=1.0, mass=50, gravity=(0,-9.81,0), dt=0.001, anchor radius 0.045, and mass radius 0.07",
+          "visualizes the distance with guide beads while keeping ChLinkDistance as the physical constraint",
+          "checks length_error, radius_error, distance_range, body/link counts, visible_bodies, spring=False, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and stretchable-spring wording from the target mechanism"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000105_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "4122cb5beb04f9908c5ceb9d657248ca6a951eaa",
+      "assistant_hash_before": "a57f8bb19fb013aeae979c7423b9280254fd7b5d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono distance-constrained mass",
+          "uses ChSystemNSC, visible ChBodyEasySphere anchor, visible ChBodyEasySphere mass, and ChLinkDistance",
+          "uses the visible fixed anchor sphere itself as the fixed endpoint, avoiding a hidden ground body",
+          "preserves L=1.0, mass=50, gravity=(0,-9.81,0), dt=0.001, anchor radius 0.045, and mass radius 0.07",
+          "visualizes the distance with guide beads while keeping ChLinkDistance as the physical constraint",
+          "checks length_error, radius_error, distance_range, body/link counts, visible_bodies, spring=False, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and stretchable-spring wording from the target mechanism",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000105_03_nl2api_weak",
+      "python_hashes_after": [
+        "1c65756545eeaf92502a78f86e2a615e528dd0f7"
+      ],
+      "python_hashes_before": [
+        "dde506f709997505ba091f94bef49942f5feecac"
+      ]
+    },
+    {
+      "assistant_hash_after": "c80d8cb373fa914bebd664823f6f44c6c2c41a90",
+      "assistant_hash_before": "a8e2fc5e59e98898da9b60a220600264afcb9679",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono distance-constrained mass",
+          "uses ChSystemNSC, visible ChBodyEasySphere anchor, visible ChBodyEasySphere mass, and ChLinkDistance",
+          "uses the visible fixed anchor sphere itself as the fixed endpoint, avoiding a hidden ground body",
+          "preserves L=1.0, mass=50, gravity=(0,-9.81,0), dt=0.001, anchor radius 0.045, and mass radius 0.07",
+          "visualizes the distance with guide beads while keeping ChLinkDistance as the physical constraint",
+          "checks length_error, radius_error, distance_range, body/link counts, visible_bodies, spring=False, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and stretchable-spring wording from the target mechanism",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000105_04_nl2api_precise",
+      "python_hashes_after": [
+        "1c65756545eeaf92502a78f86e2a615e528dd0f7"
+      ],
+      "python_hashes_before": [
+        "dde506f709997505ba091f94bef49942f5feecac"
+      ]
+    },
+    {
+      "assistant_hash_after": "40b539053310ed533018464ccbb7e260115e570f",
+      "assistant_hash_before": "4a10726c606908aac1931a6c35af53025d12480b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono distance-constrained mass",
+          "uses ChSystemNSC, visible ChBodyEasySphere anchor, visible ChBodyEasySphere mass, and ChLinkDistance",
+          "uses the visible fixed anchor sphere itself as the fixed endpoint, avoiding a hidden ground body",
+          "preserves L=1.0, mass=50, gravity=(0,-9.81,0), dt=0.001, anchor radius 0.045, and mass radius 0.07",
+          "visualizes the distance with guide beads while keeping ChLinkDistance as the physical constraint",
+          "checks length_error, radius_error, distance_range, body/link counts, visible_bodies, spring=False, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and stretchable-spring wording from the target mechanism",
+          "the runnable code exposes distance constraint diagnostics and body visibility diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000105_05_nl2code_weak",
+      "python_hashes_after": [
+        "f035692d88fe268a84d53322f857ed7c1d4166ce"
+      ],
+      "python_hashes_before": [
+        "0b1f45142200155e1fd6c643fdb09f8dcb3c1139"
+      ]
+    },
+    {
+      "assistant_hash_after": "2fa2168599d4674b4abce03984e8e541dc8f98d6",
+      "assistant_hash_before": "4cdba33b1d7a402e4efd3d1c49c2fdc5d4c0bfd3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono distance-constrained mass",
+          "uses ChSystemNSC, visible ChBodyEasySphere anchor, visible ChBodyEasySphere mass, and ChLinkDistance",
+          "uses the visible fixed anchor sphere itself as the fixed endpoint, avoiding a hidden ground body",
+          "preserves L=1.0, mass=50, gravity=(0,-9.81,0), dt=0.001, anchor radius 0.045, and mass radius 0.07",
+          "visualizes the distance with guide beads while keeping ChLinkDistance as the physical constraint",
+          "checks length_error, radius_error, distance_range, body/link counts, visible_bodies, spring=False, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and stretchable-spring wording from the target mechanism",
+          "the runnable code exposes distance constraint diagnostics and body visibility diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000105_06_nl2code_precise",
+      "python_hashes_after": [
+        "9b7200f8e78fabb0c5ab7c10b8fe62822b6ef2e0"
+      ],
+      "python_hashes_before": [
+        "40b23f4d78e4a07460ac87b7b019559614d39968"
+      ]
+    },
+    {
+      "assistant_hash_after": "2fefda4b37298329b3176f97f6eefca2ec92ef11",
+      "assistant_hash_before": "c4ec9f38f31c3ed9734ad965794dcaebf2ada83e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono distance-constrained mass",
+          "uses ChSystemNSC, visible ChBodyEasySphere anchor, visible ChBodyEasySphere mass, and ChLinkDistance",
+          "uses the visible fixed anchor sphere itself as the fixed endpoint, avoiding a hidden ground body",
+          "preserves L=1.0, mass=50, gravity=(0,-9.81,0), dt=0.001, anchor radius 0.045, and mass radius 0.07",
+          "visualizes the distance with guide beads while keeping ChLinkDistance as the physical constraint",
+          "checks length_error, radius_error, distance_range, body/link counts, visible_bodies, spring=False, and all_bodies_visible",
+          "removes plus-N template residue, stale source metadata, and stretchable-spring wording from the target mechanism"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000105_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

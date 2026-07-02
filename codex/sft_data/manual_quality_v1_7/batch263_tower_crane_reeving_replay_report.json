@@ -1,0 +1,208 @@
+{
+  "batch": "batch263_tower_crane_reeving_replay",
+  "broad": {
+    "changed_records": 7,
+    "crane_mentions": 140,
+    "diagnostic_mentions": 165,
+    "drive_mentions": 153,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "line_mentions": 70,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000263_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000263_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch263.jsonl",
+    "records": 3451,
+    "rope_mentions": 272,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 128,
+    "visual_mentions": 242,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/tower_crane_reeving_replay_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch262.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch262.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "crane_mentions": 140,
+    "diagnostic_mentions": 165,
+    "drive_mentions": 153,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "line_mentions": 70,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000263_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000263_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch263.jsonl",
+    "records": 3580,
+    "rope_mentions": 272,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 128,
+    "visual_mentions": 242,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/crane_reeving_system.py",
+          "tower, boom, carriage, hook, sheaves, SmoothStep drive, mutable ropes, and trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, rope-length, trace, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000263_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/crane_reeving_system.py",
+          "tower, boom, carriage, hook, sheaves, SmoothStep drive, mutable ropes, and trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, rope-length, trace, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000263_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/crane_reeving_system.py",
+          "tower, boom, carriage, hook, sheaves, SmoothStep drive, mutable ropes, and trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, rope-length, trace, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000263_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0d965d476d93b1bc5d24ee5205cbcc84f8f8b2aadf845831e6184ab493cb0069"
+      ],
+      "python_hashes_before": [
+        "b8195c0707e3d00f6110a84b6ecea0910722f6f3ee7244fc5b28eff7ec30ce31"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/crane_reeving_system.py",
+          "tower, boom, carriage, hook, sheaves, SmoothStep drive, mutable ropes, and trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, rope-length, trace, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000263_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8c61001cba19f35d70b25af2709e32f9fb9f94b86148a747779c96a5b7f42665"
+      ],
+      "python_hashes_before": [
+        "b8195c0707e3d00f6110a84b6ecea0910722f6f3ee7244fc5b28eff7ec30ce31"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/crane_reeving_system.py",
+          "tower, boom, carriage, hook, sheaves, SmoothStep drive, mutable ropes, and trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, rope-length, trace, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000263_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "6187a6fd494a8bdc17c107025cd9fe9f07464f055af744652fa585316b91fdad"
+      ],
+      "python_hashes_before": [
+        "0a6572bd7d280b58203b9fd4e9eaec515c63582c1080c8eace6303622ecfc763"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/crane_reeving_system.py",
+          "tower, boom, carriage, hook, sheaves, SmoothStep drive, mutable ropes, and trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, rope-length, trace, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000263_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "68067109dec69902044737f81704fdf9ffbbef2416e3b20a971a2b5e88751d3e"
+      ],
+      "python_hashes_before": [
+        "faecee2f04c1dc8bf0aa979c9892b4b7cb4c84542590bd7a4faa25ff3a4cbfcf"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/crane_reeving_system.py",
+          "tower, boom, carriage, hook, sheaves, SmoothStep drive, mutable ropes, and trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "drive, rope-length, trace, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000263_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/tower_crane_reeving_replay_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

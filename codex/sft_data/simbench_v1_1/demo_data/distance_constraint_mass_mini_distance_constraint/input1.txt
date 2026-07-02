@@ -1,0 +1,1 @@
+Can you make a PyChrono demo of a heavy point mass held exactly one meter from a fixed anchor, with a quick headless check that the distance constraint is staying tight?

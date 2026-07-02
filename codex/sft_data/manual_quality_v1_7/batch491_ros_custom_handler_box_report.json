@@ -1,0 +1,214 @@
+{
+  "batch": "batch491_ros_custom_handler_box",
+  "broad": {
+    "api_mentions": 101,
+    "changed_records": 7,
+    "constant_mentions": 6890,
+    "cue_mentions": 92,
+    "diagnostic_mentions": 713,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 982,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000511_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000511_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch491.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 58,
+    "visual_mentions": 251,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ros_custom_integer_handler_box_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch490.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch490.jsonl",
+  "mix": {
+    "api_mentions": 101,
+    "changed_records": 7,
+    "constant_mentions": 6925,
+    "cue_mentions": 92,
+    "diagnostic_mentions": 713,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 982,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000511_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000511_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch491.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 58,
+    "visual_mentions": 251,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_custom_handler.py",
+          "ROS custom handler constants, floor, box, handler cards, command arrow, and tick diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, handlers, customRateHz, box_z, publishedTick, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000511_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_custom_handler.py",
+          "ROS custom handler constants, floor, box, handler cards, command arrow, and tick diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, handlers, customRateHz, box_z, publishedTick, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000511_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_custom_handler.py",
+          "ROS custom handler constants, floor, box, handler cards, command arrow, and tick diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, handlers, customRateHz, box_z, publishedTick, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000511_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "43c09c19eff0f1e24be8989b2e1b9c769f2059dc9d12c9191cbd41217163ea31"
+      ],
+      "python_hashes_before": [
+        "9828b92d535c738ed0945cd062680f26bd5b66fc0729e880e3b30731ebb641db"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_custom_handler.py",
+          "ROS custom handler constants, floor, box, handler cards, command arrow, and tick diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, handlers, customRateHz, box_z, publishedTick, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000511_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0e51d45c67afe0aa47c06a3661dd16f57abcdb0e05f738d17b4e77b0b04533af"
+      ],
+      "python_hashes_before": [
+        "9828b92d535c738ed0945cd062680f26bd5b66fc0729e880e3b30731ebb641db"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_custom_handler.py",
+          "ROS custom handler constants, floor, box, handler cards, command arrow, and tick diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, handlers, customRateHz, box_z, publishedTick, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000511_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f22765a857f76fe8ddcaf66df8cbbeea9ab5c370f6dc2a666bc07389b8d5b992"
+      ],
+      "python_hashes_before": [
+        "5fbc786bae0d5820b14a46a12aba7d4ace8714e104f2daacfc670bd385ba18af"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_custom_handler.py",
+          "ROS custom handler constants, floor, box, handler cards, command arrow, and tick diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, handlers, customRateHz, box_z, publishedTick, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000511_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1950f3b1229a8771e28b17da2920a9570331a95a27976870d9598f6c7b29dab2"
+      ],
+      "python_hashes_before": [
+        "b56719e008b97679c5c00ebc0bd7d84c462792fa51e0903094c01d81c6b03a99"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ros/ros_custom_handler.py",
+          "ROS custom handler constants, floor, box, handler cards, command arrow, and tick diagnostics preserved",
+          "actual visible body count resolved to 10 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, handlers, customRateHz, box_z, publishedTick, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000511_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ros_custom_integer_handler_box_records.jsonl",
+  "spot_check": "mode=ros_custom t=0.2000 handlers=[clock,body,tf,custom] customRateHz=1 box_z=+0.400000 publishedTick=0 bodies=10 visible_bodies=10 links=0 all_physical_bodies_visible=True",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

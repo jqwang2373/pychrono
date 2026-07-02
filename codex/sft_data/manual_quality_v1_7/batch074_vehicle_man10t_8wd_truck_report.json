@@ -1,0 +1,297 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 322,
+    "driveline_mentions": 243,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 354,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch074.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 145,
+    "vehicle_mentions": 183,
+    "visual_mentions": 164,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 322,
+    "driveline_mentions": 243,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 354,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch074.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 145,
+    "vehicle_mentions": 183,
+    "visual_mentions": 164,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "7669e1685f6d18bdb013e23925d7fbb668694ac7",
+      "assistant_hash_before": "48f5f3f8f8728774dc78d724eb0e6c850d08c5ff",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local MAN_10t source structure: MAN_10t, SMC contact, disabled chassis collision, TMEASY tires, SetDriveline8WD, RigidTerrain, ChContactMaterialSMC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps 8WD enablement as a first-class training signal",
+          "keeps visualization tied to real MAN 10t components: chassis mesh, suspension and steering primitives, wheel meshes, tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, contact type, tire, 8WD status, terrain, and tire step",
+          "removes placeholder API sketches, old provenance, unrelated driver-reference wording, stale domain labeling, and incomplete diagnostic wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000074_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "0751a4aa698844cdd39da7ac2c90c277ed579951",
+      "assistant_hash_before": "d85a7191fa16f3189b16fb78fe214417de7cae73",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local MAN_10t source structure: MAN_10t, SMC contact, disabled chassis collision, TMEASY tires, SetDriveline8WD, RigidTerrain, ChContactMaterialSMC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps 8WD enablement as a first-class training signal",
+          "keeps visualization tied to real MAN 10t components: chassis mesh, suspension and steering primitives, wheel meshes, tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, contact type, tire, 8WD status, terrain, and tire step",
+          "removes placeholder API sketches, old provenance, unrelated driver-reference wording, stale domain labeling, and incomplete diagnostic wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000074_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "b67001099f7424f076a6853c18e8b2d3f0c3ac80",
+      "assistant_hash_before": "35f1f77b4952aadd8cd4d1b1d12cbfe1492f0200",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local MAN_10t source structure: MAN_10t, SMC contact, disabled chassis collision, TMEASY tires, SetDriveline8WD, RigidTerrain, ChContactMaterialSMC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps 8WD enablement as a first-class training signal",
+          "keeps visualization tied to real MAN 10t components: chassis mesh, suspension and steering primitives, wheel meshes, tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, contact type, tire, 8WD status, terrain, and tire step",
+          "removes placeholder API sketches, old provenance, unrelated driver-reference wording, stale domain labeling, and incomplete diagnostic wording",
+          "includes a runnable PyChrono MAN 10t usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000074_03_nl2api_weak",
+      "python_hashes_after": [
+        "0b65b033dba78537d3e66e7a3e9f7933855ea4ac"
+      ],
+      "python_hashes_before": [
+        "942b6c79bdcdc71d2694e884dcda5b35903f751a"
+      ]
+    },
+    {
+      "assistant_hash_after": "3129a39d6911e0d521b6172e087a6bb6c59484a7",
+      "assistant_hash_before": "2cedee02df918ffad6eb53af3e523cad1abb538d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local MAN_10t source structure: MAN_10t, SMC contact, disabled chassis collision, TMEASY tires, SetDriveline8WD, RigidTerrain, ChContactMaterialSMC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps 8WD enablement as a first-class training signal",
+          "keeps visualization tied to real MAN 10t components: chassis mesh, suspension and steering primitives, wheel meshes, tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, contact type, tire, 8WD status, terrain, and tire step",
+          "removes placeholder API sketches, old provenance, unrelated driver-reference wording, stale domain labeling, and incomplete diagnostic wording",
+          "includes a runnable PyChrono MAN 10t usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000074_04_nl2api_precise",
+      "python_hashes_after": [
+        "0b65b033dba78537d3e66e7a3e9f7933855ea4ac"
+      ],
+      "python_hashes_before": [
+        "942b6c79bdcdc71d2694e884dcda5b35903f751a"
+      ]
+    },
+    {
+      "assistant_hash_after": "7500c8abb11c0d1d55ca737215cb09b3ad3a2263",
+      "assistant_hash_before": "16141a77da7b7e331287e1d5839037a3119b4299",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local MAN_10t source structure: MAN_10t, SMC contact, disabled chassis collision, TMEASY tires, SetDriveline8WD, RigidTerrain, ChContactMaterialSMC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps 8WD enablement as a first-class training signal",
+          "keeps visualization tied to real MAN 10t components: chassis mesh, suspension and steering primitives, wheel meshes, tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, contact type, tire, 8WD status, terrain, and tire step",
+          "removes placeholder API sketches, old provenance, unrelated driver-reference wording, stale domain labeling, and incomplete diagnostic wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000074_05_nl2code_weak",
+      "python_hashes_after": [
+        "07db7c4b75436e7f830baddb48c019e8138d7b0c"
+      ],
+      "python_hashes_before": [
+        "07db7c4b75436e7f830baddb48c019e8138d7b0c"
+      ]
+    },
+    {
+      "assistant_hash_after": "d3925e4e811f6211655764a841a94573e4ae7ab5",
+      "assistant_hash_before": "9244ae88c86c55232fd95687b28c5dc45a8eb8df",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local MAN_10t source structure: MAN_10t, SMC contact, disabled chassis collision, TMEASY tires, SetDriveline8WD, RigidTerrain, ChContactMaterialSMC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps 8WD enablement as a first-class training signal",
+          "keeps visualization tied to real MAN 10t components: chassis mesh, suspension and steering primitives, wheel meshes, tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, contact type, tire, 8WD status, terrain, and tire step",
+          "removes placeholder API sketches, old provenance, unrelated driver-reference wording, stale domain labeling, and incomplete diagnostic wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000074_06_nl2code_precise",
+      "python_hashes_after": [
+        "6d70a4c6c27127220e225371bcdfcf2460fcdb6b"
+      ],
+      "python_hashes_before": [
+        "6d70a4c6c27127220e225371bcdfcf2460fcdb6b"
+      ]
+    },
+    {
+      "assistant_hash_after": "4ebd7e22f79207c74e9f93b877f596394ffbfce3",
+      "assistant_hash_before": "7aabbaeadeebf539deb0be0cdcab6027be3277fb",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local MAN_10t source structure: MAN_10t, SMC contact, disabled chassis collision, TMEASY tires, SetDriveline8WD, RigidTerrain, ChContactMaterialSMC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps 8WD enablement as a first-class training signal",
+          "keeps visualization tied to real MAN 10t components: chassis mesh, suspension and steering primitives, wheel meshes, tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contacts, max contacts, fixed inputs, contact type, tire, 8WD status, terrain, and tire step",
+          "removes placeholder API sketches, old provenance, unrelated driver-reference wording, stale domain labeling, and incomplete diagnostic wording",
+          "focuses the repair on preserving SetDriveline8WD(True), SMC terrain, fixed inputs, and no-vis 8WD diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000074_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000074_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000074_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000074_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000074_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000074_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000074_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000074_07_repair_mixed"
+  ]
+}

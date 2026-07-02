@@ -1,0 +1,214 @@
+{
+  "batch": "batch318_open_reeving_ancf_replay",
+  "broad": {
+    "body_mentions": 223,
+    "changed_records": 7,
+    "constant_mentions": 130,
+    "diagnostic_mentions": 184,
+    "drive_mentions": 310,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "marker_mentions": 235,
+    "material_mentions": 241,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000318_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000318_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch318.jsonl",
+    "pulley_mentions": 214,
+    "records": 3451,
+    "reeving_mentions": 366,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 84,
+    "visual_mentions": 215,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/open_reeving_ancf_replay_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch317.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch317.jsonl",
+  "mix": {
+    "body_mentions": 223,
+    "changed_records": 7,
+    "constant_mentions": 130,
+    "diagnostic_mentions": 184,
+    "drive_mentions": 310,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "marker_mentions": 235,
+    "material_mentions": 241,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000318_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000318_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch318.jsonl",
+    "pulley_mentions": 214,
+    "records": 3580,
+    "reeving_mentions": 366,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 84,
+    "visual_mentions": 215,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_open.py",
+          "open reeving path, five guide circles, three contact pulleys, cable lines, moving tracers, end weights, and piecewise constant-acceleration drive preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ANCF node label, guide/contact counts, path length, drive q/q_t/q_tt, material/contact constants, sample marker, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000318_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_open.py",
+          "open reeving path, five guide circles, three contact pulleys, cable lines, moving tracers, end weights, and piecewise constant-acceleration drive preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ANCF node label, guide/contact counts, path length, drive q/q_t/q_tt, material/contact constants, sample marker, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000318_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_open.py",
+          "open reeving path, five guide circles, three contact pulleys, cable lines, moving tracers, end weights, and piecewise constant-acceleration drive preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ANCF node label, guide/contact counts, path length, drive q/q_t/q_tt, material/contact constants, sample marker, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000318_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "160147ef77e6e6b35cd25bda36596a2e994960d139492b96adf14ce6639600ee"
+      ],
+      "python_hashes_before": [
+        "c3d22e7557d0afc69376337e1bd86a25eece430d335d013e859646629f8ad529"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_open.py",
+          "open reeving path, five guide circles, three contact pulleys, cable lines, moving tracers, end weights, and piecewise constant-acceleration drive preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ANCF node label, guide/contact counts, path length, drive q/q_t/q_tt, material/contact constants, sample marker, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000318_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e141e62ec74c168374fd53d6eecb05b750e6ad2edeeb75716292333be7710efd"
+      ],
+      "python_hashes_before": [
+        "c3d22e7557d0afc69376337e1bd86a25eece430d335d013e859646629f8ad529"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_open.py",
+          "open reeving path, five guide circles, three contact pulleys, cable lines, moving tracers, end weights, and piecewise constant-acceleration drive preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ANCF node label, guide/contact counts, path length, drive q/q_t/q_tt, material/contact constants, sample marker, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000318_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9f49e599c97db293ef60bac02ea3f64ce8d93a7f828e6bacbbfc382b36f0f4d4"
+      ],
+      "python_hashes_before": [
+        "36a73d50edfffd9ec1da1dc7d89610dcfe18f09face9cf1dcbf9c08d0300dd36"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_open.py",
+          "open reeving path, five guide circles, three contact pulleys, cable lines, moving tracers, end weights, and piecewise constant-acceleration drive preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ANCF node label, guide/contact counts, path length, drive q/q_t/q_tt, material/contact constants, sample marker, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000318_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "65a9e38012dead6c673156ed63051fcfb329b12c08ced4d89c44fd05395422b4"
+      ],
+      "python_hashes_before": [
+        "6cc14ccfebd7f7234641156777c6c880d3947d705f058b8c021eb50b321fc05a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/reeving_system_open.py",
+          "open reeving path, five guide circles, three contact pulleys, cable lines, moving tracers, end weights, and piecewise constant-acceleration drive preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ANCF node label, guide/contact counts, path length, drive q/q_t/q_tt, material/contact constants, sample marker, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000318_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/open_reeving_ancf_replay_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

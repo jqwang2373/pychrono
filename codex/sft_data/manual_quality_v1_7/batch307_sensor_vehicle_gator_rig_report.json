@@ -1,0 +1,214 @@
+{
+  "batch": "batch307_sensor_vehicle_gator_rig",
+  "broad": {
+    "body_mentions": 457,
+    "camera_mentions": 289,
+    "changed_records": 7,
+    "constant_mentions": 192,
+    "depth_mentions": 272,
+    "diagnostic_mentions": 311,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000307_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000307_06_nl2code_precise"
+    ],
+    "orbit_mentions": 211,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch307.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "sensor_mentions": 262,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "vehicle_mentions": 418,
+    "visibility_mentions": 102,
+    "visual_mentions": 212,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/sensor_vehicle_gator_rig_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch306.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch306.jsonl",
+  "mix": {
+    "body_mentions": 457,
+    "camera_mentions": 289,
+    "changed_records": 7,
+    "constant_mentions": 192,
+    "depth_mentions": 272,
+    "diagnostic_mentions": 311,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000307_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000307_06_nl2code_precise"
+    ],
+    "orbit_mentions": 211,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch307.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "sensor_mentions": 262,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "vehicle_mentions": 418,
+    "visibility_mentions": 102,
+    "visual_mentions": 212,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/misc/vehicle_sens.py",
+          "Gator-style chassis proxy, terrain patch, two cameras, one depth camera, orbiting camera pose, and sensor manager preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "chassis pose, orbit camera, sensor/camera/depth-camera counts, expected frames, resolution, FOV, max depth, terrain, body/link, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000307_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/misc/vehicle_sens.py",
+          "Gator-style chassis proxy, terrain patch, two cameras, one depth camera, orbiting camera pose, and sensor manager preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "chassis pose, orbit camera, sensor/camera/depth-camera counts, expected frames, resolution, FOV, max depth, terrain, body/link, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000307_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/misc/vehicle_sens.py",
+          "Gator-style chassis proxy, terrain patch, two cameras, one depth camera, orbiting camera pose, and sensor manager preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "chassis pose, orbit camera, sensor/camera/depth-camera counts, expected frames, resolution, FOV, max depth, terrain, body/link, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000307_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e0fb0dff64424614259722f3a62ee9c879f1d3b3caad1624d4610c1ac6451ced"
+      ],
+      "python_hashes_before": [
+        "2fc1ecac36fe53d2283bb6e6a6a64a247307332b680428353759c6ee4c5bb9f1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/misc/vehicle_sens.py",
+          "Gator-style chassis proxy, terrain patch, two cameras, one depth camera, orbiting camera pose, and sensor manager preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "chassis pose, orbit camera, sensor/camera/depth-camera counts, expected frames, resolution, FOV, max depth, terrain, body/link, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000307_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d1005cb3c8be5ab418527aba5402e553ed040fac06d06150e3fb6b16cbab8c63"
+      ],
+      "python_hashes_before": [
+        "2fc1ecac36fe53d2283bb6e6a6a64a247307332b680428353759c6ee4c5bb9f1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/misc/vehicle_sens.py",
+          "Gator-style chassis proxy, terrain patch, two cameras, one depth camera, orbiting camera pose, and sensor manager preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "chassis pose, orbit camera, sensor/camera/depth-camera counts, expected frames, resolution, FOV, max depth, terrain, body/link, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000307_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "82f36baffe6bcf2af772d8aa5dcb3db166fcca672a9d13389e71cdb780bec4e2"
+      ],
+      "python_hashes_before": [
+        "92f75a14afb5a9b7a1e86b686db493e3abf13fe5f2498def774f260fc8edee2c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/misc/vehicle_sens.py",
+          "Gator-style chassis proxy, terrain patch, two cameras, one depth camera, orbiting camera pose, and sensor manager preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "chassis pose, orbit camera, sensor/camera/depth-camera counts, expected frames, resolution, FOV, max depth, terrain, body/link, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000307_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "aea0a03afaff80e2fddc14f8a42e8d922f2061968da1e0aff2dae8c442d38447"
+      ],
+      "python_hashes_before": [
+        "d867689f0366f9f46f83566c6eabc54880823dff0c67273376ae15b55cee4191"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/misc/vehicle_sens.py",
+          "Gator-style chassis proxy, terrain patch, two cameras, one depth camera, orbiting camera pose, and sensor manager preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "chassis pose, orbit camera, sensor/camera/depth-camera counts, expected frames, resolution, FOV, max depth, terrain, body/link, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000307_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/sensor_vehicle_gator_rig_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

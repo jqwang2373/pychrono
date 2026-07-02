@@ -1,0 +1,72 @@
+{
+  "source_manifest": "curated/high_quality/polyhaven/manifest.json",
+  "format": "OBJ converted from Poly Haven glTF",
+  "assets": {
+    "modular_factory_facade": {
+      "obj": "curated/high_quality/polyhaven_obj/modular_factory_facade/modular_factory_facade.obj",
+      "mtl": "curated/high_quality/polyhaven_obj/modular_factory_facade/modular_factory_facade.mtl",
+      "primitive_count": 263,
+      "triangle_count": 175014
+    },
+    "hand_truck": {
+      "obj": "curated/high_quality/polyhaven_obj/hand_truck/hand_truck.obj",
+      "mtl": "curated/high_quality/polyhaven_obj/hand_truck/hand_truck.mtl",
+      "primitive_count": 1,
+      "triangle_count": 13220
+    },
+    "plastic_crate_01": {
+      "obj": "curated/high_quality/polyhaven_obj/plastic_crate_01/plastic_crate_01.obj",
+      "mtl": "curated/high_quality/polyhaven_obj/plastic_crate_01/plastic_crate_01.mtl",
+      "primitive_count": 1,
+      "triangle_count": 18320
+    },
+    "old_military_crate": {
+      "obj": "curated/high_quality/polyhaven_obj/old_military_crate/old_military_crate.obj",
+      "mtl": "curated/high_quality/polyhaven_obj/old_military_crate/old_military_crate.mtl",
+      "primitive_count": 10,
+      "triangle_count": 20952
+    },
+    "concrete_road_barrier": {
+      "obj": "curated/high_quality/polyhaven_obj/concrete_road_barrier/concrete_road_barrier.obj",
+      "mtl": "curated/high_quality/polyhaven_obj/concrete_road_barrier/concrete_road_barrier.mtl",
+      "primitive_count": 1,
+      "triangle_count": 60928
+    },
+    "street_lamp_01": {
+      "obj": "curated/high_quality/polyhaven_obj/street_lamp_01/street_lamp_01.obj",
+      "mtl": "curated/high_quality/polyhaven_obj/street_lamp_01/street_lamp_01.mtl",
+      "primitive_count": 3,
+      "triangle_count": 30610
+    },
+    "modular_wooden_pier": {
+      "obj": "curated/high_quality/polyhaven_obj/modular_wooden_pier/modular_wooden_pier.obj",
+      "mtl": "curated/high_quality/polyhaven_obj/modular_wooden_pier/modular_wooden_pier.mtl",
+      "primitive_count": 12,
+      "triangle_count": 84780
+    },
+    "wooden_barrels_01": {
+      "obj": "curated/high_quality/polyhaven_obj/wooden_barrels_01/wooden_barrels_01.obj",
+      "mtl": "curated/high_quality/polyhaven_obj/wooden_barrels_01/wooden_barrels_01.mtl",
+      "primitive_count": 19,
+      "triangle_count": 33142
+    },
+    "metal_jerrycan_green": {
+      "obj": "curated/high_quality/polyhaven_obj/metal_jerrycan_green/metal_jerrycan_green.obj",
+      "mtl": "curated/high_quality/polyhaven_obj/metal_jerrycan_green/metal_jerrycan_green.mtl",
+      "primitive_count": 5,
+      "triangle_count": 9636
+    },
+    "modular_industrial_pipes_01": {
+      "obj": "curated/high_quality/polyhaven_obj/modular_industrial_pipes_01/modular_industrial_pipes_01.obj",
+      "mtl": "curated/high_quality/polyhaven_obj/modular_industrial_pipes_01/modular_industrial_pipes_01.mtl",
+      "primitive_count": 8,
+      "triangle_count": 12340
+    },
+    "dutch_ship_medium": {
+      "obj": "curated/high_quality/polyhaven_obj/dutch_ship_medium/dutch_ship_medium.obj",
+      "mtl": "curated/high_quality/polyhaven_obj/dutch_ship_medium/dutch_ship_medium.mtl",
+      "primitive_count": 3,
+      "triangle_count": 69162
+    }
+  }
+}

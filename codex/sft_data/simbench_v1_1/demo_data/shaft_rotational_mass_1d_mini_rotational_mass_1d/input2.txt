@@ -1,0 +1,1 @@
+Create a PyChrono rotational 1D baseline using `ChShaft` with inertia 1.0 kg m^2, initial angle 1.5 rad, and angular speed 0.5 rad/s. Add a visible rotor body with a disk and marker that follows the shaft angle, support `--no-vis --duration --step`, and print angle, omega, exact_angle=theta0+omega0*t, angle error, wrapped angle, shaft count, and visual-body count.

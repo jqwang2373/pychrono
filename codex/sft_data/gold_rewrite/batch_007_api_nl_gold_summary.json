@@ -1,0 +1,63 @@
+{
+  "domains": {
+    "actuated_prismatic_joint": 4,
+    "newton_cradle_restitution_rows": 4,
+    "planar_joint_with_tsda_spring": 4,
+    "spring_damper": 12,
+    "tiny_constant_force_mass_point": 4,
+    "vibration_control": 4,
+    "vibration_isolation": 4
+  },
+  "duplicate_assistants": 0,
+  "duplicate_user_prompts": 0,
+  "missing_think": [],
+  "nl2api_json_errors": [],
+  "nl2api_python_errors": [],
+  "prompt_strengths": {
+    "precise": 18,
+    "weak": 18
+  },
+  "records": 36,
+  "source_files": [
+    "pychrono_demos/ports/mass_point_force.py",
+    "pychrono_demos/ports/mass_point_force.py",
+    "pychrono_demos/ports/mass_point_force.py",
+    "pychrono_demos/ports/mass_point_force.py",
+    "pychrono_demos/mbs/misc/planar.py",
+    "pychrono_demos/mbs/misc/planar.py",
+    "pychrono_demos/mbs/misc/planar.py",
+    "pychrono_demos/mbs/misc/planar.py",
+    "pychrono_demos/ports/stiff_spring_pendulum.py",
+    "pychrono_demos/ports/stiff_spring_pendulum.py",
+    "pychrono_demos/ports/stiff_spring_pendulum.py",
+    "pychrono_demos/ports/stiff_spring_pendulum.py",
+    "pychrono_demos/ports/constrained_spring_with_x_load.py",
+    "pychrono_demos/ports/constrained_spring_with_x_load.py",
+    "pychrono_demos/ports/constrained_spring_with_x_load.py",
+    "pychrono_demos/ports/constrained_spring_with_x_load.py",
+    "pychrono_demos/ports/newtons_cradle_restitution.py",
+    "pychrono_demos/ports/newtons_cradle_restitution.py",
+    "pychrono_demos/ports/newtons_cradle_restitution.py",
+    "pychrono_demos/ports/newtons_cradle_restitution.py",
+    "pychrono_demos/mbs/misc/tsda_builtin_vs_force_functor.py",
+    "pychrono_demos/mbs/misc/tsda_builtin_vs_force_functor.py",
+    "pychrono_demos/mbs/misc/tsda_builtin_vs_force_functor.py",
+    "pychrono_demos/mbs/misc/tsda_builtin_vs_force_functor.py",
+    "pychrono_demos/meaningful/seismic_isolation.py",
+    "pychrono_demos/meaningful/seismic_isolation.py",
+    "pychrono_demos/meaningful/seismic_isolation.py",
+    "pychrono_demos/meaningful/seismic_isolation.py",
+    "pychrono_demos/meaningful/tuned_mass_damper.py",
+    "pychrono_demos/meaningful/tuned_mass_damper.py",
+    "pychrono_demos/meaningful/tuned_mass_damper.py",
+    "pychrono_demos/meaningful/tuned_mass_damper.py",
+    "pychrono_demos/mbs/misc/prismatic_force.py",
+    "pychrono_demos/mbs/misc/prismatic_force.py",
+    "pychrono_demos/mbs/misc/prismatic_force.py",
+    "pychrono_demos/mbs/misc/prismatic_force.py"
+  ],
+  "task_families": {
+    "api2nl": 18,
+    "nl2api": 18
+  }
+}

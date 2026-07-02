@@ -1,0 +1,206 @@
+{
+  "batch": "batch237_elastic_momentum_transfer_row",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 187,
+    "diagnostic_mentions": 85,
+    "energy_mentions": 142,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "momentum_mentions": 163,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000237_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000237_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch237.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "sphere_mentions": 480,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 107,
+    "visual_mentions": 116,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/momentum_transfer_row_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch236.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch236.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 187,
+    "diagnostic_mentions": 85,
+    "energy_mentions": 142,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "momentum_mentions": 163,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000237_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000237_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch237.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "sphere_mentions": 480,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 107,
+    "visual_mentions": 116,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/momentum_transfer.py",
+          "low-friction high-restitution sphere-row contact mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "momentum, energy, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000237_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/momentum_transfer.py",
+          "low-friction high-restitution sphere-row contact mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "momentum, energy, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000237_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/momentum_transfer.py",
+          "low-friction high-restitution sphere-row contact mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "momentum, energy, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000237_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "bde628005c35e0608279ffa304284439672add0431e33f7d41819afcaf814cbb"
+      ],
+      "python_hashes_before": [
+        "f859ebd5b7ede763fcf2bbc58947d322402026c1833c5c573cd8136ad816eb0e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/momentum_transfer.py",
+          "low-friction high-restitution sphere-row contact mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "momentum, energy, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000237_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "dae0da1c45a8039d08cb8fd6a7351e2aadb721f78c4bfab60d5bc6b2c5973c38"
+      ],
+      "python_hashes_before": [
+        "f859ebd5b7ede763fcf2bbc58947d322402026c1833c5c573cd8136ad816eb0e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/momentum_transfer.py",
+          "low-friction high-restitution sphere-row contact mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "momentum, energy, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000237_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f0603eb6de5c7defa41f35028b4b6b891a2bb65396ce0b0654fe06bad583fd10"
+      ],
+      "python_hashes_before": [
+        "cc301126c74d0321f634a39b4929fe2109309ca8d6505513acc30cde60003a47"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/momentum_transfer.py",
+          "low-friction high-restitution sphere-row contact mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "momentum, energy, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000237_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ee4de74f44c2d6d96af06e9f8003078a0b1a1dcf8b91ab74d29432a4f0687706"
+      ],
+      "python_hashes_before": [
+        "3bfd9c46a8aff2d7be10f2b3314feef303bec9d7fbae08a5d33fccab763e817a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to codex/meaningful_demos/momentum_transfer.py",
+          "low-friction high-restitution sphere-row contact mechanism preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "momentum, energy, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000237_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/momentum_transfer_row_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

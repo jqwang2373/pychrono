@@ -1,0 +1,1 @@
+Can you make a PyChrono ANCF cantilever beam demo with a ramped load at the free end and a headless tip-deflection check?

@@ -1,0 +1,214 @@
+{
+  "batch": "batch358_ngsolve_modal_crane",
+  "broad": {
+    "body_mentions": 305,
+    "changed_records": 7,
+    "cms_mentions": 430,
+    "constant_mentions": 488,
+    "diagnostic_mentions": 271,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 302,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 321,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000378_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000378_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch358.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "stress_mentions": 122,
+    "support_mentions": 288,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 147,
+    "visual_mentions": 269,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ngsolve_modal_crane_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch357.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch357.jsonl",
+  "mix": {
+    "body_mentions": 305,
+    "changed_records": 7,
+    "cms_mentions": 430,
+    "constant_mentions": 488,
+    "diagnostic_mentions": 271,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 302,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 321,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000378_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000378_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch358.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "stress_mentions": 122,
+    "support_mentions": 288,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 147,
+    "visual_mentions": 269,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_modal_analysis.py",
+          "modal crane HCB replay, four foot boundaries, hollow arm, tip load, and modal diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, footBoundaries, tipLoad, armLength, armAngleDeg, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000378_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_modal_analysis.py",
+          "modal crane HCB replay, four foot boundaries, hollow arm, tip load, and modal diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, footBoundaries, tipLoad, armLength, armAngleDeg, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000378_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_modal_analysis.py",
+          "modal crane HCB replay, four foot boundaries, hollow arm, tip load, and modal diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, footBoundaries, tipLoad, armLength, armAngleDeg, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000378_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9783bc4f5e70af6a706dece05e1527f4722d3f18f7891bf0bde4727cdee32d80"
+      ],
+      "python_hashes_before": [
+        "225af24ff7f93ea060a99bd9c7b24ece894bd893fba0dc83f2a22b41d09c4835"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_modal_analysis.py",
+          "modal crane HCB replay, four foot boundaries, hollow arm, tip load, and modal diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, footBoundaries, tipLoad, armLength, armAngleDeg, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000378_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4a8fa5ef6cb04ffdefa94c5f7487ad9929160685c6bc320a52a93e596b37988d"
+      ],
+      "python_hashes_before": [
+        "225af24ff7f93ea060a99bd9c7b24ece894bd893fba0dc83f2a22b41d09c4835"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_modal_analysis.py",
+          "modal crane HCB replay, four foot boundaries, hollow arm, tip load, and modal diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, footBoundaries, tipLoad, armLength, armAngleDeg, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000378_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "1ad5c90b12df32714dde96c7817059cf0d29ed23505a8481180553a321f1a954"
+      ],
+      "python_hashes_before": [
+        "40bbdeecbbce6980c1c7519db65fd0dc5131ecdcf3affb9ed97c155d03bf0d17"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_modal_analysis.py",
+          "modal crane HCB replay, four foot boundaries, hollow arm, tip load, and modal diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, footBoundaries, tipLoad, armLength, armAngleDeg, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000378_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4bd2fcb5cc97438feb77df4e1447b293aea5a7616fa6b39cfa74316a93600b0b"
+      ],
+      "python_hashes_before": [
+        "7ec28b8b57f12c5a50017f2618d5906b509939db5bf5b17157862cf466c85fb8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_modal_analysis.py",
+          "modal crane HCB replay, four foot boundaries, hollow arm, tip load, and modal diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshH, rho, E, nModes, footBoundaries, tipLoad, armLength, armAngleDeg, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000378_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ngsolve_modal_crane_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

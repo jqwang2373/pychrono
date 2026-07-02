@@ -1,0 +1,202 @@
+{
+  "batch": "batch228_gear_pulley_constraint_train",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 82,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gear_mentions": 530,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000228_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000228_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch228.jsonl",
+    "pulley_mentions": 396,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 110,
+    "visual_mentions": 115,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/gear_pulley_constraint_train_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch227.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch227.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 82,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gear_mentions": 530,
+    "local_source_mentions": 17,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000228_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000228_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch228.jsonl",
+    "pulley_mentions": 396,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 110,
+    "visual_mentions": 115,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/gears.py",
+          "gear and pulley constraints use ChLinkLockGear and ChLinkLockPulley instead of visual-only rotation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular-speed, ratio, carrier, belt, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000228_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/gears.py",
+          "gear and pulley constraints use ChLinkLockGear and ChLinkLockPulley instead of visual-only rotation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular-speed, ratio, carrier, belt, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000228_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/gears.py",
+          "gear and pulley constraints use ChLinkLockGear and ChLinkLockPulley instead of visual-only rotation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular-speed, ratio, carrier, belt, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000228_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8a1ee08e8dc44e24f5a9b268b4b28ce820923adaa97e62a9b902542cb1598181"
+      ],
+      "python_hashes_before": [
+        "42abd9b5406f284cfa0d57f53c759bde2b6628e7a6a70d2df5df98d1e1a405da"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/gears.py",
+          "gear and pulley constraints use ChLinkLockGear and ChLinkLockPulley instead of visual-only rotation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular-speed, ratio, carrier, belt, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000228_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "24c89e498d6c57f4355702d3960ac32251cad253069082f0e62fbd06b3f2907c"
+      ],
+      "python_hashes_before": [
+        "42abd9b5406f284cfa0d57f53c759bde2b6628e7a6a70d2df5df98d1e1a405da"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/gears.py",
+          "gear and pulley constraints use ChLinkLockGear and ChLinkLockPulley instead of visual-only rotation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular-speed, ratio, carrier, belt, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000228_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "799b10e43a96e009dfd8fbf7d9b554bb3d4f02c37bc6f28acfe704fe1bd10adf"
+      ],
+      "python_hashes_before": [
+        "b60232a8500ff96ae2f464729189c63ae7fc49aa4f8413d26e2d0965eef90199"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/gears.py",
+          "gear and pulley constraints use ChLinkLockGear and ChLinkLockPulley instead of visual-only rotation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular-speed, ratio, carrier, belt, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000228_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fb224102a1345ce6e435080910c86c3f30cd053c2c9ed9dc7fd0d0764c9a9170"
+      ],
+      "python_hashes_before": [
+        "bf8b26b458b7dfa364d26879c9b667ef7e9a24d29fc904dd774d99262cd67033"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/gears.py",
+          "gear and pulley constraints use ChLinkLockGear and ChLinkLockPulley instead of visual-only rotation",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angular-speed, ratio, carrier, belt, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000228_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/gear_pulley_constraint_train_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

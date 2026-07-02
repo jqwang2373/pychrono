@@ -1,0 +1,210 @@
+{
+  "batch": "batch379_ur5_numerical_ik",
+  "broad": {
+    "api_mentions": 164,
+    "changed_records": 7,
+    "constant_mentions": 259,
+    "cue_mentions": 57,
+    "diagnostic_mentions": 407,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "ik_mentions": 167,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000399_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000399_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch379.jsonl",
+    "records": 3451,
+    "robot_mentions": 166,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 84,
+    "visual_mentions": 621,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ur5_numerical_ik_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch378.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch378.jsonl",
+  "mix": {
+    "api_mentions": 164,
+    "changed_records": 7,
+    "constant_mentions": 259,
+    "cue_mentions": 57,
+    "diagnostic_mentions": 407,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "ik_mentions": 167,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000399_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000399_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch379.jsonl",
+    "records": 3580,
+    "robot_mentions": 166,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 84,
+    "visual_mentions": 621,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/inverse_kinematics_numerical_example.py",
+          "UR5 numerical IK target pose, damped least-squares relation, q-sum, pos/rot errors, iterations, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, target_pos, joint_count, q_sum, pos_error, rot_error, iterations, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000399_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/inverse_kinematics_numerical_example.py",
+          "UR5 numerical IK target pose, damped least-squares relation, q-sum, pos/rot errors, iterations, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, target_pos, joint_count, q_sum, pos_error, rot_error, iterations, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000399_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/inverse_kinematics_numerical_example.py",
+          "UR5 numerical IK target pose, damped least-squares relation, q-sum, pos/rot errors, iterations, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, target_pos, joint_count, q_sum, pos_error, rot_error, iterations, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000399_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b5e28afe3b2234dadee4fadf9e9fc1498851a2f615849e40d8f85c41cda4ea79"
+      ],
+      "python_hashes_before": [
+        "f571a73a4def9d69d108226ec7214240baf877f95fee7dd5b7f35cb635cc380d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/inverse_kinematics_numerical_example.py",
+          "UR5 numerical IK target pose, damped least-squares relation, q-sum, pos/rot errors, iterations, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, target_pos, joint_count, q_sum, pos_error, rot_error, iterations, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000399_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "076ef79b3de77d55aeb747322445f96dc905fb39c54d3cdf052b290b84c77a18"
+      ],
+      "python_hashes_before": [
+        "f571a73a4def9d69d108226ec7214240baf877f95fee7dd5b7f35cb635cc380d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/inverse_kinematics_numerical_example.py",
+          "UR5 numerical IK target pose, damped least-squares relation, q-sum, pos/rot errors, iterations, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, target_pos, joint_count, q_sum, pos_error, rot_error, iterations, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000399_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5129967bd93cc0c28848151cffbf1911803dc78e85c2af33b06847a8600291c0"
+      ],
+      "python_hashes_before": [
+        "14ff3063fc876f325036fad4358f1535556280263160e88c6d97773e2207af3c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/inverse_kinematics_numerical_example.py",
+          "UR5 numerical IK target pose, damped least-squares relation, q-sum, pos/rot errors, iterations, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, target_pos, joint_count, q_sum, pos_error, rot_error, iterations, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000399_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4a98746154a4581106736a66ec395cbc6a675e583ebb9f9663df3d7134d2c5ff"
+      ],
+      "python_hashes_before": [
+        "3ba274fdbb89c12ededb4a1741955ac11c5ef2d2dfae423428dd7883754e7756"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/inverse_kinematics_numerical_example.py",
+          "UR5 numerical IK target pose, damped least-squares relation, q-sum, pos/rot errors, iterations, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, target_pos, joint_count, q_sum, pos_error, rot_error, iterations, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000399_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ur5_numerical_ik_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

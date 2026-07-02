@@ -1,0 +1,20 @@
+newmtl dutch_ship_medium_rigging
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/dutch_ship_medium_rigging_diff_1k.jpg
+
+newmtl dutch_ship_medium_hull
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/dutch_ship_medium_hull_diff_1k.jpg
+
+newmtl dutch_ship_medium_sails
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/dutch_ship_medium_sails_diff_1k.jpg

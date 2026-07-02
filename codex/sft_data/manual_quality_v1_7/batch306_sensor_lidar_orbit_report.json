@@ -1,0 +1,216 @@
+{
+  "batch": "batch306_sensor_lidar_orbit",
+  "broad": {
+    "body_mentions": 238,
+    "changed_records": 7,
+    "constant_mentions": 127,
+    "diagnostic_mentions": 202,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "filter_mentions": 311,
+    "lidar_mentions": 305,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000306_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000306_06_nl2code_precise"
+    ],
+    "orbit_mentions": 183,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch306.jsonl",
+    "point_cloud_mentions": 238,
+    "records": 3451,
+    "sampling_mentions": 197,
+    "self_judge_passes": 7,
+    "sensor_mentions": 194,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 93,
+    "visual_mentions": 188,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/sensor_lidar_orbit_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch305.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch305.jsonl",
+  "mix": {
+    "body_mentions": 238,
+    "changed_records": 7,
+    "constant_mentions": 127,
+    "diagnostic_mentions": 202,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "filter_mentions": 311,
+    "lidar_mentions": 305,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000306_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000306_06_nl2code_precise"
+    ],
+    "orbit_mentions": 183,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch306.jsonl",
+    "point_cloud_mentions": 238,
+    "records": 3580,
+    "sampling_mentions": 197,
+    "self_judge_passes": 7,
+    "sensor_mentions": 194,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 93,
+    "visual_mentions": 188,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/models/lidar.py",
+          "fixed HMMWV target, orbiting lidar pose, sensor manager, lidar sampling geometry, depth-image, point-cloud, and XYZI filters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lidar pose, orbit angle, expected scans, sample grid, points per scan, FOVs, range, filters, target visual, body-count, sensor-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000306_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/models/lidar.py",
+          "fixed HMMWV target, orbiting lidar pose, sensor manager, lidar sampling geometry, depth-image, point-cloud, and XYZI filters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lidar pose, orbit angle, expected scans, sample grid, points per scan, FOVs, range, filters, target visual, body-count, sensor-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000306_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/models/lidar.py",
+          "fixed HMMWV target, orbiting lidar pose, sensor manager, lidar sampling geometry, depth-image, point-cloud, and XYZI filters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lidar pose, orbit angle, expected scans, sample grid, points per scan, FOVs, range, filters, target visual, body-count, sensor-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000306_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8020d755e4329176fc7c442eaab039211444846e3ea7c14d6b26b992ce8d091e"
+      ],
+      "python_hashes_before": [
+        "e976d1bfd92101f051eab4a443d44f8bda9e1641f9999717d1d4595df7084108"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/models/lidar.py",
+          "fixed HMMWV target, orbiting lidar pose, sensor manager, lidar sampling geometry, depth-image, point-cloud, and XYZI filters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lidar pose, orbit angle, expected scans, sample grid, points per scan, FOVs, range, filters, target visual, body-count, sensor-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000306_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "907304288f462eff4968e453b58153ccd0f30d125e6e3c65b5c2944f72a1fc78"
+      ],
+      "python_hashes_before": [
+        "e976d1bfd92101f051eab4a443d44f8bda9e1641f9999717d1d4595df7084108"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/models/lidar.py",
+          "fixed HMMWV target, orbiting lidar pose, sensor manager, lidar sampling geometry, depth-image, point-cloud, and XYZI filters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lidar pose, orbit angle, expected scans, sample grid, points per scan, FOVs, range, filters, target visual, body-count, sensor-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000306_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d010594fbf2bc5e814ded7355c13c4354f5af40e8a37b9ad186eab0499cb61f4"
+      ],
+      "python_hashes_before": [
+        "669c63f1ee96de37b3406d7280741f71cd9814e246a6019774805ef4f305162d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/models/lidar.py",
+          "fixed HMMWV target, orbiting lidar pose, sensor manager, lidar sampling geometry, depth-image, point-cloud, and XYZI filters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lidar pose, orbit angle, expected scans, sample grid, points per scan, FOVs, range, filters, target visual, body-count, sensor-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000306_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d02619fa6f7d030f3301c6e59c38999a7c2ea94c9e461e17d57b889866288e19"
+      ],
+      "python_hashes_before": [
+        "e1b95aa1cbd79dd2e6f30ac54aa75fe4d810e1660d6823cce23fe9e50b10896e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to sensor/models/lidar.py",
+          "fixed HMMWV target, orbiting lidar pose, sensor manager, lidar sampling geometry, depth-image, point-cloud, and XYZI filters preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "lidar pose, orbit angle, expected scans, sample grid, points per scan, FOVs, range, filters, target visual, body-count, sensor-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000306_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/sensor_lidar_orbit_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

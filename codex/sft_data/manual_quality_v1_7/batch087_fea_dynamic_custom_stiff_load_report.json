@@ -1,0 +1,301 @@
+{
+  "broad": {
+    "beam_mentions": 142,
+    "changed_records": 7,
+    "clamp_mentions": 131,
+    "custom_load_mentions": 172,
+    "diagnostic_mentions": 391,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_law_mentions": 133,
+    "lifetime_mentions": 163,
+    "load_container_mentions": 159,
+    "local_source_mentions": 10,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch087.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 235,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "beam_mentions": 142,
+    "changed_records": 7,
+    "clamp_mentions": 131,
+    "custom_load_mentions": 172,
+    "diagnostic_mentions": 391,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_law_mentions": 133,
+    "lifetime_mentions": 163,
+    "load_container_mentions": 159,
+    "local_source_mentions": 10,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch087.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 235,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "b8ee461a63b4cb1fce346fb58c01ddfb705f45b9",
+      "assistant_hash_before": "d6e682b942bf0b4aca3ce746fba47e080b871d53",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono dynamic FEA custom-load content",
+          "uses the local loads_dynamic.py structure: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChBeamSectionEulerAdvanced, ChLinkMateGeneric, ChLoadContainer, ChNodeFEAxyz, ChLoadCustom, ChSolverMINRES, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the beam geometry, section constants, all-coordinate clamp, separate load-node position, spring-damper force coefficients, stiff callback behavior, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the real scene: beam moment coloring, node coordinate glyphs, fixed end context, camera, skybox/logo, and typical lights",
+          "checks nodes/elements, load count, beam tip, load-node state, evaluated custom force, force norm, maximum force norm, maximum load speed, and the exact force-law string",
+          "removes generic FEA wording, wrong non-callback load API wording, applied-acceleration leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000087_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "c7323102791ef346cb29ffee4b65140759d5a259",
+      "assistant_hash_before": "a435e29823b404791242847be0ecc59a92611d99",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono dynamic FEA custom-load content",
+          "uses the local loads_dynamic.py structure: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChBeamSectionEulerAdvanced, ChLinkMateGeneric, ChLoadContainer, ChNodeFEAxyz, ChLoadCustom, ChSolverMINRES, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the beam geometry, section constants, all-coordinate clamp, separate load-node position, spring-damper force coefficients, stiff callback behavior, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the real scene: beam moment coloring, node coordinate glyphs, fixed end context, camera, skybox/logo, and typical lights",
+          "checks nodes/elements, load count, beam tip, load-node state, evaluated custom force, force norm, maximum force norm, maximum load speed, and the exact force-law string",
+          "removes generic FEA wording, wrong non-callback load API wording, applied-acceleration leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000087_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "834372c5d8b44709947e5b2f955d6406a8dd8d44",
+      "assistant_hash_before": "f75e5ea570aa5f4fec0ba2788ad1fe5b5b6f5e2d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono dynamic FEA custom-load content",
+          "uses the local loads_dynamic.py structure: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChBeamSectionEulerAdvanced, ChLinkMateGeneric, ChLoadContainer, ChNodeFEAxyz, ChLoadCustom, ChSolverMINRES, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the beam geometry, section constants, all-coordinate clamp, separate load-node position, spring-damper force coefficients, stiff callback behavior, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the real scene: beam moment coloring, node coordinate glyphs, fixed end context, camera, skybox/logo, and typical lights",
+          "checks nodes/elements, load count, beam tip, load-node state, evaluated custom force, force norm, maximum force norm, maximum load speed, and the exact force-law string",
+          "removes generic FEA wording, wrong non-callback load API wording, applied-acceleration leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket",
+          "includes a runnable PyChrono custom-load usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000087_03_nl2api_weak",
+      "python_hashes_after": [
+        "93dca87a42b4a42af6da6171bb788ec4814f2a1b"
+      ],
+      "python_hashes_before": [
+        "63097c6b797026e296249e9d1e9246067d02042c"
+      ]
+    },
+    {
+      "assistant_hash_after": "c2ba7bb49499ec9fd6b07bba0abb86dba94a37da",
+      "assistant_hash_before": "3cd557e5a39d2f26cf9a99ce7bd5ce9d59c0ec11",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono dynamic FEA custom-load content",
+          "uses the local loads_dynamic.py structure: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChBeamSectionEulerAdvanced, ChLinkMateGeneric, ChLoadContainer, ChNodeFEAxyz, ChLoadCustom, ChSolverMINRES, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the beam geometry, section constants, all-coordinate clamp, separate load-node position, spring-damper force coefficients, stiff callback behavior, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the real scene: beam moment coloring, node coordinate glyphs, fixed end context, camera, skybox/logo, and typical lights",
+          "checks nodes/elements, load count, beam tip, load-node state, evaluated custom force, force norm, maximum force norm, maximum load speed, and the exact force-law string",
+          "removes generic FEA wording, wrong non-callback load API wording, applied-acceleration leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket",
+          "includes a runnable PyChrono custom-load usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000087_04_nl2api_precise",
+      "python_hashes_after": [
+        "93dca87a42b4a42af6da6171bb788ec4814f2a1b"
+      ],
+      "python_hashes_before": [
+        "63097c6b797026e296249e9d1e9246067d02042c"
+      ]
+    },
+    {
+      "assistant_hash_after": "9d42032175b12687e4b70598fc291c1be82c6285",
+      "assistant_hash_before": "a5e878ede4457531821c2ff409de2bc2c64332bb",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono dynamic FEA custom-load content",
+          "uses the local loads_dynamic.py structure: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChBeamSectionEulerAdvanced, ChLinkMateGeneric, ChLoadContainer, ChNodeFEAxyz, ChLoadCustom, ChSolverMINRES, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the beam geometry, section constants, all-coordinate clamp, separate load-node position, spring-damper force coefficients, stiff callback behavior, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the real scene: beam moment coloring, node coordinate glyphs, fixed end context, camera, skybox/logo, and typical lights",
+          "checks nodes/elements, load count, beam tip, load-node state, evaluated custom force, force norm, maximum force norm, maximum load speed, and the exact force-law string",
+          "removes generic FEA wording, wrong non-callback load API wording, applied-acceleration leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000087_05_nl2code_weak",
+      "python_hashes_after": [
+        "c7f2cb05ba9a82abb6849db9063b1091bbdd9475"
+      ],
+      "python_hashes_before": [
+        "c7f2cb05ba9a82abb6849db9063b1091bbdd9475"
+      ]
+    },
+    {
+      "assistant_hash_after": "98a143dcbe39eca6a092a7099a5d769c14e4cf8f",
+      "assistant_hash_before": "d1607ad1cda39d8794f2c6c1e51be61cd9d20844",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono dynamic FEA custom-load content",
+          "uses the local loads_dynamic.py structure: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChBeamSectionEulerAdvanced, ChLinkMateGeneric, ChLoadContainer, ChNodeFEAxyz, ChLoadCustom, ChSolverMINRES, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the beam geometry, section constants, all-coordinate clamp, separate load-node position, spring-damper force coefficients, stiff callback behavior, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the real scene: beam moment coloring, node coordinate glyphs, fixed end context, camera, skybox/logo, and typical lights",
+          "checks nodes/elements, load count, beam tip, load-node state, evaluated custom force, force norm, maximum force norm, maximum load speed, and the exact force-law string",
+          "removes generic FEA wording, wrong non-callback load API wording, applied-acceleration leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000087_06_nl2code_precise",
+      "python_hashes_after": [
+        "25a7746fa29e1fdfffd705762d9655942dc8ed54"
+      ],
+      "python_hashes_before": [
+        "25a7746fa29e1fdfffd705762d9655942dc8ed54"
+      ]
+    },
+    {
+      "assistant_hash_after": "c1cec2f697fcc8431ed610c8754a16a055c81842",
+      "assistant_hash_before": "db888a577f1c1f09321c476fd18edf8d1e7e3e7d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono dynamic FEA custom-load content",
+          "uses the local loads_dynamic.py structure: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElementBeamEuler, ChBeamSectionEulerAdvanced, ChLinkMateGeneric, ChLoadContainer, ChNodeFEAxyz, ChLoadCustom, ChSolverMINRES, ChTimestepperEulerImplicitLinearized, and ChVisualShapeFEA",
+          "preserves the beam geometry, section constants, all-coordinate clamp, separate load-node position, spring-damper force coefficients, stiff callback behavior, solver/timestepper intent, and diagnostics",
+          "keeps visualization tied to the real scene: beam moment coloring, node coordinate glyphs, fixed end context, camera, skybox/logo, and typical lights",
+          "checks nodes/elements, load count, beam tip, load-node state, evaluated custom force, force norm, maximum force norm, maximum load speed, and the exact force-law string",
+          "removes generic FEA wording, wrong non-callback load API wording, applied-acceleration leftovers, placeholder graph code, stale pychrono_demos source metadata, and the broad FEA domain bucket",
+          "focuses the repair on callback lifetime, `IsStiff()`, `load_Q` ordering, FEA visualization, and no-vis force-law diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000087_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000087_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000087_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000087_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000087_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000087_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000087_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000087_07_repair_mixed"
+  ]
+}

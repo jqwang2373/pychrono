@@ -1,0 +1,208 @@
+{
+  "batch": "batch291_rolling_cylinder_smc_contact",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 371,
+    "diagnostic_mentions": 375,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "material_mentions": 222,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000291_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000291_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch291.jsonl",
+    "records": 3451,
+    "rolling_mentions": 396,
+    "self_judge_passes": 7,
+    "slip_mentions": 227,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 372,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/rolling_cylinder_smc_contact_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch290.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch290.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 371,
+    "diagnostic_mentions": 375,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "material_mentions": 222,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000291_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000291_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch291.jsonl",
+    "records": 3580,
+    "rolling_mentions": 396,
+    "self_judge_passes": 7,
+    "slip_mentions": 227,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 372,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_cylinder.py",
+          "SMC system, Bullet collision, shared contact material, fixed ground patch, rolling cylinder, and spoke visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, angular velocity, roll speed, slip, qnorm, contact-count, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000291_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_cylinder.py",
+          "SMC system, Bullet collision, shared contact material, fixed ground patch, rolling cylinder, and spoke visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, angular velocity, roll speed, slip, qnorm, contact-count, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000291_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_cylinder.py",
+          "SMC system, Bullet collision, shared contact material, fixed ground patch, rolling cylinder, and spoke visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, angular velocity, roll speed, slip, qnorm, contact-count, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000291_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f4852f9b1dafde35096f5ff0b65351af94e5c2991df7891fddee4a19ee868d6b"
+      ],
+      "python_hashes_before": [
+        "26bb3b77347ef939082beb7ee44044308d83dfc2983f3de840afb52e8d38843c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_cylinder.py",
+          "SMC system, Bullet collision, shared contact material, fixed ground patch, rolling cylinder, and spoke visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, angular velocity, roll speed, slip, qnorm, contact-count, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000291_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "72ce92144ce430e63e95ee6cd0bc87ebcf232419d9a6e85c8a77a0857b8a78bd"
+      ],
+      "python_hashes_before": [
+        "26bb3b77347ef939082beb7ee44044308d83dfc2983f3de840afb52e8d38843c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_cylinder.py",
+          "SMC system, Bullet collision, shared contact material, fixed ground patch, rolling cylinder, and spoke visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, angular velocity, roll speed, slip, qnorm, contact-count, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000291_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9a9990c9fb1f1ce772cb2c62d75febbf92ff9ca2247ff6b73db0e5f078106aeb"
+      ],
+      "python_hashes_before": [
+        "be5ff5578dba80d44b4f8ebd3a129f8a44849f03067d4370ed700e72302a28fb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_cylinder.py",
+          "SMC system, Bullet collision, shared contact material, fixed ground patch, rolling cylinder, and spoke visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, angular velocity, roll speed, slip, qnorm, contact-count, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000291_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a5fb7f2bdbf5ae921ade4ee17da6cf62159c30ff65f75792c6293e452e94145f"
+      ],
+      "python_hashes_before": [
+        "9c769982d32b851e28a2b6328aad71d623bbf034e2e5292b05fdb84589f3b07f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/general_contact_cylinder.py",
+          "SMC system, Bullet collision, shared contact material, fixed ground patch, rolling cylinder, and spoke visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "pose, velocity, angular velocity, roll speed, slip, qnorm, contact-count, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000291_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/rolling_cylinder_smc_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

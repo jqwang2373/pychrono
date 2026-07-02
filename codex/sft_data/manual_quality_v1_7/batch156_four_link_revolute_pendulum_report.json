@@ -1,0 +1,199 @@
+{
+  "batch": "batch156_four_link_revolute_pendulum",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 388,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000156_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000156_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch156.jsonl",
+    "records": 3451,
+    "revolute_mentions": 105,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 94,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch155.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch155.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 388,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000156_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000156_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch156.jsonl",
+    "records": 3580,
+    "revolute_mentions": 105,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 94,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four revolute constraints and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000156_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four revolute constraints and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000156_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four revolute constraints and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000156_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "48f4e781dbac8dc029a168a1abdc8b6b13249e6fd4738f68f8a3df8eef55cf75"
+      ],
+      "python_hashes_before": [
+        "38584834e4a9a964053010b77dcf5286986a612e62e88d616287a700a2a6809e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four revolute constraints and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000156_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0aab8ab5df33d4b36893b9ee33816ada1274b832df71b0efc29017b762d01de2"
+      ],
+      "python_hashes_before": [
+        "38584834e4a9a964053010b77dcf5286986a612e62e88d616287a700a2a6809e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four revolute constraints and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000156_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "daa7e093b1b8b1fac35ccd278f94e14b14a0d13ab0706d0295c0cbae54373e54"
+      ],
+      "python_hashes_before": [
+        "e31335f5f3fbb30cc84315a961ff81df33d4dd69b673d3f2a109b20912995d02"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four revolute constraints and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000156_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e5286d6e989b7f04be87c7ea5e4cfe406524c8c4befdf01926769d7fe82b8e3b"
+      ],
+      "python_hashes_before": [
+        "0f57519a90ecc5f677080c439d7bde414e57fbd5e28b86258fca0097686b2ce2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four revolute constraints and joint-gap diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000156_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "template_source": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch155.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,294 @@
+{
+  "broad": {
+    "auxref_mentions": 83,
+    "changed_records": 7,
+    "chbody_mentions": 165,
+    "com_delta_mentions": 72,
+    "diagnostic_mentions": 329,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "get_frame_ref_mentions": 20,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch037.jsonl",
+    "records": 3451,
+    "revolute_mentions": 31,
+    "self_judge_passes": 7,
+    "set_frame_com_mentions": 42,
+    "set_frame_ref_mentions": 38,
+    "system_mentions": 22,
+    "template_residue_mentions": 0,
+    "transform_pin_mentions": 19,
+    "visual_cylinder_mentions": 38,
+    "wrong_aux_position_rejection_mentions": 8,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "auxref_mentions": 83,
+    "changed_records": 7,
+    "chbody_mentions": 165,
+    "com_delta_mentions": 72,
+    "diagnostic_mentions": 329,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "get_frame_ref_mentions": 20,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch037.jsonl",
+    "records": 3580,
+    "revolute_mentions": 31,
+    "self_judge_passes": 7,
+    "set_frame_com_mentions": 42,
+    "set_frame_ref_mentions": 38,
+    "system_mentions": 22,
+    "template_residue_mentions": 0,
+    "transform_pin_mentions": 19,
+    "visual_cylinder_mentions": 38,
+    "wrong_aux_position_rejection_mentions": 8,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "ffe923546b12f13233ab663ffa83dfaa8cd8405b",
+      "assistant_hash_before": "de8b1007b87f52c4f17a56aa632bee57f8a61f3a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "distinguishes ChBody centroidal frame from ChBodyAuxRef body reference frame",
+          "uses SetFrameCOMToRef and SetFrameRefToAbs for the auxiliary-reference body",
+          "keeps revolute pivots and validation diagnostics tied to real simulated motion",
+          "removes template phrases and placeholder graph-code residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000037_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "d6ad8daca3346934174afcad1e2ea46a2cdc6e5e",
+      "assistant_hash_before": "8251a3b7d37a07ff741992698942280c2550bc0b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "distinguishes ChBody centroidal frame from ChBodyAuxRef body reference frame",
+          "uses SetFrameCOMToRef and SetFrameRefToAbs for the auxiliary-reference body",
+          "keeps revolute pivots and validation diagnostics tied to real simulated motion",
+          "removes template phrases and placeholder graph-code residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000037_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "5fb56ccb2662c36a3da233831716ce672ab4d291",
+      "assistant_hash_before": "056f1bc9a72f18420348297a15bda358573a2799",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "distinguishes ChBody centroidal frame from ChBodyAuxRef body reference frame",
+          "uses SetFrameCOMToRef and SetFrameRefToAbs for the auxiliary-reference body",
+          "keeps revolute pivots and validation diagnostics tied to real simulated motion",
+          "removes template phrases and placeholder graph-code residue",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000037_03_nl2api_weak",
+      "python_hashes_after": [
+        "9753107950be7c38a1669fadbf023f79ac0f000c"
+      ],
+      "python_hashes_before": [
+        "af3d7d83edc8c02ecff5d9a37215198f973420e1"
+      ]
+    },
+    {
+      "assistant_hash_after": "5fb56ccb2662c36a3da233831716ce672ab4d291",
+      "assistant_hash_before": "e4a741df1164e0fce4b56150401434a0bb3d4678",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "distinguishes ChBody centroidal frame from ChBodyAuxRef body reference frame",
+          "uses SetFrameCOMToRef and SetFrameRefToAbs for the auxiliary-reference body",
+          "keeps revolute pivots and validation diagnostics tied to real simulated motion",
+          "removes template phrases and placeholder graph-code residue",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000037_04_nl2api_precise",
+      "python_hashes_after": [
+        "9753107950be7c38a1669fadbf023f79ac0f000c"
+      ],
+      "python_hashes_before": [
+        "af3d7d83edc8c02ecff5d9a37215198f973420e1"
+      ]
+    },
+    {
+      "assistant_hash_after": "9c0d83d44e104fd60b789d227cd220d14c381087",
+      "assistant_hash_before": "5d33bb001c469e982373f2cc1d99bc8c1b67dd38",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "distinguishes ChBody centroidal frame from ChBodyAuxRef body reference frame",
+          "uses SetFrameCOMToRef and SetFrameRefToAbs for the auxiliary-reference body",
+          "keeps revolute pivots and validation diagnostics tied to real simulated motion",
+          "removes template phrases and placeholder graph-code residue",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000037_05_nl2code_weak",
+      "python_hashes_after": [
+        "d6e04c11b472d6cc5666edc3ccffe89d6ee3b268"
+      ],
+      "python_hashes_before": [
+        "d6e04c11b472d6cc5666edc3ccffe89d6ee3b268"
+      ]
+    },
+    {
+      "assistant_hash_after": "8a1fb9966efd57ed9127f451c3ce9748dee75e0a",
+      "assistant_hash_before": "0dd66b7da55abd6590a1ce3a3da5e76fae70981f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "distinguishes ChBody centroidal frame from ChBodyAuxRef body reference frame",
+          "uses SetFrameCOMToRef and SetFrameRefToAbs for the auxiliary-reference body",
+          "keeps revolute pivots and validation diagnostics tied to real simulated motion",
+          "removes template phrases and placeholder graph-code residue",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000037_06_nl2code_precise",
+      "python_hashes_after": [
+        "06a0685af8073717cc3fc904b78befd25d8df7a6"
+      ],
+      "python_hashes_before": [
+        "06a0685af8073717cc3fc904b78befd25d8df7a6"
+      ]
+    },
+    {
+      "assistant_hash_after": "8eade27de9330778707bfddc9c064946f9d288c4",
+      "assistant_hash_before": "6d5818d5b039404a149874fdd882872df26634be",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "distinguishes ChBody centroidal frame from ChBodyAuxRef body reference frame",
+          "uses SetFrameCOMToRef and SetFrameRefToAbs for the auxiliary-reference body",
+          "keeps revolute pivots and validation diagnostics tied to real simulated motion",
+          "removes template phrases and placeholder graph-code residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000037_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000037_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000037_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000037_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000037_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000037_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000037_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000037_07_repair_mixed"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "batch": "batch363_netgen_stl_gyro_cms",
+  "broad": {
+    "api_mentions": 161,
+    "changed_records": 7,
+    "diagnostic_mentions": 286,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mesh_mentions": 156,
+    "netgen_mentions": 265,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000383_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000383_06_nl2code_precise"
+    ],
+    "node_mentions": 102,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch363.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "stress_mentions": 142,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 68,
+    "visual_mentions": 285,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/netgen_stl_gyro_cms_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch362.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch362.jsonl",
+  "mix": {
+    "api_mentions": 161,
+    "changed_records": 7,
+    "diagnostic_mentions": 286,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mesh_mentions": 156,
+    "netgen_mentions": 265,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000383_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000383_06_nl2code_precise"
+    ],
+    "node_mentions": 102,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch363.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "stress_mentions": 142,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 68,
+    "visual_mentions": 285,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/netgen_stl_test.py",
+          "Netgen STL gyro CMS constants, boundary markers, stress proxy, and deformed rim diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshMaxh, nModes, rho, E, boundaryCylinderRadius, deformationScaleFactor, nodes, stress/rim metrics, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000383_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/netgen_stl_test.py",
+          "Netgen STL gyro CMS constants, boundary markers, stress proxy, and deformed rim diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshMaxh, nModes, rho, E, boundaryCylinderRadius, deformationScaleFactor, nodes, stress/rim metrics, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000383_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/netgen_stl_test.py",
+          "Netgen STL gyro CMS constants, boundary markers, stress proxy, and deformed rim diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshMaxh, nModes, rho, E, boundaryCylinderRadius, deformationScaleFactor, nodes, stress/rim metrics, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000383_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f6f6ffa686da2ae39898c05ca9c4e94007aef6901e6d13b9da5e296714618992"
+      ],
+      "python_hashes_before": [
+        "cca0e29a3e1d8a39a09eb2e76f833177c6e5023b74370265c2e26318f525188a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/netgen_stl_test.py",
+          "Netgen STL gyro CMS constants, boundary markers, stress proxy, and deformed rim diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshMaxh, nModes, rho, E, boundaryCylinderRadius, deformationScaleFactor, nodes, stress/rim metrics, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000383_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8b917d39ae2b8154d280840be57b7000f1fcef069bde6b77a740b10e868d3413"
+      ],
+      "python_hashes_before": [
+        "cca0e29a3e1d8a39a09eb2e76f833177c6e5023b74370265c2e26318f525188a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/netgen_stl_test.py",
+          "Netgen STL gyro CMS constants, boundary markers, stress proxy, and deformed rim diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshMaxh, nModes, rho, E, boundaryCylinderRadius, deformationScaleFactor, nodes, stress/rim metrics, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000383_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "85c552c982f07dd62797761eb7be7d8d92e042924b3921b2014a28a86a954fce"
+      ],
+      "python_hashes_before": [
+        "89297c474e2324a5df192fed01cb4e19dbebf5d60a6f5c7436fc2d61aeef5203"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/netgen_stl_test.py",
+          "Netgen STL gyro CMS constants, boundary markers, stress proxy, and deformed rim diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshMaxh, nModes, rho, E, boundaryCylinderRadius, deformationScaleFactor, nodes, stress/rim metrics, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000383_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b8eda688d2216835a91d15e6c78cf469ab1ca583eb61c7333a1465aee0870597"
+      ],
+      "python_hashes_before": [
+        "0951d80e8662e4414efb903e6f5a8b550123b94a0d263f36aa499942df934083"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/netgen_stl_test.py",
+          "Netgen STL gyro CMS constants, boundary markers, stress proxy, and deformed rim diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "meshMaxh, nModes, rho, E, boundaryCylinderRadius, deformationScaleFactor, nodes, stress/rim metrics, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000383_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/netgen_stl_gyro_cms_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

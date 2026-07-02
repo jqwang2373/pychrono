@@ -1,0 +1,202 @@
+{
+  "batch": "batch195_sphere_triangle_quad_patch_contact",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 168,
+    "diagnostic_mentions": 187,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000195_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000195_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch195.jsonl",
+    "patch_mentions": 122,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 137,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/sphere_quad_patch_contact_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch194.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch194.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 168,
+    "diagnostic_mentions": 187,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000195_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000195_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch195.jsonl",
+    "patch_mentions": 122,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 137,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact.py",
+          "triangle-pair patch, quad patch, sphere groups, separator, and SMC material preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, speed, contact, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000195_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact.py",
+          "triangle-pair patch, quad patch, sphere groups, separator, and SMC material preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, speed, contact, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000195_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact.py",
+          "triangle-pair patch, quad patch, sphere groups, separator, and SMC material preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, speed, contact, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000195_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "74890bfabf5663b00b33da4ed6990ffc849cfa9b8b23ba93d792436319f8ac0e"
+      ],
+      "python_hashes_before": [
+        "f60c298c5e9b12a2cdb09e4c9ef1108a25cb6e8aaf0e12dd4c765036150d154f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact.py",
+          "triangle-pair patch, quad patch, sphere groups, separator, and SMC material preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, speed, contact, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000195_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ffef30261150ebe13786fe16eba5b07df0bf85fae18cf7a8a88d0efa69bbe41f"
+      ],
+      "python_hashes_before": [
+        "f60c298c5e9b12a2cdb09e4c9ef1108a25cb6e8aaf0e12dd4c765036150d154f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact.py",
+          "triangle-pair patch, quad patch, sphere groups, separator, and SMC material preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, speed, contact, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000195_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "3f0274f01fcae0716e7ef21f9ea324e4ee0442e5260d231e18382b3e86f7a411"
+      ],
+      "python_hashes_before": [
+        "0465f495c64f05d1591478a98eeb98dc110ed42aa675efb723fe00cfcc88bb02"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact.py",
+          "triangle-pair patch, quad patch, sphere groups, separator, and SMC material preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, speed, contact, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000195_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "aec718f4a27abdb7761a2d69a0e337cfd422219c7217568034dbb98d2d5cc95d"
+      ],
+      "python_hashes_before": [
+        "8e96952dd7b96ef0e8927ec9ec228c4fcce7a3725c6d7f050510da263b816e9b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact.py",
+          "triangle-pair patch, quad patch, sphere groups, separator, and SMC material preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "height, speed, contact, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000195_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/sphere_quad_patch_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

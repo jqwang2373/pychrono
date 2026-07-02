@@ -1,0 +1,52 @@
+{
+  "bad_source_counts": {},
+  "code_records": 40,
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "expected_sources": 20,
+  "families": {
+    "api2nl": 40,
+    "nl2api": 40,
+    "nl2code": 40,
+    "repair": 20
+  },
+  "input_records": 140,
+  "missing_no_vis_in_code_records": [],
+  "missing_think": 0,
+  "output_records": 140,
+  "provenance_hits": 0,
+  "source_counts": {
+    "pychrono_demos/ports/ancf_beam_test.py": 7,
+    "pychrono_demos/ports/ancf_belt_drive.py": 7,
+    "pychrono_demos/ports/ancf_cantilever_test.py": 7,
+    "pychrono_demos/ports/ball_bearing_test.py": 7,
+    "pychrono_demos/ports/beam_tutorial.py": 7,
+    "pychrono_demos/ports/genetic_optimization_slider_crank.py": 7,
+    "pychrono_demos/ports/hydraulics_user_function.py": 7,
+    "pychrono_demos/ports/publication_slider_crank_cms_acme.py": 7,
+    "pychrono_demos/ports/reeving_system_open.py": 7,
+    "pychrono_demos/ports/slider_crank_3d_benchmark.py": 7,
+    "pychrono_demos/ports/slider_crank_3d_with_ancf_belt_drive.py": 7,
+    "pychrono_demos/ports/slider_crank_3d_with_ancf_belt_drive2.py": 7,
+    "pychrono_demos/ports/slider_crank_floating_test.py": 7,
+    "pychrono_demos/ports/sparse_matrix_spring_damper_test.py": 7,
+    "pychrono_demos/ports/spring_damper_masspoint_grid.py": 7,
+    "pychrono_demos/ports/spring_damper_tutorial_new.py": 7,
+    "pychrono_demos/ports/spring_damper_user_function_numba_jit.py": 7,
+    "pychrono_demos/sensor/misc/vehicle_sens.py": 7,
+    "pychrono_demos/sensor/models/camera.py": 7,
+    "pychrono_demos/sensor/models/lidar.py": 7
+  },
+  "sources": 20,
+  "strengths": {
+    "mixed": 20,
+    "precise": 60,
+    "weak": 60
+  },
+  "unique_assistants": 140,
+  "unique_code_blocks": 40,
+  "unique_think_blocks": 140,
+  "unique_user_prompts": 140
+}

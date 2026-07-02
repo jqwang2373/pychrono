@@ -1,0 +1,302 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "constraint_mentions": 238,
+    "diagnostic_mentions": 308,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 9,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch081.jsonl",
+    "planar_mentions": 398,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 705,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 406,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "constraint_mentions": 238,
+    "diagnostic_mentions": 308,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 9,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch081.jsonl",
+    "planar_mentions": 398,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 705,
+    "template_residue_mentions": 0,
+    "visualization_mentions": 406,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "8d830192a19fffd51c631574626ea9d02f80883b",
+      "assistant_hash_before": "e7319201ba191d896c34c638181a6ca318f1236a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono planar joint and TSDA spring content",
+          "uses the local planar.py structure: ChSystemNSC, zero gravity, ChBodyEasyBox ground/body, ChLinkLockPlanar, ChLinkTSDA, ChVisualShapeSpring, ChVisualSystemIrrlicht, camera, lights, and COG markers",
+          "represents the spring as a physical TSDA link with a coil visual, not a generic rod or animation-only line",
+          "preserves local anchor coordinates, rest length, stiffness, damping, planar frame, initial body pose, initial angular velocity, and step size",
+          "keeps visualization tied to the mechanism: fixed ground box, orange sliding body, coil spring, viewer camera, lights, skybox, and COG markers",
+          "checks body pose/speed, planar constraint count, constraint violation, max plane violation, max abs z, spring length, velocity, force, max force, constants, and spring visual type",
+          "removes generic placeholder object setup, old provenance, stale domain bucket, and template-count wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000081_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "dd5c0477e9f0011f537815c3f8c5e43c081aa9b0",
+      "assistant_hash_before": "fb4279d66158ca6ba93edd890c75fb3aeff21a77",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono planar joint and TSDA spring content",
+          "uses the local planar.py structure: ChSystemNSC, zero gravity, ChBodyEasyBox ground/body, ChLinkLockPlanar, ChLinkTSDA, ChVisualShapeSpring, ChVisualSystemIrrlicht, camera, lights, and COG markers",
+          "represents the spring as a physical TSDA link with a coil visual, not a generic rod or animation-only line",
+          "preserves local anchor coordinates, rest length, stiffness, damping, planar frame, initial body pose, initial angular velocity, and step size",
+          "keeps visualization tied to the mechanism: fixed ground box, orange sliding body, coil spring, viewer camera, lights, skybox, and COG markers",
+          "checks body pose/speed, planar constraint count, constraint violation, max plane violation, max abs z, spring length, velocity, force, max force, constants, and spring visual type",
+          "removes generic placeholder object setup, old provenance, stale domain bucket, and template-count wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000081_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "78fb09f3ab87ce41b6756ec02e0c2add86e685f1",
+      "assistant_hash_before": "a9ffc84b7156c198c03eb2711680602be25cc24a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono planar joint and TSDA spring content",
+          "uses the local planar.py structure: ChSystemNSC, zero gravity, ChBodyEasyBox ground/body, ChLinkLockPlanar, ChLinkTSDA, ChVisualShapeSpring, ChVisualSystemIrrlicht, camera, lights, and COG markers",
+          "represents the spring as a physical TSDA link with a coil visual, not a generic rod or animation-only line",
+          "preserves local anchor coordinates, rest length, stiffness, damping, planar frame, initial body pose, initial angular velocity, and step size",
+          "keeps visualization tied to the mechanism: fixed ground box, orange sliding body, coil spring, viewer camera, lights, skybox, and COG markers",
+          "checks body pose/speed, planar constraint count, constraint violation, max plane violation, max abs z, spring length, velocity, force, max force, constants, and spring visual type",
+          "removes generic placeholder object setup, old provenance, stale domain bucket, and template-count wording",
+          "includes a runnable PyChrono planar-joint usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000081_03_nl2api_weak",
+      "python_hashes_after": [
+        "127ca253caa87794a96880caaab9ab2009a1b83c"
+      ],
+      "python_hashes_before": [
+        "c7e1c4e2cd6051d07175365ddfe46dc6a22879c6"
+      ]
+    },
+    {
+      "assistant_hash_after": "df6f27718dd8dc8a8ed824bd2cf0c3721b9e1429",
+      "assistant_hash_before": "c36e53eb1d0b700451fc39820751d4889ccf3d8e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono planar joint and TSDA spring content",
+          "uses the local planar.py structure: ChSystemNSC, zero gravity, ChBodyEasyBox ground/body, ChLinkLockPlanar, ChLinkTSDA, ChVisualShapeSpring, ChVisualSystemIrrlicht, camera, lights, and COG markers",
+          "represents the spring as a physical TSDA link with a coil visual, not a generic rod or animation-only line",
+          "preserves local anchor coordinates, rest length, stiffness, damping, planar frame, initial body pose, initial angular velocity, and step size",
+          "keeps visualization tied to the mechanism: fixed ground box, orange sliding body, coil spring, viewer camera, lights, skybox, and COG markers",
+          "checks body pose/speed, planar constraint count, constraint violation, max plane violation, max abs z, spring length, velocity, force, max force, constants, and spring visual type",
+          "removes generic placeholder object setup, old provenance, stale domain bucket, and template-count wording",
+          "includes a runnable PyChrono planar-joint usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000081_04_nl2api_precise",
+      "python_hashes_after": [
+        "127ca253caa87794a96880caaab9ab2009a1b83c"
+      ],
+      "python_hashes_before": [
+        "c7e1c4e2cd6051d07175365ddfe46dc6a22879c6"
+      ]
+    },
+    {
+      "assistant_hash_after": "51d600c57630b208b3394a0844f3af89189bfda1",
+      "assistant_hash_before": "e2e825c6fbc281179901bc978ceef8f6348e5739",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono planar joint and TSDA spring content",
+          "uses the local planar.py structure: ChSystemNSC, zero gravity, ChBodyEasyBox ground/body, ChLinkLockPlanar, ChLinkTSDA, ChVisualShapeSpring, ChVisualSystemIrrlicht, camera, lights, and COG markers",
+          "represents the spring as a physical TSDA link with a coil visual, not a generic rod or animation-only line",
+          "preserves local anchor coordinates, rest length, stiffness, damping, planar frame, initial body pose, initial angular velocity, and step size",
+          "keeps visualization tied to the mechanism: fixed ground box, orange sliding body, coil spring, viewer camera, lights, skybox, and COG markers",
+          "checks body pose/speed, planar constraint count, constraint violation, max plane violation, max abs z, spring length, velocity, force, max force, constants, and spring visual type",
+          "removes generic placeholder object setup, old provenance, stale domain bucket, and template-count wording",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000081_05_nl2code_weak",
+      "python_hashes_after": [
+        "e0ec9f4f6d519548cb54665a0cd9a0047a2f0971"
+      ],
+      "python_hashes_before": [
+        "e0ec9f4f6d519548cb54665a0cd9a0047a2f0971"
+      ]
+    },
+    {
+      "assistant_hash_after": "f69186efcfe90b1169352ab3fa6c43610bb4aa6e",
+      "assistant_hash_before": "f8a9a7166308baefc3031b9782539e95ee7cf7b8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono planar joint and TSDA spring content",
+          "uses the local planar.py structure: ChSystemNSC, zero gravity, ChBodyEasyBox ground/body, ChLinkLockPlanar, ChLinkTSDA, ChVisualShapeSpring, ChVisualSystemIrrlicht, camera, lights, and COG markers",
+          "represents the spring as a physical TSDA link with a coil visual, not a generic rod or animation-only line",
+          "preserves local anchor coordinates, rest length, stiffness, damping, planar frame, initial body pose, initial angular velocity, and step size",
+          "keeps visualization tied to the mechanism: fixed ground box, orange sliding body, coil spring, viewer camera, lights, skybox, and COG markers",
+          "checks body pose/speed, planar constraint count, constraint violation, max plane violation, max abs z, spring length, velocity, force, max force, constants, and spring visual type",
+          "removes generic placeholder object setup, old provenance, stale domain bucket, and template-count wording",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000081_06_nl2code_precise",
+      "python_hashes_after": [
+        "510da1d3d92d327a05521b0bc0fbdc5883df5a34"
+      ],
+      "python_hashes_before": [
+        "510da1d3d92d327a05521b0bc0fbdc5883df5a34"
+      ]
+    },
+    {
+      "assistant_hash_after": "6e619a10298433225946864e786e01bd6d13bda2",
+      "assistant_hash_before": "140a3a8bdeda2f114b56440b4fde9fab8a596bbd",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono planar joint and TSDA spring content",
+          "uses the local planar.py structure: ChSystemNSC, zero gravity, ChBodyEasyBox ground/body, ChLinkLockPlanar, ChLinkTSDA, ChVisualShapeSpring, ChVisualSystemIrrlicht, camera, lights, and COG markers",
+          "represents the spring as a physical TSDA link with a coil visual, not a generic rod or animation-only line",
+          "preserves local anchor coordinates, rest length, stiffness, damping, planar frame, initial body pose, initial angular velocity, and step size",
+          "keeps visualization tied to the mechanism: fixed ground box, orange sliding body, coil spring, viewer camera, lights, skybox, and COG markers",
+          "checks body pose/speed, planar constraint count, constraint violation, max plane violation, max abs z, spring length, velocity, force, max force, constants, and spring visual type",
+          "removes generic placeholder object setup, old provenance, stale domain bucket, and template-count wording",
+          "focuses the repair on real ChLinkLockPlanar, real ChLinkTSDA, ChVisualShapeSpring, and no-vis constraint/spring diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000081_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000081_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000081_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000081_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000081_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000081_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000081_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000081_07_repair_mixed"
+  ]
+}

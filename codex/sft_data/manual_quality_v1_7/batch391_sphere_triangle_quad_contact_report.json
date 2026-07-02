@@ -1,0 +1,208 @@
+{
+  "batch": "batch391_sphere_triangle_quad_contact",
+  "broad": {
+    "api_mentions": 109,
+    "changed_records": 7,
+    "constant_mentions": 329,
+    "contact_mentions": 378,
+    "cue_mentions": 37,
+    "diagnostic_mentions": 573,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000411_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000411_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch391.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "sphere_mentions": 415,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "visual_mentions": 590,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/sphere_triangle_quad_contact_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch390.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch390.jsonl",
+  "mix": {
+    "api_mentions": 109,
+    "changed_records": 7,
+    "constant_mentions": 329,
+    "contact_mentions": 378,
+    "cue_mentions": 37,
+    "diagnostic_mentions": 573,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000411_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000411_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch391.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "sphere_mentions": 415,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "visual_mentions": 590,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_triangle_contact.py",
+          "SMC contact material constants, two-patch setup, sphere counts, and contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, spheres, avg_z, position_norm, contacts, material constants, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000411_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_triangle_contact.py",
+          "SMC contact material constants, two-patch setup, sphere counts, and contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, spheres, avg_z, position_norm, contacts, material constants, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000411_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_triangle_contact.py",
+          "SMC contact material constants, two-patch setup, sphere counts, and contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, spheres, avg_z, position_norm, contacts, material constants, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000411_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0748e41efbadb5702c69523eae70d615f2d27e97c9eb9f730f855023dc9439a3"
+      ],
+      "python_hashes_before": [
+        "8f9ddfb6a108cc0fb562947258497a621511783fd369a28ba19b7b7e31c9c605"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_triangle_contact.py",
+          "SMC contact material constants, two-patch setup, sphere counts, and contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, spheres, avg_z, position_norm, contacts, material constants, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000411_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d8bc1ea3ab06490b3badc770423258bbfcbf8b5f37d857a1faf3d2f3c2282129"
+      ],
+      "python_hashes_before": [
+        "8f9ddfb6a108cc0fb562947258497a621511783fd369a28ba19b7b7e31c9c605"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_triangle_contact.py",
+          "SMC contact material constants, two-patch setup, sphere counts, and contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, spheres, avg_z, position_norm, contacts, material constants, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000411_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e902556fdd040afb5e4c487d9adf4b473682345c15059b5903e1dd8191231003"
+      ],
+      "python_hashes_before": [
+        "e66237248833f6a7006c4bfa7dd8fe1958bf397358d22a57334ba252e963e228"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_triangle_contact.py",
+          "SMC contact material constants, two-patch setup, sphere counts, and contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, spheres, avg_z, position_norm, contacts, material constants, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000411_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "36d118fa57015ceab6be13134b45386cc9f0a23db5939182ef4b23398b0408c8"
+      ],
+      "python_hashes_before": [
+        "30d8b90e6124894228567fa4fed855ae6f9c13eab48cd523440ea39631ae99a3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_triangle_contact.py",
+          "SMC contact material constants, two-patch setup, sphere counts, and contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, spheres, avg_z, position_norm, contacts, material constants, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000411_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/sphere_triangle_quad_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

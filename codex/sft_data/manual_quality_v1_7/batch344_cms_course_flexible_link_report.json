@@ -1,0 +1,212 @@
+{
+  "batch": "batch344_cms_course_flexible_link",
+  "broad": {
+    "body_mentions": 361,
+    "changed_records": 7,
+    "cms_mentions": 422,
+    "constant_mentions": 1141,
+    "diagnostic_mentions": 308,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 1116,
+    "link_mentions": 349,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motion_mentions": 271,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000344_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000344_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch344.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 149,
+    "visual_mentions": 398,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/cms_example_course_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch343.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch343.jsonl",
+  "mix": {
+    "body_mentions": 361,
+    "changed_records": 7,
+    "cms_mentions": 422,
+    "constant_mentions": 1141,
+    "diagnostic_mentions": 308,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 1116,
+    "link_mentions": 349,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motion_mentions": 271,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000344_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000344_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch344.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 149,
+    "visual_mentions": 398,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cms_example_course.py",
+          "CMS flexible course link, modal centerline, left-bolt GenericJoint cue, hollow-link radii/thickness, and gravity-load visualization preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, length, tip, modal_path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000344_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cms_example_course.py",
+          "CMS flexible course link, modal centerline, left-bolt GenericJoint cue, hollow-link radii/thickness, and gravity-load visualization preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, length, tip, modal_path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000344_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cms_example_course.py",
+          "CMS flexible course link, modal centerline, left-bolt GenericJoint cue, hollow-link radii/thickness, and gravity-load visualization preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, length, tip, modal_path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000344_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8b0a8a2294d4250d0f38963cf57e101dbef0900feddf26e6e9a354dd609688ff"
+      ],
+      "python_hashes_before": [
+        "6165ef524c0881450088af6e3da644a2899cf0e7235376b8fe7e00f9402b1e30"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cms_example_course.py",
+          "CMS flexible course link, modal centerline, left-bolt GenericJoint cue, hollow-link radii/thickness, and gravity-load visualization preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, length, tip, modal_path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000344_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ffebe09b565f64bb154507e06ff973fb753f0b7b6a1570f7535e888f163c1e48"
+      ],
+      "python_hashes_before": [
+        "6165ef524c0881450088af6e3da644a2899cf0e7235376b8fe7e00f9402b1e30"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cms_example_course.py",
+          "CMS flexible course link, modal centerline, left-bolt GenericJoint cue, hollow-link radii/thickness, and gravity-load visualization preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, length, tip, modal_path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000344_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "24276793697c29d27c7ce024ac70f5ea7b36f2cfa7b4ff260fbcfd6c51a6adda"
+      ],
+      "python_hashes_before": [
+        "5b9c54fe85f6d0c7c46c413d7a0a0200c5a68b7c4707354e75e50a5c0271eaeb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cms_example_course.py",
+          "CMS flexible course link, modal centerline, left-bolt GenericJoint cue, hollow-link radii/thickness, and gravity-load visualization preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, length, tip, modal_path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000344_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "89e3e872407cc04a6404220a522fe6ea42481115d6bd5dd11ca252062556f887"
+      ],
+      "python_hashes_before": [
+        "95ebb78da604752b6dedf0dca316ebba4e8aa848013541fdf02c0b5fee55425b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/cms_example_course.py",
+          "CMS flexible course link, modal centerline, left-bolt GenericJoint cue, hollow-link radii/thickness, and gravity-load visualization preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, length, tip, modal_path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000344_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/cms_example_course_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

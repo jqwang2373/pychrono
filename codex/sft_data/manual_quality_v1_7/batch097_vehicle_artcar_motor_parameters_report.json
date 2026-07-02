@@ -1,0 +1,301 @@
+{
+  "batch": "batch097_vehicle_artcar_motor_parameters",
+  "broad": {
+    "art_mentions": 229,
+    "changed_records": 7,
+    "diagnostic_mentions": 510,
+    "driver_input_mentions": 428,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 34,
+    "manual_batch_records": 7,
+    "motor_parameter_mentions": 147,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000097_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000097_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch097.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 528,
+    "tire_mentions": 287,
+    "unexpected_code_hash_changes": [],
+    "visualization_mentions": 264,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch096.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch096.jsonl",
+  "mix": {
+    "art_mentions": 229,
+    "changed_records": 7,
+    "diagnostic_mentions": 510,
+    "driver_input_mentions": 428,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 34,
+    "manual_batch_records": 7,
+    "motor_parameter_mentions": 147,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000097_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000097_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch097.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 528,
+    "tire_mentions": 287,
+    "unexpected_code_hash_changes": [],
+    "visualization_mentions": 264,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "44e7145d6204238e4b7510c4f6c43dea837a357f",
+      "assistant_hash_before": "e1ebfe304222d06438b23720acf9f7a3b5ec49d0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar motor-parameter content",
+          "uses the local vehicle/models/ART.py structure: ARTcar, NSC contact, TMeasy tires, max motor voltage ratio, stall torque, tire rolling resistance, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, motor/tire parameters, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: ARTcar mesh parts, tire meshes, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, motor voltage ratio, stall torque, rolling resistance, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes low-level motor-link wording, path-reference text, placeholder NL2API body setup, stale external source metadata, and plus-N template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000097_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "91d8f5a226837ecc458131684387b703c225f770",
+      "assistant_hash_before": "b9220c3f89a7be3ab478aeae956c2bd954089dba",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar motor-parameter content",
+          "uses the local vehicle/models/ART.py structure: ARTcar, NSC contact, TMeasy tires, max motor voltage ratio, stall torque, tire rolling resistance, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, motor/tire parameters, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: ARTcar mesh parts, tire meshes, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, motor voltage ratio, stall torque, rolling resistance, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes low-level motor-link wording, path-reference text, placeholder NL2API body setup, stale external source metadata, and plus-N template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000097_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "3f3cad801533a086f912326967bdfc234abe22dc",
+      "assistant_hash_before": "1ef3b751d4e42ca9a7a921884ab5d3da3d1569e5",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar motor-parameter content",
+          "uses the local vehicle/models/ART.py structure: ARTcar, NSC contact, TMeasy tires, max motor voltage ratio, stall torque, tire rolling resistance, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, motor/tire parameters, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: ARTcar mesh parts, tire meshes, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, motor voltage ratio, stall torque, rolling resistance, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes low-level motor-link wording, path-reference text, placeholder NL2API body setup, stale external source metadata, and plus-N template residue",
+          "includes a runnable ARTcar/RigidTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000097_03_nl2api_weak",
+      "python_hashes_after": [
+        "8428503abd13f80d11cbd01f5c87ae31ab540f96"
+      ],
+      "python_hashes_before": [
+        "435978eceb842eebf7fd55e78f578af2ad1bef16"
+      ]
+    },
+    {
+      "assistant_hash_after": "1650330ce73a03b0486225ecd4166422d12ce94e",
+      "assistant_hash_before": "759c760770a4f6bc197eed132895d09de6478c79",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar motor-parameter content",
+          "uses the local vehicle/models/ART.py structure: ARTcar, NSC contact, TMeasy tires, max motor voltage ratio, stall torque, tire rolling resistance, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, motor/tire parameters, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: ARTcar mesh parts, tire meshes, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, motor voltage ratio, stall torque, rolling resistance, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes low-level motor-link wording, path-reference text, placeholder NL2API body setup, stale external source metadata, and plus-N template residue",
+          "includes a runnable ARTcar/RigidTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000097_04_nl2api_precise",
+      "python_hashes_after": [
+        "8428503abd13f80d11cbd01f5c87ae31ab540f96"
+      ],
+      "python_hashes_before": [
+        "435978eceb842eebf7fd55e78f578af2ad1bef16"
+      ]
+    },
+    {
+      "assistant_hash_after": "93a8022a5e5b2008531d533c20b30e0b22cd30d5",
+      "assistant_hash_before": "7ecae67d20a1f2cb4dded3de1ab1afb06b971cea",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar motor-parameter content",
+          "uses the local vehicle/models/ART.py structure: ARTcar, NSC contact, TMeasy tires, max motor voltage ratio, stall torque, tire rolling resistance, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, motor/tire parameters, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: ARTcar mesh parts, tire meshes, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, motor voltage ratio, stall torque, rolling resistance, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes low-level motor-link wording, path-reference text, placeholder NL2API body setup, stale external source metadata, and plus-N template residue",
+          "updates the validated runnable Python code to print terrain friction/restitution diagnostics while preserving the ARTcar mechanism"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000097_05_nl2code_weak",
+      "python_hashes_after": [
+        "42c919190e04115738f5eba2bc5fe8d5f467f1f7"
+      ],
+      "python_hashes_before": [
+        "062995e2b94eebfc701706e12b4e2afc5633db4f"
+      ]
+    },
+    {
+      "assistant_hash_after": "6d5c8404d789ba50882c1a59d46c3373ce532a97",
+      "assistant_hash_before": "b0b51c331da911a25356d6e220049f6cdce92365",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar motor-parameter content",
+          "uses the local vehicle/models/ART.py structure: ARTcar, NSC contact, TMeasy tires, max motor voltage ratio, stall torque, tire rolling resistance, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, motor/tire parameters, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: ARTcar mesh parts, tire meshes, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, motor voltage ratio, stall torque, rolling resistance, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes low-level motor-link wording, path-reference text, placeholder NL2API body setup, stale external source metadata, and plus-N template residue",
+          "updates the validated runnable Python code to print terrain friction/restitution diagnostics while preserving the ARTcar mechanism"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000097_06_nl2code_precise",
+      "python_hashes_after": [
+        "a3810a28d5954b2ad00413dec350f398ee6076fc"
+      ],
+      "python_hashes_before": [
+        "191c58a2714046919177cec89fe95f8b82b360c2"
+      ]
+    },
+    {
+      "assistant_hash_after": "9f2a223ef9d21a5a04250dc732f6e7940322ed44",
+      "assistant_hash_before": "dfa7702323ccd7f009239bf235937910021f8490",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar motor-parameter content",
+          "uses the local vehicle/models/ART.py structure: ARTcar, NSC contact, TMeasy tires, max motor voltage ratio, stall torque, tire rolling resistance, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, motor/tire parameters, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: ARTcar mesh parts, tire meshes, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, motor voltage ratio, stall torque, rolling resistance, body count, contact count, tire label, terrain size, friction, restitution, and contact method",
+          "removes low-level motor-link wording, path-reference text, placeholder NL2API body setup, stale external source metadata, and plus-N template residue",
+          "focuses the repair on ARTcar source parameters, deterministic no-vis DriverInputs, current visualization constants, update order, and diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000097_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+# EXUDYN-specific mechanisms & workflows
+bricard_mechanism	Bricard mechanism
+bicycle_iftomm_benchmark	IFTOMM bicycle
+bicycle_iftomm_marker_based_joints	Marker-based bicycle joints
+belt_drive_reeving_system	Belt reeving system
+belt_drives_comparison	Belt-drive comparison
+chain_drive_example	Chain drive
+involute_gear_graphics	Involute gear graphics
+cam_follower_example	Cam follower
+relative_rotation_translation_mechanism	Relative rotation/translation
+right_angle_frame	Right-angle frame
+reeving_system	Reeving system
+reeving_system_open	Open reeving system
+reeving_system_springs_test	Spring reeving system
+crane_reeving_system	Crane reeving system
+hydraulic_actuator_2arms	Hydraulic actuator arms
+hydraulic_actuator_simple_test	Hydraulic actuator simple
+hydraulic_actuator_static_initialization	Hydraulic static init
+hydraulics_user_function	Hydraulics user function
+serial_robot_flexible	Flexible serial robot
+serial_robot_inverse_kinematics	Serial robot IK
+serial_robot_kinematic_tree	Serial robot kinematic tree
+serial_robot_urdf	Serial robot URDF
+spot_model	Spot model
+shape_optimization	Shape optimization
+simulator_coupling_two_mbs	Two-MBS coupling
+
+# Advanced flexible / ROM / FEM pipeline cases
+ale_ancf_pipe	ALE ANCF pipe
+ancf_ale_test	ANCF ALE
+acnf_sliding_and_ale_joint_test	ACNF sliding + ALE
+ancf_sliding_and_ale_joint_test	ANCF sliding + ALE
+ancf_switching_sliding_joint_2d	Switching sliding joint
+fixed_fixed_ancf_ale_discrete_masses	Fixed-fixed ANCF ALE masses
+fixed_fixed_ancf_ale_discrete_masses_postprocessing	ANCF ALE postprocessing
+flexible_rotor_3d_test	Flexible rotor 3D
+object_ffrf_reduced_order_show_modes	FFRF reduced modes
+object_ffrf_reduced_order_test	FFRF reduced order
+object_ffrf_test	Object FFRF
+object_ffrf_test2	Object FFRF 2
+object_ffrf_reduced_order_netgen	FFRF Netgen
+object_ffrf_reduced_order_stress_modes_test	FFRF stress modes
+object_ffrf_reduced_order_accelerations	FFRF accelerations
+ngsolve_cms_test	NGSolve CMS
+ngsolve_cms_tutorial	NGSolve CMS tutorial
+ngsolve_craig_bampton	Craig-Bampton
+ngsolve_crankshaft_test	NGSolve crankshaft
+ngsolve_ffrf	NGSolve FFRF
+ngsolve_geometry	NGSolve geometry
+ngsolve_linear_fem	NGSolve linear FEM
+ngsolve_modal_analysis	NGSolve modal analysis
+ngsolve_piston_engine	NGSolve piston engine
+ngsolve_postprocessing_stresses	NGSolve stress postprocess

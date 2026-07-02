@@ -1,0 +1,1 @@
+Can you make a PyChrono planar rigid-body baseline that translates and spins with constant velocity, with a headless exact-state check?

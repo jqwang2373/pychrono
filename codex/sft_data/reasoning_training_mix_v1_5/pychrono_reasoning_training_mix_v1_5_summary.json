@@ -1,0 +1,43 @@
+{
+  "assistant_turns": 3666,
+  "datasets": {
+    "broad_reasoning_v1_5": 3451,
+    "simbench_reasoning_v1_3": 129
+  },
+  "domain_buckets": {
+    "contact": 406,
+    "fea_ancf_ale": 938,
+    "motion_functions": 7,
+    "other": 1435,
+    "robotics": 133,
+    "sensor": 168,
+    "simbench": 129,
+    "vehicle": 364
+  },
+  "duplicate_assistant_message_buckets": 0,
+  "duplicate_user_prompt_buckets": 43,
+  "families": {
+    "api2nl": 986,
+    "nl2api": 986,
+    "nl2code": 986,
+    "repair": 493,
+    "simbench_code_modify": 43,
+    "simbench_code_repair": 43,
+    "simbench_multiturn_code": 43
+  },
+  "output": "codex/sft_data/reasoning_training_mix_v1_5/pychrono_reasoning_training_mix_v1_5.jsonl",
+  "python_code_blocks": 1201,
+  "records": 3580,
+  "shared_code_blocks_between_groups": 79,
+  "shared_think_blocks_between_groups": 0,
+  "shared_user_prompt_buckets_between_groups": 43,
+  "think_blocks": 3666,
+  "training_mix_sources": {
+    "broad_reasoning_v1_5": 3451,
+    "simbench_reasoning_v1_3": 129
+  },
+  "unique_python_code_blocks": 989,
+  "unique_think_blocks": 3194,
+  "unique_user_turns": 3623,
+  "user_turns": 3666
+}

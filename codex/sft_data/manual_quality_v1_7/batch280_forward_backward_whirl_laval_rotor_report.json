@@ -1,0 +1,208 @@
+{
+  "batch": "batch280_forward_backward_whirl_laval_rotor",
+  "broad": {
+    "bearing_mentions": 380,
+    "changed_records": 7,
+    "diagnostic_mentions": 159,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 298,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000280_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000280_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch280.jsonl",
+    "records": 3451,
+    "rotor_mentions": 366,
+    "self_judge_passes": 7,
+    "state_mentions": 365,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 135,
+    "visual_mentions": 378,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/rigid_rotor_fwbw_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch279.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch279.jsonl",
+  "mix": {
+    "bearing_mentions": 380,
+    "changed_records": 7,
+    "diagnostic_mentions": 159,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 298,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000280_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000280_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch280.jsonl",
+    "records": 3580,
+    "rotor_mentions": 366,
+    "self_judge_passes": 7,
+    "state_mentions": 365,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 135,
+    "visual_mentions": 378,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_fwbw.py",
+          "forward/backward whirl rotor, bearing bushings, coil visuals, x torque, and rotating lateral force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radial-offset, angular-speed, force, torque, bearing/coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000280_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_fwbw.py",
+          "forward/backward whirl rotor, bearing bushings, coil visuals, x torque, and rotating lateral force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radial-offset, angular-speed, force, torque, bearing/coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000280_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_fwbw.py",
+          "forward/backward whirl rotor, bearing bushings, coil visuals, x torque, and rotating lateral force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radial-offset, angular-speed, force, torque, bearing/coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000280_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "3fa2a97204d7fc895b7b05c56ee7ce60524d0299edda0c1b208fe8bf9ed5023d"
+      ],
+      "python_hashes_before": [
+        "ed4b8175431bb8ebc282086bfefa84ac7d9e192f756f37b8bfa506c6d4376546"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_fwbw.py",
+          "forward/backward whirl rotor, bearing bushings, coil visuals, x torque, and rotating lateral force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radial-offset, angular-speed, force, torque, bearing/coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000280_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "cb4e70980f1613fec4c86d21ece65e8597e10f9cb8482a681f6eedd106e72fe8"
+      ],
+      "python_hashes_before": [
+        "ed4b8175431bb8ebc282086bfefa84ac7d9e192f756f37b8bfa506c6d4376546"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_fwbw.py",
+          "forward/backward whirl rotor, bearing bushings, coil visuals, x torque, and rotating lateral force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radial-offset, angular-speed, force, torque, bearing/coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000280_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "51c06ca293ebca09a952159efc03779463ce058da3793c4258dfd60fb61cfac0"
+      ],
+      "python_hashes_before": [
+        "60b43124f59b9ba2227908a015c433b3928fec554e744e88fc0368a7875b9840"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_fwbw.py",
+          "forward/backward whirl rotor, bearing bushings, coil visuals, x torque, and rotating lateral force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radial-offset, angular-speed, force, torque, bearing/coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000280_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "13bfa214363fe75d19b80e024fd2fbe2a572f694d4e763c7f910226f166afb16"
+      ],
+      "python_hashes_before": [
+        "dbb960ba7405b8d861ed52183cf51872f42e47a6bb58c36316abdb2fe4df7f94"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_fwbw.py",
+          "forward/backward whirl rotor, bearing bushings, coil visuals, x torque, and rotating lateral force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radial-offset, angular-speed, force, torque, bearing/coil-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000280_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/rigid_rotor_fwbw_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

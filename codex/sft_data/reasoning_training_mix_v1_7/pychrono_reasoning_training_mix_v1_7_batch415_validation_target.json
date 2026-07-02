@@ -1,0 +1,47 @@
+{
+  "dataset": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch415.jsonl",
+  "extract": "/tmp/pychrono_batch415_target_code.jsonl",
+  "failed": 0,
+  "outputs": [
+    {
+      "id": "pychrono_manual_gold_v2_000435_03_nl2api_weak",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch415_nl2api_weak.py",
+      "stderr": "",
+      "stdout": "demo=heavy_top_lie_rk4_python_curated  t=0.200  mode=heavy_top_python  MASS=+15  GRAVITY=+9.81  INITIAL_OMEGA_BODY=[+0,+150,-4.61538]  REFERENCE_OMEGA_Y=+149.847  omega_world_source=[+86.3717,+92.4317,-80.7945]  bodies=8  visible_bodies=8  links=0  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000435_04_nl2api_precise",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch415_nl2api_precise.py",
+      "stderr": "",
+      "stdout": "demo=heavy_top_lie_rk4_python_curated  t=0.200  mode=heavy_top_python  MASS=+15  GRAVITY=+9.81  INITIAL_OMEGA_BODY=[+0,+150,-4.61538]  REFERENCE_OMEGA_Y=+149.847  omega_world_source=[+86.3717,+92.4317,-80.7945]  bodies=8  visible_bodies=8  links=0  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000435_05_nl2code_weak",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch415_nl2code_weak.py",
+      "stderr": "",
+      "stdout": "demo=heavy_top_lie_rk4_python_curated  t=0.200  mode=heavy_top_python  MASS=+15  GRAVITY=+9.81  INITIAL_OMEGA_BODY=[+0,+150,-4.61538]  REFERENCE_OMEGA_Y=+149.847  omega_world_source=[+86.3717,+92.4317,-80.7945]  bodies=8  visible_bodies=8  links=0  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000435_06_nl2code_precise",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch415_nl2code_precise.py",
+      "stderr": "",
+      "stdout": "demo=heavy_top_lie_rk4_python_curated  t=0.200  mode=heavy_top_python  MASS=+15  GRAVITY=+9.81  INITIAL_OMEGA_BODY=[+0,+150,-4.61538]  REFERENCE_OMEGA_Y=+149.847  omega_world_source=[+86.3717,+92.4317,-80.7945]  bodies=8  visible_bodies=8  links=0  all_physical_bodies_visible=True"
+    }
+  ],
+  "run_attempted": 4,
+  "run_ok": 4,
+  "target_ids": [
+    "pychrono_manual_gold_v2_000435_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000435_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000435_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000435_06_nl2code_precise"
+  ]
+}

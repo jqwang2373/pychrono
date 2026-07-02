@@ -1,0 +1,212 @@
+{
+  "batch": "batch324_genetic_slider_crank_optimizer",
+  "broad": {
+    "body_mentions": 249,
+    "changed_records": 7,
+    "constant_mentions": 305,
+    "diagnostic_mentions": 186,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000324_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000324_06_nl2code_precise"
+    ],
+    "optimization_mentions": 294,
+    "optimum_mentions": 100,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch324.jsonl",
+    "records": 3451,
+    "search_mentions": 135,
+    "self_judge_passes": 7,
+    "slider_mentions": 413,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 87,
+    "visual_mentions": 266,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/genetic_slider_crank_optimizer_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch323.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch323.jsonl",
+  "mix": {
+    "body_mentions": 249,
+    "changed_records": 7,
+    "constant_mentions": 305,
+    "diagnostic_mentions": 186,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000324_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000324_06_nl2code_precise"
+    ],
+    "optimization_mentions": 294,
+    "optimum_mentions": 100,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch324.jsonl",
+    "records": 3580,
+    "search_mentions": 135,
+    "self_judge_passes": 7,
+    "slider_mentions": 413,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 87,
+    "visual_mentions": 266,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_slider_crank.py",
+          "slider-crank genetic optimization replay, visible support frame, mechanism bodies, COM markers, and analytic optimum marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "genetic search settings, best_s1/best_s2, expected optimum, link lengths, masses, torque, omega, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000324_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_slider_crank.py",
+          "slider-crank genetic optimization replay, visible support frame, mechanism bodies, COM markers, and analytic optimum marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "genetic search settings, best_s1/best_s2, expected optimum, link lengths, masses, torque, omega, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000324_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_slider_crank.py",
+          "slider-crank genetic optimization replay, visible support frame, mechanism bodies, COM markers, and analytic optimum marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "genetic search settings, best_s1/best_s2, expected optimum, link lengths, masses, torque, omega, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000324_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b774917b3fdbc8a8acf235dd3e1ac91622ecb65d4ec2bf28190ba1b17164b712"
+      ],
+      "python_hashes_before": [
+        "5914f6c7475f6b3914704cb145d19a29d30ff9b9333592caab4eff995bdf0e51"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_slider_crank.py",
+          "slider-crank genetic optimization replay, visible support frame, mechanism bodies, COM markers, and analytic optimum marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "genetic search settings, best_s1/best_s2, expected optimum, link lengths, masses, torque, omega, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000324_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2d523979aac1418fea4be56a21ed0d8ab45571141b2d91610baa10b2f1181acc"
+      ],
+      "python_hashes_before": [
+        "5914f6c7475f6b3914704cb145d19a29d30ff9b9333592caab4eff995bdf0e51"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_slider_crank.py",
+          "slider-crank genetic optimization replay, visible support frame, mechanism bodies, COM markers, and analytic optimum marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "genetic search settings, best_s1/best_s2, expected optimum, link lengths, masses, torque, omega, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000324_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "90135d587d4a681450939fdf742a8fe2511e54ca974a9dde04ea7f5bdd316e7e"
+      ],
+      "python_hashes_before": [
+        "1893b8c294ccbf9416305cb8f6b436f59db8183e275105d8e77c73f0035e582a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_slider_crank.py",
+          "slider-crank genetic optimization replay, visible support frame, mechanism bodies, COM markers, and analytic optimum marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "genetic search settings, best_s1/best_s2, expected optimum, link lengths, masses, torque, omega, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000324_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "22219e3314cc082a15311b7a96cc842da578fba65fb7c5369c5f2265fab9772f"
+      ],
+      "python_hashes_before": [
+        "067ad727d420a6790e38d0772b7efdac20d38e4fa543d17a7894b5e7ac5a53e3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/genetic_optimization_slider_crank.py",
+          "slider-crank genetic optimization replay, visible support frame, mechanism bodies, COM markers, and analytic optimum marker preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "genetic search settings, best_s1/best_s2, expected optimum, link lengths, masses, torque, omega, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000324_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/genetic_slider_crank_optimizer_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

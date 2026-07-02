@@ -1,0 +1,206 @@
+{
+  "batch": "batch275_lugre_friction_ode1_comparison",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 192,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 546,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000275_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000275_06_nl2code_precise"
+    ],
+    "ode_mentions": 238,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch275.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "state_mentions": 532,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 133,
+    "visual_mentions": 210,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/lugre_friction_comparison_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch274.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch274.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 192,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 546,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000275_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000275_06_nl2code_precise"
+    ],
+    "ode_mentions": 238,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch275.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "state_mentions": 532,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 133,
+    "visual_mentions": 210,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_test.py",
+          "LuGre ODE1 bristle state, position-level stick-slip comparison, Stribeck limit, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "friction, comparison-error, sigma, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000275_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_test.py",
+          "LuGre ODE1 bristle state, position-level stick-slip comparison, Stribeck limit, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "friction, comparison-error, sigma, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000275_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_test.py",
+          "LuGre ODE1 bristle state, position-level stick-slip comparison, Stribeck limit, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "friction, comparison-error, sigma, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000275_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "78f5917558a38657c99f71f663a8df1a0b70e2ef25b8ef09246b92cd23494977"
+      ],
+      "python_hashes_before": [
+        "9d1fe3b1a819872e26985841df75be91def1c8be1609d6b66b0ed00b818902a6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_test.py",
+          "LuGre ODE1 bristle state, position-level stick-slip comparison, Stribeck limit, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "friction, comparison-error, sigma, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000275_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2bb9f1b1c16d9dcf2296efbd66c1d249daf43143d7bc600067efd22b042e1d7c"
+      ],
+      "python_hashes_before": [
+        "9d1fe3b1a819872e26985841df75be91def1c8be1609d6b66b0ed00b818902a6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_test.py",
+          "LuGre ODE1 bristle state, position-level stick-slip comparison, Stribeck limit, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "friction, comparison-error, sigma, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000275_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "055ec46e8cd0994904395aee1b1a4e9b39daadb7a2d5c969bbabf7b9482d8c28"
+      ],
+      "python_hashes_before": [
+        "f7a59dd3e492653fc454ba4604cc272f56a28ae199868a4ab07ecfaf6b38bcd3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_test.py",
+          "LuGre ODE1 bristle state, position-level stick-slip comparison, Stribeck limit, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "friction, comparison-error, sigma, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000275_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8f1af65b6a0cef4f6779db3f38d75d71cee267965b24f380e520ff2c04696afe"
+      ],
+      "python_hashes_before": [
+        "3904c7f7b8bad844a2c3f3fdaef1883c422c6abc237dd17476288a99c3091da1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_test.py",
+          "LuGre ODE1 bristle state, position-level stick-slip comparison, Stribeck limit, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "friction, comparison-error, sigma, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000275_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/lugre_friction_comparison_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

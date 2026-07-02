@@ -1,0 +1,1 @@
+Can you make a clean PyChrono spring-mass demo with a real coil spring, starting slightly stretched, and print the spring force check headlessly?

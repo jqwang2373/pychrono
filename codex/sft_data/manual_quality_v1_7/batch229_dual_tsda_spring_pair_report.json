@@ -1,0 +1,202 @@
+{
+  "batch": "batch229_dual_tsda_spring_pair",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 142,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 190,
+    "local_source_mentions": 16,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000229_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000229_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch229.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tsda_mentions": 127,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 108,
+    "visual_mentions": 135,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/dual_tsda_spring_pair_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch228.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch228.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 142,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 190,
+    "local_source_mentions": 16,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000229_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000229_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch229.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tsda_mentions": 127,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 108,
+    "visual_mentions": 135,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/spring.py",
+          "two ChLinkTSDA connectors and ChVisualShapeSpring coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length, rate, force, expected-force, symmetry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000229_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/spring.py",
+          "two ChLinkTSDA connectors and ChVisualShapeSpring coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length, rate, force, expected-force, symmetry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000229_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/spring.py",
+          "two ChLinkTSDA connectors and ChVisualShapeSpring coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length, rate, force, expected-force, symmetry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000229_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5070c99150076601b0b52e68f5d7ea625e1031c67c4b8a0bff519b4135e315e2"
+      ],
+      "python_hashes_before": [
+        "851bf545d77f795060bc165da998ae64a78fcc32874deb22b97e3e2ae93b06c9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/spring.py",
+          "two ChLinkTSDA connectors and ChVisualShapeSpring coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length, rate, force, expected-force, symmetry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000229_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "346e861ca27761af5265c3ca590e5f2faf664ce0952b394fdf88880f8f4a8b52"
+      ],
+      "python_hashes_before": [
+        "851bf545d77f795060bc165da998ae64a78fcc32874deb22b97e3e2ae93b06c9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/spring.py",
+          "two ChLinkTSDA connectors and ChVisualShapeSpring coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length, rate, force, expected-force, symmetry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000229_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ffb55ec461526511b7a972dde59198d4cc7531a5d0c4fba084b2bf4c7dbba52c"
+      ],
+      "python_hashes_before": [
+        "5bb420f216718bea6e5067ec55db5b4e42c8b3a7c27b143e548e02962c4748df"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/spring.py",
+          "two ChLinkTSDA connectors and ChVisualShapeSpring coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length, rate, force, expected-force, symmetry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000229_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "00b4733270f5c8880c9afce4b2128556daae916c23dc6f4cd72cf7404ad635f8"
+      ],
+      "python_hashes_before": [
+        "05cb45747c34df47d3af7f2a35f1b4ef4b7fea0acfb5afbea5d8798c7b95688d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/spring.py",
+          "two ChLinkTSDA connectors and ChVisualShapeSpring coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "length, rate, force, expected-force, symmetry, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000229_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/dual_tsda_spring_pair_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

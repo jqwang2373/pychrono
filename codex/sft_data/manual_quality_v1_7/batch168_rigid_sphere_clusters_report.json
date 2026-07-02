@@ -1,0 +1,205 @@
+{
+  "batch": "batch168_rigid_sphere_clusters",
+  "broad": {
+    "changed_records": 7,
+    "cluster_mentions": 401,
+    "contact_mentions": 178,
+    "diagnostic_mentions": 300,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motion_mentions": 289,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000168_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000168_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch168.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 73,
+    "visual_mentions": 191,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch167.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch167.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "cluster_mentions": 401,
+    "contact_mentions": 178,
+    "diagnostic_mentions": 300,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motion_mentions": 289,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000168_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000168_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch168.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 73,
+    "visual_mentions": 191,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particle_clusters.py",
+          "rigid clusters are single ChBody instances with multiple sphere collision shapes, plus one larger compound cluster and container walls",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000168_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particle_clusters.py",
+          "rigid clusters are single ChBody instances with multiple sphere collision shapes, plus one larger compound cluster and container walls",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000168_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particle_clusters.py",
+          "rigid clusters are single ChBody instances with multiple sphere collision shapes, plus one larger compound cluster and container walls",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000168_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7ae23accb56763a0ef7b6f1ee3e05d1409f8d1c7fe2876ba803226022cbaba06"
+      ],
+      "python_hashes_before": [
+        "f350342acdaad36374c1290e68a1871e3f7fbe6a553b6a25cbfe00e8902f8873"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particle_clusters.py",
+          "rigid clusters are single ChBody instances with multiple sphere collision shapes, plus one larger compound cluster and container walls",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000168_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9f09976799f978d4f7a30357a739ed645d23716c5386d2e30cd96de918fd2c1a"
+      ],
+      "python_hashes_before": [
+        "f350342acdaad36374c1290e68a1871e3f7fbe6a553b6a25cbfe00e8902f8873"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particle_clusters.py",
+          "rigid clusters are single ChBody instances with multiple sphere collision shapes, plus one larger compound cluster and container walls",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000168_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f65896fdf1c6a3d4b74f5b0dd3f06ef1608a5258bac5f2ec4912d67965d4a4c4"
+      ],
+      "python_hashes_before": [
+        "69732594c18d8f5c5855381ac0b269e097b72ce46d1ec3c7bd5c614f79a3a111"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particle_clusters.py",
+          "rigid clusters are single ChBody instances with multiple sphere collision shapes, plus one larger compound cluster and container walls",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000168_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fb835b55b394096a7be919c500ff43cbae30d9bd42fb3748be1b6e0bc3514d07"
+      ],
+      "python_hashes_before": [
+        "d47111620713280c7df835d9d85bc463369671eaaa5eab4792880007895bc751"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particle_clusters.py",
+          "rigid clusters are single ChBody instances with multiple sphere collision shapes, plus one larger compound cluster and container walls",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000168_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/rigid_sphere_clusters_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

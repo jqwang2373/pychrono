@@ -1,0 +1,213 @@
+{
+  "batch": "batch464_interactive_dialog_oscillator",
+  "broad": {
+    "api_mentions": 140,
+    "changed_records": 7,
+    "constant_mentions": 1370,
+    "cue_mentions": 168,
+    "diagnostic_mentions": 3058,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1106,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000484_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000484_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch464.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 48,
+    "visual_mentions": 674,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/interactive_dialog_oscillator_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch463.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch463.jsonl",
+  "mix": {
+    "api_mentions": 140,
+    "changed_records": 7,
+    "constant_mentions": 1370,
+    "cue_mentions": 168,
+    "diagnostic_mentions": 3065,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1106,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000484_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000484_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch464.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 48,
+    "visual_mentions": 674,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simulate_interactively.py",
+          "InteractiveDialog oscillator constants, coil spring, guide rail, mass, anchor, load arrow, and parameter diagnostics preserved",
+          "actual visible body count corrected to 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, InteractiveDialog, mass, spring, damping, frequencyHz, load0, u, load, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000484_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simulate_interactively.py",
+          "InteractiveDialog oscillator constants, coil spring, guide rail, mass, anchor, load arrow, and parameter diagnostics preserved",
+          "actual visible body count corrected to 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, InteractiveDialog, mass, spring, damping, frequencyHz, load0, u, load, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000484_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simulate_interactively.py",
+          "InteractiveDialog oscillator constants, coil spring, guide rail, mass, anchor, load arrow, and parameter diagnostics preserved",
+          "actual visible body count corrected to 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, InteractiveDialog, mass, spring, damping, frequencyHz, load0, u, load, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000484_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "71e877f1ed75d6bc73fb1e842083a2058d06e4a526256d6592f2b213dddfa7cd"
+      ],
+      "python_hashes_before": [
+        "400dbe2d53e670b454a8698eeb77980c4c896a9f86e70b6a4e3bc7c05c3f6db7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simulate_interactively.py",
+          "InteractiveDialog oscillator constants, coil spring, guide rail, mass, anchor, load arrow, and parameter diagnostics preserved",
+          "actual visible body count corrected to 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, InteractiveDialog, mass, spring, damping, frequencyHz, load0, u, load, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000484_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fc5052fd45a5c54155f137f38b016e5199087e66207bc5739f32aca48e2c8a1a"
+      ],
+      "python_hashes_before": [
+        "400dbe2d53e670b454a8698eeb77980c4c896a9f86e70b6a4e3bc7c05c3f6db7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simulate_interactively.py",
+          "InteractiveDialog oscillator constants, coil spring, guide rail, mass, anchor, load arrow, and parameter diagnostics preserved",
+          "actual visible body count corrected to 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, InteractiveDialog, mass, spring, damping, frequencyHz, load0, u, load, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000484_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ae6be0c6a6c4af0f07e3e15d13ecd4343bb8500f8d7c01468f8e42bcd65fc47b"
+      ],
+      "python_hashes_before": [
+        "f6df5e97659e31388c6bfa195390895d54d786726a0b224746e397987aa86b66"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simulate_interactively.py",
+          "InteractiveDialog oscillator constants, coil spring, guide rail, mass, anchor, load arrow, and parameter diagnostics preserved",
+          "actual visible body count corrected to 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, InteractiveDialog, mass, spring, damping, frequencyHz, load0, u, load, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000484_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "06c5b8409642614cd8f033001ab1473e51aab2a74a06f69fe1a8b5f2042d403d"
+      ],
+      "python_hashes_before": [
+        "3ae519935d9826b8324ce9f259af1b18743f25f10c949b56edb0098963947dc8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simulate_interactively.py",
+          "InteractiveDialog oscillator constants, coil spring, guide rail, mass, anchor, load arrow, and parameter diagnostics preserved",
+          "actual visible body count corrected to 9 with links kept at 1",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, InteractiveDialog, mass, spring, damping, frequencyHz, load0, u, load, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000484_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/interactive_dialog_oscillator_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

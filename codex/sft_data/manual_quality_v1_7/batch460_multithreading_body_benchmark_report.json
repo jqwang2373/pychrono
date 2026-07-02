@@ -1,0 +1,213 @@
+{
+  "batch": "batch460_multithreading_body_benchmark",
+  "broad": {
+    "api_mentions": 57,
+    "changed_records": 7,
+    "constant_mentions": 877,
+    "cue_mentions": 81,
+    "diagnostic_mentions": 363,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1145,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000480_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000480_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch460.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "visual_mentions": 798,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/multithreading_body_benchmark_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch459.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch459.jsonl",
+  "mix": {
+    "api_mentions": 57,
+    "changed_records": 7,
+    "constant_mentions": 877,
+    "cue_mentions": 81,
+    "diagnostic_mentions": 363,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1145,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000480_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000480_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch460.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "visual_mentions": 798,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/performance_multithreading_ng.py",
+          "Multithreading benchmark constants, sampled body bars, thread sweep, and omega diagnostics preserved",
+          "sampledBodies=50 is preserved while actual visible body count is corrected to 51 and actual links to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodiesList, threads, sampledBodies, omega0, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000480_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/performance_multithreading_ng.py",
+          "Multithreading benchmark constants, sampled body bars, thread sweep, and omega diagnostics preserved",
+          "sampledBodies=50 is preserved while actual visible body count is corrected to 51 and actual links to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodiesList, threads, sampledBodies, omega0, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000480_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/performance_multithreading_ng.py",
+          "Multithreading benchmark constants, sampled body bars, thread sweep, and omega diagnostics preserved",
+          "sampledBodies=50 is preserved while actual visible body count is corrected to 51 and actual links to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodiesList, threads, sampledBodies, omega0, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000480_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "4a49b8fbe80bebfd216a0e69b3ce7a3b827da3e53ff3e3ce8fd6967a83bf3df6"
+      ],
+      "python_hashes_before": [
+        "255a15e7cb24e0205e39fff4a42a9c41fc23a64c4e7493c3715c28a386b140f2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/performance_multithreading_ng.py",
+          "Multithreading benchmark constants, sampled body bars, thread sweep, and omega diagnostics preserved",
+          "sampledBodies=50 is preserved while actual visible body count is corrected to 51 and actual links to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodiesList, threads, sampledBodies, omega0, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000480_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "95937dc5449965a9c1061de7297cb849ebe04d0609210b0945825f9eddf14c8a"
+      ],
+      "python_hashes_before": [
+        "255a15e7cb24e0205e39fff4a42a9c41fc23a64c4e7493c3715c28a386b140f2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/performance_multithreading_ng.py",
+          "Multithreading benchmark constants, sampled body bars, thread sweep, and omega diagnostics preserved",
+          "sampledBodies=50 is preserved while actual visible body count is corrected to 51 and actual links to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodiesList, threads, sampledBodies, omega0, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000480_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8a60906c2eb499b7a5223111216098f3e2098cede147bf321e38252d473cf623"
+      ],
+      "python_hashes_before": [
+        "c242b0931d7d646f0693409aa36d77430101a99b35466c367f618a4703a27b7d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/performance_multithreading_ng.py",
+          "Multithreading benchmark constants, sampled body bars, thread sweep, and omega diagnostics preserved",
+          "sampledBodies=50 is preserved while actual visible body count is corrected to 51 and actual links to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodiesList, threads, sampledBodies, omega0, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000480_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c13817182b31286ea2c06e19230f23545fa04f7bc118c51bba9705cd83a95515"
+      ],
+      "python_hashes_before": [
+        "1c7393a728e90a5854e97958cfd001adf327c24ddc3379116e127beb2939254f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/performance_multithreading_ng.py",
+          "Multithreading benchmark constants, sampled body bars, thread sweep, and omega diagnostics preserved",
+          "sampledBodies=50 is preserved while actual visible body count is corrected to 51 and actual links to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodiesList, threads, sampledBodies, omega0, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000480_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/multithreading_body_benchmark_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

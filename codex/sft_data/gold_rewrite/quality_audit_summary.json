@@ -1,0 +1,21 @@
+{
+  "dataset": "codex/sft_data/gold_rewrite/pychrono_sft_gold_rewrite_v1_all.jsonl",
+  "family_status": {
+    "api2nl": {
+      "pass": 86
+    },
+    "nl2api": {
+      "pass": 86
+    },
+    "nl2code": {
+      "pass": 86
+    }
+  },
+  "global_issues": [],
+  "issue_counts": {},
+  "records": 258,
+  "report": "codex/sft_data/gold_rewrite/quality_audit_report.jsonl",
+  "status_counts": {
+    "pass": 258
+  }
+}

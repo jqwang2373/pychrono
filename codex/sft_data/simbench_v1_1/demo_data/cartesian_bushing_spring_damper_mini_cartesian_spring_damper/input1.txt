@@ -1,0 +1,1 @@
+Can you make a PyChrono Cartesian spring-damper demo where a mass is held by a 3D bushing and pulled down by a small force, with a coil visual and headless force check?

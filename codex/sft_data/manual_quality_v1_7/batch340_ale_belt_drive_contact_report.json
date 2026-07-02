@@ -1,0 +1,214 @@
+{
+  "batch": "batch340_ale_belt_drive_contact",
+  "broad": {
+    "ale_mentions": 277,
+    "belt_mentions": 393,
+    "body_mentions": 422,
+    "changed_records": 7,
+    "constant_mentions": 265,
+    "contact_mentions": 326,
+    "diagnostic_mentions": 196,
+    "drive_mentions": 145,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 359,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000340_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000340_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch340.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 130,
+    "visual_mentions": 471,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/belt_drive_ale_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch339.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch339.jsonl",
+  "mix": {
+    "ale_mentions": 277,
+    "belt_mentions": 393,
+    "body_mentions": 422,
+    "changed_records": 7,
+    "constant_mentions": 265,
+    "contact_mentions": 326,
+    "diagnostic_mentions": 196,
+    "drive_mentions": 145,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 359,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000340_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000340_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch340.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 130,
+    "visual_mentions": 471,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_ale.py",
+          "ALE belt-drive contact replay, closed two-pulley belt path, visible Eulerian nodes, material-flow markers, contact/friction samples, drive/damping arrows, pretension arrows, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ALE, belt geometry, material, contact, friction, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000340_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_ale.py",
+          "ALE belt-drive contact replay, closed two-pulley belt path, visible Eulerian nodes, material-flow markers, contact/friction samples, drive/damping arrows, pretension arrows, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ALE, belt geometry, material, contact, friction, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000340_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_ale.py",
+          "ALE belt-drive contact replay, closed two-pulley belt path, visible Eulerian nodes, material-flow markers, contact/friction samples, drive/damping arrows, pretension arrows, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ALE, belt geometry, material, contact, friction, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000340_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "374021985138891bbb7211858d99424936a4d1a54f482d8ffe8b2621c46166e3"
+      ],
+      "python_hashes_before": [
+        "9dfeb14ae153e7a1b4ff4795c3a17c78b5bed339f64f158e08a3096179703002"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_ale.py",
+          "ALE belt-drive contact replay, closed two-pulley belt path, visible Eulerian nodes, material-flow markers, contact/friction samples, drive/damping arrows, pretension arrows, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ALE, belt geometry, material, contact, friction, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000340_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "15d1b919514973b5853d2119bdf2f972df5eb081c49d3dee5456cf9a152132d3"
+      ],
+      "python_hashes_before": [
+        "9dfeb14ae153e7a1b4ff4795c3a17c78b5bed339f64f158e08a3096179703002"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_ale.py",
+          "ALE belt-drive contact replay, closed two-pulley belt path, visible Eulerian nodes, material-flow markers, contact/friction samples, drive/damping arrows, pretension arrows, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ALE, belt geometry, material, contact, friction, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000340_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c1f3c9a1ac3250581ebbf82c7c7467513234dcfdb91e162331291be5e30c9804"
+      ],
+      "python_hashes_before": [
+        "e908d0239857de9f679c5ac80e648733ac9b240c563c01fe1c9a64ff8f80ede0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_ale.py",
+          "ALE belt-drive contact replay, closed two-pulley belt path, visible Eulerian nodes, material-flow markers, contact/friction samples, drive/damping arrows, pretension arrows, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ALE, belt geometry, material, contact, friction, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000340_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "43f64a9c00629e0b129bde18a90824f969eb9857da2f0236902e1557f055e64f"
+      ],
+      "python_hashes_before": [
+        "615864157464ac1b42a0bd6fc51dea91ac1a077c50ff9e5cf85b4690e65840c0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drive_ale.py",
+          "ALE belt-drive contact replay, closed two-pulley belt path, visible Eulerian nodes, material-flow markers, contact/friction samples, drive/damping arrows, pretension arrows, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "ALE, belt geometry, material, contact, friction, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000340_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/belt_drive_ale_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,210 @@
+{
+  "batch": "batch383_puma_torsional_spring_damper",
+  "broad": {
+    "api_mentions": 221,
+    "changed_records": 7,
+    "constant_mentions": 651,
+    "cue_mentions": 59,
+    "diagnostic_mentions": 421,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000403_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000403_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch383.jsonl",
+    "records": 3451,
+    "robot_mentions": 400,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tsd_mentions": 376,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 90,
+    "visual_mentions": 884,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/puma_torsional_spring_damper_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch382.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch382.jsonl",
+  "mix": {
+    "api_mentions": 221,
+    "changed_records": 7,
+    "constant_mentions": 651,
+    "cue_mentions": 59,
+    "diagnostic_mentions": 421,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000403_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000403_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch383.jsonl",
+    "records": 3580,
+    "robot_mentions": 400,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tsd_mentions": 376,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 90,
+    "visual_mentions": 884,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_tsd.py",
+          "PUMA torsional spring-damper constants, T_d relation, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, max_tsd_damping, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000403_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_tsd.py",
+          "PUMA torsional spring-damper constants, T_d relation, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, max_tsd_damping, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000403_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_tsd.py",
+          "PUMA torsional spring-damper constants, T_d relation, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, max_tsd_damping, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000403_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "3eccc10b0c8184a034157b9a40507464e71584416d66906c6d864c2c6996ed1f"
+      ],
+      "python_hashes_before": [
+        "b41cdaece707ea4c9d120cb85acea54a7d56bb7cfe98f494890e465028330b51"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_tsd.py",
+          "PUMA torsional spring-damper constants, T_d relation, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, max_tsd_damping, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000403_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d784417c98852f6541649b252ed0b19adef73503405fd12e529926e9419aa8a0"
+      ],
+      "python_hashes_before": [
+        "b41cdaece707ea4c9d120cb85acea54a7d56bb7cfe98f494890e465028330b51"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_tsd.py",
+          "PUMA torsional spring-damper constants, T_d relation, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, max_tsd_damping, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000403_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f0003ffbe45c48b298537611a352ce5d709ade24acb56d8dafc1c1b8c0da1475"
+      ],
+      "python_hashes_before": [
+        "055f51996c9d697fc4d97ff20d9b700a5fe27126927c3c6d572b7598e536a426"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_tsd.py",
+          "PUMA torsional spring-damper constants, T_d relation, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, max_tsd_damping, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000403_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6427bbc565c4e0b9e9d5a9baa7a0ec87b980e3a9453570a537ddbebff75493e0"
+      ],
+      "python_hashes_before": [
+        "9dc4a42fa5e332dcea173d2dd51769360f0047864a506e1714a77ced21e0a377"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/serial_robot_tsd.py",
+          "PUMA torsional spring-damper constants, T_d relation, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, max_tsd_damping, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000403_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/puma_torsional_spring_damper_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

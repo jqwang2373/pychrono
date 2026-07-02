@@ -1,0 +1,206 @@
+{
+  "batch": "batch444_gym_nlink_continuous",
+  "broad": {
+    "api_mentions": 157,
+    "changed_records": 7,
+    "constant_mentions": 613,
+    "cue_mentions": 1735,
+    "diagnostic_mentions": 2272,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1087,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000464_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000464_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch444.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "visual_mentions": 1557,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/gym_nlink_continuous_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch443.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch443.jsonl",
+  "mix": {
+    "api_mentions": 157,
+    "changed_records": 7,
+    "constant_mentions": 620,
+    "cue_mentions": 1735,
+    "diagnostic_mentions": 2279,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1087,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000464_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000464_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch444.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "visual_mentions": 1557,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_nlink_continuous.py",
+          "Continuous n-link Gym constants, cart body, two pendulum links, three joint markers, and continuous force-arrow visible bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000464_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_nlink_continuous.py",
+          "Continuous n-link Gym constants, cart body, two pendulum links, three joint markers, and continuous force-arrow visible bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000464_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_nlink_continuous.py",
+          "Continuous n-link Gym constants, cart body, two pendulum links, three joint markers, and continuous force-arrow visible bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000464_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "748c9dc64ac1351b6e9f09904cc8be3797c729ef12820254781eaeeae733ba7c"
+      ],
+      "python_hashes_before": [
+        "8f9ddb2555451410e4c42a6c64a1fd88d3b289f87fec71b88f3467c5a084f322"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_nlink_continuous.py",
+          "Continuous n-link Gym constants, cart body, two pendulum links, three joint markers, and continuous force-arrow visible bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000464_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "396535afe12366c6c1565fe6336ac999f4b1f76c2c36c199e0c726689c4485ea"
+      ],
+      "python_hashes_before": [
+        "8f9ddb2555451410e4c42a6c64a1fd88d3b289f87fec71b88f3467c5a084f322"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_nlink_continuous.py",
+          "Continuous n-link Gym constants, cart body, two pendulum links, three joint markers, and continuous force-arrow visible bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000464_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "6308fb4624f70fb6c54a12b6f745731903ebe4b235a6f684d41b33d877fad664"
+      ],
+      "python_hashes_before": [
+        "7054de913498b1f24700ced2e49605d07453f718a25093c1713634261d2eed35"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_nlink_continuous.py",
+          "Continuous n-link Gym constants, cart body, two pendulum links, three joint markers, and continuous force-arrow visible bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000464_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "7166a35ccaed4f34e3c253691a19377138541c744e38d0c3f680ddf1230ad218"
+      ],
+      "python_hashes_before": [
+        "5f3b0de68a8c739ca04825a51271e5d7d72ca0a34c553e42bae863fc7ed9e3e8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_nlink_continuous.py",
+          "Continuous n-link Gym constants, cart body, two pendulum links, three joint markers, and continuous force-arrow visible bodies preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000464_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/gym_nlink_continuous_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

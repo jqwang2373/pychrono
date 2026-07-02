@@ -1,0 +1,206 @@
+{
+  "batch": "batch452_mouse_drag_chain",
+  "broad": {
+    "api_mentions": 126,
+    "changed_records": 7,
+    "constant_mentions": 1026,
+    "cue_mentions": 150,
+    "diagnostic_mentions": 495,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 988,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000472_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000472_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch452.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 78,
+    "visual_mentions": 426,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/mouse_drag_chain_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch451.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch451.jsonl",
+  "mix": {
+    "api_mentions": 126,
+    "changed_records": 7,
+    "constant_mentions": 1026,
+    "cue_mentions": 150,
+    "diagnostic_mentions": 495,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 988,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000472_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000472_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch452.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 78,
+    "visual_mentions": 426,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mouse_interaction_example.py",
+          "Mouse-drag chain constants, target/tip relation, visible-coil status, and activation diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodies, activateWithKeyPress, key, active, mouseTarget, tip, hiddenCoordinateSprings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000472_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mouse_interaction_example.py",
+          "Mouse-drag chain constants, target/tip relation, visible-coil status, and activation diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodies, activateWithKeyPress, key, active, mouseTarget, tip, hiddenCoordinateSprings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000472_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mouse_interaction_example.py",
+          "Mouse-drag chain constants, target/tip relation, visible-coil status, and activation diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodies, activateWithKeyPress, key, active, mouseTarget, tip, hiddenCoordinateSprings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000472_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "126952529c903faf0c230b07f1b49bf8a9415124a1d443871a8fefed999a09b1"
+      ],
+      "python_hashes_before": [
+        "d2c8fb0984b428901c6884ff155f22f2044b3f9fb378b586ee3eec7f04b78f45"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mouse_interaction_example.py",
+          "Mouse-drag chain constants, target/tip relation, visible-coil status, and activation diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodies, activateWithKeyPress, key, active, mouseTarget, tip, hiddenCoordinateSprings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000472_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "61a7164ab056a9c1c354034c36ac3483a15f970cb84e240bc5c4e805cd018544"
+      ],
+      "python_hashes_before": [
+        "d2c8fb0984b428901c6884ff155f22f2044b3f9fb378b586ee3eec7f04b78f45"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mouse_interaction_example.py",
+          "Mouse-drag chain constants, target/tip relation, visible-coil status, and activation diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodies, activateWithKeyPress, key, active, mouseTarget, tip, hiddenCoordinateSprings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000472_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "cbbb320884a1112f535a3a151c79a6f966ca2f2b4bf419737d4b5a878c45cd36"
+      ],
+      "python_hashes_before": [
+        "05124cafb6eb15fdc5306fae992f412aaf4408c45f6ef953a5cdceaab58ced91"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mouse_interaction_example.py",
+          "Mouse-drag chain constants, target/tip relation, visible-coil status, and activation diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodies, activateWithKeyPress, key, active, mouseTarget, tip, hiddenCoordinateSprings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000472_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "bf44ad4053c684613d8f0cde81e71d36a57ec966ad0681cde9c72f00292bdf7e"
+      ],
+      "python_hashes_before": [
+        "37749efbba08862804f82c870c6147a4de682fc100c2830a06e981338459139d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mouse_interaction_example.py",
+          "Mouse-drag chain constants, target/tip relation, visible-coil status, and activation diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nBodies, activateWithKeyPress, key, active, mouseTarget, tip, hiddenCoordinateSprings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000472_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/mouse_drag_chain_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

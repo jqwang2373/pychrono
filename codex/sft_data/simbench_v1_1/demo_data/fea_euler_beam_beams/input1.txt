@@ -1,0 +1,1 @@
+Can you build a compact PyChrono FEA beam demo with Euler beam elements, mixed supports, and a no-vis deflection check?

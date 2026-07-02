@@ -1,0 +1,1 @@
+Can you build a small PyChrono slider-crank engine demo with a visible crank, rod, and piston, plus a headless check of piston travel?

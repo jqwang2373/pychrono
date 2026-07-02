@@ -1,0 +1,206 @@
+{
+  "batch": "batch274_reduced_generic_ode2_rotor_sweep",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 179,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "load_mentions": 375,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000274_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000274_06_nl2code_precise"
+    ],
+    "ode_mentions": 290,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch274.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "state_mentions": 120,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 168,
+    "visual_mentions": 232,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/reduced_rotor_sweep_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch273.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch273.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 179,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "load_mentions": 375,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000274_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000274_06_nl2code_precise"
+    ],
+    "ode_mentions": 290,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch274.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "state_mentions": 120,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 168,
+    "visual_mentions": 232,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode2_test.py",
+          "reduced rotor ODE2 sweep, RK4 state, unbalance force, and mode reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "whirl, force, frequency, effective-parameter, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000274_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode2_test.py",
+          "reduced rotor ODE2 sweep, RK4 state, unbalance force, and mode reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "whirl, force, frequency, effective-parameter, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000274_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode2_test.py",
+          "reduced rotor ODE2 sweep, RK4 state, unbalance force, and mode reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "whirl, force, frequency, effective-parameter, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000274_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "477df63457ad70c9ccafb865cac48fcd99f7099e833d0707e06531d1ebf525b5"
+      ],
+      "python_hashes_before": [
+        "332df629e5e1d3a3c4be08c6b7a05e8c9ca268dd671c98ab1ef838960588d5ae"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode2_test.py",
+          "reduced rotor ODE2 sweep, RK4 state, unbalance force, and mode reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "whirl, force, frequency, effective-parameter, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000274_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e16cdeb572611b8805d9aa466c9ff6e17e46dfcfe30b1fdffe882cd0a8044f5f"
+      ],
+      "python_hashes_before": [
+        "332df629e5e1d3a3c4be08c6b7a05e8c9ca268dd671c98ab1ef838960588d5ae"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode2_test.py",
+          "reduced rotor ODE2 sweep, RK4 state, unbalance force, and mode reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "whirl, force, frequency, effective-parameter, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000274_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ca41e23be87a1c9d4336290c17e68331ee45180a65b7699eeef9cff13567b2f4"
+      ],
+      "python_hashes_before": [
+        "83f30e56dfb22ba69d9102f2ab45943e290cd7929ce83ac41833b818216d9dff"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode2_test.py",
+          "reduced rotor ODE2 sweep, RK4 state, unbalance force, and mode reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "whirl, force, frequency, effective-parameter, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000274_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "f9b29e65082fa7941c845594ea3062ca9bd8248bc8fdd965eeaa30380756c965"
+      ],
+      "python_hashes_before": [
+        "c1826b9e7434d4391d1fe1dee81ac54096a8b78838406bfa53dcef71efa09db8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode2_test.py",
+          "reduced rotor ODE2 sweep, RK4 state, unbalance force, and mode reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "whirl, force, frequency, effective-parameter, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000274_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/reduced_rotor_sweep_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,293 @@
+{
+  "batch": "batch124_frictional_revolute_pendulum",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 181,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000124_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000124_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch124.jsonl",
+    "pendulum_mentions": 245,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 116,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch123.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch123.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 181,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000124_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000124_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch124.jsonl",
+    "pendulum_mentions": 245,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 116,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "5fd2a2357b12887934756c7db9f7cd8642a1e172",
+      "assistant_hash_before": "4128cba81fc0bc4f09365db3986f1c8d1eaba478",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono frictional revolute pendulum",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChLinkRSDA, TorqueFunctor, RegisterTorqueFunctor, ChVisualShapeRotSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint and RSDA torque callback rather than plotted-angle subtraction",
+          "keeps the rotational spring glyph, arm, support, and pivot marker visible",
+          "checks angle, omega, tip speed, friction torque, functor torque, torque sign residual, gravity torque, pivot error, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, contact-model pollution, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000124_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "6236216c5c8161ef23d40428d9bd2041e4a39ff4",
+      "assistant_hash_before": "b54419f0b0809e1f2d455ebfe90af14ec5d190ba",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono frictional revolute pendulum",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChLinkRSDA, TorqueFunctor, RegisterTorqueFunctor, ChVisualShapeRotSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint and RSDA torque callback rather than plotted-angle subtraction",
+          "keeps the rotational spring glyph, arm, support, and pivot marker visible",
+          "checks angle, omega, tip speed, friction torque, functor torque, torque sign residual, gravity torque, pivot error, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, contact-model pollution, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000124_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "f25f5ed5d225d1d29f4a40856f6d58115110e13c",
+      "assistant_hash_before": "0053b8f593be9510134b10a7448e13e6c2c5ff6a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono frictional revolute pendulum",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChLinkRSDA, TorqueFunctor, RegisterTorqueFunctor, ChVisualShapeRotSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint and RSDA torque callback rather than plotted-angle subtraction",
+          "keeps the rotational spring glyph, arm, support, and pivot marker visible",
+          "checks angle, omega, tip speed, friction torque, functor torque, torque sign residual, gravity torque, pivot error, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, contact-model pollution, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000124_03_nl2api_weak",
+      "python_hashes_after": [
+        "abf2e985491c5e7d50d7a8ccba811ad290616d9d"
+      ],
+      "python_hashes_before": [
+        "577dcf02b6ddac4506951cff81ab1187f8b1d505"
+      ]
+    },
+    {
+      "assistant_hash_after": "65ebf5339096b2288ce0c957093a14ee5cbbcfde",
+      "assistant_hash_before": "7ca2811efb67a1e746b64cc9ec93e6c4ce8efbe5",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono frictional revolute pendulum",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChLinkRSDA, TorqueFunctor, RegisterTorqueFunctor, ChVisualShapeRotSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint and RSDA torque callback rather than plotted-angle subtraction",
+          "keeps the rotational spring glyph, arm, support, and pivot marker visible",
+          "checks angle, omega, tip speed, friction torque, functor torque, torque sign residual, gravity torque, pivot error, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, contact-model pollution, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000124_04_nl2api_precise",
+      "python_hashes_after": [
+        "abf2e985491c5e7d50d7a8ccba811ad290616d9d"
+      ],
+      "python_hashes_before": [
+        "577dcf02b6ddac4506951cff81ab1187f8b1d505"
+      ]
+    },
+    {
+      "assistant_hash_after": "9a9e9f7e4142428878a718b55f42f24744f91243",
+      "assistant_hash_before": "05448e95c5d7972be6a19711f71a060c32c4abeb",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono frictional revolute pendulum",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChLinkRSDA, TorqueFunctor, RegisterTorqueFunctor, ChVisualShapeRotSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint and RSDA torque callback rather than plotted-angle subtraction",
+          "keeps the rotational spring glyph, arm, support, and pivot marker visible",
+          "checks angle, omega, tip speed, friction torque, functor torque, torque sign residual, gravity torque, pivot error, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, contact-model pollution, and placeholder NL2API sketches",
+          "the runnable code exposes both revolute constraint and torque-functor diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000124_05_nl2code_weak",
+      "python_hashes_after": [
+        "512b76b255d5065dbe89960e97672190637c4532"
+      ],
+      "python_hashes_before": [
+        "0b4fa0156db484d4e783ec61ccb0edfc0d995bed"
+      ]
+    },
+    {
+      "assistant_hash_after": "1d24e5c86d3ee1c57754591f9b5d6e1bf481caa8",
+      "assistant_hash_before": "db8c3f8f1e1a49f545f61a71a5f8293f86d403b8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono frictional revolute pendulum",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChLinkRSDA, TorqueFunctor, RegisterTorqueFunctor, ChVisualShapeRotSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint and RSDA torque callback rather than plotted-angle subtraction",
+          "keeps the rotational spring glyph, arm, support, and pivot marker visible",
+          "checks angle, omega, tip speed, friction torque, functor torque, torque sign residual, gravity torque, pivot error, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, contact-model pollution, and placeholder NL2API sketches",
+          "the runnable code exposes both revolute constraint and torque-functor diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000124_06_nl2code_precise",
+      "python_hashes_after": [
+        "532fbe99bdb0ffc01b9cfdc916fe3600f74a4c5e"
+      ],
+      "python_hashes_before": [
+        "937e07a8ba4dd2bc6d66d24669473d0099693801"
+      ]
+    },
+    {
+      "assistant_hash_after": "455c399e4a9657ea43256f1c0bf25f15ab0bbff7",
+      "assistant_hash_before": "71e2223194e436e7c9866681f07c4e0c4b20c7e4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono frictional revolute pendulum",
+          "uses ChSystemNSC, ChBody, ChBodyEasyBox, ChLinkLockRevolute, ChLinkRSDA, TorqueFunctor, RegisterTorqueFunctor, ChVisualShapeRotSpring, and ChVisualSystemIrrlicht correctly",
+          "uses a real revolute joint and RSDA torque callback rather than plotted-angle subtraction",
+          "keeps the rotational spring glyph, arm, support, and pivot marker visible",
+          "checks angle, omega, tip speed, friction torque, functor torque, torque sign residual, gravity torque, pivot error, counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, contact-model pollution, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000124_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,206 @@
+{
+  "batch": "batch455_occ_stl_geometry_import",
+  "broad": {
+    "api_mentions": 83,
+    "changed_records": 7,
+    "constant_mentions": 465,
+    "cue_mentions": 401,
+    "diagnostic_mentions": 336,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 914,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000475_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000475_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch455.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 68,
+    "visual_mentions": 305,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/occ_stl_geometry_import_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch454.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch454.jsonl",
+  "mix": {
+    "api_mentions": 83,
+    "changed_records": 7,
+    "constant_mentions": 465,
+    "cue_mentions": 401,
+    "diagnostic_mentions": 336,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 914,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000475_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000475_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch455.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 68,
+    "visual_mentions": 305,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_occ_geometry.py",
+          "OCC STL geometry constants, material cues, mesh-ring cues, and import/export diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, family, scale, maxh, STLExportImport, visibleNodes, meshRings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000475_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_occ_geometry.py",
+          "OCC STL geometry constants, material cues, mesh-ring cues, and import/export diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, family, scale, maxh, STLExportImport, visibleNodes, meshRings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000475_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_occ_geometry.py",
+          "OCC STL geometry constants, material cues, mesh-ring cues, and import/export diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, family, scale, maxh, STLExportImport, visibleNodes, meshRings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000475_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "81bf2a0c0763d1c53d02c2e1fb252d773ac1f7faa3b38bcb4c71f61ca0858b86"
+      ],
+      "python_hashes_before": [
+        "e354dafa1593bcfff94bf43fa8fc7808e4f9389deabb9495593a32f1444abbcc"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_occ_geometry.py",
+          "OCC STL geometry constants, material cues, mesh-ring cues, and import/export diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, family, scale, maxh, STLExportImport, visibleNodes, meshRings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000475_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a2528efb9411ddd203c3c50e5939c7a9117545b9571158720b7a3e06e9a6a74e"
+      ],
+      "python_hashes_before": [
+        "e354dafa1593bcfff94bf43fa8fc7808e4f9389deabb9495593a32f1444abbcc"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_occ_geometry.py",
+          "OCC STL geometry constants, material cues, mesh-ring cues, and import/export diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, family, scale, maxh, STLExportImport, visibleNodes, meshRings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000475_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c9e54490dc2d3e4853747a5d08d4f04f7af9f6c19a817c6d661f50f95ad4a2ed"
+      ],
+      "python_hashes_before": [
+        "f99b68b64d5b30bdcedb5b972574c5d77a507ee5f4f5e0b9d9309278669783e9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_occ_geometry.py",
+          "OCC STL geometry constants, material cues, mesh-ring cues, and import/export diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, family, scale, maxh, STLExportImport, visibleNodes, meshRings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000475_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "532350abf99529ecf3111c9a94d1332773351f73f191e1f25f58be3cc8a0f23d"
+      ],
+      "python_hashes_before": [
+        "4e053fbf9995db406b00de7407f0fcc424078dccaa53bb50745ff91d5fa7b1f3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_occ_geometry.py",
+          "OCC STL geometry constants, material cues, mesh-ring cues, and import/export diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, family, scale, maxh, STLExportImport, visibleNodes, meshRings, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000475_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/occ_stl_geometry_import_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

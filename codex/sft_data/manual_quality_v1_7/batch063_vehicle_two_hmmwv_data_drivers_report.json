@@ -1,0 +1,306 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 376,
+    "driver_mentions": 258,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "loop_mentions": 112,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch063.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "system_mentions": 115,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 102,
+    "vehicle_mentions": 189,
+    "visual_mentions": 51,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 376,
+    "driver_mentions": 258,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "loop_mentions": 112,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch063.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "system_mentions": 115,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 102,
+    "vehicle_mentions": 189,
+    "visual_mentions": 51,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "2e6b415a6e4cb1261fb96572899471be5e0b8862",
+      "assistant_hash_before": "b1ab35fbacc385b57f1e83c0da59bc0a38a943b9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local two_cars.py APIs and structure: ChSystemNSC, Bullet collision, BARZILAIBORWEIN solver, RigidTerrain, ChContactMaterialNSC, HMMWV_Reduced(system), ChDataDriver, DataDriverEntry, vector_Entry, RWD driveline, rigid tires, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps both vehicles in one shared system instead of replacing the scene with independent toy bodies",
+          "uses mirrored scripted drivers and a validation-time schedule that changes inside the short no-vis run",
+          "keeps driver, vehicle, terrain, and system stepping explicit, including one system.DoStepDynamics(step) call after module advances",
+          "checks both poses, both speeds, max speeds, driver inputs, body count, contact count, separation, and min separation",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000063_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "5d757f8a399037cc1f62f3d9df2aa2b954990811",
+      "assistant_hash_before": "ceb3a775ea900842185850191fa5685d0ab10742",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local two_cars.py APIs and structure: ChSystemNSC, Bullet collision, BARZILAIBORWEIN solver, RigidTerrain, ChContactMaterialNSC, HMMWV_Reduced(system), ChDataDriver, DataDriverEntry, vector_Entry, RWD driveline, rigid tires, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps both vehicles in one shared system instead of replacing the scene with independent toy bodies",
+          "uses mirrored scripted drivers and a validation-time schedule that changes inside the short no-vis run",
+          "keeps driver, vehicle, terrain, and system stepping explicit, including one system.DoStepDynamics(step) call after module advances",
+          "checks both poses, both speeds, max speeds, driver inputs, body count, contact count, separation, and min separation",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000063_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "864f40158e3c2240f0b2c1a5ebb92f965ec3fb7f",
+      "assistant_hash_before": "fed8e98711c051b1248ed0c75648f33d3c19b626",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local two_cars.py APIs and structure: ChSystemNSC, Bullet collision, BARZILAIBORWEIN solver, RigidTerrain, ChContactMaterialNSC, HMMWV_Reduced(system), ChDataDriver, DataDriverEntry, vector_Entry, RWD driveline, rigid tires, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps both vehicles in one shared system instead of replacing the scene with independent toy bodies",
+          "uses mirrored scripted drivers and a validation-time schedule that changes inside the short no-vis run",
+          "keeps driver, vehicle, terrain, and system stepping explicit, including one system.DoStepDynamics(step) call after module advances",
+          "checks both poses, both speeds, max speeds, driver inputs, body count, contact count, separation, and min separation",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono two-HMMWV usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000063_03_nl2api_weak",
+      "python_hashes_after": [
+        "01d1bac2f505b6ce40b1dd0c28da1acba1d2fbf1"
+      ],
+      "python_hashes_before": [
+        "676e7bbf38e74ac238eee49fddbc48114ca5409c"
+      ]
+    },
+    {
+      "assistant_hash_after": "e8138d0eb4d22079b64092fba56355c8d4a66859",
+      "assistant_hash_before": "dbf077c7452dfcc882379e1fe978d9e31a73e6d5",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local two_cars.py APIs and structure: ChSystemNSC, Bullet collision, BARZILAIBORWEIN solver, RigidTerrain, ChContactMaterialNSC, HMMWV_Reduced(system), ChDataDriver, DataDriverEntry, vector_Entry, RWD driveline, rigid tires, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps both vehicles in one shared system instead of replacing the scene with independent toy bodies",
+          "uses mirrored scripted drivers and a validation-time schedule that changes inside the short no-vis run",
+          "keeps driver, vehicle, terrain, and system stepping explicit, including one system.DoStepDynamics(step) call after module advances",
+          "checks both poses, both speeds, max speeds, driver inputs, body count, contact count, separation, and min separation",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono two-HMMWV usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000063_04_nl2api_precise",
+      "python_hashes_after": [
+        "01d1bac2f505b6ce40b1dd0c28da1acba1d2fbf1"
+      ],
+      "python_hashes_before": [
+        "676e7bbf38e74ac238eee49fddbc48114ca5409c"
+      ]
+    },
+    {
+      "assistant_hash_after": "01802b60694c1b6b5b111be158b61d489fa9b420",
+      "assistant_hash_before": "8b5fefcd7cee39abbda79861caa61c23ed1e0828",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local two_cars.py APIs and structure: ChSystemNSC, Bullet collision, BARZILAIBORWEIN solver, RigidTerrain, ChContactMaterialNSC, HMMWV_Reduced(system), ChDataDriver, DataDriverEntry, vector_Entry, RWD driveline, rigid tires, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps both vehicles in one shared system instead of replacing the scene with independent toy bodies",
+          "uses mirrored scripted drivers and a validation-time schedule that changes inside the short no-vis run",
+          "keeps driver, vehicle, terrain, and system stepping explicit, including one system.DoStepDynamics(step) call after module advances",
+          "checks both poses, both speeds, max speeds, driver inputs, body count, contact count, separation, and min separation",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000063_05_nl2code_weak",
+      "python_hashes_after": [
+        "3e4b0ddfbeb9472c90afd8f676c78a46d65846ea"
+      ],
+      "python_hashes_before": [
+        "3e4b0ddfbeb9472c90afd8f676c78a46d65846ea"
+      ]
+    },
+    {
+      "assistant_hash_after": "8a91bfb0ed8fde9014653dace5ae7b06b0f9e312",
+      "assistant_hash_before": "6a0f5089ea17a5acb4a75c8cc262cfdffe26b258",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local two_cars.py APIs and structure: ChSystemNSC, Bullet collision, BARZILAIBORWEIN solver, RigidTerrain, ChContactMaterialNSC, HMMWV_Reduced(system), ChDataDriver, DataDriverEntry, vector_Entry, RWD driveline, rigid tires, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps both vehicles in one shared system instead of replacing the scene with independent toy bodies",
+          "uses mirrored scripted drivers and a validation-time schedule that changes inside the short no-vis run",
+          "keeps driver, vehicle, terrain, and system stepping explicit, including one system.DoStepDynamics(step) call after module advances",
+          "checks both poses, both speeds, max speeds, driver inputs, body count, contact count, separation, and min separation",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000063_06_nl2code_precise",
+      "python_hashes_after": [
+        "feffd58bb12550d91b27e44c90bf1541c5c631cc"
+      ],
+      "python_hashes_before": [
+        "feffd58bb12550d91b27e44c90bf1541c5c631cc"
+      ]
+    },
+    {
+      "assistant_hash_after": "0932b27f67b5eb262b18ae2ee5b7ed9b91c047d0",
+      "assistant_hash_before": "c4e15c1609ccd45a4c2ee737bc2048e07e6525d0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local two_cars.py APIs and structure: ChSystemNSC, Bullet collision, BARZILAIBORWEIN solver, RigidTerrain, ChContactMaterialNSC, HMMWV_Reduced(system), ChDataDriver, DataDriverEntry, vector_Entry, RWD driveline, rigid tires, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps both vehicles in one shared system instead of replacing the scene with independent toy bodies",
+          "uses mirrored scripted drivers and a validation-time schedule that changes inside the short no-vis run",
+          "keeps driver, vehicle, terrain, and system stepping explicit, including one system.DoStepDynamics(step) call after module advances",
+          "checks both poses, both speeds, max speeds, driver inputs, body count, contact count, separation, and min separation",
+          "removes placeholder API-sketch objects, plus-count residue, unrelated link/motor wording, path-following residue, wrong source paths, and the generic vehicle bucket",
+          "focuses the repair on shared-system stepping, mirrored ChDataDrivers, no-vis validation, and separation diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000063_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000063_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000063_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000063_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000063_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000063_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000063_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000063_07_repair_mixed"
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "broad": {
+    "brick_mentions": 297,
+    "bullet_mentions": 61,
+    "changed_records": 7,
+    "collision_shape_mentions": 32,
+    "contact_diagnostic_mentions": 107,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "function_mentions": 41,
+    "local_source_mentions": 7,
+    "lock_link_mentions": 56,
+    "manual_batch_records": 7,
+    "material_mentions": 24,
+    "motion_yz_mentions": 90,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch040.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "system_mentions": 23,
+    "table_motion_mentions": 64,
+    "template_residue_mentions": 0,
+    "top_brick_mentions": 76,
+    "visual_box_mentions": 39,
+    "visual_only_rejection_mentions": 20,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "brick_mentions": 297,
+    "bullet_mentions": 61,
+    "changed_records": 7,
+    "collision_shape_mentions": 32,
+    "contact_diagnostic_mentions": 107,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "function_mentions": 41,
+    "local_source_mentions": 7,
+    "lock_link_mentions": 56,
+    "manual_batch_records": 7,
+    "material_mentions": 24,
+    "motion_yz_mentions": 90,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch040.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "system_mentions": 23,
+    "table_motion_mentions": 64,
+    "template_residue_mentions": 0,
+    "top_brick_mentions": 76,
+    "visual_box_mentions": 39,
+    "visual_only_rejection_mentions": 20,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "6402a07a1f3f6c8b215cccc39f4d013caa0682f7",
+      "assistant_hash_before": "ba18b94ce78172fa1e29eede362bc2cc69ce02eb",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps Bullet NSC contact instead of mixing NSC and SMC language",
+          "uses collision-enabled bodies for floor, table, and bricks",
+          "uses ChLinkLockLock SetMotionY/SetMotionZ for physical table motion",
+          "requires visible shapes for all physical bodies",
+          "validates contact creation and top-brick response in no-vis mode"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000040_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "9900851fdb16fe3638d667749e04038bd75ff9c3",
+      "assistant_hash_before": "acfefc263a2c0b0abad75128a962004469b7f9ef",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps Bullet NSC contact instead of mixing NSC and SMC language",
+          "uses collision-enabled bodies for floor, table, and bricks",
+          "uses ChLinkLockLock SetMotionY/SetMotionZ for physical table motion",
+          "requires visible shapes for all physical bodies",
+          "validates contact creation and top-brick response in no-vis mode"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000040_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "38497a833a234a3141c19f6cc79b2eac4df157cc",
+      "assistant_hash_before": "06f48e8f91f421068fa63f75ee844abfd886ab88",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps Bullet NSC contact instead of mixing NSC and SMC language",
+          "uses collision-enabled bodies for floor, table, and bricks",
+          "uses ChLinkLockLock SetMotionY/SetMotionZ for physical table motion",
+          "requires visible shapes for all physical bodies",
+          "validates contact creation and top-brick response in no-vis mode",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000040_03_nl2api_weak",
+      "python_hashes_after": [
+        "5ef97ce0288b338a7446b2cb55fb034ad0569c01"
+      ],
+      "python_hashes_before": [
+        "2ba78667607930c8f54a509786069a0850f21cbe"
+      ]
+    },
+    {
+      "assistant_hash_after": "38497a833a234a3141c19f6cc79b2eac4df157cc",
+      "assistant_hash_before": "e26f8bc21b89bd979b893f608aaa31acfa2b5b5b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps Bullet NSC contact instead of mixing NSC and SMC language",
+          "uses collision-enabled bodies for floor, table, and bricks",
+          "uses ChLinkLockLock SetMotionY/SetMotionZ for physical table motion",
+          "requires visible shapes for all physical bodies",
+          "validates contact creation and top-brick response in no-vis mode",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000040_04_nl2api_precise",
+      "python_hashes_after": [
+        "5ef97ce0288b338a7446b2cb55fb034ad0569c01"
+      ],
+      "python_hashes_before": [
+        "2ba78667607930c8f54a509786069a0850f21cbe"
+      ]
+    },
+    {
+      "assistant_hash_after": "85aedb0d2ead4dac0a083bd777e48a49445f51b7",
+      "assistant_hash_before": "45c43ae24bbbc601b29a81fd6088919f11928ed2",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps Bullet NSC contact instead of mixing NSC and SMC language",
+          "uses collision-enabled bodies for floor, table, and bricks",
+          "uses ChLinkLockLock SetMotionY/SetMotionZ for physical table motion",
+          "requires visible shapes for all physical bodies",
+          "validates contact creation and top-brick response in no-vis mode",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000040_05_nl2code_weak",
+      "python_hashes_after": [
+        "23672a3a2b9f016ad6394edd946604ef05ac0c83"
+      ],
+      "python_hashes_before": [
+        "23672a3a2b9f016ad6394edd946604ef05ac0c83"
+      ]
+    },
+    {
+      "assistant_hash_after": "c83558cf7dfd9046e992efaeea2bac346352bb90",
+      "assistant_hash_before": "6bc45322c7cff8b3ac6b67b04232dfb7e295dcad",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps Bullet NSC contact instead of mixing NSC and SMC language",
+          "uses collision-enabled bodies for floor, table, and bricks",
+          "uses ChLinkLockLock SetMotionY/SetMotionZ for physical table motion",
+          "requires visible shapes for all physical bodies",
+          "validates contact creation and top-brick response in no-vis mode",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000040_06_nl2code_precise",
+      "python_hashes_after": [
+        "c4ba0db39a623804c62b52c53d3313522b1bf857"
+      ],
+      "python_hashes_before": [
+        "c4ba0db39a623804c62b52c53d3313522b1bf857"
+      ]
+    },
+    {
+      "assistant_hash_after": "e354861680d77efd71598fd277efb3e01b0119f7",
+      "assistant_hash_before": "5b01254b7259b5d69d058cf56d53012681b7cd88",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps Bullet NSC contact instead of mixing NSC and SMC language",
+          "uses collision-enabled bodies for floor, table, and bricks",
+          "uses ChLinkLockLock SetMotionY/SetMotionZ for physical table motion",
+          "requires visible shapes for all physical bodies",
+          "validates contact creation and top-brick response in no-vis mode"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000040_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000040_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000040_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000040_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000040_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000040_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000040_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000040_07_repair_mixed"
+  ]
+}

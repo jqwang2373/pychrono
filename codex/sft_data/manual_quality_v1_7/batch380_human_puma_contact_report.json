@@ -1,0 +1,210 @@
+{
+  "batch": "batch380_human_puma_contact",
+  "broad": {
+    "api_mentions": 167,
+    "changed_records": 7,
+    "constant_mentions": 458,
+    "cue_mentions": 51,
+    "diagnostic_mentions": 587,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gap_mentions": 340,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000400_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000400_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch380.jsonl",
+    "proximity_mentions": 321,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 84,
+    "visual_mentions": 1063,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/human_puma_contact_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch379.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch379.jsonl",
+  "mix": {
+    "api_mentions": 167,
+    "changed_records": 7,
+    "constant_mentions": 458,
+    "cue_mentions": 51,
+    "diagnostic_mentions": 587,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gap_mentions": 340,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000400_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000400_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch380.jsonl",
+    "proximity_mentions": 321,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 84,
+    "visual_mentions": 1063,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/human_robot_interaction.py",
+          "human arm and PUMA proximity constants, contact sphere relation, hand/TCP gap, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, humanKT, PUMA560, contactSpheres, hand, tcp, gap, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000400_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/human_robot_interaction.py",
+          "human arm and PUMA proximity constants, contact sphere relation, hand/TCP gap, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, humanKT, PUMA560, contactSpheres, hand, tcp, gap, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000400_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/human_robot_interaction.py",
+          "human arm and PUMA proximity constants, contact sphere relation, hand/TCP gap, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, humanKT, PUMA560, contactSpheres, hand, tcp, gap, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000400_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "696dab88e3ce85772bd56695596717eb8714bd3120c08327dc5a860e5de8549e"
+      ],
+      "python_hashes_before": [
+        "00fa355f1615d50b142000cb222b4986cc7f46d24f2d9f025460b51a60c9e3c4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/human_robot_interaction.py",
+          "human arm and PUMA proximity constants, contact sphere relation, hand/TCP gap, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, humanKT, PUMA560, contactSpheres, hand, tcp, gap, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000400_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e5a77d0e60ac9c7e879239eef4d3b6161174a246b3bf019f3efe0ce9ff267e4d"
+      ],
+      "python_hashes_before": [
+        "00fa355f1615d50b142000cb222b4986cc7f46d24f2d9f025460b51a60c9e3c4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/human_robot_interaction.py",
+          "human arm and PUMA proximity constants, contact sphere relation, hand/TCP gap, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, humanKT, PUMA560, contactSpheres, hand, tcp, gap, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000400_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0ffe0157e54f8bf1583c5c7abff87e09b80fd4ddc5f8a1af7b8370303216083d"
+      ],
+      "python_hashes_before": [
+        "6058929e0804f6bbb6daa8cd70b1f11a2c8704f8f189f6a6d4fdbc8ff3bf9cd2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/human_robot_interaction.py",
+          "human arm and PUMA proximity constants, contact sphere relation, hand/TCP gap, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, humanKT, PUMA560, contactSpheres, hand, tcp, gap, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000400_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1284471ef455518c64dac826f10afad98ffe6a8c7505180c485d20bf105496fe"
+      ],
+      "python_hashes_before": [
+        "588b69f1ede115505ca7f82b0718c4004a8c52120b73777cf4e3881f2b00239f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/human_robot_interaction.py",
+          "human arm and PUMA proximity constants, contact sphere relation, hand/TCP gap, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, humanKT, PUMA560, contactSpheres, hand, tcp, gap, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000400_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/human_puma_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

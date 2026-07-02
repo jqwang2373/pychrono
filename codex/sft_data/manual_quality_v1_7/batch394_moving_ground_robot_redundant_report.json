@@ -1,0 +1,206 @@
+{
+  "batch": "batch394_moving_ground_robot_redundant",
+  "broad": {
+    "api_mentions": 189,
+    "changed_records": 7,
+    "constant_mentions": 693,
+    "cue_mentions": 68,
+    "diagnostic_mentions": 591,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000414_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000414_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch394.jsonl",
+    "records": 3451,
+    "robot_mentions": 329,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 623,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/moving_ground_robot_redundant_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch393.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch393.jsonl",
+  "mix": {
+    "api_mentions": 189,
+    "changed_records": 7,
+    "constant_mentions": 693,
+    "cue_mentions": 68,
+    "diagnostic_mentions": 591,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000414_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000414_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch394.jsonl",
+    "records": 3580,
+    "robot_mentions": 329,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 623,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/moving_ground_robot_test.py",
+          "robot q constants, qd norm, torque sum, max damping path, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, torque_scaled_sum, max_damping_path, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000414_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/moving_ground_robot_test.py",
+          "robot q constants, qd norm, torque sum, max damping path, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, torque_scaled_sum, max_damping_path, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000414_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/moving_ground_robot_test.py",
+          "robot q constants, qd norm, torque sum, max damping path, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, torque_scaled_sum, max_damping_path, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000414_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e34d0bff101ef6d0c488621b410a3b4151859bfe1f80905b1ae0d6005ab6aa17"
+      ],
+      "python_hashes_before": [
+        "6f4e3d959f9d950f2d65fff51432af8a95827020ee866c1aa5d5ac42fd1ea7cd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/moving_ground_robot_test.py",
+          "robot q constants, qd norm, torque sum, max damping path, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, torque_scaled_sum, max_damping_path, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000414_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "071878acf87dc5eb6860e71bc37382180c19b64bda1232ee4f416b9f11d67cc3"
+      ],
+      "python_hashes_before": [
+        "6f4e3d959f9d950f2d65fff51432af8a95827020ee866c1aa5d5ac42fd1ea7cd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/moving_ground_robot_test.py",
+          "robot q constants, qd norm, torque sum, max damping path, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, torque_scaled_sum, max_damping_path, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000414_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ec06cbe77ad09320cab50531f3b9946ff994d4e40900257881529d3bb499e742"
+      ],
+      "python_hashes_before": [
+        "056876f497102b01c4bd0eba73343b8cdef97fe358d9b5d95507b9371e10164c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/moving_ground_robot_test.py",
+          "robot q constants, qd norm, torque sum, max damping path, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, torque_scaled_sum, max_damping_path, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000414_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "f0650219cd0633b6e595568291545c1e606692b48de157e66bd2f8c2f4492e6e"
+      ],
+      "python_hashes_before": [
+        "a97d3d780a304070e27edcbb848715317585efcd5594fe7359ca0ca562104290"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/moving_ground_robot_test.py",
+          "robot q constants, qd norm, torque sum, max damping path, TCP, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, joint_count, q_sum, qd_norm, torque_scaled_sum, max_damping_path, tcp, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000414_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/moving_ground_robot_redundant_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,206 @@
+{
+  "batch": "batch283_system_user_function_spring_suite",
+  "broad": {
+    "case_mentions": 205,
+    "changed_records": 7,
+    "diagnostic_mentions": 175,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000283_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000283_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch283.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 279,
+    "state_mentions": 198,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 177,
+    "visual_mentions": 237,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/main_system_user_functions_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch282.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch282.jsonl",
+  "mix": {
+    "case_mentions": 205,
+    "changed_records": 7,
+    "diagnostic_mentions": 175,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000283_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000283_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch283.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 279,
+    "state_mentions": 198,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 177,
+    "visual_mentions": 237,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/main_system_user_functions_test.py",
+          "SpringDamper, BreakSpring, StopMass, ReplicateSpringDamper rows, break/stop behavior, coil TSDA visuals, and callback markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-case position/extension/velocity/force, visible-coil, broken/stopped, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000283_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/main_system_user_functions_test.py",
+          "SpringDamper, BreakSpring, StopMass, ReplicateSpringDamper rows, break/stop behavior, coil TSDA visuals, and callback markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-case position/extension/velocity/force, visible-coil, broken/stopped, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000283_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/main_system_user_functions_test.py",
+          "SpringDamper, BreakSpring, StopMass, ReplicateSpringDamper rows, break/stop behavior, coil TSDA visuals, and callback markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-case position/extension/velocity/force, visible-coil, broken/stopped, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000283_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "9eb0af9c15a2089a140fc77dbf964c56451c849fd7856085b085be052d3a2481"
+      ],
+      "python_hashes_before": [
+        "05698e3f98b3579c56ae8791be0d75c2449ca08cd754d8d425f8f7f800718cc4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/main_system_user_functions_test.py",
+          "SpringDamper, BreakSpring, StopMass, ReplicateSpringDamper rows, break/stop behavior, coil TSDA visuals, and callback markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-case position/extension/velocity/force, visible-coil, broken/stopped, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000283_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c0a98651a2521a79b96aaa29f47c7121167c184848b15ef5c605319c66f529cc"
+      ],
+      "python_hashes_before": [
+        "05698e3f98b3579c56ae8791be0d75c2449ca08cd754d8d425f8f7f800718cc4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/main_system_user_functions_test.py",
+          "SpringDamper, BreakSpring, StopMass, ReplicateSpringDamper rows, break/stop behavior, coil TSDA visuals, and callback markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-case position/extension/velocity/force, visible-coil, broken/stopped, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000283_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ca11794103c788c89a7ea6e85915c728a7e09d2bb8fa695fb7a4babbf3bf9d1a"
+      ],
+      "python_hashes_before": [
+        "4a57d68dce27d7fef889e42aa102be457de062225c7cf4762bfa5765f755bee9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/main_system_user_functions_test.py",
+          "SpringDamper, BreakSpring, StopMass, ReplicateSpringDamper rows, break/stop behavior, coil TSDA visuals, and callback markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-case position/extension/velocity/force, visible-coil, broken/stopped, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000283_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9b7471dd7647b5cdad41e688c9d5a4ee2c97e3f518da316a792347ec113f07f5"
+      ],
+      "python_hashes_before": [
+        "7277380dcd7a15cdcf3de3ef236bde185473692439cad6596dfbe5dcc8771469"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/main_system_user_functions_test.py",
+          "SpringDamper, BreakSpring, StopMass, ReplicateSpringDamper rows, break/stop behavior, coil TSDA visuals, and callback markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-case position/extension/velocity/force, visible-coil, broken/stopped, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000283_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/main_system_user_functions_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

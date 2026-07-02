@@ -1,0 +1,202 @@
+{
+  "batch": "batch193_generic_joint_offset_chain",
+  "broad": {
+    "chain_mentions": 142,
+    "changed_records": 7,
+    "diagnostic_mentions": 96,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000193_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000193_06_nl2code_precise"
+    ],
+    "offset_mentions": 196,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch193.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 145,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/generic_joint_offset_chain_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch192.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch192.jsonl",
+  "mix": {
+    "chain_mentions": 142,
+    "changed_records": 7,
+    "diagnostic_mentions": 96,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000193_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000193_06_nl2code_precise"
+    ],
+    "offset_mentions": 196,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch193.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 145,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/generic_joint_user_function_test.py",
+          "five chain bodies, joint markers, mutable visual axes, and ramped offset functions preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "offset, chain-span, solution, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000193_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/generic_joint_user_function_test.py",
+          "five chain bodies, joint markers, mutable visual axes, and ramped offset functions preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "offset, chain-span, solution, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000193_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/generic_joint_user_function_test.py",
+          "five chain bodies, joint markers, mutable visual axes, and ramped offset functions preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "offset, chain-span, solution, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000193_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e629bb0a5e51093ac1b425ed80d1817079dc90f374c6638b863756fc8d1d037e"
+      ],
+      "python_hashes_before": [
+        "c0d4cee569cb892f16dfa5965ac321766049ef5d5326f6f1fd73c67a3043c5e6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/generic_joint_user_function_test.py",
+          "five chain bodies, joint markers, mutable visual axes, and ramped offset functions preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "offset, chain-span, solution, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000193_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6cf9bb7bc613f1dd30a7bb7d10d8da01a32f081d151dcd379fb59b1c45d4a92b"
+      ],
+      "python_hashes_before": [
+        "c0d4cee569cb892f16dfa5965ac321766049ef5d5326f6f1fd73c67a3043c5e6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/generic_joint_user_function_test.py",
+          "five chain bodies, joint markers, mutable visual axes, and ramped offset functions preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "offset, chain-span, solution, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000193_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "94f5bd0dd8bd3236bc0e2f75c41155908303ca69b67df7f184362a7cfbdf71c4"
+      ],
+      "python_hashes_before": [
+        "7fc6d02e31ba704d5217f97dba74c5eb510ac79c4fadcac72389be9b68cf0a6f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/generic_joint_user_function_test.py",
+          "five chain bodies, joint markers, mutable visual axes, and ramped offset functions preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "offset, chain-span, solution, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000193_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c64cab30f2089547ad7e7a113c615674925d80db204eff901b5e6d0c3826450c"
+      ],
+      "python_hashes_before": [
+        "0a972a462a22a62fd342bbb4d2bd506bbc59a0d3840725a6d77ff2240839a580"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/generic_joint_user_function_test.py",
+          "five chain bodies, joint markers, mutable visual axes, and ramped offset functions preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "offset, chain-span, solution, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000193_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/generic_joint_offset_chain_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,206 @@
+{
+  "batch": "batch412_constrained_ode2_ae_eigen",
+  "broad": {
+    "api_mentions": 236,
+    "changed_records": 7,
+    "constant_mentions": 317,
+    "cue_mentions": 151,
+    "diagnostic_mentions": 405,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "fem_mentions": 946,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000432_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000432_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch412.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 88,
+    "visual_mentions": 928,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/constrained_ode2_ae_eigen_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch411.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch411.jsonl",
+  "mix": {
+    "api_mentions": 236,
+    "changed_records": 7,
+    "constant_mentions": 317,
+    "cue_mentions": 151,
+    "diagnostic_mentions": 405,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "fem_mentions": 946,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000432_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000432_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch412.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 88,
+    "visual_mentions": 928,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_ae_eigenvalues_test.py",
+          "constrained eigen constants, single hinged beam, two-coordinate mechanism, Cartesian spring triad, and axis markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, BEAM_L, SPRING_K_SINGLE, SPRING_K_MECH, single_hinge_hz, mechanism_hz, source_style_result, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000432_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_ae_eigenvalues_test.py",
+          "constrained eigen constants, single hinged beam, two-coordinate mechanism, Cartesian spring triad, and axis markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, BEAM_L, SPRING_K_SINGLE, SPRING_K_MECH, single_hinge_hz, mechanism_hz, source_style_result, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000432_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_ae_eigenvalues_test.py",
+          "constrained eigen constants, single hinged beam, two-coordinate mechanism, Cartesian spring triad, and axis markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, BEAM_L, SPRING_K_SINGLE, SPRING_K_MECH, single_hinge_hz, mechanism_hz, source_style_result, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000432_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "80d6082d1aab6dfb691f0b882a313fbcffa7549c7de2d274eff46cfb95075cec"
+      ],
+      "python_hashes_before": [
+        "da7f7f9304cdc6bc55fbd60eb35ae9b5ae5e88fc13f42cfad9b8426473fc6d7a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_ae_eigenvalues_test.py",
+          "constrained eigen constants, single hinged beam, two-coordinate mechanism, Cartesian spring triad, and axis markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, BEAM_L, SPRING_K_SINGLE, SPRING_K_MECH, single_hinge_hz, mechanism_hz, source_style_result, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000432_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "378d7cb5e7cf9d424aaf5cc4ef177627601e5722223a8e33178bc8d99f69791d"
+      ],
+      "python_hashes_before": [
+        "da7f7f9304cdc6bc55fbd60eb35ae9b5ae5e88fc13f42cfad9b8426473fc6d7a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_ae_eigenvalues_test.py",
+          "constrained eigen constants, single hinged beam, two-coordinate mechanism, Cartesian spring triad, and axis markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, BEAM_L, SPRING_K_SINGLE, SPRING_K_MECH, single_hinge_hz, mechanism_hz, source_style_result, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000432_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "24b85246aafc11f5876d128fffbe7014b7fe1d72f549c0dddd14a69eedd5dc51"
+      ],
+      "python_hashes_before": [
+        "c2568dbae15d9d03a6c44f252c1d50b0819a9d35496363629c3644c45137ac3d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_ae_eigenvalues_test.py",
+          "constrained eigen constants, single hinged beam, two-coordinate mechanism, Cartesian spring triad, and axis markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, BEAM_L, SPRING_K_SINGLE, SPRING_K_MECH, single_hinge_hz, mechanism_hz, source_style_result, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000432_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ee3017ca9603943a6b409581512c6130bc87e324dfb3866fdb781b11805058e0"
+      ],
+      "python_hashes_before": [
+        "8dd1dce549b8862085be5419d8387ff4577208fcddbdaae787e9e04e2a0a27f6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_ode2_ae_eigenvalues_test.py",
+          "constrained eigen constants, single hinged beam, two-coordinate mechanism, Cartesian spring triad, and axis markers preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, BEAM_L, SPRING_K_SINGLE, SPRING_K_MECH, single_hinge_hz, mechanism_hz, source_style_result, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000432_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/constrained_ode2_ae_eigen_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

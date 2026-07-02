@@ -1,0 +1,299 @@
+{
+  "broad": {
+    "cable_mentions": 225,
+    "changed_records": 7,
+    "contact_mentions": 745,
+    "diagnostic_mentions": 353,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 10,
+    "manual_batch_records": 7,
+    "material_mentions": 144,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch088.jsonl",
+    "records": 3451,
+    "rigid_body_mentions": 605,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tet_mentions": 245,
+    "visualization_mentions": 285,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "cable_mentions": 225,
+    "changed_records": 7,
+    "contact_mentions": 745,
+    "diagnostic_mentions": 353,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 10,
+    "manual_batch_records": 7,
+    "material_mentions": 144,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch088.jsonl",
+    "records": 3580,
+    "rigid_body_mentions": 605,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tet_mentions": 245,
+    "visualization_mentions": 285,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "bcf9686a6f141ebe9a0e7a034aaaa9e8c4a3325f",
+      "assistant_hash_before": "12b15f292bf95623e60803750ec2f14bf1bbe4f3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA contact-surface content",
+          "uses the local contacts.py structure: ChSystemSMC, Bullet collision, ChContactMaterialSMC, ChBodyEasyBox, ChBodyEasySphere, ChMeshFileLoader.FromTetGenFile, ChContactSurfaceMesh, ChBuilderCableANCF, ChContactSurfaceNodeCloud, ChSolverMINRES, and ChVisualShapeFEA",
+          "preserves the contact material constants, rigid body geometry, TetGen files, boundary-face sweep, ANCF cable geometry, node-cloud radius, solver settings, and diagnostics",
+          "keeps visualization tied to the real contact scene: colored rigid bodies, FEA node-speed coloring, contact-surface wireframe, cable glyphs, camera, skybox/logo, lights, and contact-distance drawing",
+          "checks contacts, max contacts, cube/sphere positions, minimum heights, maximum cube speed, TetGen nodes/elements, loaded TetGen block count, cable nodes/elements, sweep thickness, node-cloud radius, and margin",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000088_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "7e103072fe777d75b925c0dc872c89f72fae411a",
+      "assistant_hash_before": "18c414339c9277b939c95d0755a98e06ebbc639f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA contact-surface content",
+          "uses the local contacts.py structure: ChSystemSMC, Bullet collision, ChContactMaterialSMC, ChBodyEasyBox, ChBodyEasySphere, ChMeshFileLoader.FromTetGenFile, ChContactSurfaceMesh, ChBuilderCableANCF, ChContactSurfaceNodeCloud, ChSolverMINRES, and ChVisualShapeFEA",
+          "preserves the contact material constants, rigid body geometry, TetGen files, boundary-face sweep, ANCF cable geometry, node-cloud radius, solver settings, and diagnostics",
+          "keeps visualization tied to the real contact scene: colored rigid bodies, FEA node-speed coloring, contact-surface wireframe, cable glyphs, camera, skybox/logo, lights, and contact-distance drawing",
+          "checks contacts, max contacts, cube/sphere positions, minimum heights, maximum cube speed, TetGen nodes/elements, loaded TetGen block count, cable nodes/elements, sweep thickness, node-cloud radius, and margin",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000088_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "d4ef24c4282fde3d6e7e2478df80bd0647176489",
+      "assistant_hash_before": "caf82e0fd8a39c7ace8986d2d8c319ebba0b414c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA contact-surface content",
+          "uses the local contacts.py structure: ChSystemSMC, Bullet collision, ChContactMaterialSMC, ChBodyEasyBox, ChBodyEasySphere, ChMeshFileLoader.FromTetGenFile, ChContactSurfaceMesh, ChBuilderCableANCF, ChContactSurfaceNodeCloud, ChSolverMINRES, and ChVisualShapeFEA",
+          "preserves the contact material constants, rigid body geometry, TetGen files, boundary-face sweep, ANCF cable geometry, node-cloud radius, solver settings, and diagnostics",
+          "keeps visualization tied to the real contact scene: colored rigid bodies, FEA node-speed coloring, contact-surface wireframe, cable glyphs, camera, skybox/logo, lights, and contact-distance drawing",
+          "checks contacts, max contacts, cube/sphere positions, minimum heights, maximum cube speed, TetGen nodes/elements, loaded TetGen block count, cable nodes/elements, sweep thickness, node-cloud radius, and margin",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket",
+          "includes a runnable PyChrono FEA contact usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000088_03_nl2api_weak",
+      "python_hashes_after": [
+        "c14e9398f1f985d763fa645dc7fccfeded9c94b2"
+      ],
+      "python_hashes_before": [
+        "a11b1bd0c9d7e52d4e304ec8b68dd6d6d43f8658"
+      ]
+    },
+    {
+      "assistant_hash_after": "709396afa3a3c06be3df8cf4d7321b0ce2ff4987",
+      "assistant_hash_before": "fe1b633269e5174e6eb2260c02345474b21ae52b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA contact-surface content",
+          "uses the local contacts.py structure: ChSystemSMC, Bullet collision, ChContactMaterialSMC, ChBodyEasyBox, ChBodyEasySphere, ChMeshFileLoader.FromTetGenFile, ChContactSurfaceMesh, ChBuilderCableANCF, ChContactSurfaceNodeCloud, ChSolverMINRES, and ChVisualShapeFEA",
+          "preserves the contact material constants, rigid body geometry, TetGen files, boundary-face sweep, ANCF cable geometry, node-cloud radius, solver settings, and diagnostics",
+          "keeps visualization tied to the real contact scene: colored rigid bodies, FEA node-speed coloring, contact-surface wireframe, cable glyphs, camera, skybox/logo, lights, and contact-distance drawing",
+          "checks contacts, max contacts, cube/sphere positions, minimum heights, maximum cube speed, TetGen nodes/elements, loaded TetGen block count, cable nodes/elements, sweep thickness, node-cloud radius, and margin",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket",
+          "includes a runnable PyChrono FEA contact usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000088_04_nl2api_precise",
+      "python_hashes_after": [
+        "c14e9398f1f985d763fa645dc7fccfeded9c94b2"
+      ],
+      "python_hashes_before": [
+        "a11b1bd0c9d7e52d4e304ec8b68dd6d6d43f8658"
+      ]
+    },
+    {
+      "assistant_hash_after": "2d25aa694d567cf73aa412045e2fc0157487d8bb",
+      "assistant_hash_before": "fe5324d5c4c85ffcb381176523fc474b2095812d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA contact-surface content",
+          "uses the local contacts.py structure: ChSystemSMC, Bullet collision, ChContactMaterialSMC, ChBodyEasyBox, ChBodyEasySphere, ChMeshFileLoader.FromTetGenFile, ChContactSurfaceMesh, ChBuilderCableANCF, ChContactSurfaceNodeCloud, ChSolverMINRES, and ChVisualShapeFEA",
+          "preserves the contact material constants, rigid body geometry, TetGen files, boundary-face sweep, ANCF cable geometry, node-cloud radius, solver settings, and diagnostics",
+          "keeps visualization tied to the real contact scene: colored rigid bodies, FEA node-speed coloring, contact-surface wireframe, cable glyphs, camera, skybox/logo, lights, and contact-distance drawing",
+          "checks contacts, max contacts, cube/sphere positions, minimum heights, maximum cube speed, TetGen nodes/elements, loaded TetGen block count, cable nodes/elements, sweep thickness, node-cloud radius, and margin",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000088_05_nl2code_weak",
+      "python_hashes_after": [
+        "b39a1d496664354729630b640c352974d3ea89c9"
+      ],
+      "python_hashes_before": [
+        "b39a1d496664354729630b640c352974d3ea89c9"
+      ]
+    },
+    {
+      "assistant_hash_after": "d3c551e4539e43cce9cf8ace1e297bf033a6d864",
+      "assistant_hash_before": "b68b3bc0fa1e06d4c65633fcf1a9770db9d1a64e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA contact-surface content",
+          "uses the local contacts.py structure: ChSystemSMC, Bullet collision, ChContactMaterialSMC, ChBodyEasyBox, ChBodyEasySphere, ChMeshFileLoader.FromTetGenFile, ChContactSurfaceMesh, ChBuilderCableANCF, ChContactSurfaceNodeCloud, ChSolverMINRES, and ChVisualShapeFEA",
+          "preserves the contact material constants, rigid body geometry, TetGen files, boundary-face sweep, ANCF cable geometry, node-cloud radius, solver settings, and diagnostics",
+          "keeps visualization tied to the real contact scene: colored rigid bodies, FEA node-speed coloring, contact-surface wireframe, cable glyphs, camera, skybox/logo, lights, and contact-distance drawing",
+          "checks contacts, max contacts, cube/sphere positions, minimum heights, maximum cube speed, TetGen nodes/elements, loaded TetGen block count, cable nodes/elements, sweep thickness, node-cloud radius, and margin",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket",
+          "preserves the validated runnable Python code hash while improving the prompt-facing reasoning and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000088_06_nl2code_precise",
+      "python_hashes_after": [
+        "3d2493fd6b2867cf93893c0a2892144399e12a6b"
+      ],
+      "python_hashes_before": [
+        "3d2493fd6b2867cf93893c0a2892144399e12a6b"
+      ]
+    },
+    {
+      "assistant_hash_after": "c412c7616df07ef7f6313e38230fcab1046d32d7",
+      "assistant_hash_before": "0a279807c8b15c0d6a89952bab4dcb2802c39b65",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEA contact-surface content",
+          "uses the local contacts.py structure: ChSystemSMC, Bullet collision, ChContactMaterialSMC, ChBodyEasyBox, ChBodyEasySphere, ChMeshFileLoader.FromTetGenFile, ChContactSurfaceMesh, ChBuilderCableANCF, ChContactSurfaceNodeCloud, ChSolverMINRES, and ChVisualShapeFEA",
+          "preserves the contact material constants, rigid body geometry, TetGen files, boundary-face sweep, ANCF cable geometry, node-cloud radius, solver settings, and diagnostics",
+          "keeps visualization tied to the real contact scene: colored rigid bodies, FEA node-speed coloring, contact-surface wireframe, cable glyphs, camera, skybox/logo, lights, and contact-distance drawing",
+          "checks contacts, max contacts, cube/sphere positions, minimum heights, maximum cube speed, TetGen nodes/elements, loaded TetGen block count, cable nodes/elements, sweep thickness, node-cloud radius, and margin",
+          "removes generic FEA wording, broad displacement leftovers, placeholder graph code, stale external source metadata, and the broad FEA domain bucket",
+          "focuses the repair on collision-system setup, contact material assignment, FEA contact surfaces, visualization, and no-vis contact evidence"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000088_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000088_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000088_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000088_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000088_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000088_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000088_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000088_07_repair_mixed"
+  ]
+}

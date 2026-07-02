@@ -1,0 +1,299 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 304,
+    "driver_mentions": 727,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 226,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motor_mentions": 306,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch077.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 283,
+    "vehicle_mentions": 190,
+    "visual_mentions": 197,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 304,
+    "driver_mentions": 727,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 226,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "motor_mentions": 306,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch077.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 283,
+    "vehicle_mentions": 190,
+    "visual_mentions": 197,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "eba0df35fa0ca6cf34de4dfb786a1056f0ab2add",
+      "assistant_hash_before": "99c89718257e027ed4b60e4288fdfd6af2dc6508",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar vehicle content",
+          "uses the local art.py structure: ARTcar, NSC contact, no chassis collision, free chassis, TMEASY tires, motor constants, vector_Entry, ChDataDriver, RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the data-driver schedule and motor settings as the main training signal",
+          "keeps visualization tied to the source scene: primitive vehicle parts, colored rigid terrain, attached wheeled viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, throttle, max throttle, steering, max steering, braking, contact count, driver-entry count, motor constants, contact method, tire model, and terrain size",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and incomplete diagnostic wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000077_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "ced6cc70e604ae2bcca22e8829c076818aefd436",
+      "assistant_hash_before": "455f171f06e024f0284a08783c9d9b48cbfc1582",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar vehicle content",
+          "uses the local art.py structure: ARTcar, NSC contact, no chassis collision, free chassis, TMEASY tires, motor constants, vector_Entry, ChDataDriver, RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the data-driver schedule and motor settings as the main training signal",
+          "keeps visualization tied to the source scene: primitive vehicle parts, colored rigid terrain, attached wheeled viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, throttle, max throttle, steering, max steering, braking, contact count, driver-entry count, motor constants, contact method, tire model, and terrain size",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and incomplete diagnostic wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000077_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "09fb2e1846ba1a94508dbdb965aa06ef01270123",
+      "assistant_hash_before": "88f3735927a98d7a0626d9e8745cb9e4bd5e2f69",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar vehicle content",
+          "uses the local art.py structure: ARTcar, NSC contact, no chassis collision, free chassis, TMEASY tires, motor constants, vector_Entry, ChDataDriver, RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the data-driver schedule and motor settings as the main training signal",
+          "keeps visualization tied to the source scene: primitive vehicle parts, colored rigid terrain, attached wheeled viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, throttle, max throttle, steering, max steering, braking, contact count, driver-entry count, motor constants, contact method, tire model, and terrain size",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and incomplete diagnostic wording",
+          "includes a runnable PyChrono ARTcar/DataDriver usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000077_03_nl2api_weak",
+      "python_hashes_after": [
+        "a96be70db5be0bbad13638cd6a98f63dcc47d4ab"
+      ],
+      "python_hashes_before": [
+        "e2e6cfacf952cf3984c3289eb2d6b469f62e6859"
+      ]
+    },
+    {
+      "assistant_hash_after": "0a772dd8d2992e089da64740091f692d0c2c6516",
+      "assistant_hash_before": "88f3735927a98d7a0626d9e8745cb9e4bd5e2f69",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar vehicle content",
+          "uses the local art.py structure: ARTcar, NSC contact, no chassis collision, free chassis, TMEASY tires, motor constants, vector_Entry, ChDataDriver, RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the data-driver schedule and motor settings as the main training signal",
+          "keeps visualization tied to the source scene: primitive vehicle parts, colored rigid terrain, attached wheeled viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, throttle, max throttle, steering, max steering, braking, contact count, driver-entry count, motor constants, contact method, tire model, and terrain size",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and incomplete diagnostic wording",
+          "includes a runnable PyChrono ARTcar/DataDriver usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000077_04_nl2api_precise",
+      "python_hashes_after": [
+        "a96be70db5be0bbad13638cd6a98f63dcc47d4ab"
+      ],
+      "python_hashes_before": [
+        "e2e6cfacf952cf3984c3289eb2d6b469f62e6859"
+      ]
+    },
+    {
+      "assistant_hash_after": "548d7804687b1481cc2e5ffaf4a85e4e144760e4",
+      "assistant_hash_before": "0b8857a7e839f5ff5abe8fcdd88e88cb59d8c368",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar vehicle content",
+          "uses the local art.py structure: ARTcar, NSC contact, no chassis collision, free chassis, TMEASY tires, motor constants, vector_Entry, ChDataDriver, RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the data-driver schedule and motor settings as the main training signal",
+          "keeps visualization tied to the source scene: primitive vehicle parts, colored rigid terrain, attached wheeled viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, throttle, max throttle, steering, max steering, braking, contact count, driver-entry count, motor constants, contact method, tire model, and terrain size",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and incomplete diagnostic wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000077_05_nl2code_weak",
+      "python_hashes_after": [
+        "918cfdd3d2b86e709693cc3ff94624beebb21e72"
+      ],
+      "python_hashes_before": [
+        "918cfdd3d2b86e709693cc3ff94624beebb21e72"
+      ]
+    },
+    {
+      "assistant_hash_after": "59619edacb04b43ef7065166aa173387870cd7c9",
+      "assistant_hash_before": "ea4503d4c1c7fe7641e4c4bbc084eefe988a4905",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar vehicle content",
+          "uses the local art.py structure: ARTcar, NSC contact, no chassis collision, free chassis, TMEASY tires, motor constants, vector_Entry, ChDataDriver, RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the data-driver schedule and motor settings as the main training signal",
+          "keeps visualization tied to the source scene: primitive vehicle parts, colored rigid terrain, attached wheeled viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, throttle, max throttle, steering, max steering, braking, contact count, driver-entry count, motor constants, contact method, tire model, and terrain size",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and incomplete diagnostic wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000077_06_nl2code_precise",
+      "python_hashes_after": [
+        "24542dcc0cec0fbfec76284f93061918b3424413"
+      ],
+      "python_hashes_before": [
+        "24542dcc0cec0fbfec76284f93061918b3424413"
+      ]
+    },
+    {
+      "assistant_hash_after": "b0c3fb11a5ec61dce69d7b08135677e9c837737f",
+      "assistant_hash_before": "417926a5ef24cf4442512095c35b889e663d1e6a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono ARTcar vehicle content",
+          "uses the local art.py structure: ARTcar, NSC contact, no chassis collision, free chassis, TMEASY tires, motor constants, vector_Entry, ChDataDriver, RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the data-driver schedule and motor settings as the main training signal",
+          "keeps visualization tied to the source scene: primitive vehicle parts, colored rigid terrain, attached wheeled viewer, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, throttle, max throttle, steering, max steering, braking, contact count, driver-entry count, motor constants, contact method, tire model, and terrain size",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and incomplete diagnostic wording",
+          "focuses the repair on motor setter order, DataDriver construction, visualization, and no-vis diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000077_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000077_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000077_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000077_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000077_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000077_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000077_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000077_07_repair_mixed"
+  ]
+}

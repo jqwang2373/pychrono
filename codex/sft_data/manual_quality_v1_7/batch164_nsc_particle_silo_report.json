@@ -1,0 +1,205 @@
+{
+  "batch": "batch164_nsc_particle_silo",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 131,
+    "diagnostic_mentions": 201,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "flow_mentions": 163,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000164_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000164_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch164.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "silo_mentions": 480,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 80,
+    "visual_mentions": 291,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch163.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch163.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 131,
+    "diagnostic_mentions": 201,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "flow_mentions": 163,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000164_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000164_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch164.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "silo_mentions": 480,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 80,
+    "visual_mentions": 291,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_silo.py",
+          "NSC particle silo, four side walls, split outlet floor, catch tray, visible contact particles, and flow/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000164_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_silo.py",
+          "NSC particle silo, four side walls, split outlet floor, catch tray, visible contact particles, and flow/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000164_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_silo.py",
+          "NSC particle silo, four side walls, split outlet floor, catch tray, visible contact particles, and flow/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000164_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "5b0b2a8a944adcd0dcf82b82074c8de0e780c82c8073af865644954fb54f6c58"
+      ],
+      "python_hashes_before": [
+        "c0b2abce4cc5d08a0055182586cff4466a71001ac089b8719b3d65d5172658af"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_silo.py",
+          "NSC particle silo, four side walls, split outlet floor, catch tray, visible contact particles, and flow/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000164_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5bb1a4fae2d536be0336a2a3fe59898fcaf224e4c6a230eaac181738056fc5f1"
+      ],
+      "python_hashes_before": [
+        "c0b2abce4cc5d08a0055182586cff4466a71001ac089b8719b3d65d5172658af"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_silo.py",
+          "NSC particle silo, four side walls, split outlet floor, catch tray, visible contact particles, and flow/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000164_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "59d10b7aee0ceb047d581a43e0583b2e96cf266ec4e9ca9b9529c6499c42dbfc"
+      ],
+      "python_hashes_before": [
+        "94b1f63bffaf920aebf16adf8034d272084edea778f7055ec300aa1eb5953a3c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_silo.py",
+          "NSC particle silo, four side walls, split outlet floor, catch tray, visible contact particles, and flow/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000164_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8448ebe003f78e784d839e134311a001f4824891aa1b8501fdf85abd0aa7f096"
+      ],
+      "python_hashes_before": [
+        "8e7731835f7fa9f0678d96d87b7abdd684a18c54456da4c378650b3b1735f1c9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/particles_silo.py",
+          "NSC particle silo, four side walls, split outlet floor, catch tray, visible contact particles, and flow/contact diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000164_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/particle_silo_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

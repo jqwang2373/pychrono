@@ -1,0 +1,1 @@
+Can you make a PyChrono HMMWV demo where I can switch between TMeasy and rigid tires, then run a quick no-vis check?

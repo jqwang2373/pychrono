@@ -1,0 +1,293 @@
+{
+  "batch": "batch121_static_ancf_cable_cantilever",
+  "broad": {
+    "ancf_mentions": 149,
+    "changed_records": 7,
+    "diagnostic_mentions": 217,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000121_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000121_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch121.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 208,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch120.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch120.jsonl",
+  "mix": {
+    "ancf_mentions": 149,
+    "changed_records": 7,
+    "diagnostic_mentions": 217,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000121_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000121_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch121.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 208,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "64f899925b1cae0c79cf5afa99169382943cab19",
+      "assistant_hash_before": "0db3c0d075c844bc05751e629ea20727a7e6d442",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono static ANCF cable cantilever under gravity",
+          "uses ChSystemSMC, fea.ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, and ChVisualShapeFEA correctly",
+          "models a deformable ANCF cable with root position and slope constraints rather than a rigid-body or visual-only cable",
+          "uses mesh automatic gravity and a static nonlinear solve rather than a tip-force cantilever template",
+          "checks free-end position, ux, uy, tip deflection, reference ux/error, section/material values, constraints, FEA visuals, body counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic FEA wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000121_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "d2d7ac7c962bbced5786a239c8ec9cbbf466814d",
+      "assistant_hash_before": "efc767c76c9e9949d52864c46f2544982a6dd793",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono static ANCF cable cantilever under gravity",
+          "uses ChSystemSMC, fea.ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, and ChVisualShapeFEA correctly",
+          "models a deformable ANCF cable with root position and slope constraints rather than a rigid-body or visual-only cable",
+          "uses mesh automatic gravity and a static nonlinear solve rather than a tip-force cantilever template",
+          "checks free-end position, ux, uy, tip deflection, reference ux/error, section/material values, constraints, FEA visuals, body counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic FEA wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000121_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "069d80f50801c227048218a1edded377217c34b5",
+      "assistant_hash_before": "3fba1b48502c2aa3d4dcec44ce09be74895f659c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono static ANCF cable cantilever under gravity",
+          "uses ChSystemSMC, fea.ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, and ChVisualShapeFEA correctly",
+          "models a deformable ANCF cable with root position and slope constraints rather than a rigid-body or visual-only cable",
+          "uses mesh automatic gravity and a static nonlinear solve rather than a tip-force cantilever template",
+          "checks free-end position, ux, uy, tip deflection, reference ux/error, section/material values, constraints, FEA visuals, body counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic FEA wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000121_03_nl2api_weak",
+      "python_hashes_after": [
+        "f16220b70c407a1c69ad7ba90ee5b5138fc46e79"
+      ],
+      "python_hashes_before": [
+        "eef1bd3dff715001f4d04c00b4a5899e8067b135"
+      ]
+    },
+    {
+      "assistant_hash_after": "eeca4123dbe2f8eec135a19d30709e43fa1964b6",
+      "assistant_hash_before": "cb5833f8d24bfd99e447078b8c52ee274c974a02",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono static ANCF cable cantilever under gravity",
+          "uses ChSystemSMC, fea.ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, and ChVisualShapeFEA correctly",
+          "models a deformable ANCF cable with root position and slope constraints rather than a rigid-body or visual-only cable",
+          "uses mesh automatic gravity and a static nonlinear solve rather than a tip-force cantilever template",
+          "checks free-end position, ux, uy, tip deflection, reference ux/error, section/material values, constraints, FEA visuals, body counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic FEA wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000121_04_nl2api_precise",
+      "python_hashes_after": [
+        "f16220b70c407a1c69ad7ba90ee5b5138fc46e79"
+      ],
+      "python_hashes_before": [
+        "eef1bd3dff715001f4d04c00b4a5899e8067b135"
+      ]
+    },
+    {
+      "assistant_hash_after": "e79828a8eb014e36e8bbf07aa144ee66ad68528e",
+      "assistant_hash_before": "96af20fbd52f87595b8d58978af818e81db3f062",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono static ANCF cable cantilever under gravity",
+          "uses ChSystemSMC, fea.ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, and ChVisualShapeFEA correctly",
+          "models a deformable ANCF cable with root position and slope constraints rather than a rigid-body or visual-only cable",
+          "uses mesh automatic gravity and a static nonlinear solve rather than a tip-force cantilever template",
+          "checks free-end position, ux, uy, tip deflection, reference ux/error, section/material values, constraints, FEA visuals, body counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic FEA wording, and placeholder NL2API sketches",
+          "the runnable code exposes root-clamp, gravity-sag, and free-end displacement diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000121_05_nl2code_weak",
+      "python_hashes_after": [
+        "b499ffb02b8bb6c89ae7f3dd60d766b2abd9fffb"
+      ],
+      "python_hashes_before": [
+        "70cf9f9137fe8cfc84395d483c95d554bf68cf1d"
+      ]
+    },
+    {
+      "assistant_hash_after": "174499f97064c0351d8501b77aa5b290de9dfe51",
+      "assistant_hash_before": "75d07318457c0ea8f3b6501a74b60088076d41dc",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono static ANCF cable cantilever under gravity",
+          "uses ChSystemSMC, fea.ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, and ChVisualShapeFEA correctly",
+          "models a deformable ANCF cable with root position and slope constraints rather than a rigid-body or visual-only cable",
+          "uses mesh automatic gravity and a static nonlinear solve rather than a tip-force cantilever template",
+          "checks free-end position, ux, uy, tip deflection, reference ux/error, section/material values, constraints, FEA visuals, body counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic FEA wording, and placeholder NL2API sketches",
+          "the runnable code exposes root-clamp, gravity-sag, and free-end displacement diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000121_06_nl2code_precise",
+      "python_hashes_after": [
+        "3b3533abba412068ec6b0a4ab7854763a0ca8383"
+      ],
+      "python_hashes_before": [
+        "ba289f64148131f8605a7d7242a7178e4f8869a2"
+      ]
+    },
+    {
+      "assistant_hash_after": "5eafa25f793b42a6cb6a0263786412e90e820a10",
+      "assistant_hash_before": "097720c7c646080f7e08dd0256e081cdf1ac99ce",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono static ANCF cable cantilever under gravity",
+          "uses ChSystemSMC, fea.ChMesh, ChBuilderCableANCF, ChBeamSectionCable, ChLinkNodeFrame, ChLinkNodeSlopeFrame, ChSolverSparseQR, and ChVisualShapeFEA correctly",
+          "models a deformable ANCF cable with root position and slope constraints rather than a rigid-body or visual-only cable",
+          "uses mesh automatic gravity and a static nonlinear solve rather than a tip-force cantilever template",
+          "checks free-end position, ux, uy, tip deflection, reference ux/error, section/material values, constraints, FEA visuals, body counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic FEA wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000121_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

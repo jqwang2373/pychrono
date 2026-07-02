@@ -1,0 +1,306 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 611,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 353,
+    "local_source_mentions": 7,
+    "loop_mentions": 40,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch062.jsonl",
+    "powertrain_mentions": 439,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 106,
+    "vehicle_mentions": 189,
+    "visual_mentions": 75,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 611,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 353,
+    "local_source_mentions": 7,
+    "loop_mentions": 40,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch062.jsonl",
+    "powertrain_mentions": 439,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 106,
+    "vehicle_mentions": 189,
+    "visual_mentions": 75,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "cef5a850f8c51b4253d30f5097453b781cee0db2",
+      "assistant_hash_before": "7cc6349a7d1383db49c98597230a1fdebc8837f1",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local powertrain.py APIs and structure: HMMWV_Full, SetEngineType, SetTransmissionType, EngineModelType_SHAFTS, EngineModelType_SIMPLE, TransmissionModelType_AUTOMATIC_SHAFTS, TransmissionModelType_AUTOMATIC_SIMPLE_MAP, TireModelType_TMEASY, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive powertrain prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, generic motors, or hand-drawn shaft visuals",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks powertrain label, mass, position, speed, max speed, driver inputs, tire model, terrain friction, contact method, and step",
+          "removes placeholder API-sketch objects, plus-count residue, path-following wording, shaft/flywheel visual residue, wrong source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000062_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "92fb20d1f82af230817841a7bb44aef561f222f4",
+      "assistant_hash_before": "bd3aa3293b14e4837e9b379c86073d86a8084a3a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local powertrain.py APIs and structure: HMMWV_Full, SetEngineType, SetTransmissionType, EngineModelType_SHAFTS, EngineModelType_SIMPLE, TransmissionModelType_AUTOMATIC_SHAFTS, TransmissionModelType_AUTOMATIC_SIMPLE_MAP, TireModelType_TMEASY, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive powertrain prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, generic motors, or hand-drawn shaft visuals",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks powertrain label, mass, position, speed, max speed, driver inputs, tire model, terrain friction, contact method, and step",
+          "removes placeholder API-sketch objects, plus-count residue, path-following wording, shaft/flywheel visual residue, wrong source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000062_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "1f1b6e4bb06d0478fa09f57ff7e0edbf13c3a99e",
+      "assistant_hash_before": "c72c669435b7ad1228838f456441685f96089f27",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local powertrain.py APIs and structure: HMMWV_Full, SetEngineType, SetTransmissionType, EngineModelType_SHAFTS, EngineModelType_SIMPLE, TransmissionModelType_AUTOMATIC_SHAFTS, TransmissionModelType_AUTOMATIC_SIMPLE_MAP, TireModelType_TMEASY, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive powertrain prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, generic motors, or hand-drawn shaft visuals",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks powertrain label, mass, position, speed, max speed, driver inputs, tire model, terrain friction, contact method, and step",
+          "removes placeholder API-sketch objects, plus-count residue, path-following wording, shaft/flywheel visual residue, wrong source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono HMMWV powertrain-selection usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000062_03_nl2api_weak",
+      "python_hashes_after": [
+        "8d3c8eae8724da425cbcc4208bbe0fdb4818d1ee"
+      ],
+      "python_hashes_before": [
+        "44b36698358474ab552335078fa7cef61e5134ad"
+      ]
+    },
+    {
+      "assistant_hash_after": "deeee672183c2ea2deffbea6fe25cfb07714940a",
+      "assistant_hash_before": "cfbf27a6dbdbefd92a0d3da0c4a7e9cf7e4451a3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local powertrain.py APIs and structure: HMMWV_Full, SetEngineType, SetTransmissionType, EngineModelType_SHAFTS, EngineModelType_SIMPLE, TransmissionModelType_AUTOMATIC_SHAFTS, TransmissionModelType_AUTOMATIC_SIMPLE_MAP, TireModelType_TMEASY, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive powertrain prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, generic motors, or hand-drawn shaft visuals",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks powertrain label, mass, position, speed, max speed, driver inputs, tire model, terrain friction, contact method, and step",
+          "removes placeholder API-sketch objects, plus-count residue, path-following wording, shaft/flywheel visual residue, wrong source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono HMMWV powertrain-selection usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000062_04_nl2api_precise",
+      "python_hashes_after": [
+        "8d3c8eae8724da425cbcc4208bbe0fdb4818d1ee"
+      ],
+      "python_hashes_before": [
+        "44b36698358474ab552335078fa7cef61e5134ad"
+      ]
+    },
+    {
+      "assistant_hash_after": "67eb86aea5d4b2ef7903f920f134f7300ef1f2c2",
+      "assistant_hash_before": "f28175d9f39910c0502c4c453dc8a23eef7d2d9b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local powertrain.py APIs and structure: HMMWV_Full, SetEngineType, SetTransmissionType, EngineModelType_SHAFTS, EngineModelType_SIMPLE, TransmissionModelType_AUTOMATIC_SHAFTS, TransmissionModelType_AUTOMATIC_SIMPLE_MAP, TireModelType_TMEASY, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive powertrain prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, generic motors, or hand-drawn shaft visuals",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks powertrain label, mass, position, speed, max speed, driver inputs, tire model, terrain friction, contact method, and step",
+          "removes placeholder API-sketch objects, plus-count residue, path-following wording, shaft/flywheel visual residue, wrong source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000062_05_nl2code_weak",
+      "python_hashes_after": [
+        "ea08bb920d6accde018018afe8b4870f16f1d9bc"
+      ],
+      "python_hashes_before": [
+        "ea08bb920d6accde018018afe8b4870f16f1d9bc"
+      ]
+    },
+    {
+      "assistant_hash_after": "5ac569b2d2b19623bb7dcfe2d08d30f0db79cbf9",
+      "assistant_hash_before": "0381f738975a3afcaa4b7ce0179eef49c1882332",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local powertrain.py APIs and structure: HMMWV_Full, SetEngineType, SetTransmissionType, EngineModelType_SHAFTS, EngineModelType_SIMPLE, TransmissionModelType_AUTOMATIC_SHAFTS, TransmissionModelType_AUTOMATIC_SIMPLE_MAP, TireModelType_TMEASY, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive powertrain prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, generic motors, or hand-drawn shaft visuals",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks powertrain label, mass, position, speed, max speed, driver inputs, tire model, terrain friction, contact method, and step",
+          "removes placeholder API-sketch objects, plus-count residue, path-following wording, shaft/flywheel visual residue, wrong source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000062_06_nl2code_precise",
+      "python_hashes_after": [
+        "3166a86e6eff068c14f96eaf3ca2f5758d8539c3"
+      ],
+      "python_hashes_before": [
+        "3166a86e6eff068c14f96eaf3ca2f5758d8539c3"
+      ]
+    },
+    {
+      "assistant_hash_after": "7214c7bdb2d96ec7cfe47d7d5bf3136812ae943c",
+      "assistant_hash_before": "3322d226e6f41e0fdddc3d0d779f6508938a70c4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local powertrain.py APIs and structure: HMMWV_Full, SetEngineType, SetTransmissionType, EngineModelType_SHAFTS, EngineModelType_SIMPLE, TransmissionModelType_AUTOMATIC_SHAFTS, TransmissionModelType_AUTOMATIC_SIMPLE_MAP, TireModelType_TMEASY, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "replaces the interactive powertrain prompt with argparse choices so validation is deterministic",
+          "keeps the real vehicle module APIs rather than placeholder bodies, fixed references, generic motors, or hand-drawn shaft visuals",
+          "keeps terrain and HMMWV synchronization/advance order aligned with the source vehicle example",
+          "checks powertrain label, mass, position, speed, max speed, driver inputs, tire model, terrain friction, contact method, and step",
+          "removes placeholder API-sketch objects, plus-count residue, path-following wording, shaft/flywheel visual residue, wrong source paths, and the generic vehicle bucket",
+          "focuses the repair on replacing input(), adding argparse/no-vis validation, and preserving real vehicle powertrain APIs"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000062_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000062_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000062_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000062_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000062_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000062_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000062_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000062_07_repair_mixed"
+  ]
+}

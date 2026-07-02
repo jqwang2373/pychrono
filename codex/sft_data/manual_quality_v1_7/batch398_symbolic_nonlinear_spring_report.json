@@ -1,0 +1,206 @@
+{
+  "batch": "batch398_symbolic_nonlinear_spring",
+  "broad": {
+    "api_mentions": 227,
+    "changed_records": 7,
+    "constant_mentions": 875,
+    "cue_mentions": 93,
+    "diagnostic_mentions": 572,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000418_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000418_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch398.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 1055,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 1293,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/symbolic_nonlinear_spring_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch397.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch397.jsonl",
+  "mix": {
+    "api_mentions": 227,
+    "changed_records": 7,
+    "constant_mentions": 875,
+    "cue_mentions": 93,
+    "diagnostic_mentions": 572,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000418_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000418_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch398.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 1055,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 1293,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_test.py",
+          "nonlinear spring constants, damping factor, sinusoidal load cue, force law, state diagnostics, and TSDA coil visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, position, coordinate, velocity, spring_force, coil_count, load_amplitude, load_frequency, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000418_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_test.py",
+          "nonlinear spring constants, damping factor, sinusoidal load cue, force law, state diagnostics, and TSDA coil visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, position, coordinate, velocity, spring_force, coil_count, load_amplitude, load_frequency, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000418_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_test.py",
+          "nonlinear spring constants, damping factor, sinusoidal load cue, force law, state diagnostics, and TSDA coil visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, position, coordinate, velocity, spring_force, coil_count, load_amplitude, load_frequency, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000418_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "de718043a65da682474fb57931e97c0f831ee9fdefbc68680488f0e4280271ca"
+      ],
+      "python_hashes_before": [
+        "7e598d068cb47ba249bfff022bacbcea842a88ef386baefed5e4b6409ed9499c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_test.py",
+          "nonlinear spring constants, damping factor, sinusoidal load cue, force law, state diagnostics, and TSDA coil visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, position, coordinate, velocity, spring_force, coil_count, load_amplitude, load_frequency, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000418_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "19563ca610e34652f6773e150a65dbe83f299f4a54fc3a2362b32a4346bc5176"
+      ],
+      "python_hashes_before": [
+        "7e598d068cb47ba249bfff022bacbcea842a88ef386baefed5e4b6409ed9499c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_test.py",
+          "nonlinear spring constants, damping factor, sinusoidal load cue, force law, state diagnostics, and TSDA coil visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, position, coordinate, velocity, spring_force, coil_count, load_amplitude, load_frequency, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000418_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "de1e5d09fade0ce77a9dcae859851923654ea3b23cadf89880878818a0277950"
+      ],
+      "python_hashes_before": [
+        "44accb93366b55df879a36587101e462faf697f1659d3300205f9a5ff67ccf15"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_test.py",
+          "nonlinear spring constants, damping factor, sinusoidal load cue, force law, state diagnostics, and TSDA coil visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, position, coordinate, velocity, spring_force, coil_count, load_amplitude, load_frequency, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000418_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c454ee9b61c5c6fe97c4a849831cc26852918663ccc307d6e4dcaa8ee17c12ba"
+      ],
+      "python_hashes_before": [
+        "e8eeaba6b412c98abb78a011db439657bb2fec15120da4ce44cb579a01b6944e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/symbolic_user_function_test.py",
+          "nonlinear spring constants, damping factor, sinusoidal load cue, force law, state diagnostics, and TSDA coil visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, position, coordinate, velocity, spring_force, coil_count, load_amplitude, load_frequency, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000418_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/symbolic_nonlinear_spring_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

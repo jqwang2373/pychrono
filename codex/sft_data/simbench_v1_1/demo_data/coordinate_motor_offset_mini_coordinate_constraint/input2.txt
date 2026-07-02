@@ -1,0 +1,1 @@
+Create a zero-gravity PyChrono coordinate-motor demo with a visible 5 kg sphere driven along x by `ChLinkMotorLinearPosition`. Use a smooth `ChFunctionInterp` command with 0.1 m offset amplitude, add a fixed rail visual, support `--no-vis --duration --step`, and print actual coordinate, commanded coordinate, tracking error, offset amplitude, mass, body count, and link count.

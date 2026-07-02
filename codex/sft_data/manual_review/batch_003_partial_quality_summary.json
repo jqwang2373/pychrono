@@ -1,0 +1,21 @@
+{
+  "code_records": 40,
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "families": {
+    "api2nl": 40,
+    "nl2api": 40,
+    "nl2code": 40,
+    "repair": 20
+  },
+  "missing_think": 0,
+  "provenance_hits": 0,
+  "records": 140,
+  "sources": 20,
+  "unique_assistants": 140,
+  "unique_code_blocks": 40,
+  "unique_thinks": 140,
+  "unique_user_prompts": 140
+}

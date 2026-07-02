@@ -1,0 +1,291 @@
+{
+  "batch": "batch090_robot_robosimian_rigid_terrain_driver",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 280,
+    "diagnostic_mentions": 595,
+    "driver_mentions": 299,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 27,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch090.jsonl",
+    "records": 3451,
+    "robosimian_mentions": 331,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 354,
+    "visualization_mentions": 169,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch089.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch089.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 280,
+    "diagnostic_mentions": 595,
+    "driver_mentions": 299,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 27,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch090.jsonl",
+    "records": 3580,
+    "robosimian_mentions": 331,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 354,
+    "visualization_mentions": 169,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "14552232a2f256f7e30f3ce1676aae765d674e94",
+      "assistant_hash_before": "83e6b79f6b29e670920dc38cf10fe6aecd6a20e7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono RoboSimian rigid-terrain content",
+          "uses the local robotics/robosimian/robosimian_rigid.py structure: ChSystemSMC, Bullet collision, RoboSimian, RS_Driver, RS_DriverCallback, ChContactMaterial, ChCollisionShapeBox, and robot.DoStepDynamics",
+          "preserves the source robot orientation, WALK driver file, callback registration, terrain placement from front-right wheel height, terrain material constants, and solver settings",
+          "keeps visualization tied to the real scene: RoboSimian model visuals, textured terrain body, skybox, camera, and lights",
+          "checks mode, body count, contact count, chassis pose/speed, max chassis speed, front-right wheel pose, min/max wheel z, terrain height, friction, Young modulus, and phase offsets",
+          "removes truncated think text, generic robot/motor wording, placeholder NL2API sketches, stale external source metadata, and broad robotics residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000090_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "bf8ae6127bb11f4081d3babbb0e5064df124bf1c",
+      "assistant_hash_before": "5170ae233addc99bf7fd1e132356aed0d1efead4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono RoboSimian rigid-terrain content",
+          "uses the local robotics/robosimian/robosimian_rigid.py structure: ChSystemSMC, Bullet collision, RoboSimian, RS_Driver, RS_DriverCallback, ChContactMaterial, ChCollisionShapeBox, and robot.DoStepDynamics",
+          "preserves the source robot orientation, WALK driver file, callback registration, terrain placement from front-right wheel height, terrain material constants, and solver settings",
+          "keeps visualization tied to the real scene: RoboSimian model visuals, textured terrain body, skybox, camera, and lights",
+          "checks mode, body count, contact count, chassis pose/speed, max chassis speed, front-right wheel pose, min/max wheel z, terrain height, friction, Young modulus, and phase offsets",
+          "removes truncated think text, generic robot/motor wording, placeholder NL2API sketches, stale external source metadata, and broad robotics residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000090_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "aa94d4f67aa12531ba01298cfdc786a27f7ce96a",
+      "assistant_hash_before": "064e2f69938625793ad7ac0e12a06bddc036f421",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono RoboSimian rigid-terrain content",
+          "uses the local robotics/robosimian/robosimian_rigid.py structure: ChSystemSMC, Bullet collision, RoboSimian, RS_Driver, RS_DriverCallback, ChContactMaterial, ChCollisionShapeBox, and robot.DoStepDynamics",
+          "preserves the source robot orientation, WALK driver file, callback registration, terrain placement from front-right wheel height, terrain material constants, and solver settings",
+          "keeps visualization tied to the real scene: RoboSimian model visuals, textured terrain body, skybox, camera, and lights",
+          "checks mode, body count, contact count, chassis pose/speed, max chassis speed, front-right wheel pose, min/max wheel z, terrain height, friction, Young modulus, and phase offsets",
+          "removes truncated think text, generic robot/motor wording, placeholder NL2API sketches, stale external source metadata, and broad robotics residue",
+          "includes a runnable RoboSimian PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000090_03_nl2api_weak",
+      "python_hashes_after": [
+        "56200d5588f403c43a8a0fc9907e4262e5be1be3"
+      ],
+      "python_hashes_before": [
+        "4988050629eeb1221fa3e631199892c296b5f78d"
+      ]
+    },
+    {
+      "assistant_hash_after": "d78e4602f41f7b97f0f25df5da285774fdb7dbff",
+      "assistant_hash_before": "064e2f69938625793ad7ac0e12a06bddc036f421",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono RoboSimian rigid-terrain content",
+          "uses the local robotics/robosimian/robosimian_rigid.py structure: ChSystemSMC, Bullet collision, RoboSimian, RS_Driver, RS_DriverCallback, ChContactMaterial, ChCollisionShapeBox, and robot.DoStepDynamics",
+          "preserves the source robot orientation, WALK driver file, callback registration, terrain placement from front-right wheel height, terrain material constants, and solver settings",
+          "keeps visualization tied to the real scene: RoboSimian model visuals, textured terrain body, skybox, camera, and lights",
+          "checks mode, body count, contact count, chassis pose/speed, max chassis speed, front-right wheel pose, min/max wheel z, terrain height, friction, Young modulus, and phase offsets",
+          "removes truncated think text, generic robot/motor wording, placeholder NL2API sketches, stale external source metadata, and broad robotics residue",
+          "includes a runnable RoboSimian PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000090_04_nl2api_precise",
+      "python_hashes_after": [
+        "56200d5588f403c43a8a0fc9907e4262e5be1be3"
+      ],
+      "python_hashes_before": [
+        "4988050629eeb1221fa3e631199892c296b5f78d"
+      ]
+    },
+    {
+      "assistant_hash_after": "b6c61cae4d7fc407ce1c7f480cdbc0f99f8ab5f8",
+      "assistant_hash_before": "fd555e2e1d48491f9c6be54b125bd79f9e30dcbb",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono RoboSimian rigid-terrain content",
+          "uses the local robotics/robosimian/robosimian_rigid.py structure: ChSystemSMC, Bullet collision, RoboSimian, RS_Driver, RS_DriverCallback, ChContactMaterial, ChCollisionShapeBox, and robot.DoStepDynamics",
+          "preserves the source robot orientation, WALK driver file, callback registration, terrain placement from front-right wheel height, terrain material constants, and solver settings",
+          "keeps visualization tied to the real scene: RoboSimian model visuals, textured terrain body, skybox, camera, and lights",
+          "checks mode, body count, contact count, chassis pose/speed, max chassis speed, front-right wheel pose, min/max wheel z, terrain height, friction, Young modulus, and phase offsets",
+          "removes truncated think text, generic robot/motor wording, placeholder NL2API sketches, stale external source metadata, and broad robotics residue",
+          "preserves the validated runnable Python code hash while improving reasoning, explanation, and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000090_05_nl2code_weak",
+      "python_hashes_after": [
+        "3d5802aed2bb1744031dadf39e89fedd71e0efd5"
+      ],
+      "python_hashes_before": [
+        "3d5802aed2bb1744031dadf39e89fedd71e0efd5"
+      ]
+    },
+    {
+      "assistant_hash_after": "5e7eafc3e9ce2b3d5b540dfcb273209baa334a7f",
+      "assistant_hash_before": "66f6e5c515db588079772c7db500fef070028cab",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono RoboSimian rigid-terrain content",
+          "uses the local robotics/robosimian/robosimian_rigid.py structure: ChSystemSMC, Bullet collision, RoboSimian, RS_Driver, RS_DriverCallback, ChContactMaterial, ChCollisionShapeBox, and robot.DoStepDynamics",
+          "preserves the source robot orientation, WALK driver file, callback registration, terrain placement from front-right wheel height, terrain material constants, and solver settings",
+          "keeps visualization tied to the real scene: RoboSimian model visuals, textured terrain body, skybox, camera, and lights",
+          "checks mode, body count, contact count, chassis pose/speed, max chassis speed, front-right wheel pose, min/max wheel z, terrain height, friction, Young modulus, and phase offsets",
+          "removes truncated think text, generic robot/motor wording, placeholder NL2API sketches, stale external source metadata, and broad robotics residue",
+          "preserves the validated runnable Python code hash while improving reasoning, explanation, and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000090_06_nl2code_precise",
+      "python_hashes_after": [
+        "236b5722447cffbfb0a3b661cd19529b80586ae3"
+      ],
+      "python_hashes_before": [
+        "236b5722447cffbfb0a3b661cd19529b80586ae3"
+      ]
+    },
+    {
+      "assistant_hash_after": "14bd3b22fc7d9a31ff1646b69d983d3d4b44478f",
+      "assistant_hash_before": "5e7afb3d0877679a576ee005e4813383f8b3e9af",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono RoboSimian rigid-terrain content",
+          "uses the local robotics/robosimian/robosimian_rigid.py structure: ChSystemSMC, Bullet collision, RoboSimian, RS_Driver, RS_DriverCallback, ChContactMaterial, ChCollisionShapeBox, and robot.DoStepDynamics",
+          "preserves the source robot orientation, WALK driver file, callback registration, terrain placement from front-right wheel height, terrain material constants, and solver settings",
+          "keeps visualization tied to the real scene: RoboSimian model visuals, textured terrain body, skybox, camera, and lights",
+          "checks mode, body count, contact count, chassis pose/speed, max chassis speed, front-right wheel pose, min/max wheel z, terrain height, friction, Young modulus, and phase offsets",
+          "removes truncated think text, generic robot/motor wording, placeholder NL2API sketches, stale external source metadata, and broad robotics residue",
+          "focuses the repair on no-vis diagnostics, driver callback/offsets, terrain material creation, and wheel/chassis/contact observability"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000090_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Can you make a tiny PyChrono free-mass demo that checks constant-velocity motion without any constraints or gravity?

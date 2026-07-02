@@ -1,0 +1,52 @@
+{
+  "kind": "PyChrono Irrlicht X11 capture",
+  "source_style": "Project Chrono PyChrono single_pendulum/SinglePendulum.py",
+  "title": "Chrono Agentic auto research: official single pendulum",
+  "capture_window": {
+    "width": 1024,
+    "height": 768,
+    "window_name": "Chrono Agentic auto research: official single pendulum"
+  },
+  "model": {
+    "system": "ChSystemNSC",
+    "body": "ChBody pendulum",
+    "joint": "ChLinkLockRevolute",
+    "visuals": "pivot cylinder + red rod cylinder + Chrono/PyChrono logo",
+    "gravity": [
+      0.0,
+      -9.81,
+      0.0
+    ],
+    "initial_center_of_mass": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "mass": 1.0,
+    "inertia_xx": [
+      0.2,
+      1.0,
+      1.0
+    ]
+  },
+  "duration": 1.5,
+  "step": 0.001,
+  "capture_time": 0.72,
+  "logo_file": "/home/jingquanw/miniforge3/envs/chrono/share/chrono/data/logo_chrono_alpha.png",
+  "post_capture_logo_overlay": false,
+  "state_csv": "auto_research/pendulum_suite/results/pychrono_single_pendulum_capture_state.csv",
+  "visual_gate": {
+    "path": "paper/chrono-agentic-simbench-latex/figures/auto_research_pychrono_single_pendulum.png",
+    "width": 1024,
+    "height": 768,
+    "mean_rgb": [
+      187.0705426534017,
+      192.29999287923178,
+      207.37286376953125
+    ],
+    "mean_intensity": 195.5811331007216,
+    "dynamic_range": 255,
+    "unique_sample_colors_96px": 475,
+    "passes_nonblack_gate": true
+  }
+}

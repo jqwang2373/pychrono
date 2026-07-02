@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "gates": {
+    "vehicle_travel_distance_m": 44.74664906736544,
+    "max_vehicle_speed_mps": 9.895835231023426,
+    "cargo_bodies_moved": 7,
+    "max_cargo_displacement_m": 0.30671811184337966,
+    "min_vehicle_cargo_distance_m": 0.6437818482488918,
+    "simulation_has_no_nan": true
+  },
+  "cargo_displacements": {
+    "crate_A": 0.30671525135232425,
+    "crate_B": 0.17700327735475962,
+    "crate_C": 0.2487605244054702,
+    "crate_D": 0.28855483658723735,
+    "crate_E": 0.25942546811205447,
+    "pallet_1": 0.25763524052669795,
+    "pallet_2": 0.2642309092571467
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "broad": {
+    "add_contact_mentions": 38,
+    "bullet_mentions": 24,
+    "changed_records": 7,
+    "collision_info_mentions": 52,
+    "custom_callback_mentions": 68,
+    "diagnostic_mentions": 135,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gap_mentions": 174,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 38,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "normal_point_mentions": 124,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch043.jsonl",
+    "records": 3451,
+    "register_callback_mentions": 9,
+    "self_judge_passes": 7,
+    "shape_mentions": 50,
+    "system_mentions": 30,
+    "template_residue_mentions": 0,
+    "visual_mentions": 174,
+    "visual_only_repair_mentions": 13,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0,
+    "xz_mentions": 100
+  },
+  "mix": {
+    "add_contact_mentions": 38,
+    "bullet_mentions": 24,
+    "changed_records": 7,
+    "collision_info_mentions": 52,
+    "custom_callback_mentions": 68,
+    "diagnostic_mentions": 135,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gap_mentions": 174,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 38,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "normal_point_mentions": 124,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch043.jsonl",
+    "records": 3580,
+    "register_callback_mentions": 9,
+    "self_judge_passes": 7,
+    "shape_mentions": 50,
+    "system_mentions": 30,
+    "template_residue_mentions": 0,
+    "visual_mentions": 174,
+    "visual_only_repair_mentions": 13,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0,
+    "xz_mentions": 100
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "c7952bb14b0c0cd361ae4434ceb390924e566a4a",
+      "assistant_hash_before": "baa7c7b60e528412bb2578526dfdc8780a711296",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses SMC/Bullet contact consistently and avoids generic contact-template wording",
+          "makes clear that the cylinder is visual and the callback supplies obstacle contact",
+          "derives the XZ-plane gap, normal, ball point, and obstacle point before inserting contact",
+          "fills the required ChCollisionInfo fields and calls AddContact with ball and obstacle materials",
+          "requires visible shapes for the floor, walls, ball, and obstacle marker",
+          "checks custom_hits and min_obstacle_gap in no-vis mode"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000043_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "a5c801bfcd19b23cb911f849f8482aa564994c74",
+      "assistant_hash_before": "cae32582f813ce6b3a63a0b3487c5f40659149c6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses SMC/Bullet contact consistently and avoids generic contact-template wording",
+          "makes clear that the cylinder is visual and the callback supplies obstacle contact",
+          "derives the XZ-plane gap, normal, ball point, and obstacle point before inserting contact",
+          "fills the required ChCollisionInfo fields and calls AddContact with ball and obstacle materials",
+          "requires visible shapes for the floor, walls, ball, and obstacle marker",
+          "checks custom_hits and min_obstacle_gap in no-vis mode"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000043_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "27506d269c6c81fab10657ec36878b26958825b2",
+      "assistant_hash_before": "307375e9537878cadef48d0e621c54c56ab3b18d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses SMC/Bullet contact consistently and avoids generic contact-template wording",
+          "makes clear that the cylinder is visual and the callback supplies obstacle contact",
+          "derives the XZ-plane gap, normal, ball point, and obstacle point before inserting contact",
+          "fills the required ChCollisionInfo fields and calls AddContact with ball and obstacle materials",
+          "requires visible shapes for the floor, walls, ball, and obstacle marker",
+          "checks custom_hits and min_obstacle_gap in no-vis mode",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000043_03_nl2api_weak",
+      "python_hashes_after": [
+        "35f7ac587d9c971c0137c56567209ad39fa5f5f2"
+      ],
+      "python_hashes_before": [
+        "5b6e0b980300e354d4d2fc71734972677217abf0"
+      ]
+    },
+    {
+      "assistant_hash_after": "27506d269c6c81fab10657ec36878b26958825b2",
+      "assistant_hash_before": "a25c39df04956812547139f314ee8449c03c5750",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses SMC/Bullet contact consistently and avoids generic contact-template wording",
+          "makes clear that the cylinder is visual and the callback supplies obstacle contact",
+          "derives the XZ-plane gap, normal, ball point, and obstacle point before inserting contact",
+          "fills the required ChCollisionInfo fields and calls AddContact with ball and obstacle materials",
+          "requires visible shapes for the floor, walls, ball, and obstacle marker",
+          "checks custom_hits and min_obstacle_gap in no-vis mode",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000043_04_nl2api_precise",
+      "python_hashes_after": [
+        "35f7ac587d9c971c0137c56567209ad39fa5f5f2"
+      ],
+      "python_hashes_before": [
+        "5b6e0b980300e354d4d2fc71734972677217abf0"
+      ]
+    },
+    {
+      "assistant_hash_after": "2fcfc011d7d4bcdfb1f27766b54692fa88ab35ff",
+      "assistant_hash_before": "120866d0caece52711b9a7f2e5051ffc8d65a2bb",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses SMC/Bullet contact consistently and avoids generic contact-template wording",
+          "makes clear that the cylinder is visual and the callback supplies obstacle contact",
+          "derives the XZ-plane gap, normal, ball point, and obstacle point before inserting contact",
+          "fills the required ChCollisionInfo fields and calls AddContact with ball and obstacle materials",
+          "requires visible shapes for the floor, walls, ball, and obstacle marker",
+          "checks custom_hits and min_obstacle_gap in no-vis mode",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000043_05_nl2code_weak",
+      "python_hashes_after": [
+        "da061f9811b90f09092b2ccf5bcc97258bfb9600"
+      ],
+      "python_hashes_before": [
+        "da061f9811b90f09092b2ccf5bcc97258bfb9600"
+      ]
+    },
+    {
+      "assistant_hash_after": "f3121d5bc47c01576fca0ac0bcb7009988d911ea",
+      "assistant_hash_before": "faf1347549939f49108fe81917e19466521d64f0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses SMC/Bullet contact consistently and avoids generic contact-template wording",
+          "makes clear that the cylinder is visual and the callback supplies obstacle contact",
+          "derives the XZ-plane gap, normal, ball point, and obstacle point before inserting contact",
+          "fills the required ChCollisionInfo fields and calls AddContact with ball and obstacle materials",
+          "requires visible shapes for the floor, walls, ball, and obstacle marker",
+          "checks custom_hits and min_obstacle_gap in no-vis mode",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000043_06_nl2code_precise",
+      "python_hashes_after": [
+        "fd5451c0e535dcc3bbc91cefe27c8cd00a9df072"
+      ],
+      "python_hashes_before": [
+        "fd5451c0e535dcc3bbc91cefe27c8cd00a9df072"
+      ]
+    },
+    {
+      "assistant_hash_after": "60378072ca72b90c05c7d66d58649f243d30d1d1",
+      "assistant_hash_before": "b0e301aa5e3b891fcccb6f9a04230234f5cf1a47",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses SMC/Bullet contact consistently and avoids generic contact-template wording",
+          "makes clear that the cylinder is visual and the callback supplies obstacle contact",
+          "derives the XZ-plane gap, normal, ball point, and obstacle point before inserting contact",
+          "fills the required ChCollisionInfo fields and calls AddContact with ball and obstacle materials",
+          "requires visible shapes for the floor, walls, ball, and obstacle marker",
+          "checks custom_hits and min_obstacle_gap in no-vis mode"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000043_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000043_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000043_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000043_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000043_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000043_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000043_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000043_07_repair_mixed"
+  ]
+}

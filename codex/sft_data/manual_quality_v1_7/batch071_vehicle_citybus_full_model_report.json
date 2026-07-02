@@ -1,0 +1,306 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 553,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 338,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "material_mentions": 180,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch071.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "subsystem_mentions": 184,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 143,
+    "vehicle_mentions": 212,
+    "visual_mentions": 156,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 553,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 338,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "material_mentions": 180,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch071.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "subsystem_mentions": 184,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 143,
+    "vehicle_mentions": 212,
+    "visual_mentions": 156,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "c3c68d7254778a23e1da7f5b8e0c021c1775124e",
+      "assistant_hash_before": "69cd9065697b024bc87393e5e8821f76dfe421ad",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local citybus.py APIs and structure: CityBus, SetContactMethod, SetChassisCollisionType, SetChassisFixed, SetInitPosition, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the CityBus identity explicit instead of reducing the scene to a generic vehicle body",
+          "removes unrelated structural-analysis, actuator, route-following, and generic template residue",
+          "keeps visualization tied to real CityBus components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, terrain size, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, old source paths, and the wrong FEA domain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000071_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "cf5154f4980d120cdc016660a2efaf48cd793923",
+      "assistant_hash_before": "47a47e646b0892d5ea513a4775687066bfd313cb",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local citybus.py APIs and structure: CityBus, SetContactMethod, SetChassisCollisionType, SetChassisFixed, SetInitPosition, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the CityBus identity explicit instead of reducing the scene to a generic vehicle body",
+          "removes unrelated structural-analysis, actuator, route-following, and generic template residue",
+          "keeps visualization tied to real CityBus components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, terrain size, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, old source paths, and the wrong FEA domain bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000071_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "9e6fc55e51fbbe28efaaf5b82d727a501f1ea4b8",
+      "assistant_hash_before": "37730115e4bed67cca24ea07f6a9f14a1a82321f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local citybus.py APIs and structure: CityBus, SetContactMethod, SetChassisCollisionType, SetChassisFixed, SetInitPosition, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the CityBus identity explicit instead of reducing the scene to a generic vehicle body",
+          "removes unrelated structural-analysis, actuator, route-following, and generic template residue",
+          "keeps visualization tied to real CityBus components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, terrain size, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, old source paths, and the wrong FEA domain bucket",
+          "includes a runnable PyChrono CityBus usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000071_03_nl2api_weak",
+      "python_hashes_after": [
+        "67506a30e17a69165da81484e54da2c69779551c"
+      ],
+      "python_hashes_before": [
+        "597de65ac0f5c9b5afaa150cc9937413f35195b6"
+      ]
+    },
+    {
+      "assistant_hash_after": "724a4a1351f641c1a1e50ede0741010acb080f9f",
+      "assistant_hash_before": "37730115e4bed67cca24ea07f6a9f14a1a82321f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local citybus.py APIs and structure: CityBus, SetContactMethod, SetChassisCollisionType, SetChassisFixed, SetInitPosition, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the CityBus identity explicit instead of reducing the scene to a generic vehicle body",
+          "removes unrelated structural-analysis, actuator, route-following, and generic template residue",
+          "keeps visualization tied to real CityBus components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, terrain size, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, old source paths, and the wrong FEA domain bucket",
+          "includes a runnable PyChrono CityBus usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000071_04_nl2api_precise",
+      "python_hashes_after": [
+        "67506a30e17a69165da81484e54da2c69779551c"
+      ],
+      "python_hashes_before": [
+        "597de65ac0f5c9b5afaa150cc9937413f35195b6"
+      ]
+    },
+    {
+      "assistant_hash_after": "11b81da80daa4d6d87c29a60350d18881ec225e3",
+      "assistant_hash_before": "092e57f43ec3845b88fe1d467693bfb134d160f4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local citybus.py APIs and structure: CityBus, SetContactMethod, SetChassisCollisionType, SetChassisFixed, SetInitPosition, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the CityBus identity explicit instead of reducing the scene to a generic vehicle body",
+          "removes unrelated structural-analysis, actuator, route-following, and generic template residue",
+          "keeps visualization tied to real CityBus components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, terrain size, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, old source paths, and the wrong FEA domain bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000071_05_nl2code_weak",
+      "python_hashes_after": [
+        "39ccb035ee22d571640967e3ee2d9da148da853a"
+      ],
+      "python_hashes_before": [
+        "39ccb035ee22d571640967e3ee2d9da148da853a"
+      ]
+    },
+    {
+      "assistant_hash_after": "0ad94d196ee81410aeedf79022b862495be2b7ee",
+      "assistant_hash_before": "af95e868eaa1444c1f5cd119ed4f09a5614d8cd3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local citybus.py APIs and structure: CityBus, SetContactMethod, SetChassisCollisionType, SetChassisFixed, SetInitPosition, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the CityBus identity explicit instead of reducing the scene to a generic vehicle body",
+          "removes unrelated structural-analysis, actuator, route-following, and generic template residue",
+          "keeps visualization tied to real CityBus components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, terrain size, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, old source paths, and the wrong FEA domain bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000071_06_nl2code_precise",
+      "python_hashes_after": [
+        "43171d0df2376131a68d3a2a32f30595281d2393"
+      ],
+      "python_hashes_before": [
+        "43171d0df2376131a68d3a2a32f30595281d2393"
+      ]
+    },
+    {
+      "assistant_hash_after": "3fca959aaad1f1ed78eae8e70d4c098ed8d3b770",
+      "assistant_hash_before": "f368362320087e8da8b027737adcaf9a1d88913e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local citybus.py APIs and structure: CityBus, SetContactMethod, SetChassisCollisionType, SetChassisFixed, SetInitPosition, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the CityBus identity explicit instead of reducing the scene to a generic vehicle body",
+          "removes unrelated structural-analysis, actuator, route-following, and generic template residue",
+          "keeps visualization tied to real CityBus components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, terrain size, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, old source paths, and the wrong FEA domain bucket",
+          "focuses the repair on preserving CityBus APIs, no-vis inputs, and CityBus-specific diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000071_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000071_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000071_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000071_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000071_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000071_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000071_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000071_07_repair_mixed"
+  ]
+}

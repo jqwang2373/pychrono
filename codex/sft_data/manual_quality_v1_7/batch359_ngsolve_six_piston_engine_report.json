@@ -1,0 +1,214 @@
+{
+  "batch": "batch359_ngsolve_six_piston_engine",
+  "broad": {
+    "body_mentions": 315,
+    "changed_records": 7,
+    "cms_mentions": 603,
+    "constant_mentions": 320,
+    "diagnostic_mentions": 213,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 194,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 278,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000379_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000379_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch359.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "stress_mentions": 120,
+    "support_mentions": 486,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 206,
+    "visual_mentions": 281,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ngsolve_six_piston_engine_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch358.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch358.jsonl",
+  "mix": {
+    "body_mentions": 315,
+    "changed_records": 7,
+    "cms_mentions": 603,
+    "constant_mentions": 320,
+    "diagnostic_mentions": 213,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 194,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 278,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000379_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000379_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch359.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "stress_mentions": 120,
+    "support_mentions": 486,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 206,
+    "visual_mentions": 281,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_piston_engine.py",
+          "six-piston FFRF engine replay, piston phases, TSDA coil visuals, and crank diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, crankModes, partModes, meshOrder, jointK, jointD, visibleCoils, pistonX, crankAngle, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000379_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_piston_engine.py",
+          "six-piston FFRF engine replay, piston phases, TSDA coil visuals, and crank diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, crankModes, partModes, meshOrder, jointK, jointD, visibleCoils, pistonX, crankAngle, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000379_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_piston_engine.py",
+          "six-piston FFRF engine replay, piston phases, TSDA coil visuals, and crank diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, crankModes, partModes, meshOrder, jointK, jointD, visibleCoils, pistonX, crankAngle, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000379_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "dc27199bfdb163a61530b4477cfd08c2505a0495b237d3a3111ad2920993b39f"
+      ],
+      "python_hashes_before": [
+        "83ee7614c5e8fb5a2764e012743a9350e7d9b17f7213bed434adeaeda80f6672"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_piston_engine.py",
+          "six-piston FFRF engine replay, piston phases, TSDA coil visuals, and crank diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, crankModes, partModes, meshOrder, jointK, jointD, visibleCoils, pistonX, crankAngle, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000379_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "13c452159a8dda39e2331e15f7e632f4075de2c34f0f8f146081ba51b99c01d8"
+      ],
+      "python_hashes_before": [
+        "83ee7614c5e8fb5a2764e012743a9350e7d9b17f7213bed434adeaeda80f6672"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_piston_engine.py",
+          "six-piston FFRF engine replay, piston phases, TSDA coil visuals, and crank diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, crankModes, partModes, meshOrder, jointK, jointD, visibleCoils, pistonX, crankAngle, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000379_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a77f8b854e74327e7f03b140eb6026f3281405226c2f66c853821058629c0e91"
+      ],
+      "python_hashes_before": [
+        "aa256ef252a218727fcc646cc956e210eb9b5db6d095d279c958f0510a5ad4a5"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_piston_engine.py",
+          "six-piston FFRF engine replay, piston phases, TSDA coil visuals, and crank diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, crankModes, partModes, meshOrder, jointK, jointD, visibleCoils, pistonX, crankAngle, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000379_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "18ea500299a28ec6551c6f625e3ad3fa88fc936ce548ab7242a429a44752aa24"
+      ],
+      "python_hashes_before": [
+        "07b92b2672b5d75ffec5cd52d05bafa30807f72b878e6e2fd8edc3cf0979712d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ngsolve_piston_engine.py",
+          "six-piston FFRF engine replay, piston phases, TSDA coil visuals, and crank diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nPistons, crankModes, partModes, meshOrder, jointK, jointD, visibleCoils, pistonX, crankAngle, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000379_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ngsolve_six_piston_engine_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

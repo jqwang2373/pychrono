@@ -1,0 +1,212 @@
+{
+  "batch": "batch378_kt_tip_constraint_chain",
+  "broad": {
+    "api_mentions": 253,
+    "chain_mentions": 140,
+    "changed_records": 7,
+    "constant_mentions": 500,
+    "constraint_mentions": 129,
+    "control_mentions": 246,
+    "cue_mentions": 48,
+    "diagnostic_mentions": 428,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000398_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000398_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch378.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 92,
+    "visual_mentions": 789,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/kt_tip_constraint_chain_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch377.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch377.jsonl",
+  "mix": {
+    "api_mentions": 253,
+    "chain_mentions": 140,
+    "changed_records": 7,
+    "constant_mentions": 500,
+    "constraint_mentions": 129,
+    "control_mentions": 246,
+    "cue_mentions": 48,
+    "diagnostic_mentions": 428,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000398_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000398_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch378.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 92,
+    "visual_mentions": 789,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_constraint_test.py",
+          "cart-chain tip y constraint constants, prismatic/point-plane semantics, q-sum, sensor_sum, tip_y_error, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_CHAIN_LINKS, length, P_CONTROL, D_CONTROL, joint_count, q_sum, sensor_sum, tip_y_error, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000398_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_constraint_test.py",
+          "cart-chain tip y constraint constants, prismatic/point-plane semantics, q-sum, sensor_sum, tip_y_error, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_CHAIN_LINKS, length, P_CONTROL, D_CONTROL, joint_count, q_sum, sensor_sum, tip_y_error, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000398_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_constraint_test.py",
+          "cart-chain tip y constraint constants, prismatic/point-plane semantics, q-sum, sensor_sum, tip_y_error, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_CHAIN_LINKS, length, P_CONTROL, D_CONTROL, joint_count, q_sum, sensor_sum, tip_y_error, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000398_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "6cca1586b686ea22f0bd0ba99fe334bf5c92e28eb649b5b4d02e9c9f1fa5a9fb"
+      ],
+      "python_hashes_before": [
+        "d38b0a2dbcfe84fd29e793716bcf3b7d00b226279f256c5d7dba664ce5844296"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_constraint_test.py",
+          "cart-chain tip y constraint constants, prismatic/point-plane semantics, q-sum, sensor_sum, tip_y_error, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_CHAIN_LINKS, length, P_CONTROL, D_CONTROL, joint_count, q_sum, sensor_sum, tip_y_error, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000398_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "cca791053aa497522e76fa91085336f1decb838a25e9134f7e25879e3e59dcb6"
+      ],
+      "python_hashes_before": [
+        "d38b0a2dbcfe84fd29e793716bcf3b7d00b226279f256c5d7dba664ce5844296"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_constraint_test.py",
+          "cart-chain tip y constraint constants, prismatic/point-plane semantics, q-sum, sensor_sum, tip_y_error, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_CHAIN_LINKS, length, P_CONTROL, D_CONTROL, joint_count, q_sum, sensor_sum, tip_y_error, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000398_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "85b262153a548794a8f475ba839135acde1481f826c63e0c0057b89d7d5098e1"
+      ],
+      "python_hashes_before": [
+        "d3922d753f530bae0c6219973b0cc46914814091768924d85bd6454b00242097"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_constraint_test.py",
+          "cart-chain tip y constraint constants, prismatic/point-plane semantics, q-sum, sensor_sum, tip_y_error, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_CHAIN_LINKS, length, P_CONTROL, D_CONTROL, joint_count, q_sum, sensor_sum, tip_y_error, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000398_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fe70744b3e85307898d84ed94f1d519fcdf187d8d39a024bd20004b00867eb62"
+      ],
+      "python_hashes_before": [
+        "83358bbfae04cbbffd0b81b3bae13784feef7cfbaae5279c10a1d29730d49ba5"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/kinematic_tree_constraint_test.py",
+          "cart-chain tip y constraint constants, prismatic/point-plane semantics, q-sum, sensor_sum, tip_y_error, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, N_CHAIN_LINKS, length, P_CONTROL, D_CONTROL, joint_count, q_sum, sensor_sum, tip_y_error, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000398_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/kt_tip_constraint_chain_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

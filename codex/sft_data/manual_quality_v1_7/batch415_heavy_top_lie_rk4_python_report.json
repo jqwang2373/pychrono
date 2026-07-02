@@ -1,0 +1,206 @@
+{
+  "batch": "batch415_heavy_top_lie_rk4_python",
+  "broad": {
+    "api_mentions": 177,
+    "changed_records": 7,
+    "constant_mentions": 309,
+    "cue_mentions": 182,
+    "diagnostic_mentions": 351,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "lie_mentions": 402,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000435_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000435_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch415.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 96,
+    "visual_mentions": 516,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/heavy_top_lie_rk4_python_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch414.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch414.jsonl",
+  "mix": {
+    "api_mentions": 177,
+    "changed_records": 7,
+    "constant_mentions": 309,
+    "cue_mentions": 182,
+    "diagnostic_mentions": 351,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "lie_mentions": 402,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000435_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000435_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch415.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 96,
+    "visual_mentions": 516,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_python_test.py",
+          "heavy-top constants, RK4 Lie-group-style orientation relation, pivot/top/COM markers, arrows, axes, and COM trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000435_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_python_test.py",
+          "heavy-top constants, RK4 Lie-group-style orientation relation, pivot/top/COM markers, arrows, axes, and COM trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000435_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_python_test.py",
+          "heavy-top constants, RK4 Lie-group-style orientation relation, pivot/top/COM markers, arrows, axes, and COM trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000435_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "bbaff41e8e25a6f8197d483cd8f5a744d3964a305ca969088fffd783a996e5d5"
+      ],
+      "python_hashes_before": [
+        "4ca9eb6a58aab2f43d08fd62c52edcec9a5b860112e765a5fb3a1af5459154c0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_python_test.py",
+          "heavy-top constants, RK4 Lie-group-style orientation relation, pivot/top/COM markers, arrows, axes, and COM trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000435_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "18396ba1816f984e6a13582a242546878e2db4256b74bc73a67ac3a62fc4f932"
+      ],
+      "python_hashes_before": [
+        "4ca9eb6a58aab2f43d08fd62c52edcec9a5b860112e765a5fb3a1af5459154c0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_python_test.py",
+          "heavy-top constants, RK4 Lie-group-style orientation relation, pivot/top/COM markers, arrows, axes, and COM trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000435_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "daf27dd5f6a33288b3aa9906a2f7f581673455a48ccbe2dc4c1a9a7d9fa637ee"
+      ],
+      "python_hashes_before": [
+        "2295302fa3b94e318391945cdd607a2874fefe59188bc20c9c65f07c6333cd6b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_python_test.py",
+          "heavy-top constants, RK4 Lie-group-style orientation relation, pivot/top/COM markers, arrows, axes, and COM trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000435_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8da08cce44188372986c39d08d36d88d68ae33cd8b3b504f2c3dded67e729568"
+      ],
+      "python_hashes_before": [
+        "906f355e7fdb662e2ef1e152018d414aa8846bb9a3daeb366a22b2763c92ad48"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/explicit_lie_group_integrator_python_test.py",
+          "heavy-top constants, RK4 Lie-group-style orientation relation, pivot/top/COM markers, arrows, axes, and COM trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000435_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/heavy_top_lie_rk4_python_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,216 @@
+{
+  "batch": "batch341_belt_drive_layout_comparison",
+  "broad": {
+    "belt_mentions": 403,
+    "body_mentions": 299,
+    "changed_records": 7,
+    "constant_mentions": 279,
+    "diagnostic_mentions": 284,
+    "drive_mentions": 140,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_bar_mentions": 78,
+    "layout_mentions": 667,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000341_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000341_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch341.jsonl",
+    "patch_mentions": 256,
+    "pulley_mentions": 371,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 113,
+    "visual_mentions": 217,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/belt_drives_comparison_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch340.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch340.jsonl",
+  "mix": {
+    "belt_mentions": 403,
+    "body_mentions": 299,
+    "changed_records": 7,
+    "constant_mentions": 279,
+    "diagnostic_mentions": 284,
+    "drive_mentions": 140,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_bar_mentions": 78,
+    "layout_mentions": 667,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000341_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000341_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch341.jsonl",
+    "patch_mentions": 256,
+    "pulley_mentions": 371,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 113,
+    "visual_mentions": 217,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drives_comparison.py",
+          "four-layout belt-drive comparison, same-side/crossed/radius-ratio/tensioner paths, pulley bodies, load-arm cues, moving belt patches, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "layout, pulley, belt-patch, force-bar, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000341_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drives_comparison.py",
+          "four-layout belt-drive comparison, same-side/crossed/radius-ratio/tensioner paths, pulley bodies, load-arm cues, moving belt patches, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "layout, pulley, belt-patch, force-bar, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000341_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drives_comparison.py",
+          "four-layout belt-drive comparison, same-side/crossed/radius-ratio/tensioner paths, pulley bodies, load-arm cues, moving belt patches, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "layout, pulley, belt-patch, force-bar, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000341_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7087a78309d0c2ada97f768184519fa7edf573714af4c88d8fb88e18e9907ca2"
+      ],
+      "python_hashes_before": [
+        "9716eada72186582e4062792a7f46946333e01fa713ad91d5f60cff13633af04"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drives_comparison.py",
+          "four-layout belt-drive comparison, same-side/crossed/radius-ratio/tensioner paths, pulley bodies, load-arm cues, moving belt patches, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "layout, pulley, belt-patch, force-bar, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000341_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8eae7820fd90a83e03560dc49e7c0d4934e7aec15aac580c3aa62d52b0466c6d"
+      ],
+      "python_hashes_before": [
+        "9716eada72186582e4062792a7f46946333e01fa713ad91d5f60cff13633af04"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drives_comparison.py",
+          "four-layout belt-drive comparison, same-side/crossed/radius-ratio/tensioner paths, pulley bodies, load-arm cues, moving belt patches, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "layout, pulley, belt-patch, force-bar, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000341_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0dce33efa15376907833b376c73552b0d0610b49c8f5db19ec3349f53ebd9a5f"
+      ],
+      "python_hashes_before": [
+        "d6c063e3614fa78012f2fe3e7ff94a4acdcf991ffbcba8406bec2a5174a8bcb4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drives_comparison.py",
+          "four-layout belt-drive comparison, same-side/crossed/radius-ratio/tensioner paths, pulley bodies, load-arm cues, moving belt patches, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "layout, pulley, belt-patch, force-bar, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000341_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d83e467251e6af6e733a110242a022cd4d1eacabef49854530e5522420fc09dc"
+      ],
+      "python_hashes_before": [
+        "191352f19ee4ad1a84350f457a0b211e075d3f097d17890aa3f84e809c1f6e8f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/belt_drives_comparison.py",
+          "four-layout belt-drive comparison, same-side/crossed/radius-ratio/tensioner paths, pulley bodies, load-arm cues, moving belt patches, and force bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "layout, pulley, belt-patch, force-bar, drive, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000341_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/belt_drives_comparison_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,208 @@
+{
+  "batch": "batch254_revolute_z_constant_torque_arm",
+  "broad": {
+    "analytic_mentions": 238,
+    "changed_records": 7,
+    "diagnostic_mentions": 221,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 25,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000254_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000254_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch254.jsonl",
+    "records": 3451,
+    "revolute_mentions": 129,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tip_mentions": 366,
+    "torque_mentions": 172,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 102,
+    "visual_mentions": 99,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/revolute_z_torque_arm_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch253.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch253.jsonl",
+  "mix": {
+    "analytic_mentions": 238,
+    "changed_records": 7,
+    "diagnostic_mentions": 221,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 28,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000254_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000254_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch254.jsonl",
+    "records": 3580,
+    "revolute_mentions": 129,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tip_mentions": 366,
+    "torque_mentions": 172,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 102,
+    "visual_mentions": 99,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_revolute_z.py",
+          "revolute-Z constant torque arm and analytic acceleration check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, omega, analytic-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000254_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_revolute_z.py",
+          "revolute-Z constant torque arm and analytic acceleration check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, omega, analytic-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000254_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_revolute_z.py",
+          "revolute-Z constant torque arm and analytic acceleration check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, omega, analytic-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000254_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "2fb9a403ed46d9bad0f39f13ac862e2b9d6ffa1b400a9478d1537c296f7138ff"
+      ],
+      "python_hashes_before": [
+        "585aa17a6944d2107b5368085f230209a9dd2b7d77c831d2a6ed672219948fef"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_revolute_z.py",
+          "revolute-Z constant torque arm and analytic acceleration check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, omega, analytic-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000254_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "82ddb150b9787dd8cc10dabb33761ddc5bfbf88f6f6e8f113324bf91d6d34aed"
+      ],
+      "python_hashes_before": [
+        "585aa17a6944d2107b5368085f230209a9dd2b7d77c831d2a6ed672219948fef"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_revolute_z.py",
+          "revolute-Z constant torque arm and analytic acceleration check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, omega, analytic-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000254_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "18908fce23701203e940640fb5b3858c8f3d1231723fca37af6d33d4332014b5"
+      ],
+      "python_hashes_before": [
+        "dd81571d6ccd89f9c3cc8af0797acc21600861ee9981818a8c50d936af3459a9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_revolute_z.py",
+          "revolute-Z constant torque arm and analytic acceleration check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, omega, analytic-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000254_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "661f30932bed7ac27adb541f30df8d16cf1f122f7838166c58cab07d346f8fb9"
+      ],
+      "python_hashes_before": [
+        "312f1fa03319f7d13c00ec83ac5fa6d3a0be5d113224354a7ea015b7bcfe7066"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_revolute_z.py",
+          "revolute-Z constant torque arm and analytic acceleration check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, omega, analytic-error, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000254_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/revolute_z_torque_arm_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

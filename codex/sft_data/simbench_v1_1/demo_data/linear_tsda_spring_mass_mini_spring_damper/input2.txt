@@ -1,0 +1,1 @@
+Build a zero-gravity PyChrono TSDA spring-mass demo with a 1 kg visible sphere initially at x=1.05 m, a fixed anchor at the origin, rest length 1.0 m, stiffness 100 N/m, damping 1 Ns/m, and a real `ChVisualShapeSpring` coil. Include `--no-vis --duration --step` and print x, vx, spring length, extension, link force, analytic `F=-k(x-L0)-c*v`, body count, and link count.

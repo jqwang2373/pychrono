@@ -1,0 +1,206 @@
+{
+  "batch": "batch196_adhesive_sphere_contact",
+  "broad": {
+    "adhesion_mentions": 52,
+    "changed_records": 7,
+    "contact_mentions": 160,
+    "diagnostic_mentions": 234,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gap_mentions": 290,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000196_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000196_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch196.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "target_mentions": 240,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 138,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/adhesive_sphere_contact_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch195.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch195.jsonl",
+  "mix": {
+    "adhesion_mentions": 52,
+    "changed_records": 7,
+    "contact_mentions": 160,
+    "diagnostic_mentions": 234,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gap_mentions": 290,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000196_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000196_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch196.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "target_mentions": 240,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 138,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_eapm.py",
+          "SMC material adhesion, fixed/moving spheres, driven TSDA, visual coil, and travel guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, compression, target tracking, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000196_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_eapm.py",
+          "SMC material adhesion, fixed/moving spheres, driven TSDA, visual coil, and travel guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, compression, target tracking, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000196_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_eapm.py",
+          "SMC material adhesion, fixed/moving spheres, driven TSDA, visual coil, and travel guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, compression, target tracking, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000196_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "dd42c285408bfd0596e19691a312cabeb2501d5416b2c00455999da397cec17b"
+      ],
+      "python_hashes_before": [
+        "ef206b420317c50866a09a277d2c323bc674c2b57018288f3418daddbb22835c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_eapm.py",
+          "SMC material adhesion, fixed/moving spheres, driven TSDA, visual coil, and travel guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, compression, target tracking, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000196_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9fc2f5ce29acbfcab677626c232faa9dc92fd6f7288089a8a7eb5778d8b75f61"
+      ],
+      "python_hashes_before": [
+        "ef206b420317c50866a09a277d2c323bc674c2b57018288f3418daddbb22835c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_eapm.py",
+          "SMC material adhesion, fixed/moving spheres, driven TSDA, visual coil, and travel guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, compression, target tracking, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000196_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "230ab5f48bd6d753485809be78117e6432cc53da76681293a3863ff020d9a7f6"
+      ],
+      "python_hashes_before": [
+        "5a53ede1c6a90e66803363bb3c322a2070590ebc4ecf4949a17566239315fdb5"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_eapm.py",
+          "SMC material adhesion, fixed/moving spheres, driven TSDA, visual coil, and travel guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, compression, target tracking, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000196_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "efe1ab8d77b46233277246fbd77c877a42311732e595486f318c380f39ab8d22"
+      ],
+      "python_hashes_before": [
+        "0aab152a575a689cf9ff74f90a778110d5ad312cccd7f1bc9e22b97e94eedaa6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_sphere_sphere_eapm.py",
+          "SMC material adhesion, fixed/moving spheres, driven TSDA, visual coil, and travel guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "gap, compression, target tracking, contact, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000196_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/adhesive_sphere_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

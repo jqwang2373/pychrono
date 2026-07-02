@@ -1,0 +1,297 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 433,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 303,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch073.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "suspension_mentions": 438,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 126,
+    "vehicle_mentions": 201,
+    "visual_mentions": 172,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 433,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 303,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch073.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "suspension_mentions": 438,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 126,
+    "vehicle_mentions": 201,
+    "visual_mentions": 172,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "2f777582cc69467146248c5d132a34c0ce208e1c",
+      "assistant_hash_before": "13767d63deef39aae0afa2a239f21b4e9ee77234",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local uazbus.py structure: UAZBUS, NSC contact, PAC02 tires, SetInitFwdVel, CastToChToeBarLeafspringAxle, CastToChLeafspringAxle, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the leafspring suspension and kingpin diagnostics as the main training signal",
+          "keeps visualization tied to real UAZBUS components: chassis mesh, suspension and steering primitives, wheel meshes, PAC02 tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, kingpin angles, max kingpin angle, front and rear rest lengths, contacts, max contacts, fixed inputs, contact type, tire, and terrain",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000073_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "e9a93944f70e5a461cb1c26eb009ab91eae864c1",
+      "assistant_hash_before": "013c2e246bad0691b7158a2a7f667cbaa183fd0f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local uazbus.py structure: UAZBUS, NSC contact, PAC02 tires, SetInitFwdVel, CastToChToeBarLeafspringAxle, CastToChLeafspringAxle, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the leafspring suspension and kingpin diagnostics as the main training signal",
+          "keeps visualization tied to real UAZBUS components: chassis mesh, suspension and steering primitives, wheel meshes, PAC02 tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, kingpin angles, max kingpin angle, front and rear rest lengths, contacts, max contacts, fixed inputs, contact type, tire, and terrain",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000073_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "43f14c462c465b06078999ebfd0f078a1d3466eb",
+      "assistant_hash_before": "9f48ef2cfe9389904af10d441eb55a026dfbecca",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local uazbus.py structure: UAZBUS, NSC contact, PAC02 tires, SetInitFwdVel, CastToChToeBarLeafspringAxle, CastToChLeafspringAxle, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the leafspring suspension and kingpin diagnostics as the main training signal",
+          "keeps visualization tied to real UAZBUS components: chassis mesh, suspension and steering primitives, wheel meshes, PAC02 tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, kingpin angles, max kingpin angle, front and rear rest lengths, contacts, max contacts, fixed inputs, contact type, tire, and terrain",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording",
+          "includes a runnable PyChrono UAZBUS usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000073_03_nl2api_weak",
+      "python_hashes_after": [
+        "8ccd7abc7a9d87df66131405f77e3643c6cf0d2e"
+      ],
+      "python_hashes_before": [
+        "4bfd6e26bff69177ea94f6aa3fd48b1f8d5af084"
+      ]
+    },
+    {
+      "assistant_hash_after": "ff6cbe1642d8f238ea497488b4abe69b1b584bcc",
+      "assistant_hash_before": "9f48ef2cfe9389904af10d441eb55a026dfbecca",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local uazbus.py structure: UAZBUS, NSC contact, PAC02 tires, SetInitFwdVel, CastToChToeBarLeafspringAxle, CastToChLeafspringAxle, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the leafspring suspension and kingpin diagnostics as the main training signal",
+          "keeps visualization tied to real UAZBUS components: chassis mesh, suspension and steering primitives, wheel meshes, PAC02 tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, kingpin angles, max kingpin angle, front and rear rest lengths, contacts, max contacts, fixed inputs, contact type, tire, and terrain",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording",
+          "includes a runnable PyChrono UAZBUS usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000073_04_nl2api_precise",
+      "python_hashes_after": [
+        "8ccd7abc7a9d87df66131405f77e3643c6cf0d2e"
+      ],
+      "python_hashes_before": [
+        "4bfd6e26bff69177ea94f6aa3fd48b1f8d5af084"
+      ]
+    },
+    {
+      "assistant_hash_after": "24aab036773f3859e461c5e67b60400643a092bf",
+      "assistant_hash_before": "eeec8160ab768c8c17229c116a1a2afd24e169b8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local uazbus.py structure: UAZBUS, NSC contact, PAC02 tires, SetInitFwdVel, CastToChToeBarLeafspringAxle, CastToChLeafspringAxle, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the leafspring suspension and kingpin diagnostics as the main training signal",
+          "keeps visualization tied to real UAZBUS components: chassis mesh, suspension and steering primitives, wheel meshes, PAC02 tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, kingpin angles, max kingpin angle, front and rear rest lengths, contacts, max contacts, fixed inputs, contact type, tire, and terrain",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000073_05_nl2code_weak",
+      "python_hashes_after": [
+        "855fd1524efc288307c15f1964e9c9e25ac782c4"
+      ],
+      "python_hashes_before": [
+        "855fd1524efc288307c15f1964e9c9e25ac782c4"
+      ]
+    },
+    {
+      "assistant_hash_after": "fcae59f3c153cd4757b8b71f3f892e96b51c83aa",
+      "assistant_hash_before": "3f8a522a817118d18e188f58205448313cc2d4c2",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local uazbus.py structure: UAZBUS, NSC contact, PAC02 tires, SetInitFwdVel, CastToChToeBarLeafspringAxle, CastToChLeafspringAxle, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the leafspring suspension and kingpin diagnostics as the main training signal",
+          "keeps visualization tied to real UAZBUS components: chassis mesh, suspension and steering primitives, wheel meshes, PAC02 tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, kingpin angles, max kingpin angle, front and rear rest lengths, contacts, max contacts, fixed inputs, contact type, tire, and terrain",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000073_06_nl2code_precise",
+      "python_hashes_after": [
+        "6410d5bd2042d3cf6fcb167d20c9202935633013"
+      ],
+      "python_hashes_before": [
+        "6410d5bd2042d3cf6fcb167d20c9202935633013"
+      ]
+    },
+    {
+      "assistant_hash_after": "52a68a7823fb1d0464f5e1e86ee8b2fc2e4d0999",
+      "assistant_hash_before": "5801c3491ca4a74eae0a256738139c1b03927a7e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono vehicle simulation content",
+          "uses the local uazbus.py structure: UAZBUS, NSC contact, PAC02 tires, SetInitFwdVel, CastToChToeBarLeafspringAxle, CastToChLeafspringAxle, RigidTerrain, ChContactMaterialNSC, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the leafspring suspension and kingpin diagnostics as the main training signal",
+          "keeps visualization tied to real UAZBUS components: chassis mesh, suspension and steering primitives, wheel meshes, PAC02 tire meshes, terrain patch, attached viewer, lights, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, kingpin angles, max kingpin angle, front and rear rest lengths, contacts, max contacts, fixed inputs, contact type, tire, and terrain",
+          "removes placeholder API sketches, old provenance, generic model wording, stale domain labeling, and incomplete diagnostic wording",
+          "focuses the repair on preserving the suspension casts, kingpin checks, rest-length diagnostics, and no-vis path"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000073_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000073_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000073_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000073_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000073_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000073_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000073_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000073_07_repair_mixed"
+  ]
+}

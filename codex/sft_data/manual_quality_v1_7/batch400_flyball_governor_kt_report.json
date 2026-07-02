@@ -1,0 +1,206 @@
+{
+  "batch": "batch400_flyball_governor_kt",
+  "broad": {
+    "api_mentions": 253,
+    "changed_records": 7,
+    "constant_mentions": 458,
+    "cue_mentions": 49,
+    "diagnostic_mentions": 583,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "governor_mentions": 516,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000420_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000420_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch400.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 702,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/flyball_governor_kt_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch399.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch399.jsonl",
+  "mix": {
+    "api_mentions": 253,
+    "changed_records": 7,
+    "constant_mentions": 458,
+    "cue_mentions": 49,
+    "diagnostic_mentions": 583,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "governor_mentions": 516,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000420_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000420_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch400.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 702,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor_kt.py",
+          "kinematic-tree flyball governor constants, rotating base speed, sleeve position, shaft spin, spring length, ball radius, TSDA spring parameters, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, omega0_z, slider_z, shaft_wz, spring_lengths, ball_r, spring_k, spring_c, coil_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000420_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor_kt.py",
+          "kinematic-tree flyball governor constants, rotating base speed, sleeve position, shaft spin, spring length, ball radius, TSDA spring parameters, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, omega0_z, slider_z, shaft_wz, spring_lengths, ball_r, spring_k, spring_c, coil_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000420_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor_kt.py",
+          "kinematic-tree flyball governor constants, rotating base speed, sleeve position, shaft spin, spring length, ball radius, TSDA spring parameters, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, omega0_z, slider_z, shaft_wz, spring_lengths, ball_r, spring_k, spring_c, coil_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000420_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "4d49d63d376d11469d73a7c7cc5cacb0740b1708fcf3a11fc19a42e2fed0bd8a"
+      ],
+      "python_hashes_before": [
+        "b036232b587082f1bc0b84aa058b18e46eaddd8c1bd4d186ddfe0af875ca2266"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor_kt.py",
+          "kinematic-tree flyball governor constants, rotating base speed, sleeve position, shaft spin, spring length, ball radius, TSDA spring parameters, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, omega0_z, slider_z, shaft_wz, spring_lengths, ball_r, spring_k, spring_c, coil_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000420_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1661d4e3631a2d76de675e9c78b1df4469ea49a7f414af327d57ae6ef6ea7274"
+      ],
+      "python_hashes_before": [
+        "b036232b587082f1bc0b84aa058b18e46eaddd8c1bd4d186ddfe0af875ca2266"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor_kt.py",
+          "kinematic-tree flyball governor constants, rotating base speed, sleeve position, shaft spin, spring length, ball radius, TSDA spring parameters, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, omega0_z, slider_z, shaft_wz, spring_lengths, ball_r, spring_k, spring_c, coil_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000420_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "efbd2300736f6e95f3b295645015037fd344c820a76511f8b69ea0af1391b07c"
+      ],
+      "python_hashes_before": [
+        "07a5fd8ef6b9edecb899790ef4e98e8b58c86d72ee30e2cd085dea65c7bf6628"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor_kt.py",
+          "kinematic-tree flyball governor constants, rotating base speed, sleeve position, shaft spin, spring length, ball radius, TSDA spring parameters, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, omega0_z, slider_z, shaft_wz, spring_lengths, ball_r, spring_k, spring_c, coil_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000420_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6cc8c670d396891311a846c496c90ec6d5f6b43d0ba6f5bfb57b35c086aed777"
+      ],
+      "python_hashes_before": [
+        "781b1c879309b6e2e07ef8e066fdf4b3659af01fb04b369b17ecb31c42e30605"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stiff_flyball_governor_kt.py",
+          "kinematic-tree flyball governor constants, rotating base speed, sleeve position, shaft spin, spring length, ball radius, TSDA spring parameters, and coil visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, omega0_z, slider_z, shaft_wz, spring_lengths, ball_r, spring_k, spring_c, coil_count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000420_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/flyball_governor_kt_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

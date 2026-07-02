@@ -1,0 +1,299 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 388,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "input_mentions": 407,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "material_mentions": 164,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch069.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "subsystem_mentions": 268,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 123,
+    "vehicle_mentions": 300,
+    "visual_mentions": 163,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 388,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "input_mentions": 407,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "material_mentions": 164,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch069.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "subsystem_mentions": 268,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 123,
+    "vehicle_mentions": 300,
+    "visual_mentions": 163,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "ef84718dccc2ca5b2b87a15b7f4d92cf5d0b5bb4",
+      "assistant_hash_before": "647ebecf565bbf27bd86ac402eb71edd7ec26317",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv.py APIs and structure: HMMWV_Full, SetContactMethod, SetChassisCollisionType, SetInitPosition, SetEngineType, SetTransmissionType, SetDriveType, SetSteeringType, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the full subsystem choices explicit instead of reducing the HMMWV to a generic vehicle body",
+          "keeps visualization tied to real HMMWV components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, drive, engine, transmission, steering type, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated link/motor wording, generic path-following language, old source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000069_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "7ca1920ce5f615b5a796c16ead3768449c23aaed",
+      "assistant_hash_before": "68538f283b9c46e851c927c07cee19ae92fccc51",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv.py APIs and structure: HMMWV_Full, SetContactMethod, SetChassisCollisionType, SetInitPosition, SetEngineType, SetTransmissionType, SetDriveType, SetSteeringType, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the full subsystem choices explicit instead of reducing the HMMWV to a generic vehicle body",
+          "keeps visualization tied to real HMMWV components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, drive, engine, transmission, steering type, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated link/motor wording, generic path-following language, old source paths, and the generic vehicle bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000069_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "0aa461376a706811fbb61ca2c308dbaa1134529f",
+      "assistant_hash_before": "33d25a43c6f032682252a1d695da5d5b1cb4ae0e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv.py APIs and structure: HMMWV_Full, SetContactMethod, SetChassisCollisionType, SetInitPosition, SetEngineType, SetTransmissionType, SetDriveType, SetSteeringType, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the full subsystem choices explicit instead of reducing the HMMWV to a generic vehicle body",
+          "keeps visualization tied to real HMMWV components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, drive, engine, transmission, steering type, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated link/motor wording, generic path-following language, old source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono HMMWV_Full usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000069_03_nl2api_weak",
+      "python_hashes_after": [
+        "eb9369abc2b1a31436ffaf06b44caa3b7363a508"
+      ],
+      "python_hashes_before": [
+        "5629485a89aebe448f7279bfd2f1fa18ba0f1449"
+      ]
+    },
+    {
+      "assistant_hash_after": "30eb706699e4e22a3bdbe354d0ae7a9e0996fd34",
+      "assistant_hash_before": "33d25a43c6f032682252a1d695da5d5b1cb4ae0e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv.py APIs and structure: HMMWV_Full, SetContactMethod, SetChassisCollisionType, SetInitPosition, SetEngineType, SetTransmissionType, SetDriveType, SetSteeringType, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the full subsystem choices explicit instead of reducing the HMMWV to a generic vehicle body",
+          "keeps visualization tied to real HMMWV components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, drive, engine, transmission, steering type, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated link/motor wording, generic path-following language, old source paths, and the generic vehicle bucket",
+          "includes a runnable PyChrono HMMWV_Full usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000069_04_nl2api_precise",
+      "python_hashes_after": [
+        "eb9369abc2b1a31436ffaf06b44caa3b7363a508"
+      ],
+      "python_hashes_before": [
+        "5629485a89aebe448f7279bfd2f1fa18ba0f1449"
+      ]
+    },
+    {
+      "assistant_hash_after": "7a4a8de54e78e8fa35a99cb2b36c1f3ba0bc0e29",
+      "assistant_hash_before": "b789cf57f130552e3eeb2d450c86cf0d2bfc8e1d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv.py APIs and structure: HMMWV_Full, SetContactMethod, SetChassisCollisionType, SetInitPosition, SetEngineType, SetTransmissionType, SetDriveType, SetSteeringType, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the full subsystem choices explicit instead of reducing the HMMWV to a generic vehicle body",
+          "keeps visualization tied to real HMMWV components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, drive, engine, transmission, steering type, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated link/motor wording, generic path-following language, old source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000069_05_nl2code_weak",
+      "python_hashes_after": [
+        "cb6481fe2aa3214165568122a7a40ce230e7e2a4"
+      ],
+      "python_hashes_before": [
+        "cb6481fe2aa3214165568122a7a40ce230e7e2a4"
+      ]
+    },
+    {
+      "assistant_hash_after": "4ec39d73d2d08590dda504d5b575bf95335c583a",
+      "assistant_hash_before": "53d2527621349ab2c3bc78250184b8943efa4329",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv.py APIs and structure: HMMWV_Full, SetContactMethod, SetChassisCollisionType, SetInitPosition, SetEngineType, SetTransmissionType, SetDriveType, SetSteeringType, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the full subsystem choices explicit instead of reducing the HMMWV to a generic vehicle body",
+          "keeps visualization tied to real HMMWV components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, drive, engine, transmission, steering type, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated link/motor wording, generic path-following language, old source paths, and the generic vehicle bucket",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000069_06_nl2code_precise",
+      "python_hashes_after": [
+        "45a4238f6e93e1fe3182b2b5ab8f5ba6aa200206"
+      ],
+      "python_hashes_before": [
+        "45a4238f6e93e1fe3182b2b5ab8f5ba6aa200206"
+      ]
+    },
+    {
+      "assistant_hash_after": "ef93d43ce575263caabee7c568dd332f65f432e3",
+      "assistant_hash_before": "d94e10378381a80b06dc463c1225ab32cbc7aa67",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local hmmwv.py APIs and structure: HMMWV_Full, SetContactMethod, SetChassisCollisionType, SetInitPosition, SetEngineType, SetTransmissionType, SetDriveType, SetSteeringType, SetTireType, SetTireStepSize, RigidTerrain, DriverInputs, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps the full subsystem choices explicit instead of reducing the HMMWV to a generic vehicle body",
+          "keeps visualization tied to real HMMWV components: chassis mesh, suspension and steering primitives, wheel meshes, TMEASY tire meshes, chase camera, and terrain patch",
+          "checks pose, speed, max speed, min z, contacts, max contacts, driver inputs, contact, drive, engine, transmission, steering type, tire, and tire step",
+          "removes placeholder API-sketch objects, truncation residue, plus-count residue, unrelated link/motor wording, generic path-following language, old source paths, and the generic vehicle bucket",
+          "focuses the repair on proving configured subsystems and no-vis diagnostics instead of only opening Irrlicht"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000069_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000069_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000069_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000069_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000069_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000069_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000069_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000069_07_repair_mixed"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "action_counts": {
+    "add_explicit_coil_spring_reasoning": 10,
+    "add_nl2api_pychrono_usage_sketch": 986,
+    "compress_long_think": 151
+  },
+  "after_issue_counts": {},
+  "assistant_turns": 3451,
+  "avg_think_chars": 1306.0,
+  "before_issue_counts": {
+    "nl2api_missing_usage_sketch": 986,
+    "spring_visual_not_explicit": 10,
+    "think_long": 151
+  },
+  "changed_records": 1094,
+  "codex_needs_revision": 0,
+  "codex_pass": 3451,
+  "families": {
+    "api2nl": 986,
+    "nl2api": 986,
+    "nl2code": 986,
+    "repair": 493
+  },
+  "output": "codex/sft_data/reasoning_upgrade_v1_6/pychrono_sft_final_quality_reasoning_v1_6.jsonl",
+  "python_blocks": 1972,
+  "records": 3451,
+  "sources": {
+    "broad": 3451
+  },
+  "think_blocks": 3451,
+  "unique_python_blocks": 1479,
+  "unique_think_blocks": 2976
+}

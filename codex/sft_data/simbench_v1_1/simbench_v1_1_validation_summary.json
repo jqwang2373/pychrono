@@ -1,0 +1,12 @@
+{
+  "conversation_files": 43,
+  "expected_turns": 129,
+  "export": "codex/sft_data/simbench_v1_1",
+  "failed": 0,
+  "issues": [],
+  "output_compile_ok": 129,
+  "run_attempted": 129,
+  "run_ok": 129,
+  "scenarios": 43,
+  "truth_compile_ok": 129
+}

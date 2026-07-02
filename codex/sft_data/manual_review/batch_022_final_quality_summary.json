@@ -1,0 +1,52 @@
+{
+  "bad_source_counts": {},
+  "code_records": 40,
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "expected_sources": 20,
+  "families": {
+    "api2nl": 40,
+    "nl2api": 40,
+    "nl2code": 40,
+    "repair": 20
+  },
+  "input_records": 140,
+  "missing_no_vis_in_code_records": [],
+  "missing_think": 0,
+  "output_records": 140,
+  "provenance_hits": 0,
+  "source_counts": {
+    "pychrono_demos/ports/joint_args_test.py": 7,
+    "pychrono_demos/ports/main_system_extensions_tests.py": 7,
+    "pychrono_demos/ports/multi_mbs_test.py": 7,
+    "pychrono_demos/ports/openai_gym_nlink_continuous.py": 7,
+    "pychrono_demos/ports/openai_gym_triple_pendulum.py": 7,
+    "pychrono_demos/ports/reinforcement_learning_robot.py": 7,
+    "pychrono_demos/ports/rigid_body_as_user_function_test.py": 7,
+    "pychrono_demos/ports/rigid_body_tutorial_3_markers.py": 7,
+    "pychrono_demos/ports/ros_mass_point.py": 7,
+    "pychrono_demos/ports/ros_mobile_manipulator.py": 7,
+    "pychrono_demos/ports/ros_turtle.py": 7,
+    "pychrono_demos/ports/sensor_user_function_test.py": 7,
+    "pychrono_demos/ports/serial_robot_flexible.py": 7,
+    "pychrono_demos/ports/simple_4link_pendulum_bing.py": 7,
+    "pychrono_demos/ports/simulator_coupling_two_mbs.py": 7,
+    "pychrono_demos/ports/solver_explicit_ode1_ode2_test.py": 7,
+    "pychrono_demos/ports/solver_functions_test_eigenvalues.py": 7,
+    "pychrono_demos/ports/spot_reinforcement_learning.py": 7,
+    "pychrono_demos/ports/test_gym_cartpole.py": 7,
+    "pychrono_demos/ports/test_gym_double_pendulum.py": 7
+  },
+  "sources": 20,
+  "strengths": {
+    "mixed": 20,
+    "precise": 60,
+    "weak": 60
+  },
+  "unique_assistants": 140,
+  "unique_code_blocks": 40,
+  "unique_think_blocks": 140,
+  "unique_user_prompts": 140
+}

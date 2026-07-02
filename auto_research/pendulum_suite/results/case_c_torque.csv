@@ -1,0 +1,2 @@
+pulse_duration,min_torque,predicate,below_max_theta,above_max_theta,above_max_y,max_length_error,energy_drift
+0.35,18.738555908203125,max_theta >= pi + 0.02,3.13313581813183,9.428552856585618,1.0000000000501288,1.961957555018934e-05,19.62004805400529

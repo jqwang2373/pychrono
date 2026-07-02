@@ -1,0 +1,206 @@
+{
+  "batch": "batch276_manual_explicit_cable_replay",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 157,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "load_mentions": 165,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "matrix_mentions": 314,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000276_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000276_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch276.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "state_mentions": 430,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 145,
+    "visual_mentions": 357,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/manual_explicit_cable_replay_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch275.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch275.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 157,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "load_mentions": 165,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "matrix_mentions": 314,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000276_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000276_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch276.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "state_mentions": 430,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 145,
+    "visual_mentions": 357,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/manual_explicit_integrator.py",
+          "manual mass/stiffness assembly, explicit Euler replay, mode-6 eigen check, tip load, and regression reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, eigen, replay-scale, regression, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000276_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/manual_explicit_integrator.py",
+          "manual mass/stiffness assembly, explicit Euler replay, mode-6 eigen check, tip load, and regression reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, eigen, replay-scale, regression, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000276_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/manual_explicit_integrator.py",
+          "manual mass/stiffness assembly, explicit Euler replay, mode-6 eigen check, tip load, and regression reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, eigen, replay-scale, regression, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000276_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8c09ce07b24f1709edf896746d397bf16928465c6b113ac85024b44efa5f046c"
+      ],
+      "python_hashes_before": [
+        "1c7712b4ac705600fd334c86d6cc228372eb3834c1fe856a841f21dd016105a3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/manual_explicit_integrator.py",
+          "manual mass/stiffness assembly, explicit Euler replay, mode-6 eigen check, tip load, and regression reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, eigen, replay-scale, regression, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000276_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "f4bb0cf5b908bb9ca9f3fd1896d148647d48c0703f24974fa947c01ee08b6521"
+      ],
+      "python_hashes_before": [
+        "1c7712b4ac705600fd334c86d6cc228372eb3834c1fe856a841f21dd016105a3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/manual_explicit_integrator.py",
+          "manual mass/stiffness assembly, explicit Euler replay, mode-6 eigen check, tip load, and regression reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, eigen, replay-scale, regression, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000276_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e8422ec53ce680a2c2b82b3c43cf4937d43ad8416b1c40cfd84ed2f666787af8"
+      ],
+      "python_hashes_before": [
+        "27cf6fd06cfdfb23c354aa8857e09d9575251ccf56d678866fae5d82237a5082"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/manual_explicit_integrator.py",
+          "manual mass/stiffness assembly, explicit Euler replay, mode-6 eigen check, tip load, and regression reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, eigen, replay-scale, regression, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000276_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9ef08d55f19163d18c9db07c18e049ca0d83f7f320004cb1c020df60aa08a92e"
+      ],
+      "python_hashes_before": [
+        "b1369c69538b398a54b785f8d6f2cebd774ec1311e164d2f5df54dbef9a63659"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/manual_explicit_integrator.py",
+          "manual mass/stiffness assembly, explicit Euler replay, mode-6 eigen check, tip load, and regression reference preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip, eigen, replay-scale, regression, material, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000276_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/manual_explicit_cable_replay_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

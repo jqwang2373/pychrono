@@ -1,0 +1,345 @@
+# Manual fix pass 8 - stale metadata path wording
+
+- Target: `pychrono_reasoning_training_mix_v1_7_batch493_singleturn_simbench34.jsonl`
+- Backup: `created pychrono_reasoning_training_mix_v1_7_batch493_singleturn_simbench34.before_pass8.jsonl`
+- Purpose: remove old `pychrono_demos` path wording from final JSONL metadata history notes. These were not in user/system/assistant messages, but they were unnecessary stale provenance text in training metadata.
+- Scope: metadata strings only; no messages or runnable code changed.
+
+## Summary
+
+- Changed records: 322
+- Replacements: 476 occurrences of `pychrono_demos` -> `stale demo source`
+
+## Field Counts
+
+- `metadata.manual_quality_v1_7.codex_self_judge.checks.5`: 154
+- `metadata.manual_quality_v1_7.issues_found.0`: 98
+- `metadata.manual_quality_v1_7.issues_found.1`: 91
+- `metadata.manual_quality_v1_7.issues_found.2`: 63
+- `metadata.manual_quality_v1_7.issues_found.3`: 56
+- `metadata.manual_quality_v1_7.issues_found.4`: 14
+
+## Line-Level Ledger
+
+- line 162: `pychrono_manual_gold_v2_000024_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.4`
+- line 163: `pychrono_manual_gold_v2_000024_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.4`
+- line 164: `pychrono_manual_gold_v2_000024_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.4`
+- line 165: `pychrono_manual_gold_v2_000024_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.4`
+- line 166: `pychrono_manual_gold_v2_000024_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.4`
+- line 167: `pychrono_manual_gold_v2_000024_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.4`
+- line 168: `pychrono_manual_gold_v2_000024_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.4`
+- line 561: `pychrono_manual_gold_v2_000081_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 562: `pychrono_manual_gold_v2_000081_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 563: `pychrono_manual_gold_v2_000081_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 564: `pychrono_manual_gold_v2_000081_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 565: `pychrono_manual_gold_v2_000081_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 566: `pychrono_manual_gold_v2_000081_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 567: `pychrono_manual_gold_v2_000081_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 568: `pychrono_manual_gold_v2_000082_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 569: `pychrono_manual_gold_v2_000082_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 570: `pychrono_manual_gold_v2_000082_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 571: `pychrono_manual_gold_v2_000082_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 572: `pychrono_manual_gold_v2_000082_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 573: `pychrono_manual_gold_v2_000082_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 574: `pychrono_manual_gold_v2_000082_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 575: `pychrono_manual_gold_v2_000083_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 576: `pychrono_manual_gold_v2_000083_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 577: `pychrono_manual_gold_v2_000083_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 578: `pychrono_manual_gold_v2_000083_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 579: `pychrono_manual_gold_v2_000083_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 580: `pychrono_manual_gold_v2_000083_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 581: `pychrono_manual_gold_v2_000083_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 582: `pychrono_manual_gold_v2_000084_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 583: `pychrono_manual_gold_v2_000084_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 584: `pychrono_manual_gold_v2_000084_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 585: `pychrono_manual_gold_v2_000084_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 586: `pychrono_manual_gold_v2_000084_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 587: `pychrono_manual_gold_v2_000084_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 588: `pychrono_manual_gold_v2_000084_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 589: `pychrono_manual_gold_v2_000085_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 590: `pychrono_manual_gold_v2_000085_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 591: `pychrono_manual_gold_v2_000085_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 592: `pychrono_manual_gold_v2_000085_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 593: `pychrono_manual_gold_v2_000085_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 594: `pychrono_manual_gold_v2_000085_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 595: `pychrono_manual_gold_v2_000085_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 596: `pychrono_manual_gold_v2_000086_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.4`
+- line 597: `pychrono_manual_gold_v2_000086_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.4`
+- line 598: `pychrono_manual_gold_v2_000086_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.4`
+- line 599: `pychrono_manual_gold_v2_000086_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.4`
+- line 600: `pychrono_manual_gold_v2_000086_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.4`
+- line 601: `pychrono_manual_gold_v2_000086_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.4`
+- line 602: `pychrono_manual_gold_v2_000086_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.4`
+- line 603: `pychrono_manual_gold_v2_000087_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.3`
+- line 604: `pychrono_manual_gold_v2_000087_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.3`
+- line 605: `pychrono_manual_gold_v2_000087_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.3`
+- line 606: `pychrono_manual_gold_v2_000087_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.3`
+- line 607: `pychrono_manual_gold_v2_000087_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.3`
+- line 608: `pychrono_manual_gold_v2_000087_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.3`
+- line 609: `pychrono_manual_gold_v2_000087_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.3`
+- line 624: `pychrono_manual_gold_v2_000090_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 625: `pychrono_manual_gold_v2_000090_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 626: `pychrono_manual_gold_v2_000090_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 627: `pychrono_manual_gold_v2_000090_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 628: `pychrono_manual_gold_v2_000090_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 629: `pychrono_manual_gold_v2_000090_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 630: `pychrono_manual_gold_v2_000090_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 638: `pychrono_manual_gold_v2_000092_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 639: `pychrono_manual_gold_v2_000092_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 640: `pychrono_manual_gold_v2_000092_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 641: `pychrono_manual_gold_v2_000092_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 642: `pychrono_manual_gold_v2_000092_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 643: `pychrono_manual_gold_v2_000092_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 644: `pychrono_manual_gold_v2_000092_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.3`
+- line 645: `pychrono_manual_gold_v2_000093_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 646: `pychrono_manual_gold_v2_000093_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 647: `pychrono_manual_gold_v2_000093_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 648: `pychrono_manual_gold_v2_000093_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 649: `pychrono_manual_gold_v2_000093_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 650: `pychrono_manual_gold_v2_000093_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 651: `pychrono_manual_gold_v2_000093_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 652: `pychrono_manual_gold_v2_000094_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 653: `pychrono_manual_gold_v2_000094_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 654: `pychrono_manual_gold_v2_000094_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 655: `pychrono_manual_gold_v2_000094_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 656: `pychrono_manual_gold_v2_000094_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 657: `pychrono_manual_gold_v2_000094_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 658: `pychrono_manual_gold_v2_000094_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 659: `pychrono_manual_gold_v2_000095_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 660: `pychrono_manual_gold_v2_000095_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 661: `pychrono_manual_gold_v2_000095_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 662: `pychrono_manual_gold_v2_000095_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 663: `pychrono_manual_gold_v2_000095_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 664: `pychrono_manual_gold_v2_000095_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 665: `pychrono_manual_gold_v2_000095_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 666: `pychrono_manual_gold_v2_000096_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 667: `pychrono_manual_gold_v2_000096_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 668: `pychrono_manual_gold_v2_000096_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 669: `pychrono_manual_gold_v2_000096_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 670: `pychrono_manual_gold_v2_000096_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 671: `pychrono_manual_gold_v2_000096_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 672: `pychrono_manual_gold_v2_000096_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 673: `pychrono_manual_gold_v2_000097_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 674: `pychrono_manual_gold_v2_000097_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 675: `pychrono_manual_gold_v2_000097_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 676: `pychrono_manual_gold_v2_000097_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 677: `pychrono_manual_gold_v2_000097_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 678: `pychrono_manual_gold_v2_000097_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 679: `pychrono_manual_gold_v2_000097_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 680: `pychrono_manual_gold_v2_000098_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 681: `pychrono_manual_gold_v2_000098_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 682: `pychrono_manual_gold_v2_000098_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 683: `pychrono_manual_gold_v2_000098_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 684: `pychrono_manual_gold_v2_000098_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 685: `pychrono_manual_gold_v2_000098_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 686: `pychrono_manual_gold_v2_000098_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 687: `pychrono_manual_gold_v2_000099_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 688: `pychrono_manual_gold_v2_000099_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 689: `pychrono_manual_gold_v2_000099_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 690: `pychrono_manual_gold_v2_000099_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 691: `pychrono_manual_gold_v2_000099_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 692: `pychrono_manual_gold_v2_000099_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 693: `pychrono_manual_gold_v2_000099_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 694: `pychrono_manual_gold_v2_000100_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 695: `pychrono_manual_gold_v2_000100_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 696: `pychrono_manual_gold_v2_000100_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 697: `pychrono_manual_gold_v2_000100_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 698: `pychrono_manual_gold_v2_000100_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 699: `pychrono_manual_gold_v2_000100_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 700: `pychrono_manual_gold_v2_000100_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 701: `pychrono_manual_gold_v2_000101_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 702: `pychrono_manual_gold_v2_000101_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 703: `pychrono_manual_gold_v2_000101_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 704: `pychrono_manual_gold_v2_000101_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 705: `pychrono_manual_gold_v2_000101_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 706: `pychrono_manual_gold_v2_000101_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 707: `pychrono_manual_gold_v2_000101_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.2`
+- line 785: `pychrono_manual_gold_v2_000113_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 786: `pychrono_manual_gold_v2_000113_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 787: `pychrono_manual_gold_v2_000113_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 788: `pychrono_manual_gold_v2_000113_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 789: `pychrono_manual_gold_v2_000113_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 790: `pychrono_manual_gold_v2_000113_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 791: `pychrono_manual_gold_v2_000113_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 792: `pychrono_manual_gold_v2_000114_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 793: `pychrono_manual_gold_v2_000114_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 794: `pychrono_manual_gold_v2_000114_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 795: `pychrono_manual_gold_v2_000114_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 796: `pychrono_manual_gold_v2_000114_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 797: `pychrono_manual_gold_v2_000114_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 798: `pychrono_manual_gold_v2_000114_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 799: `pychrono_manual_gold_v2_000115_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 800: `pychrono_manual_gold_v2_000115_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 801: `pychrono_manual_gold_v2_000115_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 802: `pychrono_manual_gold_v2_000115_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 803: `pychrono_manual_gold_v2_000115_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 804: `pychrono_manual_gold_v2_000115_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 805: `pychrono_manual_gold_v2_000115_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 806: `pychrono_manual_gold_v2_000116_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 807: `pychrono_manual_gold_v2_000116_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 808: `pychrono_manual_gold_v2_000116_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 809: `pychrono_manual_gold_v2_000116_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 810: `pychrono_manual_gold_v2_000116_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 811: `pychrono_manual_gold_v2_000116_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 812: `pychrono_manual_gold_v2_000116_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 813: `pychrono_manual_gold_v2_000117_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 814: `pychrono_manual_gold_v2_000117_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 815: `pychrono_manual_gold_v2_000117_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 816: `pychrono_manual_gold_v2_000117_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 817: `pychrono_manual_gold_v2_000117_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 818: `pychrono_manual_gold_v2_000117_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 819: `pychrono_manual_gold_v2_000117_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 820: `pychrono_manual_gold_v2_000118_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 821: `pychrono_manual_gold_v2_000118_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 822: `pychrono_manual_gold_v2_000118_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 823: `pychrono_manual_gold_v2_000118_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 824: `pychrono_manual_gold_v2_000118_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 825: `pychrono_manual_gold_v2_000118_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 826: `pychrono_manual_gold_v2_000118_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 827: `pychrono_manual_gold_v2_000119_01_api2nl_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 828: `pychrono_manual_gold_v2_000119_02_api2nl_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 829: `pychrono_manual_gold_v2_000119_03_nl2api_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 830: `pychrono_manual_gold_v2_000119_04_nl2api_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 831: `pychrono_manual_gold_v2_000119_05_nl2code_weak` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 832: `pychrono_manual_gold_v2_000119_06_nl2code_precise` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 833: `pychrono_manual_gold_v2_000119_07_repair_mixed` -> `metadata.manual_quality_v1_7.issues_found.1`
+- line 834: `pychrono_manual_gold_v2_000120_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 835: `pychrono_manual_gold_v2_000120_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 836: `pychrono_manual_gold_v2_000120_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 837: `pychrono_manual_gold_v2_000120_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 838: `pychrono_manual_gold_v2_000120_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 839: `pychrono_manual_gold_v2_000120_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 840: `pychrono_manual_gold_v2_000120_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 841: `pychrono_manual_gold_v2_000121_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 842: `pychrono_manual_gold_v2_000121_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 843: `pychrono_manual_gold_v2_000121_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 844: `pychrono_manual_gold_v2_000121_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 845: `pychrono_manual_gold_v2_000121_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 846: `pychrono_manual_gold_v2_000121_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 847: `pychrono_manual_gold_v2_000121_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 848: `pychrono_manual_gold_v2_000122_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 849: `pychrono_manual_gold_v2_000122_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 850: `pychrono_manual_gold_v2_000122_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 851: `pychrono_manual_gold_v2_000122_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 852: `pychrono_manual_gold_v2_000122_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 853: `pychrono_manual_gold_v2_000122_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 854: `pychrono_manual_gold_v2_000122_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 855: `pychrono_manual_gold_v2_000123_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 856: `pychrono_manual_gold_v2_000123_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 857: `pychrono_manual_gold_v2_000123_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 858: `pychrono_manual_gold_v2_000123_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 859: `pychrono_manual_gold_v2_000123_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 860: `pychrono_manual_gold_v2_000123_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 861: `pychrono_manual_gold_v2_000123_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 862: `pychrono_manual_gold_v2_000124_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 863: `pychrono_manual_gold_v2_000124_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 864: `pychrono_manual_gold_v2_000124_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 865: `pychrono_manual_gold_v2_000124_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 866: `pychrono_manual_gold_v2_000124_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 867: `pychrono_manual_gold_v2_000124_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 868: `pychrono_manual_gold_v2_000124_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 869: `pychrono_manual_gold_v2_000125_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 870: `pychrono_manual_gold_v2_000125_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 871: `pychrono_manual_gold_v2_000125_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 872: `pychrono_manual_gold_v2_000125_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 873: `pychrono_manual_gold_v2_000125_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 874: `pychrono_manual_gold_v2_000125_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 875: `pychrono_manual_gold_v2_000125_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.1`
+- line 876: `pychrono_manual_gold_v2_000126_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 877: `pychrono_manual_gold_v2_000126_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 878: `pychrono_manual_gold_v2_000126_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 879: `pychrono_manual_gold_v2_000126_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 880: `pychrono_manual_gold_v2_000126_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 881: `pychrono_manual_gold_v2_000126_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 882: `pychrono_manual_gold_v2_000126_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 883: `pychrono_manual_gold_v2_000127_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 884: `pychrono_manual_gold_v2_000127_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 885: `pychrono_manual_gold_v2_000127_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 886: `pychrono_manual_gold_v2_000127_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 887: `pychrono_manual_gold_v2_000127_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 888: `pychrono_manual_gold_v2_000127_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 889: `pychrono_manual_gold_v2_000127_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 890: `pychrono_manual_gold_v2_000128_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 891: `pychrono_manual_gold_v2_000128_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 892: `pychrono_manual_gold_v2_000128_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 893: `pychrono_manual_gold_v2_000128_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 894: `pychrono_manual_gold_v2_000128_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 895: `pychrono_manual_gold_v2_000128_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 896: `pychrono_manual_gold_v2_000128_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 897: `pychrono_manual_gold_v2_000129_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 898: `pychrono_manual_gold_v2_000129_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 899: `pychrono_manual_gold_v2_000129_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 900: `pychrono_manual_gold_v2_000129_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 901: `pychrono_manual_gold_v2_000129_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 902: `pychrono_manual_gold_v2_000129_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 903: `pychrono_manual_gold_v2_000129_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 904: `pychrono_manual_gold_v2_000130_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 905: `pychrono_manual_gold_v2_000130_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 906: `pychrono_manual_gold_v2_000130_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 907: `pychrono_manual_gold_v2_000130_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 908: `pychrono_manual_gold_v2_000130_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 909: `pychrono_manual_gold_v2_000130_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 910: `pychrono_manual_gold_v2_000130_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 911: `pychrono_manual_gold_v2_000131_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 912: `pychrono_manual_gold_v2_000131_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 913: `pychrono_manual_gold_v2_000131_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 914: `pychrono_manual_gold_v2_000131_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 915: `pychrono_manual_gold_v2_000131_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 916: `pychrono_manual_gold_v2_000131_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 917: `pychrono_manual_gold_v2_000131_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 918: `pychrono_manual_gold_v2_000132_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 919: `pychrono_manual_gold_v2_000132_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 920: `pychrono_manual_gold_v2_000132_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 921: `pychrono_manual_gold_v2_000132_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 922: `pychrono_manual_gold_v2_000132_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 923: `pychrono_manual_gold_v2_000132_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 924: `pychrono_manual_gold_v2_000132_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 925: `pychrono_manual_gold_v2_000133_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 926: `pychrono_manual_gold_v2_000133_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 927: `pychrono_manual_gold_v2_000133_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 928: `pychrono_manual_gold_v2_000133_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 929: `pychrono_manual_gold_v2_000133_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 930: `pychrono_manual_gold_v2_000133_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 931: `pychrono_manual_gold_v2_000133_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 932: `pychrono_manual_gold_v2_000134_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 933: `pychrono_manual_gold_v2_000134_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 934: `pychrono_manual_gold_v2_000134_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 935: `pychrono_manual_gold_v2_000134_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 936: `pychrono_manual_gold_v2_000134_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 937: `pychrono_manual_gold_v2_000134_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 938: `pychrono_manual_gold_v2_000134_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 939: `pychrono_manual_gold_v2_000135_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 940: `pychrono_manual_gold_v2_000135_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 941: `pychrono_manual_gold_v2_000135_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 942: `pychrono_manual_gold_v2_000135_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 943: `pychrono_manual_gold_v2_000135_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 944: `pychrono_manual_gold_v2_000135_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 945: `pychrono_manual_gold_v2_000135_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 946: `pychrono_manual_gold_v2_000136_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 947: `pychrono_manual_gold_v2_000136_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 948: `pychrono_manual_gold_v2_000136_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 949: `pychrono_manual_gold_v2_000136_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 950: `pychrono_manual_gold_v2_000136_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 951: `pychrono_manual_gold_v2_000136_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 952: `pychrono_manual_gold_v2_000136_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 953: `pychrono_manual_gold_v2_000137_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 954: `pychrono_manual_gold_v2_000137_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 955: `pychrono_manual_gold_v2_000137_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 956: `pychrono_manual_gold_v2_000137_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 957: `pychrono_manual_gold_v2_000137_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 958: `pychrono_manual_gold_v2_000137_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 959: `pychrono_manual_gold_v2_000137_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 960: `pychrono_manual_gold_v2_000138_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 961: `pychrono_manual_gold_v2_000138_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 962: `pychrono_manual_gold_v2_000138_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 963: `pychrono_manual_gold_v2_000138_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 964: `pychrono_manual_gold_v2_000138_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 965: `pychrono_manual_gold_v2_000138_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 966: `pychrono_manual_gold_v2_000138_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 967: `pychrono_manual_gold_v2_000139_01_api2nl_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 968: `pychrono_manual_gold_v2_000139_02_api2nl_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 969: `pychrono_manual_gold_v2_000139_03_nl2api_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 970: `pychrono_manual_gold_v2_000139_04_nl2api_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 971: `pychrono_manual_gold_v2_000139_05_nl2code_weak` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 972: `pychrono_manual_gold_v2_000139_06_nl2code_precise` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`
+- line 973: `pychrono_manual_gold_v2_000139_07_repair_mixed` -> `metadata.manual_quality_v1_7.codex_self_judge.checks.5`, `metadata.manual_quality_v1_7.issues_found.0`

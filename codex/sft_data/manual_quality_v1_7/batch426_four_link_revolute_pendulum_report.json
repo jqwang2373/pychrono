@@ -1,0 +1,206 @@
+{
+  "batch": "batch426_four_link_revolute_pendulum",
+  "broad": {
+    "api_mentions": 133,
+    "changed_records": 7,
+    "constant_mentions": 208,
+    "cue_mentions": 291,
+    "diagnostic_mentions": 454,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 652,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000446_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000446_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch426.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 94,
+    "visual_mentions": 1158,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/four_link_revolute_pendulum_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch425.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch425.jsonl",
+  "mix": {
+    "api_mentions": 133,
+    "changed_records": 7,
+    "constant_mentions": 208,
+    "cue_mentions": 291,
+    "diagnostic_mentions": 454,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 652,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000446_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000446_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch426.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 94,
+    "visual_mentions": 1158,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four-link constants, tip relation, link angle diagnostics, colored link bodies, endpoint markers, fixed support, and four revolute joints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tip, angles_z, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000446_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four-link constants, tip relation, link angle diagnostics, colored link bodies, endpoint markers, fixed support, and four revolute joints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tip, angles_z, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000446_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four-link constants, tip relation, link angle diagnostics, colored link bodies, endpoint markers, fixed support, and four revolute joints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tip, angles_z, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000446_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "6e33930fa1d9377d611faa089bd311fa8ad758c7da2db8765b19a543570b5657"
+      ],
+      "python_hashes_before": [
+        "b3775ed4258adf2cd2e3c042929e3ffd34b4a8be7176c73d36f0a4cc8f64ccc1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four-link constants, tip relation, link angle diagnostics, colored link bodies, endpoint markers, fixed support, and four revolute joints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tip, angles_z, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000446_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d05885f223a119d91a409fa584136671f63933774c4cada0145696fafb42f01a"
+      ],
+      "python_hashes_before": [
+        "b3775ed4258adf2cd2e3c042929e3ffd34b4a8be7176c73d36f0a4cc8f64ccc1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four-link constants, tip relation, link angle diagnostics, colored link bodies, endpoint markers, fixed support, and four revolute joints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tip, angles_z, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000446_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "52d84180125e66b59c7f0b8fea02359ff5ba4c2ec45a98a2bf2e6c694bfd3b2e"
+      ],
+      "python_hashes_before": [
+        "17d60870954ab013d6ca2db2047f0bb7414b268aa3965824b8a34c8c9c719372"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four-link constants, tip relation, link angle diagnostics, colored link bodies, endpoint markers, fixed support, and four revolute joints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tip, angles_z, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000446_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e69b1f08ff339d0f020225514df8a0f0718fb1259266143f58970ee689f92522"
+      ],
+      "python_hashes_before": [
+        "b4ff4378a9a3e4c6b0a01c80d5f46f73f7f99da58eec64c4b5709474dfb36396"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/simple_4link_pendulum_bing.py",
+          "four-link constants, tip relation, link angle diagnostics, colored link bodies, endpoint markers, fixed support, and four revolute joints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, tip, angles_z, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000446_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/four_link_revolute_pendulum_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

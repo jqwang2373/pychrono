@@ -1,0 +1,210 @@
+{
+  "batch": "batch364_generated_stl_import_pendulum",
+  "broad": {
+    "api_mentions": 151,
+    "body_axis_mentions": 120,
+    "changed_records": 7,
+    "constant_mentions": 138,
+    "diagnostic_mentions": 551,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000384_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000384_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch364.jsonl",
+    "pendulum_mentions": 231,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "stl_mentions": 154,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 64,
+    "visual_mentions": 233,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/generated_stl_import_pendulum_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch363.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch363.jsonl",
+  "mix": {
+    "api_mentions": 151,
+    "body_axis_mentions": 120,
+    "changed_records": 7,
+    "constant_mentions": 138,
+    "diagnostic_mentions": 551,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000384_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000384_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch364.jsonl",
+    "pendulum_mentions": 231,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "stl_mentions": 154,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 64,
+    "visual_mentions": 233,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stl_file_import.py",
+          "generated STL path, pendulum body pose, omega_z, mass/length/width constants, and revolute cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body, omega_z, stl_path, mass, length, width, body_axes, revolute, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000384_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stl_file_import.py",
+          "generated STL path, pendulum body pose, omega_z, mass/length/width constants, and revolute cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body, omega_z, stl_path, mass, length, width, body_axes, revolute, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000384_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stl_file_import.py",
+          "generated STL path, pendulum body pose, omega_z, mass/length/width constants, and revolute cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body, omega_z, stl_path, mass, length, width, body_axes, revolute, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000384_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "920049b573e5738b4057812c99f5d06944786904eb27cab20593344524b71c0a"
+      ],
+      "python_hashes_before": [
+        "fe4dbd7b61418f121a5c015c84c34645861b83bfd824e31314246c2746ec5532"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stl_file_import.py",
+          "generated STL path, pendulum body pose, omega_z, mass/length/width constants, and revolute cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body, omega_z, stl_path, mass, length, width, body_axes, revolute, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000384_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "f81c5619a1eae89a5f78b7b3162305b22afaa53dd6d4d4a5663df1dda21244ee"
+      ],
+      "python_hashes_before": [
+        "fe4dbd7b61418f121a5c015c84c34645861b83bfd824e31314246c2746ec5532"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stl_file_import.py",
+          "generated STL path, pendulum body pose, omega_z, mass/length/width constants, and revolute cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body, omega_z, stl_path, mass, length, width, body_axes, revolute, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000384_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ccea40cb63adda323f0480bc7b491c97c71867617bbd17b8f29443e622387307"
+      ],
+      "python_hashes_before": [
+        "39364836abc0d25127e3b77c3f2b18472df31876e64949a776bc5f77b3d0ec6b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stl_file_import.py",
+          "generated STL path, pendulum body pose, omega_z, mass/length/width constants, and revolute cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body, omega_z, stl_path, mass, length, width, body_axes, revolute, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000384_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "52e30846d1b1ec0930efeb08452ec18c67faf17ddc18e08c3b129f108c721173"
+      ],
+      "python_hashes_before": [
+        "d8188e5af2ad47ad94c6bb4323ea5e27febbe24539dd6c0dae53c297d7db74b4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/stl_file_import.py",
+          "generated STL path, pendulum body pose, omega_z, mass/length/width constants, and revolute cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "body, omega_z, stl_path, mass, length, width, body_axes, revolute, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000384_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/generated_stl_import_pendulum_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

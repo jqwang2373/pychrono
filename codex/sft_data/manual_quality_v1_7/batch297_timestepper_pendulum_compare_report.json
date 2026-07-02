@@ -1,0 +1,212 @@
+{
+  "batch": "batch297_timestepper_pendulum_compare",
+  "broad": {
+    "changed_records": 7,
+    "comparison_mentions": 168,
+    "constant_mentions": 135,
+    "constraint_mentions": 214,
+    "diagnostic_mentions": 169,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "load_mentions": 163,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000297_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000297_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch297.jsonl",
+    "pendulum_mentions": 200,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "timestepper_mentions": 105,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 160,
+    "visual_mentions": 451,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/timestepper_pendulum_compare_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch296.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch296.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "comparison_mentions": 168,
+    "constant_mentions": 135,
+    "constraint_mentions": 214,
+    "diagnostic_mentions": 169,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "load_mentions": 163,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000297_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000297_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch297.jsonl",
+    "pendulum_mentions": 200,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "timestepper_mentions": 105,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 160,
+    "visual_mentions": 451,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compare_full_modified_newton.py",
+          "two timestepper systems, revolute pendulum, body-force load, pivot/tip visuals, and timestepper choices preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, tip, angular velocity, pivot-error, load/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000297_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compare_full_modified_newton.py",
+          "two timestepper systems, revolute pendulum, body-force load, pivot/tip visuals, and timestepper choices preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, tip, angular velocity, pivot-error, load/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000297_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compare_full_modified_newton.py",
+          "two timestepper systems, revolute pendulum, body-force load, pivot/tip visuals, and timestepper choices preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, tip, angular velocity, pivot-error, load/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000297_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f446e82985fe6e03dab3f042c7bc874f4289a44d90bacee88c93cbf4cbd806a9"
+      ],
+      "python_hashes_before": [
+        "9bc77ef592b0d0f5fa1e86a7d222a9deb03ff4d852c5edd7b542e81b6750b22f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compare_full_modified_newton.py",
+          "two timestepper systems, revolute pendulum, body-force load, pivot/tip visuals, and timestepper choices preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, tip, angular velocity, pivot-error, load/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000297_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8315883fdc9ee811912d9880d4e9f209cb5855f1924bfb0966aee3a79933fdfa"
+      ],
+      "python_hashes_before": [
+        "9bc77ef592b0d0f5fa1e86a7d222a9deb03ff4d852c5edd7b542e81b6750b22f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compare_full_modified_newton.py",
+          "two timestepper systems, revolute pendulum, body-force load, pivot/tip visuals, and timestepper choices preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, tip, angular velocity, pivot-error, load/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000297_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ac9b1c763b0fba5176cb0e913a3f1ec5ff08adc77632734883ea2dc533bdf17f"
+      ],
+      "python_hashes_before": [
+        "3b29b7c1e8e21cecbf2eebee4633dd5e1a27e0b0bf92e02f3d6adc690e9335af"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compare_full_modified_newton.py",
+          "two timestepper systems, revolute pendulum, body-force load, pivot/tip visuals, and timestepper choices preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, tip, angular velocity, pivot-error, load/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000297_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8c3c5190c2225ad972fba030c6ecc243bac26ea5f3be27fddd32b334a477df80"
+      ],
+      "python_hashes_before": [
+        "d658e647d6b5037063f473fd8c860460d9a14376a0222f5cbddf4433542b37f4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compare_full_modified_newton.py",
+          "two timestepper systems, revolute pendulum, body-force load, pivot/tip visuals, and timestepper choices preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, tip, angular velocity, pivot-error, load/joint-count, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000297_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/timestepper_pendulum_compare_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

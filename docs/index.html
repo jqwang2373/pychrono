@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chrono Agentic Artifacts</title>
+    <meta
+      name="description"
+      content="Video-first artifact portal for the Chrono Agentic PyChrono paper."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Chrono Agentic Artifacts home">
+        <span class="brand-mark">CA</span>
+        <span>Chrono Agentic Artifacts</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#reel">Videos</a>
+        <a href="#tracks">Tracks</a>
+        <a href="#ledger">Ledger</a>
+        <a href="#auto-research">Auto Research</a>
+        <a href="#reproduce">Reproduce</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <video class="hero-bg" autoplay muted loop playsinline poster="assets/scenario1_camera_wide_site_view_3s.png">
+          <source src="assets/construction_review.mp4" type="video/mp4">
+        </video>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Video-first PyChrono artifact portal</p>
+          <h1 id="hero-title">Paper claims you can watch, inspect, and rerun.</h1>
+          <p class="hero-copy">
+            Chrono Agentic turns prompts, source-simulator material, and research
+            questions into executable PyChrono artifacts with video evidence,
+            diagnostics, and explicit claim boundaries.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#reel">Watch the reel</a>
+            <a class="button quiet" href="assets/chrono-agentic-simbench-ieeeaccess.pdf">Read the paper</a>
+          </div>
+        </div>
+        <div class="hero-proof" aria-label="Artifact summary">
+          <div><strong>5</strong><span>camera videos</span></div>
+          <div><strong>2</strong><span>transfer reels</span></div>
+          <div><strong>86</strong><span>Menagerie demos</span></div>
+          <div><strong>116/116</strong><span>Genesis pass</span></div>
+          <div><strong>3</strong><span>research cases</span></div>
+        </div>
+      </section>
+
+      <section id="reel" class="section reel-section">
+        <div class="section-head">
+          <p class="eyebrow">Feature Reel</p>
+          <h2>One controlled video surface for the strongest artifacts.</h2>
+          <p>
+            The reel separates what is being shown: visual review, semantic transfer,
+            Chrono-native dynamics, or simulator-backed research replay.
+          </p>
+        </div>
+
+        <div class="reel-layout">
+          <article class="reel-stage" aria-live="polite">
+            <div class="stage-media">
+              <video id="reelVideo" controls muted loop playsinline poster="assets/scenario1_camera_wide_site_view_3s.png">
+                <source id="reelVideoSource" src="assets/construction_wide_site.mp4" type="video/mp4">
+              </video>
+              <img id="reelImage" class="is-hidden" src="assets/exudyn_validation_5x5_mosaic_video_preview.gif" alt="">
+            </div>
+            <div class="stage-caption">
+              <span id="reelTrack" class="pill blue">Track I</span>
+              <h3 id="reelTitle">Generated construction site, wide camera</h3>
+              <p id="reelCopy">
+                A generated PyChrono scene preserved as review video. It supports
+                visual inspection of layout and camera coverage, while benchmark
+                claims remain tied to SimBench.
+              </p>
+            </div>
+          </article>
+
+          <div class="reel-list" role="list" aria-label="Feature reel playlist">
+            <button
+              class="reel-item is-active"
+              type="button"
+              data-kind="video"
+              data-src="assets/construction_wide_site.mp4"
+              data-poster="assets/scenario1_camera_wide_site_view_3s.png"
+              data-track="Track I"
+              data-pill="blue"
+              data-title="Generated construction site, wide camera"
+              data-copy="A generated PyChrono scene preserved as review video. It supports visual inspection of layout and camera coverage, while benchmark claims remain tied to SimBench."
+            >
+              <span>Track I</span>
+              <strong>Construction-site visual review</strong>
+            </button>
+            <button
+              class="reel-item"
+              type="button"
+              data-kind="image"
+              data-src="assets/exudyn_validation_5x5_mosaic_video_preview.gif"
+              data-track="Track II"
+              data-pill="green"
+              data-title="EXUDYN-to-PyChrono 5x5 motion mosaic"
+              data-copy="Accepted EXUDYN-derived ports are shown as a moving gallery. The supported claim is semantic reconstruction with documented approximations, not bit-exact EXUDYN equivalence."
+            >
+              <span>Track II</span>
+              <strong>EXUDYN semantic transfer</strong>
+            </button>
+            <button
+              class="reel-item"
+              type="button"
+              data-kind="image"
+              data-src="assets/pychrono_robot_3x3_mosaic_video_preview.gif"
+              data-track="Track II"
+              data-pill="green"
+              data-title="Robot dynamics and replay mosaic"
+              data-copy="Selected robot witnesses separate Chrono-native dynamics, scripted replay, and imported MJCF visual assets."
+            >
+              <span>Track II</span>
+              <strong>Robot dynamics witnesses</strong>
+            </button>
+            <button
+              class="reel-item"
+              type="button"
+              data-kind="image"
+              data-src="assets/auto_research_pendulum_replay.gif"
+              data-track="Track III"
+              data-pill="gold"
+              data-title="Auto-research pendulum replay"
+              data-copy="A compact replay generated from the stored PyChrono state trace. The numerical claims are backed by predicates, searches, convergence records, and final witnesses."
+            >
+              <span>Track III</span>
+              <strong>Pendulum research replay</strong>
+            </button>
+            <button
+              class="reel-item"
+              type="button"
+              data-kind="image"
+              data-src="assets/port_vehicle_full_simulation_follow.gif"
+              data-track="Demo"
+              data-pill="red"
+              data-title="Image-grounded vehicle demo"
+              data-copy="A flagship visual sequence from the image-to-PyChrono demo corpus. It is useful as a public-facing example, separate from the paper score claims."
+            >
+              <span>Demo</span>
+              <strong>Flagship vehicle sequence</strong>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="tracks" class="section tracks-section">
+        <div class="section-head">
+          <p class="eyebrow">Paper Tracks</p>
+          <h2>The site follows the paper instead of dumping files.</h2>
+          <p>
+            Each track has a distinct input type, evidence surface, and validity
+            boundary. That boundary is visible before the reader opens the paper.
+          </p>
+        </div>
+
+        <div class="track-grid">
+          <article class="track-card">
+            <video controls muted loop playsinline poster="assets/scenario1_camera_top_down_view_3s.png">
+              <source src="assets/construction_top_down.mp4" type="video/mp4">
+            </video>
+            <div class="track-copy">
+              <span class="pill blue">Track I</span>
+              <h3>Intent to executable scene</h3>
+              <p>
+                Natural-language, image, sketch, or edit intent becomes runnable
+                PyChrono source. The construction scene is a visual-review record.
+              </p>
+              <ul>
+                <li>Matched SimBench result: 50.60 to 54.12 Ref-Doc.</li>
+                <li>Camera views: top-down, wide, trench-side, truck path, review.</li>
+                <li>Boundary: videos are review evidence, not benchmark scores.</li>
+              </ul>
+              <a href="https://github.com/projectchrono/pychrono-examples/tree/main/examples/cam_construction">Open camera artifacts</a>
+            </div>
+          </article>
+
+          <article class="track-card">
+            <img src="assets/pychrono_robot_3x3_mosaic_video_preview.gif" alt="Animated robot transfer mosaic">
+            <div class="track-copy">
+              <span class="pill green">Track II</span>
+              <h3>Source simulator to PyChrono</h3>
+              <p>
+                EXUDYN, MuJoCo/Menagerie, Genesis, and selected robot mechanisms are
+                rebuilt with source notes, runs, captures, and diagnostics.
+              </p>
+              <ul>
+                <li>EXUDYN: 345 inventoried sources, 141 direct candidates.</li>
+                <li>Menagerie: 86 portable demos, 83 kinematic previews.</li>
+                <li>Genesis: 116 generated ports, 0 validation failures.</li>
+              </ul>
+              <a href="https://github.com/projectchrono/pychrono-examples/tree/main/codex/cross_sim_ports">Open transfer workspace</a>
+            </div>
+          </article>
+
+          <article class="track-card">
+            <img src="assets/auto_research_pendulum_replay.gif" alt="Animated pendulum replay generated from a PyChrono state trace">
+            <div class="track-copy">
+              <span class="pill gold">Track III</span>
+              <h3>Research question to replayable result</h3>
+              <p>
+                Pendulum questions become equations, predicates, PyChrono probes,
+                search traces, repairs, sensitivity checks, and stored results.
+              </p>
+              <ul>
+                <li>Case A: inverse speed thresholds with analytic baselines.</li>
+                <li>Case B: damping identification from a synthetic trace.</li>
+                <li>Case C: torque-pulse swing-up with witness bracket.</li>
+              </ul>
+              <a href="https://github.com/projectchrono/pychrono-examples/tree/main/auto_research/pendulum_suite">Open research suite</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="ledger" class="section ledger-section">
+        <div class="section-head">
+          <p class="eyebrow">Evidence Ledger</p>
+          <h2>Claim, artifact, and boundary in one place.</h2>
+        </div>
+        <div class="ledger">
+          <table>
+            <thead>
+              <tr>
+                <th>Paper claim</th>
+                <th>Primary artifact</th>
+                <th>Evidence type</th>
+                <th>Boundary</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Agentic generation improves matched SimBench quality.</td>
+                <td><a href="https://github.com/projectchrono/pychrono-examples/tree/main/codex/sft_data">SimBench and SFT data</a></td>
+                <td>Matched scoring rows and result figures.</td>
+                <td>Score does not prove visual or physical adequacy by itself.</td>
+              </tr>
+              <tr>
+                <td>Generated scenes can be reviewed through multiple cameras.</td>
+                <td><a href="https://github.com/projectchrono/pychrono-examples/tree/main/examples/cam_construction">Construction camera mp4 files</a></td>
+                <td>Preserved visual-review videos.</td>
+                <td>Review videos are not used as SimBench score rows.</td>
+              </tr>
+              <tr>
+                <td>EXUDYN examples can be semantically reconstructed in PyChrono.</td>
+                <td><a href="https://github.com/projectchrono/pychrono-examples/tree/main/codex/exudyn_ports">EXUDYN port workspace</a></td>
+                <td>Inventory, accepted ports, diagnostics, gallery.</td>
+                <td>Equivalence is case-specific and approximation notes matter.</td>
+              </tr>
+              <tr>
+                <td>MuJoCo/Menagerie assets are portable into inspectable PyChrono scenes.</td>
+                <td><a href="https://github.com/projectchrono/pychrono-examples/tree/main/codex/cross_sim_ports/mujoco_menagerie_pychrono_demos">Menagerie demo batch</a></td>
+                <td>Visual asset import and kinematic preview.</td>
+                <td>No bit-exact MuJoCo dynamics claim.</td>
+              </tr>
+              <tr>
+                <td>Research questions can become reproducible simulator searches.</td>
+                <td><a href="https://github.com/projectchrono/pychrono-examples/blob/main/auto_research/pendulum_suite/results/experiment_record.md">Pendulum experiment record</a></td>
+                <td>Equations, predicates, traces, witnesses, sensitivity.</td>
+                <td>Current evidence is a focused pendulum suite.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section camera-section">
+        <div class="section-head">
+          <p class="eyebrow">Track I Camera Bank</p>
+          <h2>Generated scene views, not a single favorable screenshot.</h2>
+        </div>
+        <div class="camera-grid">
+          <figure>
+            <video controls muted loop playsinline poster="assets/scenario1_camera_top_down_view_3s.png">
+              <source src="assets/construction_top_down.mp4" type="video/mp4">
+            </video>
+            <figcaption>Top-down view checks global placement.</figcaption>
+          </figure>
+          <figure>
+            <video controls muted loop playsinline poster="assets/scenario1_camera_wide_site_view_3s.png">
+              <source src="assets/construction_wide_site.mp4" type="video/mp4">
+            </video>
+            <figcaption>Wide-site view checks scene coherence.</figcaption>
+          </figure>
+          <figure>
+            <video controls muted loop playsinline poster="assets/scenario1_camera_trench_view_3s.png">
+              <source src="assets/construction_trench.mp4" type="video/mp4">
+            </video>
+            <figcaption>Trench-side view checks close-range composition.</figcaption>
+          </figure>
+          <figure>
+            <video controls muted loop playsinline poster="assets/scenario1_camera_wide_site_view_3s.png">
+              <source src="assets/construction_truck_path.mp4" type="video/mp4">
+            </video>
+            <figcaption>Truck-path view checks route framing.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="auto-research" class="section research-section">
+        <div class="section-head">
+          <p class="eyebrow">Auto Research</p>
+          <h2>Track III gets its own lab notebook.</h2>
+          <p>
+            The replay is only the visual surface. The result is accepted through
+            predicates, search traces, convergence width, and sensitivity checks.
+          </p>
+        </div>
+
+        <div class="research-grid">
+          <figure class="research-media">
+            <img src="assets/auto_research_pendulum_replay.gif" alt="Auto-research pendulum replay generated from PyChrono state trace">
+            <figcaption>Replay generated from the stored PyChrono state trace.</figcaption>
+          </figure>
+          <article class="research-card">
+            <h3>Accepted pendulum cases</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Case</th>
+                  <th>Question</th>
+                  <th>Acceptance gate</th>
+                  <th>Result</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>A</td>
+                  <td>Minimum speed thresholds.</td>
+                  <td>Analytic baseline plus bisection.</td>
+                  <td>Errors near 1e-4 m/s.</td>
+                </tr>
+                <tr>
+                  <td>B</td>
+                  <td>Recover damping.</td>
+                  <td>First peak and peak-ratio fit.</td>
+                  <td>c = 0.120000 N s/m.</td>
+                </tr>
+                <tr>
+                  <td>C</td>
+                  <td>Torque-pulse swing-up.</td>
+                  <td>Last-fail and first-pass bracket.</td>
+                  <td>18.738556 N m.</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="link-row">
+              <a href="https://github.com/projectchrono/pychrono-examples/blob/main/auto_research/pendulum_suite/results/experiment_record.md">Experiment record</a>
+              <a href="https://github.com/projectchrono/pychrono-examples/blob/main/auto_research/pendulum_suite/results/agent_process_trace.md">Action trace</a>
+              <a href="https://github.com/projectchrono/pychrono-examples/blob/main/auto_research/pendulum_suite/pendulum_auto_research_suite.py">Suite source</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="reproduce" class="section reproduce-section">
+        <div class="section-head">
+          <p class="eyebrow">Reproduce</p>
+          <h2>Commands and files stay close to the evidence.</h2>
+        </div>
+
+        <div class="command-grid">
+          <article>
+            <h3>Construction-camera artifacts</h3>
+            <pre><code>examples/cam_construction/cam/review.mp4
+examples/cam_construction/cam/sensor_top_down_view.mp4
+examples/cam_construction/cam/sensor_wide_site_view.mp4
+examples/cam_construction/cam/sensor_trench_view.mp4</code></pre>
+          </article>
+          <article>
+            <h3>Robot dynamics witnesses</h3>
+            <pre><code>conda run -n chrono python codex/cross_sim_ports/ports/robot_2r_arm_dynamics.py --no-vis --duration 0.5
+conda run -n chrono python codex/cross_sim_ports/ports/robot_skid_steer_dynamics.py --no-vis --duration 0.5</code></pre>
+          </article>
+          <article>
+            <h3>Auto-research suite</h3>
+            <pre><code>conda run -n chrono python auto_research/pendulum_suite/pendulum_auto_research_suite.py
+conda run -n chrono python auto_research/pendulum_suite/capture_pychrono_single_pendulum.py</code></pre>
+          </article>
+          <article>
+            <h3>Batch validation</h3>
+            <pre><code>conda run -n chrono python codex/genesis_ports/tools/validate_genesis_ports.py --duration 0.01
+conda run -n chrono python codex/cross_sim_ports/tools/capture_mujoco_menagerie_pychrono_demos.py --motion kinematic</code></pre>
+          </article>
+        </div>
+      </section>
+
+      <section class="section paper-section">
+        <div class="paper-callout">
+          <div>
+            <p class="eyebrow">Manuscript</p>
+            <h2>Keep the PDF and artifacts together.</h2>
+            <p>
+              The PDF is bundled for GitHub Pages; source paths point back to the
+              repository for review and reuse.
+            </p>
+          </div>
+          <div class="paper-actions">
+            <a class="button primary" href="assets/chrono-agentic-simbench-ieeeaccess.pdf">Open PDF</a>
+            <a class="button dark" href="https://github.com/projectchrono/pychrono-examples/tree/main/paper/chrono-agentic-simbench-ieeeaccess-submission">Submission package</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Chrono Agentic Artifacts</p>
+      <div>
+        <a href="https://github.com/projectchrono/pychrono-examples">Repository</a>
+        <a href="https://github.com/projectchrono/pychrono-examples/tree/main/paper">Paper</a>
+        <a href="https://github.com/projectchrono/pychrono-examples/tree/main/codex">Demos</a>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

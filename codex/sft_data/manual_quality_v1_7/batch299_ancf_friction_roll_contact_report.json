@@ -1,0 +1,212 @@
+{
+  "batch": "batch299_ancf_friction_roll_contact",
+  "broad": {
+    "cable_mentions": 283,
+    "changed_records": 7,
+    "contact_mentions": 333,
+    "diagnostic_mentions": 154,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "friction_mentions": 260,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 256,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000299_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000299_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch299.jsonl",
+    "records": 3451,
+    "roll_mentions": 394,
+    "self_judge_passes": 7,
+    "support_mentions": 244,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 228,
+    "visual_mentions": 194,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_friction_roll_contact_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch298.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch298.jsonl",
+  "mix": {
+    "cable_mentions": 283,
+    "changed_records": 7,
+    "contact_mentions": 333,
+    "diagnostic_mentions": 154,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "friction_mentions": 260,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 256,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000299_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000299_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch299.jsonl",
+    "records": 3580,
+    "roll_mentions": 394,
+    "self_judge_passes": 7,
+    "support_mentions": 244,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 228,
+    "visual_mentions": 194,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_friction_test.py",
+          "frictional ANCF cable-roll replay, contact samples, stick-slip and torque cues, and native TSDA coil supports preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip/reference, EA/EI/rhoA, contact/friction, roll, support, visible coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000299_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_friction_test.py",
+          "frictional ANCF cable-roll replay, contact samples, stick-slip and torque cues, and native TSDA coil supports preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip/reference, EA/EI/rhoA, contact/friction, roll, support, visible coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000299_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_friction_test.py",
+          "frictional ANCF cable-roll replay, contact samples, stick-slip and torque cues, and native TSDA coil supports preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip/reference, EA/EI/rhoA, contact/friction, roll, support, visible coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000299_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "eb9cc13ec619054d9761937de297134a91310fb502988bd4663674414c372286"
+      ],
+      "python_hashes_before": [
+        "0755c013186024767aec519ea2d11675bcd57f0c49ea241a52c2ecab2aea0392"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_friction_test.py",
+          "frictional ANCF cable-roll replay, contact samples, stick-slip and torque cues, and native TSDA coil supports preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip/reference, EA/EI/rhoA, contact/friction, roll, support, visible coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000299_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4a29f97620855b888999bc68b702e00c4c99b2aeab22c3926c5f3143a571cfc3"
+      ],
+      "python_hashes_before": [
+        "0755c013186024767aec519ea2d11675bcd57f0c49ea241a52c2ecab2aea0392"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_friction_test.py",
+          "frictional ANCF cable-roll replay, contact samples, stick-slip and torque cues, and native TSDA coil supports preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip/reference, EA/EI/rhoA, contact/friction, roll, support, visible coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000299_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d643f498b46b5087609d4ef59de2b41453b8d135794af31971f0b6839ecfd60b"
+      ],
+      "python_hashes_before": [
+        "066a26523fabf280bb0f9e0e81501f44736e14854816764efe4a802284410fc7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_friction_test.py",
+          "frictional ANCF cable-roll replay, contact samples, stick-slip and torque cues, and native TSDA coil supports preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip/reference, EA/EI/rhoA, contact/friction, roll, support, visible coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000299_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4100f774ac5bc2bb491ac0edcdaf7626fb52ad795764c7ea8fc3bd91ceab9727"
+      ],
+      "python_hashes_before": [
+        "7f6bf075cf5afddd42ea97cc8c2184672464c770e0794368c6aae3b89d245965"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_contact_friction_test.py",
+          "frictional ANCF cable-roll replay, contact samples, stick-slip and torque cues, and native TSDA coil supports preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tip/reference, EA/EI/rhoA, contact/friction, roll, support, visible coil, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000299_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_friction_roll_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

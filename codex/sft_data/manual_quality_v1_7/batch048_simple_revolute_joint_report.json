@@ -1,0 +1,322 @@
+{
+  "broad": {
+    "body_mentions": 46,
+    "changed_records": 7,
+    "constraint_mentions": 143,
+    "diagnostic_mentions": 264,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "framed_mentions": 43,
+    "hinge_error_mentions": 126,
+    "hinge_mentions": 485,
+    "local_point_mentions": 98,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch048.jsonl",
+    "records": 3451,
+    "revolute_mentions": 78,
+    "self_judge_passes": 7,
+    "system_mentions": 37,
+    "template_residue_mentions": 0,
+    "visual_box_mentions": 30,
+    "visual_mentions": 255,
+    "visual_sphere_mentions": 26,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "body_mentions": 46,
+    "changed_records": 7,
+    "constraint_mentions": 143,
+    "diagnostic_mentions": 264,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "framed_mentions": 43,
+    "hinge_error_mentions": 126,
+    "hinge_mentions": 485,
+    "local_point_mentions": 98,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch048.jsonl",
+    "records": 3580,
+    "revolute_mentions": 78,
+    "self_judge_passes": 7,
+    "system_mentions": 37,
+    "template_residue_mentions": 0,
+    "visual_box_mentions": 30,
+    "visual_mentions": 255,
+    "visual_sphere_mentions": 26,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "c16a3f6adce4349f284f261b16dceee339ac76b9",
+      "assistant_hash_before": "b406cb1f20a01438274884be940c7f910a3c142d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and the actual ChLinkRevolute API from revolute.py",
+          "does not mislabel the hinge as an older lock-joint alias or as visual-only alignment",
+          "keeps both physical bodies visible while making the support fixed and the swing body dynamic",
+          "initializes the revolute frame at the absolute hinge point (0.1,0.5,0)",
+          "uses local-to-world hinge point checks for both bodies",
+          "checks hinge_error, max_hinge_error, constraint_norm, max_constraint_norm, and bilateral constraint count in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000048_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "891bac50846aa47c9974f602ad3f0e7f45369be0",
+      "assistant_hash_before": "eeac5179b662f8a3c1767c232a2cb38b904f19ec",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and the actual ChLinkRevolute API from revolute.py",
+          "does not mislabel the hinge as an older lock-joint alias or as visual-only alignment",
+          "keeps both physical bodies visible while making the support fixed and the swing body dynamic",
+          "initializes the revolute frame at the absolute hinge point (0.1,0.5,0)",
+          "uses local-to-world hinge point checks for both bodies",
+          "checks hinge_error, max_hinge_error, constraint_norm, max_constraint_norm, and bilateral constraint count in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000048_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "04057b48334c99baf5a8845c04da221f294f9f62",
+      "assistant_hash_before": "493b31d97a8e01fb8962fa5165280f13938f1b18",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and the actual ChLinkRevolute API from revolute.py",
+          "does not mislabel the hinge as an older lock-joint alias or as visual-only alignment",
+          "keeps both physical bodies visible while making the support fixed and the swing body dynamic",
+          "initializes the revolute frame at the absolute hinge point (0.1,0.5,0)",
+          "uses local-to-world hinge point checks for both bodies",
+          "checks hinge_error, max_hinge_error, constraint_norm, max_constraint_norm, and bilateral constraint count in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000048_03_nl2api_weak",
+      "python_hashes_after": [
+        "589df341844cda4db7e4b589f64f4ea3a3caa598"
+      ],
+      "python_hashes_before": [
+        "57f7233c934db35a8f32f8def9a641aaa34c6760"
+      ]
+    },
+    {
+      "assistant_hash_after": "11decd2e72194dcabeb433bd1637cda9644c677f",
+      "assistant_hash_before": "23779c899f945f329fe8ee099a19d2869501e2e6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and the actual ChLinkRevolute API from revolute.py",
+          "does not mislabel the hinge as an older lock-joint alias or as visual-only alignment",
+          "keeps both physical bodies visible while making the support fixed and the swing body dynamic",
+          "initializes the revolute frame at the absolute hinge point (0.1,0.5,0)",
+          "uses local-to-world hinge point checks for both bodies",
+          "checks hinge_error, max_hinge_error, constraint_norm, max_constraint_norm, and bilateral constraint count in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000048_04_nl2api_precise",
+      "python_hashes_after": [
+        "589df341844cda4db7e4b589f64f4ea3a3caa598"
+      ],
+      "python_hashes_before": [
+        "57f7233c934db35a8f32f8def9a641aaa34c6760"
+      ]
+    },
+    {
+      "assistant_hash_after": "1a9bcdac4b851977e2453845f6772b1e15120b3d",
+      "assistant_hash_before": "3b52d04016d7465bfa261711c46ac72022046ebe",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and the actual ChLinkRevolute API from revolute.py",
+          "does not mislabel the hinge as an older lock-joint alias or as visual-only alignment",
+          "keeps both physical bodies visible while making the support fixed and the swing body dynamic",
+          "initializes the revolute frame at the absolute hinge point (0.1,0.5,0)",
+          "uses local-to-world hinge point checks for both bodies",
+          "checks hinge_error, max_hinge_error, constraint_norm, max_constraint_norm, and bilateral constraint count in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000048_05_nl2code_weak",
+      "python_hashes_after": [
+        "b6585e975ef85c916959973b5c520eb9f1786a5b"
+      ],
+      "python_hashes_before": [
+        "b6585e975ef85c916959973b5c520eb9f1786a5b"
+      ]
+    },
+    {
+      "assistant_hash_after": "3b41d1cf8410fa140679931980ad9d134be47881",
+      "assistant_hash_before": "50602708c02e636cbc1f21ef2b6c2467b958bc23",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and the actual ChLinkRevolute API from revolute.py",
+          "does not mislabel the hinge as an older lock-joint alias or as visual-only alignment",
+          "keeps both physical bodies visible while making the support fixed and the swing body dynamic",
+          "initializes the revolute frame at the absolute hinge point (0.1,0.5,0)",
+          "uses local-to-world hinge point checks for both bodies",
+          "checks hinge_error, max_hinge_error, constraint_norm, max_constraint_norm, and bilateral constraint count in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000048_06_nl2code_precise",
+      "python_hashes_after": [
+        "9d86ebd783280bd4f803ac7dfff7f4284e22cc2a"
+      ],
+      "python_hashes_before": [
+        "9d86ebd783280bd4f803ac7dfff7f4284e22cc2a"
+      ]
+    },
+    {
+      "assistant_hash_after": "cbe3897ea1ba036a86aedf81a2aef3e991e4536c",
+      "assistant_hash_before": "63d7698b37fe00c4045bb89be2932ae310d8325b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses ChSystemNSC and the actual ChLinkRevolute API from revolute.py",
+          "does not mislabel the hinge as an older lock-joint alias or as visual-only alignment",
+          "keeps both physical bodies visible while making the support fixed and the swing body dynamic",
+          "initializes the revolute frame at the absolute hinge point (0.1,0.5,0)",
+          "uses local-to-world hinge point checks for both bodies",
+          "checks hinge_error, max_hinge_error, constraint_norm, max_constraint_norm, and bilateral constraint count in no-vis mode",
+          "removes placeholder API-sketch objects and plus-count template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000048_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000048_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000048_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000048_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000048_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000048_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000048_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000048_07_repair_mixed"
+  ]
+}

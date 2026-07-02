@@ -1,0 +1,312 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "collision_mentions": 67,
+    "diagnostic_mentions": 433,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "measured_speed_mentions": 172,
+    "motor_mentions": 118,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch057.jsonl",
+    "records": 3451,
+    "robot_mentions": 165,
+    "schedule_mentions": 197,
+    "self_judge_passes": 7,
+    "system_mentions": 51,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 86,
+    "visual_mentions": 87,
+    "wheel_id_mentions": 111,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "collision_mentions": 67,
+    "diagnostic_mentions": 433,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "measured_speed_mentions": 172,
+    "motor_mentions": 118,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch057.jsonl",
+    "records": 3580,
+    "robot_mentions": 165,
+    "schedule_mentions": 197,
+    "self_judge_passes": 7,
+    "system_mentions": 51,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 86,
+    "visual_mentions": 87,
+    "wheel_id_mentions": 111,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "c2f7082a42d4b017fe571a97eaa9a33e41bbeb29",
+      "assistant_hash_before": "ec33c174dff4fe500cc110502dd8d31b918b421e",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local turtlebot_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.TurtleBot, SetMotorSpeed, GetActiveWheelSpeed, GetActiveWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short wheel schedule so a 0.2 second no-vis run reaches straight, left_turn, and right_turn modes",
+          "uses the real TurtleBot API rather than placeholder boxes or standalone ChLinkMotorRotationSpeed sketches",
+          "keeps the terrain fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, mode, commanded wheel speeds, measured active wheel speeds, angular velocity norms, max norms, turn times, and gravity",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, and wrong source paths"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000057_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "432efc1431852f39ea5927cc0cbfd80f49d9f06e",
+      "assistant_hash_before": "dca1c1b53f9c96264fa7436feede7ace482a4a43",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local turtlebot_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.TurtleBot, SetMotorSpeed, GetActiveWheelSpeed, GetActiveWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short wheel schedule so a 0.2 second no-vis run reaches straight, left_turn, and right_turn modes",
+          "uses the real TurtleBot API rather than placeholder boxes or standalone ChLinkMotorRotationSpeed sketches",
+          "keeps the terrain fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, mode, commanded wheel speeds, measured active wheel speeds, angular velocity norms, max norms, turn times, and gravity",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, and wrong source paths"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000057_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "e122b8e4a6f6a4b840836d0d9e8f7786807b4d37",
+      "assistant_hash_before": "3976333c8a909614ce942b279be6fae87b0f9d76",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local turtlebot_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.TurtleBot, SetMotorSpeed, GetActiveWheelSpeed, GetActiveWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short wheel schedule so a 0.2 second no-vis run reaches straight, left_turn, and right_turn modes",
+          "uses the real TurtleBot API rather than placeholder boxes or standalone ChLinkMotorRotationSpeed sketches",
+          "keeps the terrain fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, mode, commanded wheel speeds, measured active wheel speeds, angular velocity norms, max norms, turn times, and gravity",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, and wrong source paths",
+          "includes a runnable PyChrono TurtleBot usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000057_03_nl2api_weak",
+      "python_hashes_after": [
+        "da8e237817b6573cf1d6e289492457c5743313fc"
+      ],
+      "python_hashes_before": [
+        "bfda5dce2afec1f9e8ac1321e2721bdf92ebee1c"
+      ]
+    },
+    {
+      "assistant_hash_after": "a9d0466c36dde9d0cf8051743a10734018b79c4b",
+      "assistant_hash_before": "b6c4d632be89c2bf3813c8cf23ca7f28d28e25d3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local turtlebot_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.TurtleBot, SetMotorSpeed, GetActiveWheelSpeed, GetActiveWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short wheel schedule so a 0.2 second no-vis run reaches straight, left_turn, and right_turn modes",
+          "uses the real TurtleBot API rather than placeholder boxes or standalone ChLinkMotorRotationSpeed sketches",
+          "keeps the terrain fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, mode, commanded wheel speeds, measured active wheel speeds, angular velocity norms, max norms, turn times, and gravity",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, and wrong source paths",
+          "includes a runnable PyChrono TurtleBot usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000057_04_nl2api_precise",
+      "python_hashes_after": [
+        "da8e237817b6573cf1d6e289492457c5743313fc"
+      ],
+      "python_hashes_before": [
+        "bfda5dce2afec1f9e8ac1321e2721bdf92ebee1c"
+      ]
+    },
+    {
+      "assistant_hash_after": "2535dccddf2ee248d5b48166b08131ff3656d81b",
+      "assistant_hash_before": "1b29e8343512323cf0f36e62789f2d00f16f8807",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local turtlebot_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.TurtleBot, SetMotorSpeed, GetActiveWheelSpeed, GetActiveWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short wheel schedule so a 0.2 second no-vis run reaches straight, left_turn, and right_turn modes",
+          "uses the real TurtleBot API rather than placeholder boxes or standalone ChLinkMotorRotationSpeed sketches",
+          "keeps the terrain fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, mode, commanded wheel speeds, measured active wheel speeds, angular velocity norms, max norms, turn times, and gravity",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, and wrong source paths",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000057_05_nl2code_weak",
+      "python_hashes_after": [
+        "63535f94962319d655a130cfc53e8268705c0d1e"
+      ],
+      "python_hashes_before": [
+        "63535f94962319d655a130cfc53e8268705c0d1e"
+      ]
+    },
+    {
+      "assistant_hash_after": "95d5582c6068fa1cc3505e67e60595434e151ef5",
+      "assistant_hash_before": "66587b3bcc7ba3b7a5c61c64d52bb53c6c01f3c0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local turtlebot_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.TurtleBot, SetMotorSpeed, GetActiveWheelSpeed, GetActiveWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short wheel schedule so a 0.2 second no-vis run reaches straight, left_turn, and right_turn modes",
+          "uses the real TurtleBot API rather than placeholder boxes or standalone ChLinkMotorRotationSpeed sketches",
+          "keeps the terrain fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, mode, commanded wheel speeds, measured active wheel speeds, angular velocity norms, max norms, turn times, and gravity",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, and wrong source paths",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000057_06_nl2code_precise",
+      "python_hashes_after": [
+        "83e183543a70a365fc109f4988064628d439e9b3"
+      ],
+      "python_hashes_before": [
+        "83e183543a70a365fc109f4988064628d439e9b3"
+      ]
+    },
+    {
+      "assistant_hash_after": "3e5961e4386c35064b8e394830666fd2334d7deb",
+      "assistant_hash_before": "7e6e5fcbc40d7fe46ee814b66d5a7ddff4c156a6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the local turtlebot_rigid.py APIs and structure: ChSystemNSC, Bullet collision, ChBodyEasyBox terrain, pychrono.robot.TurtleBot, SetMotorSpeed, GetActiveWheelSpeed, GetActiveWheelAngVel, and ChVisualSystemIrrlicht",
+          "keeps the validated short wheel schedule so a 0.2 second no-vis run reaches straight, left_turn, and right_turn modes",
+          "uses the real TurtleBot API rather than placeholder boxes or standalone ChLinkMotorRotationSpeed sketches",
+          "keeps the terrain fixed, collidable, textured, and shared between visual and headless runs",
+          "checks bodies, contacts, mode, commanded wheel speeds, measured active wheel speeds, angular velocity norms, max norms, turn times, and gravity",
+          "removes placeholder API-sketch objects, plus-count residue, generic robot wording, vague joint-command diagnostics, and wrong source paths",
+          "focuses the repair on replacing one-shot equality checks with a robust piecewise schedule and measurable wheel diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000057_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000057_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000057_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000057_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000057_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000057_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000057_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000057_07_repair_mixed"
+  ]
+}

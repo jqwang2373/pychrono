@@ -1,0 +1,293 @@
+{
+  "batch": "batch128_universal_joint_speed_transmission",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 107,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "joint_mentions": 183,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000128_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000128_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch128.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 122,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch127.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch127.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 107,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "joint_mentions": 183,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000128_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000128_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch128.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 122,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "47632d8362d03a1e5cc8e0432c94605f1f594450",
+      "assistant_hash_before": "0013cd78e5ae4237b9c725bc6cfcc271d2ef1be7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono universal joint speed-transmission model",
+          "uses ChSystemNSC, ChBody, ChLinkMotorRotationSpeed, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeCylinder, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "uses a real universal joint and support links rather than visual-only spinning shafts",
+          "keeps supports, shafts, yokes, and cross marker visible",
+          "checks input/output local angular speed, analytical output speed, speed error, max speed error, counts, visual counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic motor wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000128_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "b1b678814c0c1c69847f864e5812bcad64e10e6f",
+      "assistant_hash_before": "bf03ec7685c5c762bb12d51b9297e101d63b2711",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono universal joint speed-transmission model",
+          "uses ChSystemNSC, ChBody, ChLinkMotorRotationSpeed, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeCylinder, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "uses a real universal joint and support links rather than visual-only spinning shafts",
+          "keeps supports, shafts, yokes, and cross marker visible",
+          "checks input/output local angular speed, analytical output speed, speed error, max speed error, counts, visual counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic motor wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000128_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "141d421aab1dd608a19bd0c3686ebf722e050863",
+      "assistant_hash_before": "2f870002c6773cecbc21545cd1bede2348c5538a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono universal joint speed-transmission model",
+          "uses ChSystemNSC, ChBody, ChLinkMotorRotationSpeed, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeCylinder, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "uses a real universal joint and support links rather than visual-only spinning shafts",
+          "keeps supports, shafts, yokes, and cross marker visible",
+          "checks input/output local angular speed, analytical output speed, speed error, max speed error, counts, visual counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic motor wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000128_03_nl2api_weak",
+      "python_hashes_after": [
+        "dfda53c9ce1fcf8dc722cd1acd88bb79646ef63d"
+      ],
+      "python_hashes_before": [
+        "6b6b311c46a62590f01b7b52996c4ac0692639e3"
+      ]
+    },
+    {
+      "assistant_hash_after": "9056e8ff4f10fa7df0f5efaebf01ddee00dfd89d",
+      "assistant_hash_before": "b3b2016f81fd1e360ee0a2090fbaaf873b2499a9",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono universal joint speed-transmission model",
+          "uses ChSystemNSC, ChBody, ChLinkMotorRotationSpeed, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeCylinder, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "uses a real universal joint and support links rather than visual-only spinning shafts",
+          "keeps supports, shafts, yokes, and cross marker visible",
+          "checks input/output local angular speed, analytical output speed, speed error, max speed error, counts, visual counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic motor wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000128_04_nl2api_precise",
+      "python_hashes_after": [
+        "dfda53c9ce1fcf8dc722cd1acd88bb79646ef63d"
+      ],
+      "python_hashes_before": [
+        "6b6b311c46a62590f01b7b52996c4ac0692639e3"
+      ]
+    },
+    {
+      "assistant_hash_after": "bef2806b0e5caa25b45c8c5934e03ca8ff387384",
+      "assistant_hash_before": "99ae30c5fcb1aa01806418fc54d1b07b9d899932",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono universal joint speed-transmission model",
+          "uses ChSystemNSC, ChBody, ChLinkMotorRotationSpeed, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeCylinder, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "uses a real universal joint and support links rather than visual-only spinning shafts",
+          "keeps supports, shafts, yokes, and cross marker visible",
+          "checks input/output local angular speed, analytical output speed, speed error, max speed error, counts, visual counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic motor wording, and placeholder NL2API sketches",
+          "the runnable code exposes the universal-joint speed ripple diagnostic"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000128_05_nl2code_weak",
+      "python_hashes_after": [
+        "094b05c16fdda114730cbabe0357df600d02a86c"
+      ],
+      "python_hashes_before": [
+        "7b1b30cf2d2a8db8702c3304351c2c0f0ff0797c"
+      ]
+    },
+    {
+      "assistant_hash_after": "106e072cc0fd5f0b5e21a243dbe7acb90bdabf29",
+      "assistant_hash_before": "1b196db9675ce6bbf08e6e5b284f41674767b757",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono universal joint speed-transmission model",
+          "uses ChSystemNSC, ChBody, ChLinkMotorRotationSpeed, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeCylinder, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "uses a real universal joint and support links rather than visual-only spinning shafts",
+          "keeps supports, shafts, yokes, and cross marker visible",
+          "checks input/output local angular speed, analytical output speed, speed error, max speed error, counts, visual counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic motor wording, and placeholder NL2API sketches",
+          "the runnable code exposes the universal-joint speed ripple diagnostic"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000128_06_nl2code_precise",
+      "python_hashes_after": [
+        "ee897fa2b2712e89b381c07c3f73c7024181b966"
+      ],
+      "python_hashes_before": [
+        "4d294671e747e99b54a498efbd722cc88b067a6b"
+      ]
+    },
+    {
+      "assistant_hash_after": "1c3757f7e581038f31b34ef3eba1cfc59390fe33",
+      "assistant_hash_before": "5f6b121b3a67aad2b7d9abf374df3574c4647e54",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono universal joint speed-transmission model",
+          "uses ChSystemNSC, ChBody, ChLinkMotorRotationSpeed, ChLinkLockCylindrical, ChLinkUniversal, ChVisualShapeCylinder, ChVisualShapeBox, and ChVisualSystemIrrlicht correctly",
+          "uses a real universal joint and support links rather than visual-only spinning shafts",
+          "keeps supports, shafts, yokes, and cross marker visible",
+          "checks input/output local angular speed, analytical output speed, speed error, max speed error, counts, visual counts, and visibility",
+          "removes plus-N residue, stale pychrono_demos source metadata, generic motor wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000128_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

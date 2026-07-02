@@ -1,0 +1,36 @@
+{
+  "avg_dimension_scores": {
+    "answer_format": 4.0,
+    "mechanism_fidelity": 4.0,
+    "prompt_naturalness": 4.0,
+    "pychrono_api_correctness": 4.0,
+    "reasoning_think_quality": 4.0,
+    "simbench_alignment": 4.0,
+    "training_value": 3.733,
+    "verification_quality": 4.0,
+    "visualization_quality": 4.0
+  },
+  "dataset": "codex/sft_data/reasoning_training_mix_v1_5/pychrono_reasoning_training_mix_v1_5.jsonl",
+  "decisions": {
+    "pass": 30
+  },
+  "families": {
+    "api2nl": 10,
+    "nl2api": 8,
+    "nl2code": 8,
+    "repair": 4
+  },
+  "issue_dimensions": {
+    "training_value": 8
+  },
+  "model": "static-only",
+  "needs_work": 8,
+  "pass": 22,
+  "pass_threshold": 4,
+  "records_judged": 30,
+  "report": "codex/sft_data/llm_judge_v1_smoke/judge_report.jsonl",
+  "skip_llm": true,
+  "static_issue_codes": {
+    "nl2api_missing_usage_sketch": 8
+  }
+}

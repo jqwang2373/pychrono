@@ -1,0 +1,206 @@
+{
+  "batch": "batch264_static_ancf_cable_sag",
+  "broad": {
+    "ancf_mentions": 142,
+    "changed_records": 7,
+    "diagnostic_mentions": 154,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "fea_mentions": 124,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000264_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000264_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch264.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "static_mentions": 81,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 131,
+    "visual_mentions": 153,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_cable_static_sag_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch263.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch263.jsonl",
+  "mix": {
+    "ancf_mentions": 142,
+    "changed_records": 7,
+    "diagnostic_mentions": 154,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "fea_mentions": 124,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000264_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000264_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch264.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "static_mentions": 81,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 131,
+    "visual_mentions": 153,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_object_ancf_cable_2d.py",
+          "ANCF cable mesh, section data, root position/slope constraints, and static nonlinear solve preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "free-end displacement, reference-error, object-count, mesh-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000264_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_object_ancf_cable_2d.py",
+          "ANCF cable mesh, section data, root position/slope constraints, and static nonlinear solve preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "free-end displacement, reference-error, object-count, mesh-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000264_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_object_ancf_cable_2d.py",
+          "ANCF cable mesh, section data, root position/slope constraints, and static nonlinear solve preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "free-end displacement, reference-error, object-count, mesh-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000264_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "307e0c48ec8fa71efdc49d1679451f4247d7962b588f4e18792f164e70d1b279"
+      ],
+      "python_hashes_before": [
+        "c1c73553ffbfd1dfe2a027782e7d9b0665d753f44a5782fce5bd624ad88e8035"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_object_ancf_cable_2d.py",
+          "ANCF cable mesh, section data, root position/slope constraints, and static nonlinear solve preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "free-end displacement, reference-error, object-count, mesh-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000264_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "12e31fcd659273034bacd8e7fb4e6032e286d85cc0e6f1c6feff4aab330d71db"
+      ],
+      "python_hashes_before": [
+        "c1c73553ffbfd1dfe2a027782e7d9b0665d753f44a5782fce5bd624ad88e8035"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_object_ancf_cable_2d.py",
+          "ANCF cable mesh, section data, root position/slope constraints, and static nonlinear solve preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "free-end displacement, reference-error, object-count, mesh-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000264_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f1d95f66871e236200b2c9a2923332eae08ed641f28c435a85894ad74dce749a"
+      ],
+      "python_hashes_before": [
+        "6cf7da6faa28640a594969163ba53f9921ae09bb023ede2234ca2001708f8310"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_object_ancf_cable_2d.py",
+          "ANCF cable mesh, section data, root position/slope constraints, and static nonlinear solve preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "free-end displacement, reference-error, object-count, mesh-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000264_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "22675d86b9d44e87aa966a09067f6687dfd277bd8640a8275ee0c9513c5fb417"
+      ],
+      "python_hashes_before": [
+        "0e318275370cec90f731b18645ee5181c37ee11f16e6fe0eea68c881bf632268"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_object_ancf_cable_2d.py",
+          "ANCF cable mesh, section data, root position/slope constraints, and static nonlinear solve preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "free-end displacement, reference-error, object-count, mesh-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000264_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_cable_static_sag_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

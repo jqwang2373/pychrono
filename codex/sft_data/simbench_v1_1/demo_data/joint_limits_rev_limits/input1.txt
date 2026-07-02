@@ -1,0 +1,1 @@
+Can you make a PyChrono pendulum demo that uses a revolute joint with hard rotation limits, and print a headless check that the angle stays inside the stop range?

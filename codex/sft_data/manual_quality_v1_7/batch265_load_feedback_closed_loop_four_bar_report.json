@@ -1,0 +1,206 @@
+{
+  "batch": "batch265_load_feedback_closed_loop_four_bar",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 145,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "fourbar_mentions": 82,
+    "joint_mentions": 117,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000265_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000265_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch265.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "torque_mentions": 358,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 138,
+    "visual_mentions": 195,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/load_feedback_four_bar_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch264.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch264.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 145,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "fourbar_mentions": 82,
+    "joint_mentions": 117,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000265_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000265_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch265.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "torque_mentions": 358,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 138,
+    "visual_mentions": 195,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_load_dep.py",
+          "load-feedback ForceRz torque and closed-loop four-bar geometry preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "speed, torque, loop-closure, joint-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000265_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_load_dep.py",
+          "load-feedback ForceRz torque and closed-loop four-bar geometry preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "speed, torque, loop-closure, joint-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000265_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_load_dep.py",
+          "load-feedback ForceRz torque and closed-loop four-bar geometry preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "speed, torque, loop-closure, joint-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000265_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "cb0eb0abc03ebc8cf86ae1e6d19165725d58e63cdfafa41d4c3caa6ece32475a"
+      ],
+      "python_hashes_before": [
+        "d77c647b9ffbae884f978befa2705d6ff528931e6078a537096d1a36b8d0672c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_load_dep.py",
+          "load-feedback ForceRz torque and closed-loop four-bar geometry preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "speed, torque, loop-closure, joint-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000265_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "69b728172e30de7af1e7f8ff884d2d52b517cd746d86031ade352fa0bc09f46b"
+      ],
+      "python_hashes_before": [
+        "d77c647b9ffbae884f978befa2705d6ff528931e6078a537096d1a36b8d0672c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_load_dep.py",
+          "load-feedback ForceRz torque and closed-loop four-bar geometry preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "speed, torque, loop-closure, joint-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000265_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "64c8c14653507eaab66fa9c89c06d86222da598845a7a3506bd26e4d055b0761"
+      ],
+      "python_hashes_before": [
+        "d2bf99cfab51e42cc87309b09a615c20aff71b35a78c4fb27366b14705e64e0f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_load_dep.py",
+          "load-feedback ForceRz torque and closed-loop four-bar geometry preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "speed, torque, loop-closure, joint-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000265_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "7db540ee08ac0169da8d296a2c700c66d628374c50d028045d6cb10ef369b122"
+      ],
+      "python_hashes_before": [
+        "d20c2b0a48e92305a88b32d10742482bc55b3bd25159f0a9cfa98a4df2150d8f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/four_bar_kinematic_tree_load_dep.py",
+          "load-feedback ForceRz torque and closed-loop four-bar geometry preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "speed, torque, loop-closure, joint-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000265_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/load_feedback_four_bar_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

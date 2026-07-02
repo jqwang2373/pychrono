@@ -1,0 +1,29 @@
+{
+  "assistant_turns": 3451,
+  "avg_think_chars": 1238.0,
+  "code_blocks_after": 986,
+  "code_blocks_before": 986,
+  "domains": 468,
+  "duplicate_assistant_messages": 0,
+  "duplicate_user_prompts": 0,
+  "families": {
+    "api2nl": 986,
+    "nl2api": 986,
+    "nl2code": 986,
+    "repair": 493
+  },
+  "input": "codex/sft_data/pychrono_sft_final_quality.jsonl",
+  "input_records": 3451,
+  "output": "codex/sft_data/reasoning_upgrade_v1_4/pychrono_sft_final_quality_reasoning_v1_4.jsonl",
+  "output_records": 3451,
+  "python_code_hashes_preserved": true,
+  "reasoning_ok": 3451,
+  "strengths": {
+    "mixed": 493,
+    "precise": 1479,
+    "weak": 1479
+  },
+  "think_blocks": 3451,
+  "unique_code_blocks_after": 986,
+  "unique_think_blocks_after": 2465
+}

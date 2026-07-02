@@ -1,0 +1,206 @@
+{
+  "batch": "batch451_minimize_spring_mass",
+  "broad": {
+    "api_mentions": 129,
+    "changed_records": 7,
+    "constant_mentions": 1132,
+    "cue_mentions": 183,
+    "diagnostic_mentions": 2273,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1158,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000471_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000471_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch451.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 78,
+    "visual_mentions": 321,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/minimize_spring_mass_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch450.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch450.jsonl",
+  "mix": {
+    "api_mentions": 129,
+    "changed_records": 7,
+    "constant_mentions": 1132,
+    "cue_mentions": 183,
+    "diagnostic_mentions": 2280,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 1158,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000471_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000471_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch451.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 78,
+    "visual_mentions": 321,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/minimize_example.py",
+          "Spring-mass minimization constants, oscillator equation, optimized parameters, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, exact_ref, opt_mass, opt_k, opt_force, minimum, spring_force, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000471_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/minimize_example.py",
+          "Spring-mass minimization constants, oscillator equation, optimized parameters, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, exact_ref, opt_mass, opt_k, opt_force, minimum, spring_force, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000471_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/minimize_example.py",
+          "Spring-mass minimization constants, oscillator equation, optimized parameters, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, exact_ref, opt_mass, opt_k, opt_force, minimum, spring_force, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000471_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "43ee948b16adcb9dcfc88a1b4f987342f1383d75c07d783a065a21dfa981a7c9"
+      ],
+      "python_hashes_before": [
+        "dfb3a596423fca49cdf0d1c2a8b9e2bfd06821b647f7d80d1da4a719854d29f7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/minimize_example.py",
+          "Spring-mass minimization constants, oscillator equation, optimized parameters, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, exact_ref, opt_mass, opt_k, opt_force, minimum, spring_force, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000471_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5a94468b20bdc95d05cdb33a11862b99265163cd6cc7e71d8b81f2695acf1ef3"
+      ],
+      "python_hashes_before": [
+        "dfb3a596423fca49cdf0d1c2a8b9e2bfd06821b647f7d80d1da4a719854d29f7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/minimize_example.py",
+          "Spring-mass minimization constants, oscillator equation, optimized parameters, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, exact_ref, opt_mass, opt_k, opt_force, minimum, spring_force, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000471_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "70cfcb5c26571d0a93e935566462a790057cc93a454023476d548f7b42ba7ead"
+      ],
+      "python_hashes_before": [
+        "56ed7f13735f2a1328d7cb22967e76c6b95d21b03922bc6b31f37cb0d83830ee"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/minimize_example.py",
+          "Spring-mass minimization constants, oscillator equation, optimized parameters, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, exact_ref, opt_mass, opt_k, opt_force, minimum, spring_force, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000471_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a53eac20259150c7c89f96a03db4f7a8abed4bd0f8496c3a61838d6dacb23bb5"
+      ],
+      "python_hashes_before": [
+        "a3cc00c2acbb9494af7e96503f20a78bcc46aa0c163f83adb66968ae5506c573"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/minimize_example.py",
+          "Spring-mass minimization constants, oscillator equation, optimized parameters, and spring force preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, exact_ref, opt_mass, opt_k, opt_force, minimum, spring_force, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000471_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/minimize_spring_mass_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

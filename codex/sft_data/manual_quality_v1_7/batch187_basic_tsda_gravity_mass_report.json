@@ -1,0 +1,204 @@
+{
+  "batch": "batch187_basic_tsda_gravity_mass",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 76,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 211,
+    "gravity_mentions": 138,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000187_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000187_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch187.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 90,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 144,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/basic_tsda_gravity_mass_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch186.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch186.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 76,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 211,
+    "gravity_mentions": 138,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000187_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000187_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch187.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 90,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 144,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/basic_tutorial_2024.py",
+          "gravity-loaded mass, abstract ground, visible anchor, and real ChLinkTSDA coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring force, sag, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000187_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/basic_tutorial_2024.py",
+          "gravity-loaded mass, abstract ground, visible anchor, and real ChLinkTSDA coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring force, sag, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000187_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/basic_tutorial_2024.py",
+          "gravity-loaded mass, abstract ground, visible anchor, and real ChLinkTSDA coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring force, sag, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000187_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0d09effb7d2e8ee272471a2d9871d89b5da5c0fd69d0faccacf3a02f2e9ff153"
+      ],
+      "python_hashes_before": [
+        "0f84e49b37e706cf89fa68258ce3762003db4f9b1f531920b67d7bd15961663e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/basic_tutorial_2024.py",
+          "gravity-loaded mass, abstract ground, visible anchor, and real ChLinkTSDA coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring force, sag, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000187_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "62c27c0ecbc612001a9edbc1afe06e93e9a25a1a213c0eef63643de43f78ccec"
+      ],
+      "python_hashes_before": [
+        "0f84e49b37e706cf89fa68258ce3762003db4f9b1f531920b67d7bd15961663e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/basic_tutorial_2024.py",
+          "gravity-loaded mass, abstract ground, visible anchor, and real ChLinkTSDA coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring force, sag, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000187_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "859a4c65b237f5eeb71472e905914559ffa0079d3676abf24e4e652223725722"
+      ],
+      "python_hashes_before": [
+        "fe1bebd65d69db3ce655d7edcd09daa76a650ec04445343ec223259b32c52b7b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/basic_tutorial_2024.py",
+          "gravity-loaded mass, abstract ground, visible anchor, and real ChLinkTSDA coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring force, sag, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000187_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "f1ca673a2531f951495e399b57a1d34d5d479a0832d790183a2ffb6a8c0c5725"
+      ],
+      "python_hashes_before": [
+        "4cb6ceb3a5b9e813e79dd64a0f2bafff52d42e4608413e81aaa39d8680d58ccf"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/basic_tutorial_2024.py",
+          "gravity-loaded mass, abstract ground, visible anchor, and real ChLinkTSDA coil preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "spring force, sag, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000187_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/basic_tsda_gravity_mass_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

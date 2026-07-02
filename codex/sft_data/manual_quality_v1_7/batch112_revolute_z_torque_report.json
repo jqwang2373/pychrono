@@ -1,0 +1,452 @@
+{
+  "batch": "batch112_revolute_z_torque",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 165,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000112_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000112_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch112.jsonl",
+    "records": 3451,
+    "runtime_tire_fallback_records": 12,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "torque_mentions": 174,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 153,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch111.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch111.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 165,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000112_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000112_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch112.jsonl",
+    "records": 3580,
+    "runtime_tire_fallback_records": 12,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "torque_mentions": 174,
+    "unexpected_code_hash_changes": [],
+    "visible_body_mentions": 153,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "942d20687484f65fd70c1c27e14fa379a3b30806",
+      "assistant_hash_before": "0dd048504065ae827e0434be7933db2cb63403f7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono revolute-Z torque arm",
+          "uses ChSystemNSC, ChBody, ChLinkLockRevolute, ForceRz, ChVisualShapeBox, ChVisualShapeCylinder, and ChVisualShapeSphere correctly",
+          "uses a real z-axis revolute joint and constant torque instead of display-only pose changes",
+          "ensures every created body is visible: fixed hub and moving arm",
+          "checks angle, angular speed, expected formulas, errors, tip position, body/link counts, axis, ForceRz flag, and visibility",
+          "removes plus-N residue, generic hinge wording, spring residue, and stale source metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000112_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "b2b290b0a004d35481418a604e105448b2852e54",
+      "assistant_hash_before": "c576e3c58f5f4f53036ec6c0b33963d2f4d8c615",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono revolute-Z torque arm",
+          "uses ChSystemNSC, ChBody, ChLinkLockRevolute, ForceRz, ChVisualShapeBox, ChVisualShapeCylinder, and ChVisualShapeSphere correctly",
+          "uses a real z-axis revolute joint and constant torque instead of display-only pose changes",
+          "ensures every created body is visible: fixed hub and moving arm",
+          "checks angle, angular speed, expected formulas, errors, tip position, body/link counts, axis, ForceRz flag, and visibility",
+          "removes plus-N residue, generic hinge wording, spring residue, and stale source metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000112_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "40ad4dad731dd1c2980178f8e3d9ce08af603231",
+      "assistant_hash_before": "106cec63e9c0241e2555797aeeb5881be66cbc07",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono revolute-Z torque arm",
+          "uses ChSystemNSC, ChBody, ChLinkLockRevolute, ForceRz, ChVisualShapeBox, ChVisualShapeCylinder, and ChVisualShapeSphere correctly",
+          "uses a real z-axis revolute joint and constant torque instead of display-only pose changes",
+          "ensures every created body is visible: fixed hub and moving arm",
+          "checks angle, angular speed, expected formulas, errors, tip position, body/link counts, axis, ForceRz flag, and visibility",
+          "removes plus-N residue, generic hinge wording, spring residue, and stale source metadata",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000112_03_nl2api_weak",
+      "python_hashes_after": [
+        "403398db227861f6727da77aeb70db8fd7a4e587"
+      ],
+      "python_hashes_before": [
+        "95c8f04580c29e9dc542da86274418189f0e622a"
+      ]
+    },
+    {
+      "assistant_hash_after": "86198c79c6f26f53e674bb936bc823f515a6149a",
+      "assistant_hash_before": "29085676c071671f0fea2bd84358004faf3f46de",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono revolute-Z torque arm",
+          "uses ChSystemNSC, ChBody, ChLinkLockRevolute, ForceRz, ChVisualShapeBox, ChVisualShapeCylinder, and ChVisualShapeSphere correctly",
+          "uses a real z-axis revolute joint and constant torque instead of display-only pose changes",
+          "ensures every created body is visible: fixed hub and moving arm",
+          "checks angle, angular speed, expected formulas, errors, tip position, body/link counts, axis, ForceRz flag, and visibility",
+          "removes plus-N residue, generic hinge wording, spring residue, and stale source metadata",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000112_04_nl2api_precise",
+      "python_hashes_after": [
+        "403398db227861f6727da77aeb70db8fd7a4e587"
+      ],
+      "python_hashes_before": [
+        "95c8f04580c29e9dc542da86274418189f0e622a"
+      ]
+    },
+    {
+      "assistant_hash_after": "90916b982b8ce58d0d87967d416135f1fb83e57c",
+      "assistant_hash_before": "c31c6b596f41d3c69facfbaf798b6188ca6e4b67",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono revolute-Z torque arm",
+          "uses ChSystemNSC, ChBody, ChLinkLockRevolute, ForceRz, ChVisualShapeBox, ChVisualShapeCylinder, and ChVisualShapeSphere correctly",
+          "uses a real z-axis revolute joint and constant torque instead of display-only pose changes",
+          "ensures every created body is visible: fixed hub and moving arm",
+          "checks angle, angular speed, expected formulas, errors, tip position, body/link counts, axis, ForceRz flag, and visibility",
+          "removes plus-N residue, generic hinge wording, spring residue, and stale source metadata",
+          "the runnable code exposes torque-specific diagnostics and visible-body diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000112_05_nl2code_weak",
+      "python_hashes_after": [
+        "c41307f80a9c09bbcff8d44828e81e354ce99f3a"
+      ],
+      "python_hashes_before": [
+        "941d5a5a5df2c36f1c3f841aaa09484803a911bb"
+      ]
+    },
+    {
+      "assistant_hash_after": "1e0f60308d379bf4044e9b91c6a4e25b5c1e9c2e",
+      "assistant_hash_before": "234041d9bbb6e85046f2a5e112a6b6b5d19afc45",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono revolute-Z torque arm",
+          "uses ChSystemNSC, ChBody, ChLinkLockRevolute, ForceRz, ChVisualShapeBox, ChVisualShapeCylinder, and ChVisualShapeSphere correctly",
+          "uses a real z-axis revolute joint and constant torque instead of display-only pose changes",
+          "ensures every created body is visible: fixed hub and moving arm",
+          "checks angle, angular speed, expected formulas, errors, tip position, body/link counts, axis, ForceRz flag, and visibility",
+          "removes plus-N residue, generic hinge wording, spring residue, and stale source metadata",
+          "the runnable code exposes torque-specific diagnostics and visible-body diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000112_06_nl2code_precise",
+      "python_hashes_after": [
+        "a46e42bf15a5839c41836e6fe9a22bb95d47d232"
+      ],
+      "python_hashes_before": [
+        "0780f1a58f83b3159ae5b20113fb51a68412f148"
+      ]
+    },
+    {
+      "assistant_hash_after": "2477fa1fba40184cac528864ebe338c7a4c02602",
+      "assistant_hash_before": "267380b4eaea352e10de2e00e65dbf890a2e029b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono revolute-Z torque arm",
+          "uses ChSystemNSC, ChBody, ChLinkLockRevolute, ForceRz, ChVisualShapeBox, ChVisualShapeCylinder, and ChVisualShapeSphere correctly",
+          "uses a real z-axis revolute joint and constant torque instead of display-only pose changes",
+          "ensures every created body is visible: fixed hub and moving arm",
+          "checks angle, angular speed, expected formulas, errors, tip position, body/link counts, axis, ForceRz flag, and visibility",
+          "removes plus-N residue, generic hinge wording, spring residue, and stale source metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000112_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "runtime_tire_fallback_reports": [
+    {
+      "assistant_hash_after": "143efbc5f92410ad62fac38706d745784f9f7806",
+      "assistant_hash_before": "5a0c0f140836a24d4a4fd6512865d395df824d4f",
+      "changed": true,
+      "id": "pychrono_manual_gold_v2_000068_03_nl2api_weak",
+      "patch": "hmmwv_json_tire_fallback",
+      "python_hashes_after": [
+        "3e4b13d54f466301d3f34633c54cfc275cd90b7e"
+      ],
+      "python_hashes_before": [
+        "60edbaa2172b422f8c5a5b8dba2a05cce1907443"
+      ]
+    },
+    {
+      "assistant_hash_after": "e7989e207101f8f2140a93fddfd5e587e16f05aa",
+      "assistant_hash_before": "007d59653cdc53bb5d7ef07b64a8caa3e4b2b401",
+      "changed": true,
+      "id": "pychrono_manual_gold_v2_000068_04_nl2api_precise",
+      "patch": "hmmwv_json_tire_fallback",
+      "python_hashes_after": [
+        "3e4b13d54f466301d3f34633c54cfc275cd90b7e"
+      ],
+      "python_hashes_before": [
+        "60edbaa2172b422f8c5a5b8dba2a05cce1907443"
+      ]
+    },
+    {
+      "assistant_hash_after": "1848f8bb72e852d193ab4740e947d2c909ad1f91",
+      "assistant_hash_before": "54ceeb7cbdc5cfa6657c02474371fa07915bf580",
+      "changed": true,
+      "id": "pychrono_manual_gold_v2_000068_05_nl2code_weak",
+      "patch": "hmmwv_json_tire_fallback",
+      "python_hashes_after": [
+        "1bfc0f1d57fc987139d179a0943f74ee16d9335a"
+      ],
+      "python_hashes_before": [
+        "9f03d387b733177006a37be86c4617e69d88741f"
+      ]
+    },
+    {
+      "assistant_hash_after": "f1c601646d4c24ab53b4f081ebb6b33214a13a18",
+      "assistant_hash_before": "6abee839e1afcd288eebf7d85555cdaa55f9ccc4",
+      "changed": true,
+      "id": "pychrono_manual_gold_v2_000068_06_nl2code_precise",
+      "patch": "hmmwv_json_tire_fallback",
+      "python_hashes_after": [
+        "bae6d1427ffb2970b15724cfa9c3f2f8604b3d32"
+      ],
+      "python_hashes_before": [
+        "12e94cad39ed5d0f2b0ae2d6ea800ccc23334bb0"
+      ]
+    },
+    {
+      "assistant_hash_after": "43a7821212cca750a945ac0f25d05f9ece4c1c20",
+      "assistant_hash_before": "43f14c462c465b06078999ebfd0f078a1d3466eb",
+      "changed": true,
+      "id": "pychrono_manual_gold_v2_000073_03_nl2api_weak",
+      "patch": "uazbus_tire_fallback",
+      "python_hashes_after": [
+        "ed9bbf5b91d27d721c0b443462873399710cc25e"
+      ],
+      "python_hashes_before": [
+        "8ccd7abc7a9d87df66131405f77e3643c6cf0d2e"
+      ]
+    },
+    {
+      "assistant_hash_after": "2831433133d174c6e757ff57fc29e6e82f52ce91",
+      "assistant_hash_before": "ff6cbe1642d8f238ea497488b4abe69b1b584bcc",
+      "changed": true,
+      "id": "pychrono_manual_gold_v2_000073_04_nl2api_precise",
+      "patch": "uazbus_tire_fallback",
+      "python_hashes_after": [
+        "ed9bbf5b91d27d721c0b443462873399710cc25e"
+      ],
+      "python_hashes_before": [
+        "8ccd7abc7a9d87df66131405f77e3643c6cf0d2e"
+      ]
+    },
+    {
+      "assistant_hash_after": "98472ca48102064bb7e8d8bb81f4a025528199e4",
+      "assistant_hash_before": "24aab036773f3859e461c5e67b60400643a092bf",
+      "changed": true,
+      "id": "pychrono_manual_gold_v2_000073_05_nl2code_weak",
+      "patch": "uazbus_tire_fallback",
+      "python_hashes_after": [
+        "c85df176a0ffbe23f0d487bd598eb1a03dd7e219"
+      ],
+      "python_hashes_before": [
+        "855fd1524efc288307c15f1964e9c9e25ac782c4"
+      ]
+    },
+    {
+      "assistant_hash_after": "c9d85e9087b9cba42904161aa5dc609e8207960e",
+      "assistant_hash_before": "fcae59f3c153cd4757b8b71f3f892e96b51c83aa",
+      "changed": true,
+      "id": "pychrono_manual_gold_v2_000073_06_nl2code_precise",
+      "patch": "uazbus_tire_fallback",
+      "python_hashes_after": [
+        "75f3cb092a5c492a9285572bc9bd4593be7dfce1"
+      ],
+      "python_hashes_before": [
+        "6410d5bd2042d3cf6fcb167d20c9202935633013"
+      ]
+    },
+    {
+      "assistant_hash_after": "1f378337d9bfc200ad96500206e1093197f8b3b9",
+      "assistant_hash_before": "6c1a6a5169be41886000fb7e35863ace10c56a38",
+      "changed": true,
+      "id": "pychrono_manual_gold_v2_000078_03_nl2api_weak",
+      "patch": "feda_tire_fallback",
+      "python_hashes_after": [
+        "ec1a8a7f21210ff605d101edf6e9bfe9006ee7c3"
+      ],
+      "python_hashes_before": [
+        "37ae144aaebe064da5ef62251b93eeb5b021039d"
+      ]
+    },
+    {
+      "assistant_hash_after": "916a74156d1cc724a0c29912471b348894e9f2b1",
+      "assistant_hash_before": "28c8358cd33155606e046f34e70f496c52b2ea78",
+      "changed": true,
+      "id": "pychrono_manual_gold_v2_000078_04_nl2api_precise",
+      "patch": "feda_tire_fallback",
+      "python_hashes_after": [
+        "ec1a8a7f21210ff605d101edf6e9bfe9006ee7c3"
+      ],
+      "python_hashes_before": [
+        "37ae144aaebe064da5ef62251b93eeb5b021039d"
+      ]
+    },
+    {
+      "assistant_hash_after": "650b5ee1007174fc92d428b2b08454a0de656ef4",
+      "assistant_hash_before": "1144ddd99e7979169a78865372df7f6b2945249f",
+      "changed": true,
+      "id": "pychrono_manual_gold_v2_000078_05_nl2code_weak",
+      "patch": "feda_tire_fallback",
+      "python_hashes_after": [
+        "e0ed45a1c10def654c293485e8640bb7c41845dc"
+      ],
+      "python_hashes_before": [
+        "57f725f373fb905537d8006e6779a1a8a423abbf"
+      ]
+    },
+    {
+      "assistant_hash_after": "8a031330d6c293c0d7171ad3e199b13042391a7f",
+      "assistant_hash_before": "4c024e023c8d14919aa8303455fae7de9e5015f0",
+      "changed": true,
+      "id": "pychrono_manual_gold_v2_000078_06_nl2code_precise",
+      "patch": "feda_tire_fallback",
+      "python_hashes_after": [
+        "8958d1e605ab235c052c799d8c4a10e6139621b2"
+      ],
+      "python_hashes_before": [
+        "38fb160f728afc41362e4b4f04c8ab784ff16999"
+      ]
+    }
+  ]
+}

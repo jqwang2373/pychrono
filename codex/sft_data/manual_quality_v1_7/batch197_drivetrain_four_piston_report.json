@@ -1,0 +1,204 @@
+{
+  "batch": "batch197_drivetrain_four_piston",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 114,
+    "drivetrain_mentions": 879,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "kinematic_mentions": 249,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000197_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000197_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch197.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 79,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 153,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/drivetrain_four_piston_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch196.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch196.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 114,
+    "drivetrain_mentions": 879,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "kinematic_mentions": 249,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000197_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000197_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch197.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 79,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 153,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/drive_train_test.py",
+          "four-piston crank, rods, pistons, gear ratios, flywheel, torque arrow, support coils, and guide visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, stroke, support-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000197_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/drive_train_test.py",
+          "four-piston crank, rods, pistons, gear ratios, flywheel, torque arrow, support coils, and guide visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, stroke, support-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000197_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/drive_train_test.py",
+          "four-piston crank, rods, pistons, gear ratios, flywheel, torque arrow, support coils, and guide visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, stroke, support-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000197_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e14e4c6fb208d4928a6309d0f75f47561824b4f60d992f85dcbae615467c6572"
+      ],
+      "python_hashes_before": [
+        "f3828a904076190529b53b22160a80b629b80cb7c7b505b919d3f1d2d84c346b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/drive_train_test.py",
+          "four-piston crank, rods, pistons, gear ratios, flywheel, torque arrow, support coils, and guide visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, stroke, support-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000197_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e4f206fb04d5ec6f053d4a13b140f4c9567278bab63e6108997e6235c8d829d6"
+      ],
+      "python_hashes_before": [
+        "f3828a904076190529b53b22160a80b629b80cb7c7b505b919d3f1d2d84c346b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/drive_train_test.py",
+          "four-piston crank, rods, pistons, gear ratios, flywheel, torque arrow, support coils, and guide visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, stroke, support-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000197_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "6cea0edcd4b678055fd3f37c414ab9dce41fc605de50571a83c81360b77f55cd"
+      ],
+      "python_hashes_before": [
+        "c64a1e009259dcb9c461706fbafdf25337815c5b3803aaad0f9ab70db73fc8e2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/drive_train_test.py",
+          "four-piston crank, rods, pistons, gear ratios, flywheel, torque arrow, support coils, and guide visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, stroke, support-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000197_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4cb585aefd53fc07e93008e62a14f648ce55292470917882b13906a81d80c7f7"
+      ],
+      "python_hashes_before": [
+        "d9ce549eff057186c6649f9cfd4cf3ce9c41281da7d9627eb505dbb46fbc302d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/drive_train_test.py",
+          "four-piston crank, rods, pistons, gear ratios, flywheel, torque arrow, support coils, and guide visuals preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, stroke, support-extension, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000197_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/drivetrain_four_piston_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

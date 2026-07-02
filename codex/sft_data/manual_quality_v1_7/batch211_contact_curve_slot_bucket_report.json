@@ -1,0 +1,204 @@
+{
+  "batch": "batch211_contact_curve_slot_bucket",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 260,
+    "curve_mentions": 254,
+    "diagnostic_mentions": 192,
+    "error_mentions": 374,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000211_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000211_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch211.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 99,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/contact_curve_slot_bucket_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch210.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch210.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 260,
+    "curve_mentions": 254,
+    "diagnostic_mentions": 192,
+    "error_mentions": 374,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000211_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000211_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch211.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 99,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_example.py",
+          "zero-gravity slot and bucket contact-curve visuals, lever pins, markers, and mutable normal segments preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "closest-point, max-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000211_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_example.py",
+          "zero-gravity slot and bucket contact-curve visuals, lever pins, markers, and mutable normal segments preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "closest-point, max-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000211_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_example.py",
+          "zero-gravity slot and bucket contact-curve visuals, lever pins, markers, and mutable normal segments preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "closest-point, max-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000211_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0af2ed1c7e8ce856f94c47a483ebff5dd68b2acb9f80da13118def87d36fb442"
+      ],
+      "python_hashes_before": [
+        "01234c8f31e20234181331abd329edfccb44ad030588eda90ac8e341726f3ea6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_example.py",
+          "zero-gravity slot and bucket contact-curve visuals, lever pins, markers, and mutable normal segments preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "closest-point, max-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000211_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "dbf83238c8ddb600e6ccbe94f54c9ce5a24eeae208a0ad00acad4f1ac8a16cca"
+      ],
+      "python_hashes_before": [
+        "01234c8f31e20234181331abd329edfccb44ad030588eda90ac8e341726f3ea6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_example.py",
+          "zero-gravity slot and bucket contact-curve visuals, lever pins, markers, and mutable normal segments preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "closest-point, max-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000211_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e2ee4a943649dc353de3139624e95eea650a8a9b97ff2a8090997d8653cd8b74"
+      ],
+      "python_hashes_before": [
+        "0ce2b5c67dc686c9fa68c88916a7ed8d92ade3ae6ad474ae9912aab0a0161244"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_example.py",
+          "zero-gravity slot and bucket contact-curve visuals, lever pins, markers, and mutable normal segments preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "closest-point, max-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000211_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3590c7b05df4e26123f9f881a278bfffc1e6b4cbbc829d5fa91230428d44f203"
+      ],
+      "python_hashes_before": [
+        "81b6edb7970b7c3d2626bbf272989ee47a88dc228de50efe094d913a3db405b6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_example.py",
+          "zero-gravity slot and bucket contact-curve visuals, lever pins, markers, and mutable normal segments preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "closest-point, max-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000211_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/contact_curve_slot_bucket_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

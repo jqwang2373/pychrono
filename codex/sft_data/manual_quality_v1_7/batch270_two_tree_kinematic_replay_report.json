@@ -1,0 +1,206 @@
+{
+  "batch": "batch270_two_tree_kinematic_replay",
+  "broad": {
+    "changed_records": 7,
+    "coordinate_mentions": 196,
+    "diagnostic_mentions": 128,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000270_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000270_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch270.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tip_mentions": 122,
+    "tree_mentions": 470,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 143,
+    "visual_mentions": 133,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/two_tree_kinematic_replay_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch269.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch269.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "coordinate_mentions": 196,
+    "diagnostic_mentions": 128,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000270_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000270_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch270.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tip_mentions": 122,
+    "tree_mentions": 470,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 143,
+    "visual_mentions": 133,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_kinematic_tree_test.py",
+          "two-tree topology, SmoothStep joint schedules, and forward-kinematic pose propagation preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "q-norm, offset, tip, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000270_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_kinematic_tree_test.py",
+          "two-tree topology, SmoothStep joint schedules, and forward-kinematic pose propagation preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "q-norm, offset, tip, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000270_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_kinematic_tree_test.py",
+          "two-tree topology, SmoothStep joint schedules, and forward-kinematic pose propagation preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "q-norm, offset, tip, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000270_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "083b0444a54877a9d62199348914d9330ae49daf6ae63535ed68895ac5be3a9c"
+      ],
+      "python_hashes_before": [
+        "4e07cbae51fc90f235946ccfb45aa6ab15c99d36947785f1593407e9b85c17e3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_kinematic_tree_test.py",
+          "two-tree topology, SmoothStep joint schedules, and forward-kinematic pose propagation preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "q-norm, offset, tip, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000270_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "743ac56668ee933b8f152ccbfb2f157ee8d010d04d3cbc89f28aa909b54b7be2"
+      ],
+      "python_hashes_before": [
+        "4e07cbae51fc90f235946ccfb45aa6ab15c99d36947785f1593407e9b85c17e3"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_kinematic_tree_test.py",
+          "two-tree topology, SmoothStep joint schedules, and forward-kinematic pose propagation preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "q-norm, offset, tip, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000270_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8a9f81a41cad6c35ec3bede9d8b8b886e8e3d4b876bd99d239cd4b58a5c70bf3"
+      ],
+      "python_hashes_before": [
+        "a32d1bb848371ccc494c29f5bd0032bb2e7293ac161d481fcf52810f06b5227f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_kinematic_tree_test.py",
+          "two-tree topology, SmoothStep joint schedules, and forward-kinematic pose propagation preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "q-norm, offset, tip, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000270_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ce3326334c87fe81f73281f8295f501bb687cad44f077c793a419aa3d3c9dd57"
+      ],
+      "python_hashes_before": [
+        "ea2bc320cb26499a568e911fb56f178666bd2b29ca6760eaba4f8f650164af6d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_kinematic_tree_test.py",
+          "two-tree topology, SmoothStep joint schedules, and forward-kinematic pose propagation preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "q-norm, offset, tip, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000270_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/two_tree_kinematic_replay_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

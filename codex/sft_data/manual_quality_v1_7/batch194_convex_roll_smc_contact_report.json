@@ -1,0 +1,202 @@
+{
+  "batch": "batch194_convex_roll_smc_contact",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 162,
+    "diagnostic_mentions": 189,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000194_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000194_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch194.jsonl",
+    "records": 3451,
+    "roll_mentions": 138,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 134,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/convex_roll_contact_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch193.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch193.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 162,
+    "diagnostic_mentions": 189,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000194_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000194_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch194.jsonl",
+    "records": 3580,
+    "roll_mentions": 138,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 134,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/convex_contact_test.py",
+          "SMC material, checkerboard contact ground, convex roll mesh, and rolling initial angular speed preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact, height, angular speed, profile, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000194_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/convex_contact_test.py",
+          "SMC material, checkerboard contact ground, convex roll mesh, and rolling initial angular speed preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact, height, angular speed, profile, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000194_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/convex_contact_test.py",
+          "SMC material, checkerboard contact ground, convex roll mesh, and rolling initial angular speed preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact, height, angular speed, profile, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000194_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "1a554bf212f0e83a5554455c6b7f2cc3fa887fe149537ee7f7c0f5f8f8b1c9d9"
+      ],
+      "python_hashes_before": [
+        "3dcb8f64b44766b60989eb445e8fe1f123550f5c9971fc52dd1a97328f26966d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/convex_contact_test.py",
+          "SMC material, checkerboard contact ground, convex roll mesh, and rolling initial angular speed preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact, height, angular speed, profile, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000194_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1191abb83cdde532214d20918a5368dbcaddfbabda616dbbe31c42c693a1344c"
+      ],
+      "python_hashes_before": [
+        "3dcb8f64b44766b60989eb445e8fe1f123550f5c9971fc52dd1a97328f26966d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/convex_contact_test.py",
+          "SMC material, checkerboard contact ground, convex roll mesh, and rolling initial angular speed preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact, height, angular speed, profile, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000194_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f0baca3aaa0bb5e4e75ca27ac68bcd8cd872cd1257ddf635454a790a3bc7f41e"
+      ],
+      "python_hashes_before": [
+        "14688c65968f250770db0d166de1fcaf8219747ce878b8601e55a2de0f953405"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/convex_contact_test.py",
+          "SMC material, checkerboard contact ground, convex roll mesh, and rolling initial angular speed preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact, height, angular speed, profile, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000194_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d297de7adfab8af4920c7f35b5a7020e559edba8189d3ac9e80e5214fb934d3c"
+      ],
+      "python_hashes_before": [
+        "c5bc4bf30958e1c9dfdf679853094530e6698be8a54cce82a6dd780acd47c151"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/convex_contact_test.py",
+          "SMC material, checkerboard contact ground, convex roll mesh, and rolling initial angular speed preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "contact, height, angular speed, profile, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000194_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/convex_roll_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

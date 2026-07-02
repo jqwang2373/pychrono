@@ -1,0 +1,204 @@
+{
+  "batch": "batch221_circular_curve_pin",
+  "broad": {
+    "changed_records": 7,
+    "curve_mentions": 242,
+    "diagnostic_mentions": 435,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000221_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000221_06_nl2code_precise"
+    ],
+    "normal_mentions": 161,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch221.jsonl",
+    "pin_mentions": 469,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 109,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/circular_curve_pin_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch220.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch220.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "curve_mentions": 242,
+    "diagnostic_mentions": 435,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000221_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000221_06_nl2code_precise"
+    ],
+    "normal_mentions": 161,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch221.jsonl",
+    "pin_mentions": 469,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 109,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_polynomial.py",
+          "circular guide curve, kinematic pin, contact marker, and mutable normal segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, contact, radial-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000221_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_polynomial.py",
+          "circular guide curve, kinematic pin, contact marker, and mutable normal segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, contact, radial-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000221_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_polynomial.py",
+          "circular guide curve, kinematic pin, contact marker, and mutable normal segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, contact, radial-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000221_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "473a1511b79c567e0661421cc1929ea782e261f72c594edf8606bc7924534a4f"
+      ],
+      "python_hashes_before": [
+        "1c67e0729694d8741dd7431cbf896ad1ec8c8bf71886913bc30810f57ab571de"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_polynomial.py",
+          "circular guide curve, kinematic pin, contact marker, and mutable normal segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, contact, radial-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000221_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3d3506d32f929f1df8607f07f72d205ed915c934f28fbc40d116adaa622791d1"
+      ],
+      "python_hashes_before": [
+        "1c67e0729694d8741dd7431cbf896ad1ec8c8bf71886913bc30810f57ab571de"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_polynomial.py",
+          "circular guide curve, kinematic pin, contact marker, and mutable normal segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, contact, radial-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000221_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "fd83f9313fa0d269243a2851f221c8e131b3308f110c626e738936cab270eb4a"
+      ],
+      "python_hashes_before": [
+        "84aaa8d682d804b2c977d5b131a13b97cb0494fca8fb50cd444646918e2bc860"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_polynomial.py",
+          "circular guide curve, kinematic pin, contact marker, and mutable normal segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, contact, radial-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000221_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d730440df2e408351a177bbf48cd9344c61422a3bba9fa6b83fc6368cb2d2179"
+      ],
+      "python_hashes_before": [
+        "eab455c2a3a7fd6e93ab34c9cb13622e0fe6cd09875bf3e36bb741d8a86d3655"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/contact_curve_polynomial.py",
+          "circular guide curve, kinematic pin, contact marker, and mutable normal segment preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, contact, radial-gap, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000221_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/circular_curve_pin_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

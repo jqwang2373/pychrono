@@ -1,0 +1,212 @@
+{
+  "batch": "batch373_ge_pendulum_explicit_nodes",
+  "broad": {
+    "api_mentions": 171,
+    "beam_mentions": 148,
+    "changed_records": 7,
+    "constant_mentions": 318,
+    "cue_mentions": 73,
+    "diagnostic_mentions": 304,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "motion_mentions": 152,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000393_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000393_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch373.jsonl",
+    "pendulum_mentions": 305,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 88,
+    "visual_mentions": 436,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ge_pendulum_explicit_nodes_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch372.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch372.jsonl",
+  "mix": {
+    "api_mentions": 171,
+    "beam_mentions": 148,
+    "changed_records": 7,
+    "constant_mentions": 318,
+    "cue_mentions": 73,
+    "diagnostic_mentions": 304,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "motion_mentions": 152,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000393_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000393_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch373.jsonl",
+    "pendulum_mentions": 305,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 88,
+    "visual_mentions": 436,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_geom_exact_beam_2d.py",
+          "explicit-node flexible GE beam pendulum constants, root swing, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, theta_0p2, EA, EI, GA, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000393_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_geom_exact_beam_2d.py",
+          "explicit-node flexible GE beam pendulum constants, root swing, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, theta_0p2, EA, EI, GA, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000393_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_geom_exact_beam_2d.py",
+          "explicit-node flexible GE beam pendulum constants, root swing, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, theta_0p2, EA, EI, GA, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000393_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ac22e4917b7c371b1e90bfc8f7b5d5dce93eccb77b747431e0729b6e6ae184d1"
+      ],
+      "python_hashes_before": [
+        "afb5ec83bf77a57a92e77e3a041e582a750b0032e40bbeb89cb5f6f7ff39beb6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_geom_exact_beam_2d.py",
+          "explicit-node flexible GE beam pendulum constants, root swing, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, theta_0p2, EA, EI, GA, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000393_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ab89e1042e61152be544b61cce847224a517ec183a891c7fed621d820b4e0925"
+      ],
+      "python_hashes_before": [
+        "afb5ec83bf77a57a92e77e3a041e582a750b0032e40bbeb89cb5f6f7ff39beb6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_geom_exact_beam_2d.py",
+          "explicit-node flexible GE beam pendulum constants, root swing, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, theta_0p2, EA, EI, GA, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000393_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8a7bcd35489c7fc188f14e95009b48ede6139f98e1dac7e32d516907d63adfd4"
+      ],
+      "python_hashes_before": [
+        "4c0a00d88b38208ead6519ab9a3ecfe5b25983b56c8eced9b31a70ab93bfb701"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_geom_exact_beam_2d.py",
+          "explicit-node flexible GE beam pendulum constants, root swing, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, theta_0p2, EA, EI, GA, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000393_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "52fcbb536d6499287deb533374620afe60b024972f95272ed57e38fc6af1b25d"
+      ],
+      "python_hashes_before": [
+        "6db635541aebc455ccded50de8cdacea6964f9b49bb7e7892bf8a6f840f6c7e2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/pendulum_geom_exact_beam_2d.py",
+          "explicit-node flexible GE beam pendulum constants, root swing, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, elements, nodes, theta_0p2, EA, EI, GA, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000393_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ge_pendulum_explicit_nodes_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

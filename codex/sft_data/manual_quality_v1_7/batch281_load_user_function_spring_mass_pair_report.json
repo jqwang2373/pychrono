@@ -1,0 +1,206 @@
+{
+  "batch": "batch281_load_user_function_spring_mass_pair",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 176,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "load_function_mentions": 428,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000281_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000281_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch281.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 242,
+    "state_mentions": 219,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 129,
+    "visual_mentions": 249,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/load_user_function_springs_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch280.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch280.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 176,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "load_function_mentions": 428,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000281_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000281_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch281.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 242,
+    "state_mentions": 219,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 129,
+    "visual_mentions": 249,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/load_user_function_test.py",
+          "PythonUserFunction and SymbolicUserFunction load cases, radial spring dynamics, RK4 replay, coil visuals, and mutable load arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, velocity, load-vector, norm, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000281_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/load_user_function_test.py",
+          "PythonUserFunction and SymbolicUserFunction load cases, radial spring dynamics, RK4 replay, coil visuals, and mutable load arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, velocity, load-vector, norm, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000281_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/load_user_function_test.py",
+          "PythonUserFunction and SymbolicUserFunction load cases, radial spring dynamics, RK4 replay, coil visuals, and mutable load arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, velocity, load-vector, norm, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000281_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "96fd6c3b7143ad8da85c452d645e3d5dd897b24b077d4d6084930e23c76fa24a"
+      ],
+      "python_hashes_before": [
+        "fb3fe548f8a6d19d9507b102588a9ef0cc5c267baa5e67c9ca0aaa35fc6cb2fd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/load_user_function_test.py",
+          "PythonUserFunction and SymbolicUserFunction load cases, radial spring dynamics, RK4 replay, coil visuals, and mutable load arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, velocity, load-vector, norm, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000281_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d1251ca05463cf7925acbbd768b65bb149003ca777a9aba66c551263f0ad8f16"
+      ],
+      "python_hashes_before": [
+        "fb3fe548f8a6d19d9507b102588a9ef0cc5c267baa5e67c9ca0aaa35fc6cb2fd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/load_user_function_test.py",
+          "PythonUserFunction and SymbolicUserFunction load cases, radial spring dynamics, RK4 replay, coil visuals, and mutable load arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, velocity, load-vector, norm, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000281_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "55f28bac61fee785ed36bd7623cb69be006c745a0e0d90a0e423dc69bc4ed91a"
+      ],
+      "python_hashes_before": [
+        "4e82686f0cb6429df98f3c8258a35fd0201a77ebd49b4a968a90bf936dc8d5e7"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/load_user_function_test.py",
+          "PythonUserFunction and SymbolicUserFunction load cases, radial spring dynamics, RK4 replay, coil visuals, and mutable load arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, velocity, load-vector, norm, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000281_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "663c5129ba600ee0e418a63860a309646abf17b3dd7f093908085bd31ce35082"
+      ],
+      "python_hashes_before": [
+        "c043801de1fb96ab0502d08523692c517b41b07720758226d785fc1cd5d440cc"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/load_user_function_test.py",
+          "PythonUserFunction and SymbolicUserFunction load cases, radial spring dynamics, RK4 replay, coil visuals, and mutable load arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "position, velocity, load-vector, norm, result/reference, constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000281_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/load_user_function_springs_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

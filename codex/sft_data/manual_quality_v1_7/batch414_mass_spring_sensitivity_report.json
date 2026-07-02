@@ -1,0 +1,206 @@
+{
+  "batch": "batch414_mass_spring_sensitivity",
+  "broad": {
+    "api_mentions": 219,
+    "changed_records": 7,
+    "constant_mentions": 437,
+    "cue_mentions": 126,
+    "diagnostic_mentions": 2691,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "fem_mentions": 575,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000434_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000434_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch414.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 88,
+    "visual_mentions": 1037,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/mass_spring_sensitivity_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch413.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch413.jsonl",
+  "mix": {
+    "api_mentions": 219,
+    "changed_records": 7,
+    "constant_mentions": 437,
+    "cue_mentions": 126,
+    "diagnostic_mentions": 2698,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "fem_mentions": 575,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000434_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000434_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch414.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 88,
+    "visual_mentions": 1037,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_sensitivities_example.py",
+          "mass-spring constants, finite-difference sensitivity relation, guided mass, TSDA spring, rail, and sensitivity bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, velocity, spring_force, d_avgF_dm, d_avgF_dk, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000434_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_sensitivities_example.py",
+          "mass-spring constants, finite-difference sensitivity relation, guided mass, TSDA spring, rail, and sensitivity bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, velocity, spring_force, d_avgF_dm, d_avgF_dk, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000434_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_sensitivities_example.py",
+          "mass-spring constants, finite-difference sensitivity relation, guided mass, TSDA spring, rail, and sensitivity bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, velocity, spring_force, d_avgF_dm, d_avgF_dk, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000434_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d6b6ac3c49ae47d0c6d212368c0f9ec914f95f1018f4104a21aeaaafb2cd32c3"
+      ],
+      "python_hashes_before": [
+        "86026597127f4644619ce338ef13e1c19c836fdb8f4b598a7ff17b55ba148925"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_sensitivities_example.py",
+          "mass-spring constants, finite-difference sensitivity relation, guided mass, TSDA spring, rail, and sensitivity bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, velocity, spring_force, d_avgF_dm, d_avgF_dk, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000434_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "7047265ab67098ea275c82cab43cbdc4cb72caa087c2af1b5ca81a8324c8c861"
+      ],
+      "python_hashes_before": [
+        "86026597127f4644619ce338ef13e1c19c836fdb8f4b598a7ff17b55ba148925"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_sensitivities_example.py",
+          "mass-spring constants, finite-difference sensitivity relation, guided mass, TSDA spring, rail, and sensitivity bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, velocity, spring_force, d_avgF_dm, d_avgF_dk, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000434_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ac9ff085dffe738d70fe40023a6520f40fe50551f607a184ec78bf6ae08dba17"
+      ],
+      "python_hashes_before": [
+        "7f326c6980572654004b65e67ea8e354f1cb4dc9ca3b9bebc5a8c4b8b318415e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_sensitivities_example.py",
+          "mass-spring constants, finite-difference sensitivity relation, guided mass, TSDA spring, rail, and sensitivity bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, velocity, spring_force, d_avgF_dm, d_avgF_dk, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000434_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "25071b9ae6295b3f40589db9beec5d5650314c065f46ebce730ae0609f850209"
+      ],
+      "python_hashes_before": [
+        "5e5c25f01bd61c0451cd4c5c261f1123065790d6ff1440ac86a4f0f70431d639"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/compute_sensitivities_example.py",
+          "mass-spring constants, finite-difference sensitivity relation, guided mass, TSDA spring, rail, and sensitivity bars preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, u, velocity, spring_force, d_avgF_dm, d_avgF_dk, samples, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000434_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/mass_spring_sensitivity_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

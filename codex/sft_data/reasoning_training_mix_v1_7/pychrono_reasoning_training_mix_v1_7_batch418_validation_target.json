@@ -1,0 +1,47 @@
+{
+  "dataset": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch418.jsonl",
+  "extract": "/tmp/pychrono_batch418_target_code.jsonl",
+  "failed": 0,
+  "outputs": [
+    {
+      "id": "pychrono_manual_gold_v2_000438_03_nl2api_weak",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch418_03_nl2api_weak.py",
+      "stderr": "",
+      "stdout": "demo=interactive_n_mass_oscillator_curated  t=0.200  mode=n_mass_interactive  N=12  spring=+800  mass=+1  omega=+3.56919  forceAmplitude=+1.084  damping=+2.01438  u0=+0.00407028  uN=-0.00593043  visible_coils=13  bodies=40  visible_bodies=40  links=13  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000438_04_nl2api_precise",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch418_04_nl2api_precise.py",
+      "stderr": "",
+      "stdout": "demo=interactive_n_mass_oscillator_curated  t=0.200  mode=n_mass_interactive  N=12  spring=+800  mass=+1  omega=+3.56919  forceAmplitude=+1.084  damping=+2.01438  u0=+0.00407028  uN=-0.00593043  visible_coils=13  bodies=40  visible_bodies=40  links=13  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000438_05_nl2code_weak",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch418_05_nl2code_weak.py",
+      "stderr": "",
+      "stdout": "demo=interactive_n_mass_oscillator_curated  t=0.200  mode=n_mass_interactive  N=12  spring=+800  mass=+1  omega=+3.56919  forceAmplitude=+1.084  damping=+2.01438  u0=+0.00407028  uN=-0.00593043  visible_coils=13  bodies=40  visible_bodies=40  links=13  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000438_06_nl2code_precise",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch418_06_nl2code_precise.py",
+      "stderr": "",
+      "stdout": "demo=interactive_n_mass_oscillator_curated  t=0.200  mode=n_mass_interactive  N=12  spring=+800  mass=+1  omega=+3.56919  forceAmplitude=+1.084  damping=+2.01438  u0=+0.00407028  uN=-0.00593043  visible_coils=13  bodies=40  visible_bodies=40  links=13  all_physical_bodies_visible=True"
+    }
+  ],
+  "run_attempted": 4,
+  "run_ok": 4,
+  "target_ids": [
+    "pychrono_manual_gold_v2_000438_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000438_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000438_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000438_06_nl2code_precise"
+  ]
+}

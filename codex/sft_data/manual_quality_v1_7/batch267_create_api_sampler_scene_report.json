@@ -1,0 +1,206 @@
+{
+  "batch": "batch267_create_api_sampler_scene",
+  "broad": {
+    "api_mentions": 456,
+    "changed_records": 7,
+    "diagnostic_mentions": 299,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "load_mentions": 446,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000267_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000267_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch267.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "station_mentions": 1293,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 180,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/create_api_sampler_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch266.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch266.jsonl",
+  "mix": {
+    "api_mentions": 456,
+    "changed_records": 7,
+    "diagnostic_mentions": 299,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "load_mentions": 446,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000267_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000267_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch267.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "station_mentions": 1293,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 180,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_functions_test.py",
+          "SMC API sampler, load container, spring/distance/prismatic/revolute/RSDA/bushing/spherical/contact stations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-station, load/contact/object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000267_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_functions_test.py",
+          "SMC API sampler, load container, spring/distance/prismatic/revolute/RSDA/bushing/spherical/contact stations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-station, load/contact/object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000267_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_functions_test.py",
+          "SMC API sampler, load container, spring/distance/prismatic/revolute/RSDA/bushing/spherical/contact stations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-station, load/contact/object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000267_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "828034217da99749c073750da9fefddbd66c711ba87189954114d590a7cec923"
+      ],
+      "python_hashes_before": [
+        "191a962f98f976ba91e4fe87160876f6c38d9fe128c10f94df33cf50c581f454"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_functions_test.py",
+          "SMC API sampler, load container, spring/distance/prismatic/revolute/RSDA/bushing/spherical/contact stations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-station, load/contact/object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000267_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "a2ec55eb4af64d14a937e280c5af0a3c2562989d9bc0be8096f11516180f555e"
+      ],
+      "python_hashes_before": [
+        "191a962f98f976ba91e4fe87160876f6c38d9fe128c10f94df33cf50c581f454"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_functions_test.py",
+          "SMC API sampler, load container, spring/distance/prismatic/revolute/RSDA/bushing/spherical/contact stations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-station, load/contact/object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000267_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "dee3d86a8c01c8713551456401b6fc02606ff2d0f25fbe1726448d5e46a11aac"
+      ],
+      "python_hashes_before": [
+        "2aecfee0e82d09e73f73f0df5491cbb9ac6f2c326a0b5a1ca3ebeb2e4e7527b0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_functions_test.py",
+          "SMC API sampler, load container, spring/distance/prismatic/revolute/RSDA/bushing/spherical/contact stations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-station, load/contact/object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000267_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1f98610d2267939c922f24d7b10ace454ae0feb9331f4d3301b10c2201713bb3"
+      ],
+      "python_hashes_before": [
+        "e6d4207d7fff2cac1b204153ead0ec520846ed9431533468c85820cf5df8afa1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_functions_test.py",
+          "SMC API sampler, load container, spring/distance/prismatic/revolute/RSDA/bushing/spherical/contact stations preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "per-station, load/contact/object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000267_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/create_api_sampler_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

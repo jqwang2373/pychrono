@@ -1,0 +1,208 @@
+{
+  "batch": "batch389_ancf_sliding_ale_joint",
+  "broad": {
+    "api_mentions": 200,
+    "cable_mentions": 513,
+    "changed_records": 7,
+    "constant_mentions": 834,
+    "cue_mentions": 72,
+    "diagnostic_mentions": 934,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000409_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000409_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch389.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "sliding_ale_mentions": 326,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "visual_mentions": 806,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_sliding_ale_joint_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch388.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch388.jsonl",
+  "mix": {
+    "api_mentions": 200,
+    "cable_mentions": 513,
+    "changed_records": 7,
+    "constant_mentions": 834,
+    "cue_mentions": 72,
+    "diagnostic_mentions": 934,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000409_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000409_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch389.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "sliding_ale_mentions": 326,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 72,
+    "visual_mentions": 806,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_and_ale_joint_test.py",
+          "ANCF sliding/ALE joint constants, rope-length relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrierRadius, contact_segments, contactStiffness, useFriction, rope lengths, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000409_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_and_ale_joint_test.py",
+          "ANCF sliding/ALE joint constants, rope-length relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrierRadius, contact_segments, contactStiffness, useFriction, rope lengths, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000409_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_and_ale_joint_test.py",
+          "ANCF sliding/ALE joint constants, rope-length relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrierRadius, contact_segments, contactStiffness, useFriction, rope lengths, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000409_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "598306ef03f1bd989cfc80da2a83dcc8c06c3eef315208248bb2344a0ccbe06b"
+      ],
+      "python_hashes_before": [
+        "46fb830a5ca463c831be6be03b6a361d59a3a8aa0aa411c3f2ef9f0af90f58cf"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_and_ale_joint_test.py",
+          "ANCF sliding/ALE joint constants, rope-length relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrierRadius, contact_segments, contactStiffness, useFriction, rope lengths, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000409_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ce135fb6fd370a38e6e482e4527a53a0ac200713870aa5a280e21aad88a7ba57"
+      ],
+      "python_hashes_before": [
+        "46fb830a5ca463c831be6be03b6a361d59a3a8aa0aa411c3f2ef9f0af90f58cf"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_and_ale_joint_test.py",
+          "ANCF sliding/ALE joint constants, rope-length relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrierRadius, contact_segments, contactStiffness, useFriction, rope lengths, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000409_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "2e6e4916166d603fe16ea6ad50213d1aa12a81dc9e8c23ce8330c16d6f5eef40"
+      ],
+      "python_hashes_before": [
+        "b59200000cd7d166a35a1b0e2a5331fdd8b5bc23b692df5031a49a9c85573135"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_and_ale_joint_test.py",
+          "ANCF sliding/ALE joint constants, rope-length relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrierRadius, contact_segments, contactStiffness, useFriction, rope lengths, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000409_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "08922f5e06ff5eafb917d73a636940a4a973bb33aecd044eba31c0f8921c43cb"
+      ],
+      "python_hashes_before": [
+        "3495d5bcd6ea35d70c03d8568888b3a9b84fc1efb025aabc858d51acacb83084"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_and_ale_joint_test.py",
+          "ANCF sliding/ALE joint constants, rope-length relation, contact segments, and friction diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, L, elements_per_rope, nodes_per_rope, carrierRadius, contact_segments, contactStiffness, useFriction, rope lengths, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000409_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_sliding_ale_joint_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

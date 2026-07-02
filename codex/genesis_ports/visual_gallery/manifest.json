@@ -1,0 +1,129 @@
+{
+  "captures": [
+    {
+      "name": "collision__pyramid",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/collision__pyramid.py",
+      "caption": "Rigid contact pyramid translated from Genesis collision/pyramid.py",
+      "image": "codex/genesis_ports/visual_gallery/collision__pyramid.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          202.79,
+          212.33,
+          227.87
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      }
+    },
+    {
+      "name": "rigid__single_franka",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/rigid__single_franka.py",
+      "caption": "Genesis MJCF Franka asset imported into a PyChrono visual scene",
+      "image": "codex/genesis_ports/visual_gallery/rigid__single_franka.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          192.25,
+          199.34,
+          214.58
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      }
+    },
+    {
+      "name": "drone__fly",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/drone__fly.py",
+      "caption": "Quadrotor force-dynamics surrogate for Genesis drone/fly.py",
+      "image": "codex/genesis_ports/visual_gallery/drone__fly.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          212.95,
+          219.52,
+          230.93
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      }
+    },
+    {
+      "name": "kinematic__go2_kinematic",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/kinematic__go2_kinematic.py",
+      "caption": "Quadruped semantic dynamics surrogate for Genesis Go2 URDF scene",
+      "image": "codex/genesis_ports/visual_gallery/kinematic__go2_kinematic.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          210.74,
+          217.19,
+          229.1
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      }
+    },
+    {
+      "name": "tutorials__sph_liquid",
+      "source_file": "/mnt/c/Users/jingquanw/pychrono-examples/codex/genesis_ports/ports/tutorials__sph_liquid.py",
+      "caption": "Soft/fluid semantic particle surrogate for Genesis SPH tutorial",
+      "image": "codex/genesis_ports/visual_gallery/tutorials__sph_liquid.png",
+      "captured_size": [
+        1120,
+        760
+      ],
+      "stats": {
+        "width": 1120,
+        "height": 760,
+        "mean_rgb": [
+          206.14,
+          213.58,
+          226.8
+        ],
+        "bbox": [
+          0,
+          0,
+          1120,
+          760
+        ]
+      }
+    }
+  ]
+}

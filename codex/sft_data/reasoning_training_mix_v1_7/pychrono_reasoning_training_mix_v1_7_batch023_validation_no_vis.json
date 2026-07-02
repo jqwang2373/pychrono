@@ -1,0 +1,27 @@
+{
+  "assistant_python_blocks": 2187,
+  "assistant_python_compile_ok": 2187,
+  "assistant_reasoning_ok": 3666,
+  "assistant_turns": 3666,
+  "dataset": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch023.jsonl",
+  "duplicate_user_prompt_buckets": 43,
+  "failed": 0,
+  "families": {
+    "api2nl": 986,
+    "nl2api": 986,
+    "nl2code": 986,
+    "repair": 493,
+    "simbench_code_modify": 43,
+    "simbench_code_repair": 43,
+    "simbench_multiturn_code": 43
+  },
+  "issues": [],
+  "python_code_hashes_preserved": true,
+  "records": 3580,
+  "run_attempted": 1482,
+  "run_ok": 1482,
+  "source": "codex/sft_data/pychrono_sft_final_quality.jsonl",
+  "source_python_blocks": 0,
+  "think_blocks": 3666,
+  "unique_scripts": 1482
+}

@@ -1,0 +1,355 @@
+{
+  "conversation_files": 43,
+  "demo_data_files": 645,
+  "domains": {
+    "actuated_prismatic_joint": 1,
+    "bushing_flexible_joint": 1,
+    "cartesian_bushing_spring_damper": 1,
+    "contact": 1,
+    "coordinate_motor_offset": 1,
+    "distance_constraint_mass": 1,
+    "distance_constraint_pendulum": 1,
+    "fea_ancf_beam": 1,
+    "fea_ancf_cable": 1,
+    "fea_euler_beam": 1,
+    "free_mass_point_constant_velocity": 1,
+    "gear_constraints": 1,
+    "joint_limits": 1,
+    "kinematic_linkage": 1,
+    "linear_tsda_spring_mass": 1,
+    "mass_proportional_gravity_load": 1,
+    "multi_link_pendulum": 1,
+    "newton_cradle_restitution_rows": 1,
+    "nonlinear_coordinate_spring_damper": 1,
+    "orbiting_camera_sensor_filter_chain": 1,
+    "pendulum_revolute": 1,
+    "planar_joint_with_tsda_spring": 1,
+    "planar_mass_point_2d": 1,
+    "planar_rigid_body_2d": 1,
+    "prismatic_linear_spring_damper": 1,
+    "prismatic_mass_1d": 1,
+    "revolute_z_torque": 1,
+    "rigid_body_bushing_launch": 1,
+    "robot_turtlebot_differential_drive": 1,
+    "robot_viper_rover_steering": 1,
+    "rolling_disc_contact": 1,
+    "rotational_spring_damper": 1,
+    "shaft_coupling": 1,
+    "shaft_rotational_mass_1d": 1,
+    "spring_damper": 3,
+    "tiny_constant_force_mass_point": 1,
+    "torsional_spring_damper": 1,
+    "vehicle_hmmwv_path_follower": 1,
+    "vehicle_hmmwv_tire_model_choice": 1,
+    "vibration_control": 1,
+    "vibration_isolation": 1
+  },
+  "export": "codex/sft_data/simbench_v1_1",
+  "records_equivalent": 129,
+  "scenarios": 43,
+  "scenarios_list": [
+    {
+      "domain": "fea_euler_beam",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000252_nl2code_precise_fea_euler_beam",
+      "slug": "fea_euler_beam_beams",
+      "source_file": "pychrono_demos/fea/misc/beams.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000037_nl2code_fea_euler_beam"
+    },
+    {
+      "domain": "fea_ancf_beam",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000253_nl2code_precise_fea_ancf_beam_ramp",
+      "slug": "fea_ancf_beam_beamsancf",
+      "source_file": "pychrono_demos/fea/misc/beamsANCF.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000038_nl2code_fea_ancf_beam_ramped_load"
+    },
+    {
+      "domain": "fea_ancf_cable",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000251_nl2code_precise_fea_ancf_cable_tip_body",
+      "slug": "fea_ancf_cable_cables",
+      "source_file": "pychrono_demos/fea/misc/cables.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000036_nl2code_fea_ancf_cable_tip_load"
+    },
+    {
+      "domain": "multi_link_pendulum",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000248_nl2code_precise_double_pendulum",
+      "slug": "multi_link_pendulum_double_pendulum",
+      "source_file": "pychrono_demos/mbs/double_pendulum/double_pendulum.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000033_nl2code_double_pendulum"
+    },
+    {
+      "domain": "gear_constraints",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000250_nl2code_precise_gear_constraint_train",
+      "slug": "gear_constraints_gears",
+      "source_file": "pychrono_demos/mbs/misc/gears.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000035_nl2code_gear_constraint_train"
+    },
+    {
+      "domain": "bushing_flexible_joint",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000249_nl2code_precise_bushing_distance_load",
+      "slug": "bushing_flexible_joint_link_bushing",
+      "source_file": "pychrono_demos/mbs/misc/link_bushing.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000034_nl2code_bushing_loaded_by_distance_link"
+    },
+    {
+      "domain": "planar_joint_with_tsda_spring",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000233_nl2code_precise_planar_joint_tsda",
+      "slug": "planar_joint_with_tsda_spring_planar",
+      "source_file": "pychrono_demos/mbs/misc/planar.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000018_nl2code_planar_joint_tsda"
+    },
+    {
+      "domain": "actuated_prismatic_joint",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000242_nl2code_precise_prismatic_force_vs_body_force",
+      "slug": "actuated_prismatic_joint_prismatic_force",
+      "source_file": "pychrono_demos/mbs/misc/prismatic_force.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000027_nl2code_prismatic_joint_force_vs_body_force"
+    },
+    {
+      "domain": "joint_limits",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000246_nl2code_precise_revolute_limits_pendulum",
+      "slug": "joint_limits_rev_limits",
+      "source_file": "pychrono_demos/mbs/misc/rev_limits.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000031_nl2code_revolute_limits_pendulum"
+    },
+    {
+      "domain": "rotational_spring_damper",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000245_nl2code_precise_rotational_spring_functor",
+      "slug": "rotational_spring_damper_rot_spring",
+      "source_file": "pychrono_demos/mbs/misc/rot_spring.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000030_nl2code_rotational_spring_functor"
+    },
+    {
+      "domain": "spring_damper",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000239_nl2code_precise_tsda_builtin_vs_functor",
+      "slug": "spring_damper_tsda_builtin_vs_force_functor",
+      "source_file": "pychrono_demos/mbs/misc/tsda_builtin_vs_force_functor.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000024_nl2code_tsda_builtin_vs_functor"
+    },
+    {
+      "domain": "pendulum_revolute",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000247_nl2code_precise_single_revolute_pendulum",
+      "slug": "pendulum_revolute_single_pendulum",
+      "source_file": "pychrono_demos/mbs/single_pendulum/single_pendulum.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000032_nl2code_single_revolute_pendulum"
+    },
+    {
+      "domain": "kinematic_linkage",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000243_nl2code_precise_slider_crank",
+      "slug": "kinematic_linkage_slider_crank",
+      "source_file": "pychrono_demos/mbs/slider_crank/slider_crank.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000028_nl2code_slider_crank_engine"
+    },
+    {
+      "domain": "shaft_coupling",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000244_nl2code_precise_universal_joint",
+      "slug": "shaft_coupling_universal_joint_simulation",
+      "source_file": "pychrono_demos/mbs/universal_joint/universal_joint_simulation.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000029_nl2code_universal_joint_bent_shafts"
+    },
+    {
+      "domain": "contact",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000237_nl2code_precise_momentum_transfer_contacts",
+      "slug": "contact_momentum_transfer",
+      "source_file": "pychrono_demos/meaningful/momentum_transfer.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000022_nl2code_momentum_transfer_contacts"
+    },
+    {
+      "domain": "vibration_isolation",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000240_nl2code_precise_seismic_isolation",
+      "slug": "vibration_isolation_seismic_isolation",
+      "source_file": "pychrono_demos/meaningful/seismic_isolation.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000025_nl2code_seismic_isolation"
+    },
+    {
+      "domain": "vibration_control",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000241_nl2code_precise_tuned_mass_damper",
+      "slug": "vibration_control_tuned_mass_damper",
+      "source_file": "pychrono_demos/meaningful/tuned_mass_damper.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000026_nl2code_tuned_mass_damper"
+    },
+    {
+      "domain": "spring_damper",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000236_nl2code_precise_constrained_spring_x_load",
+      "slug": "spring_damper_constrained_spring_with_x_load",
+      "source_file": "pychrono_demos/ports/constrained_spring_with_x_load.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000021_nl2code_constrained_spring_x_load"
+    },
+    {
+      "domain": "distance_constraint_pendulum",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000234_nl2code_precise_distance_pendulum",
+      "slug": "distance_constraint_pendulum_distance_constraint_pendulum",
+      "source_file": "pychrono_demos/ports/distance_constraint_pendulum.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000019_nl2code_distance_pendulum"
+    },
+    {
+      "domain": "tiny_constant_force_mass_point",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000231_nl2code_precise_tiny_force_mass",
+      "slug": "tiny_constant_force_mass_point_mass_point_force",
+      "source_file": "pychrono_demos/ports/mass_point_force.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000016_nl2code_tiny_force_mass"
+    },
+    {
+      "domain": "cartesian_bushing_spring_damper",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000228_nl2code_precise_cartesian_bushing",
+      "slug": "cartesian_bushing_spring_damper_mini_cartesian_spring_damper",
+      "source_file": "pychrono_demos/ports/mini_cartesian_spring_damper.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000013_nl2code_cartesian_bushing"
+    },
+    {
+      "domain": "coordinate_motor_offset",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000226_nl2code_precise_coordinate_motor_offset",
+      "slug": "coordinate_motor_offset_mini_coordinate_constraint",
+      "source_file": "pychrono_demos/ports/mini_coordinate_constraint.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000011_nl2code_coordinate_motor_offset"
+    },
+    {
+      "domain": "nonlinear_coordinate_spring_damper",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000229_nl2code_precise_nonlinear_coordinate_spring",
+      "slug": "nonlinear_coordinate_spring_damper_mini_coordinate_spring_damper",
+      "source_file": "pychrono_demos/ports/mini_coordinate_spring_damper.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000014_nl2code_nonlinear_coordinate_spring"
+    },
+    {
+      "domain": "distance_constraint_mass",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000217_nl2code_precise_distance_constraint_mass",
+      "slug": "distance_constraint_mass_mini_distance_constraint",
+      "source_file": "pychrono_demos/ports/mini_distance_constraint.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000002_nl2code_distance_constraint"
+    },
+    {
+      "domain": "prismatic_linear_spring_damper",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000225_nl2code_precise_prismatic_spring",
+      "slug": "prismatic_linear_spring_damper_mini_linear_spring_damper",
+      "source_file": "pychrono_demos/ports/mini_linear_spring_damper.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000010_nl2code_prismatic_spring_damper"
+    },
+    {
+      "domain": "mass_proportional_gravity_load",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000222_nl2code_precise_mass_proportional_gravity",
+      "slug": "mass_proportional_gravity_load_mini_load_mass_proportional",
+      "source_file": "pychrono_demos/ports/mini_load_mass_proportional.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000007_nl2code_mass_proportional_gravity"
+    },
+    {
+      "domain": "prismatic_mass_1d",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000220_nl2code_precise_prismatic_mass_1d",
+      "slug": "prismatic_mass_1d_mini_mass_1d",
+      "source_file": "pychrono_demos/ports/mini_mass_1d.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000005_nl2code_prismatic_mass_baseline"
+    },
+    {
+      "domain": "free_mass_point_constant_velocity",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000219_nl2code_precise_free_mass_constant_velocity",
+      "slug": "free_mass_point_constant_velocity_mini_mass_point",
+      "source_file": "pychrono_demos/ports/mini_mass_point.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000004_nl2code_free_mass_constant_velocity"
+    },
+    {
+      "domain": "planar_mass_point_2d",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000223_nl2code_precise_planar_mass_point",
+      "slug": "planar_mass_point_2d_mini_mass_point_2d",
+      "source_file": "pychrono_demos/ports/mini_mass_point_2d.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000008_nl2code_planar_mass_point"
+    },
+    {
+      "domain": "revolute_z_torque",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000218_nl2code_precise_revolute_torque_arm",
+      "slug": "revolute_z_torque_mini_revolute_z",
+      "source_file": "pychrono_demos/ports/mini_revolute_z.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000003_nl2code_revolute_torque"
+    },
+    {
+      "domain": "planar_rigid_body_2d",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000224_nl2code_precise_planar_rigid_body",
+      "slug": "planar_rigid_body_2d_mini_rigid_body_2d",
+      "source_file": "pychrono_demos/ports/mini_rigid_body_2d.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000009_nl2code_planar_rigid_body"
+    },
+    {
+      "domain": "rigid_body_bushing_launch",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000230_nl2code_precise_rigid_body_bushing_launch",
+      "slug": "rigid_body_bushing_launch_mini_rigid_body_spring_damper",
+      "source_file": "pychrono_demos/ports/mini_rigid_body_spring_damper.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000015_nl2code_rigid_body_bushing_launch"
+    },
+    {
+      "domain": "shaft_rotational_mass_1d",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000221_nl2code_precise_shaft_rotor",
+      "slug": "shaft_rotational_mass_1d_mini_rotational_mass_1d",
+      "source_file": "pychrono_demos/ports/mini_rotational_mass_1d.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000006_nl2code_shaft_rotor_constant_speed"
+    },
+    {
+      "domain": "linear_tsda_spring_mass",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000216_nl2code_precise_spring_mass",
+      "slug": "linear_tsda_spring_mass_mini_spring_damper",
+      "source_file": "pychrono_demos/ports/mini_spring_damper.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000001_nl2code_spring_mass"
+    },
+    {
+      "domain": "torsional_spring_damper",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000227_nl2code_precise_torsional_spring_damper",
+      "slug": "torsional_spring_damper_mini_torsional_spring_damper",
+      "source_file": "pychrono_demos/ports/mini_torsional_spring_damper.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000012_nl2code_torsional_spring_damper"
+    },
+    {
+      "domain": "newton_cradle_restitution_rows",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000238_nl2code_precise_newton_cradle_restitution",
+      "slug": "newton_cradle_restitution_rows_newtons_cradle_restitution",
+      "source_file": "pychrono_demos/ports/newtons_cradle_restitution.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000023_nl2code_newton_cradle_restitution_rows"
+    },
+    {
+      "domain": "rolling_disc_contact",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000232_nl2code_precise_rolling_disc_contact",
+      "slug": "rolling_disc_contact_rolling_disc",
+      "source_file": "pychrono_demos/ports/rolling_disc.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000017_nl2code_rolling_disc_contact"
+    },
+    {
+      "domain": "spring_damper",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000235_nl2code_precise_stiff_spring_pendulum",
+      "slug": "spring_damper_stiff_spring_pendulum",
+      "source_file": "pychrono_demos/ports/stiff_spring_pendulum.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000020_nl2code_stiff_spring_pendulum"
+    },
+    {
+      "domain": "robot_turtlebot_differential_drive",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000254_nl2code_precise_turtlebot_motor_schedule",
+      "slug": "robot_turtlebot_differential_drive_turtlebot_rigid",
+      "source_file": "pychrono_demos/robotics/turtlebot/turtlebot_rigid.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000039_nl2code_turtlebot_differential_drive"
+    },
+    {
+      "domain": "robot_viper_rover_steering",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000255_nl2code_precise_viper_rover_steering",
+      "slug": "robot_viper_rover_steering_viper_rigid",
+      "source_file": "pychrono_demos/robotics/viper/viper_rigid.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000040_nl2code_viper_rover_steering"
+    },
+    {
+      "domain": "orbiting_camera_sensor_filter_chain",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000258_nl2code_precise_camera_sensor_filter_chain",
+      "slug": "orbiting_camera_sensor_filter_chain_camera",
+      "source_file": "pychrono_demos/sensor/models/camera.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000043_nl2code_camera_sensor_filter_chain"
+    },
+    {
+      "domain": "vehicle_hmmwv_path_follower",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000256_nl2code_precise_hmmwv_path_follower",
+      "slug": "vehicle_hmmwv_path_follower_steering_controller",
+      "source_file": "pychrono_demos/vehicle/misc/steering_controller.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000041_nl2code_hmmwv_path_follower"
+    },
+    {
+      "domain": "vehicle_hmmwv_tire_model_choice",
+      "precise_record": "pychrono_gold_rewrite_v1_1_000257_nl2code_precise_hmmwv_tire_choice",
+      "slug": "vehicle_hmmwv_tire_model_choice_tire",
+      "source_file": "pychrono_demos/vehicle/misc/tire.py",
+      "weak_record": "pychrono_gold_rewrite_v1_1_000042_nl2code_hmmwv_tire_choice"
+    }
+  ],
+  "source": "codex/sft_data/gold_rewrite/pychrono_sft_gold_rewrite_v1_1_all.jsonl",
+  "turns_per_scenario": 3
+}

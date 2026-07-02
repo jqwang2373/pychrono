@@ -1,0 +1,210 @@
+{
+  "batch": "batch381_rolling_foot_legged_robot",
+  "broad": {
+    "api_mentions": 190,
+    "changed_records": 7,
+    "constant_mentions": 371,
+    "control_mentions": 236,
+    "cue_mentions": 52,
+    "diagnostic_mentions": 489,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gait_mentions": 211,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000401_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000401_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch381.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 90,
+    "visual_mentions": 783,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/rolling_foot_legged_robot_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch380.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch380.jsonl",
+  "mix": {
+    "api_mentions": 190,
+    "changed_records": 7,
+    "constant_mentions": 371,
+    "control_mentions": 236,
+    "cue_mentions": 52,
+    "diagnostic_mentions": 489,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gait_mentions": 211,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000401_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000401_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch381.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 90,
+    "visual_mentions": 783,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/legged_robot.py",
+          "rolling-foot legged robot constants, foot_roll relation, Tproxy, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, R_FOOT, L_LEG, L_FEMORAL, phi_leg_0p2, phi_body_0p2, Tproxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000401_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/legged_robot.py",
+          "rolling-foot legged robot constants, foot_roll relation, Tproxy, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, R_FOOT, L_LEG, L_FEMORAL, phi_leg_0p2, phi_body_0p2, Tproxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000401_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/legged_robot.py",
+          "rolling-foot legged robot constants, foot_roll relation, Tproxy, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, R_FOOT, L_LEG, L_FEMORAL, phi_leg_0p2, phi_body_0p2, Tproxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000401_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a922954387afad3a943d6fc0b394cb64cfb40e490f62764ed6516525e019aeed"
+      ],
+      "python_hashes_before": [
+        "409d8d114c0a9ed948507c5318228cf1b26610d7e28167c14ef44ea4ebc4085c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/legged_robot.py",
+          "rolling-foot legged robot constants, foot_roll relation, Tproxy, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, R_FOOT, L_LEG, L_FEMORAL, phi_leg_0p2, phi_body_0p2, Tproxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000401_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d1d82919752ae07e179a8a3828d6c324811b08db366ff27dd52e77c4c7606539"
+      ],
+      "python_hashes_before": [
+        "409d8d114c0a9ed948507c5318228cf1b26610d7e28167c14ef44ea4ebc4085c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/legged_robot.py",
+          "rolling-foot legged robot constants, foot_roll relation, Tproxy, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, R_FOOT, L_LEG, L_FEMORAL, phi_leg_0p2, phi_body_0p2, Tproxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000401_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "6f80362bac99b000933700f3c58202342d541ddfd9f06132045aea48376d597e"
+      ],
+      "python_hashes_before": [
+        "b6939803f80642c39f11d843f4bb9fc773e88801a00f68f4aac6040e15047adf"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/legged_robot.py",
+          "rolling-foot legged robot constants, foot_roll relation, Tproxy, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, R_FOOT, L_LEG, L_FEMORAL, phi_leg_0p2, phi_body_0p2, Tproxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000401_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9335fc19d17b1eb69307637954e25abcc04124cd6b0f33d9adcb0a81e3c86e16"
+      ],
+      "python_hashes_before": [
+        "3787fc3e1effa628c9dfeb7614e20cce449345e7fdc3cfa6ac99290e6116220e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/legged_robot.py",
+          "rolling-foot legged robot constants, foot_roll relation, Tproxy, tip, and path diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, R_FOOT, L_LEG, L_FEMORAL, phi_leg_0p2, phi_body_0p2, Tproxy, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000401_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/rolling_foot_legged_robot_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

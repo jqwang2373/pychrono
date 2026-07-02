@@ -1,0 +1,426 @@
+{
+  "source": "https://polyhaven.com/models",
+  "license": "CC0; Poly Haven license page saved at downloads/polyhaven/LICENSE_page.html",
+  "assets": {
+    "modular_factory_facade": {
+      "name": "Modular Factory Facade",
+      "description": "Free 8K modular factory facade model with brick panels, varied windows, doors and loading bays - industrial warehouse exterior tiles for flexible assembly.",
+      "categories": [
+        "collection: hidden_alley",
+        "structures",
+        "buildings"
+      ],
+      "tags": [
+        "industrial",
+        "factory",
+        "modular",
+        "architecture",
+        "warehouse",
+        "facade",
+        "exterior"
+      ],
+      "polycount": 175014,
+      "dimensions": [
+        53329.99801635742,
+        5356.249764561653,
+        29000
+      ],
+      "thumbnail": "curated/high_quality/polyhaven/modular_factory_facade/modular_factory_facade_thumbnail.png",
+      "files": {
+        "gltf": "curated/high_quality/polyhaven/modular_factory_facade/modular_factory_facade_1k.gltf",
+        "textures/modular_factory_facade_brick_diff_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_brick_diff_1k.jpg",
+        "textures/modular_factory_facade_doors_diff_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_doors_diff_1k.jpg",
+        "textures/modular_factory_facade_trim_01_arm_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_trim_01_arm_1k.jpg",
+        "textures/modular_factory_facade_doors_arm_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_doors_arm_1k.jpg",
+        "textures/modular_factory_facade_trim_01_diff_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_trim_01_diff_1k.jpg",
+        "textures/modular_factory_facade_windows_arm_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_windows_arm_1k.jpg",
+        "textures/modular_factory_facade_garage_nor_gl_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_garage_nor_gl_1k.jpg",
+        "textures/modular_factory_facade_windows_nor_gl_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_windows_nor_gl_1k.jpg",
+        "textures/modular_factory_facade_trim_01_nor_gl_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_trim_01_nor_gl_1k.jpg",
+        "textures/modular_factory_facade_garage_diff_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_garage_diff_1k.jpg",
+        "textures/modular_factory_facade_brick_arm_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_brick_arm_1k.jpg",
+        "textures/modular_factory_facade_brick_nor_gl_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_brick_nor_gl_1k.jpg",
+        "textures/modular_factory_facade_doors_nor_gl_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_doors_nor_gl_1k.jpg",
+        "textures/modular_factory_facade_windows_diff_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_windows_diff_1k.jpg",
+        "modular_factory_facade.bin": "curated/high_quality/polyhaven/modular_factory_facade/modular_factory_facade.bin",
+        "textures/modular_factory_facade_garage_arm_1k.jpg": "curated/high_quality/polyhaven/modular_factory_facade/textures/modular_factory_facade_garage_arm_1k.jpg"
+      }
+    },
+    "hand_truck": {
+      "name": "Hand Truck",
+      "description": "Free 8K hand truck model with chipped red paint, rusted steel frame, worn toe plate, and rubber wheels. Realistic wear, curved handles, and solid bars.",
+      "categories": [
+        "collection: project_lighthouse",
+        "industrial",
+        "props"
+      ],
+      "tags": [
+        "dolly",
+        "sack truck",
+        "warehouse equipment",
+        "load carrier",
+        "portable trolley",
+        "cart",
+        "storage",
+        "freight",
+        "tool",
+        "garage",
+        "warehouse",
+        "factory"
+      ],
+      "polycount": 13220,
+      "dimensions": [
+        593.2528674602509,
+        692.5271153450012,
+        1402.51275151968
+      ],
+      "thumbnail": "curated/high_quality/polyhaven/hand_truck/hand_truck_thumbnail.png",
+      "files": {
+        "gltf": "curated/high_quality/polyhaven/hand_truck/hand_truck_1k.gltf",
+        "textures/hand_truck_nor_gl_1k.jpg": "curated/high_quality/polyhaven/hand_truck/textures/hand_truck_nor_gl_1k.jpg",
+        "textures/hand_truck_diff_1k.jpg": "curated/high_quality/polyhaven/hand_truck/textures/hand_truck_diff_1k.jpg",
+        "textures/hand_truck_arm_1k.jpg": "curated/high_quality/polyhaven/hand_truck/textures/hand_truck_arm_1k.jpg",
+        "hand_truck.bin": "curated/high_quality/polyhaven/hand_truck/hand_truck.bin"
+      }
+    },
+    "plastic_crate_01": {
+      "name": "Plastic Crate 01",
+      "description": "Free 4K model of a deep red plastic crate with lattice sides, cutout handles, and a worn GALLER STORAGE print. Realistic scuffs, grime, and sturdy ribs.",
+      "categories": [
+        "collection: project_lighthouse",
+        "props",
+        "containers"
+      ],
+      "tags": [
+        "beverage crate",
+        "milk crate",
+        "storage",
+        "crate",
+        "box",
+        "garage",
+        "workshop",
+        "retail"
+      ],
+      "polycount": 18320,
+      "dimensions": [
+        298.00063371658325,
+        408.00413489341736,
+        264.1694247722626
+      ],
+      "thumbnail": "curated/high_quality/polyhaven/plastic_crate_01/plastic_crate_01_thumbnail.png",
+      "files": {
+        "gltf": "curated/high_quality/polyhaven/plastic_crate_01/plastic_crate_01_1k.gltf",
+        "textures/plastic_crate_01_nor_gl_1k.jpg": "curated/high_quality/polyhaven/plastic_crate_01/textures/plastic_crate_01_nor_gl_1k.jpg",
+        "textures/plastic_crate_01_diff_1k.jpg": "curated/high_quality/polyhaven/plastic_crate_01/textures/plastic_crate_01_diff_1k.jpg",
+        "textures/plastic_crate_01_arm_1k.jpg": "curated/high_quality/polyhaven/plastic_crate_01/textures/plastic_crate_01_arm_1k.jpg",
+        "plastic_crate_01.bin": "curated/high_quality/polyhaven/plastic_crate_01/plastic_crate_01.bin"
+      }
+    },
+    "old_military_crate": {
+      "name": "Old Military Crate",
+      "description": "Free 8K model of an old green military crate with worn wood, chipped paint, metal latches, stenciled markings and a canvas flap, shown open and closed.",
+      "categories": [
+        "collection: project_lighthouse",
+        "containers",
+        "props"
+      ],
+      "tags": [
+        "ammunition crate",
+        "military supply crate",
+        "hand-painted symbol",
+        "transport container",
+        "wooden",
+        "vintage",
+        "worn",
+        "military",
+        "army",
+        "weapon"
+      ],
+      "polycount": 10476,
+      "dimensions": [
+        1815.3856992721558,
+        979.0960550308228,
+        300.932839512825
+      ],
+      "thumbnail": "curated/high_quality/polyhaven/old_military_crate/old_military_crate_thumbnail.png",
+      "files": {
+        "gltf": "curated/high_quality/polyhaven/old_military_crate/old_military_crate_1k.gltf",
+        "textures/old_military_crate_nor_gl_1k.jpg": "curated/high_quality/polyhaven/old_military_crate/textures/old_military_crate_nor_gl_1k.jpg",
+        "textures/old_military_crate_diff_1k.jpg": "curated/high_quality/polyhaven/old_military_crate/textures/old_military_crate_diff_1k.jpg",
+        "textures/old_military_crate_arm_1k.jpg": "curated/high_quality/polyhaven/old_military_crate/textures/old_military_crate_arm_1k.jpg",
+        "old_military_crate.bin": "curated/high_quality/polyhaven/old_military_crate/old_military_crate.bin"
+      }
+    },
+    "concrete_road_barrier": {
+      "name": "Concrete Road Barrier",
+      "description": "Free 8K model, weathered concrete road barrier with chipped black-and-white checker paint, dirt streaks, eroded rough edges and rusted metal lifting loops.",
+      "categories": [
+        "industrial",
+        "structures",
+        "collection: hidden_alley"
+      ],
+      "tags": [
+        "road barrier",
+        "traffic barrier",
+        "safety barrier",
+        "wall",
+        "road",
+        "road block",
+        "blockade",
+        "partition",
+        "infrastructure"
+      ],
+      "polycount": 80776,
+      "dimensions": [
+        1545.3570485115051,
+        640.9457623958588,
+        835.279269143939
+      ],
+      "thumbnail": "curated/high_quality/polyhaven/concrete_road_barrier/concrete_road_barrier_thumbnail.png",
+      "files": {
+        "gltf": "curated/high_quality/polyhaven/concrete_road_barrier/concrete_road_barrier_1k.gltf",
+        "textures/concrete_road_barrier_nor_gl_1k.jpg": "curated/high_quality/polyhaven/concrete_road_barrier/textures/concrete_road_barrier_nor_gl_1k.jpg",
+        "textures/concrete_road_barrier_arm_1k.jpg": "curated/high_quality/polyhaven/concrete_road_barrier/textures/concrete_road_barrier_arm_1k.jpg",
+        "textures/concrete_road_barrier_diff_1k.jpg": "curated/high_quality/polyhaven/concrete_road_barrier/textures/concrete_road_barrier_diff_1k.jpg",
+        "concrete_road_barrier.bin": "curated/high_quality/polyhaven/concrete_road_barrier/concrete_road_barrier.bin"
+      }
+    },
+    "street_lamp_01": {
+      "name": "Street Lamp 01",
+      "description": "Free 8K model: ornate cast-iron street lamp with glass panes, exposed bulb, weathered black finish and detailed base, finial and mounting hardware.",
+      "categories": [
+        "lighting",
+        "industrial",
+        "collection: hidden_alley"
+      ],
+      "tags": [
+        "street",
+        "road",
+        "light",
+        "lamppost",
+        "outdoor",
+        "pole",
+        "sidewalk",
+        "night",
+        " urban",
+        "city"
+      ],
+      "polycount": 30610,
+      "dimensions": [
+        704.3362259864807,
+        386.49316132068634,
+        3870.5554008483887
+      ],
+      "thumbnail": "curated/high_quality/polyhaven/street_lamp_01/street_lamp_01_thumbnail.png",
+      "files": {
+        "gltf": "curated/high_quality/polyhaven/street_lamp_01/street_lamp_01_1k.gltf",
+        "textures/street_lamp_01_arm_1k.jpg": "curated/high_quality/polyhaven/street_lamp_01/textures/street_lamp_01_arm_1k.jpg",
+        "textures/street_lamp_01_diff_1k.jpg": "curated/high_quality/polyhaven/street_lamp_01/textures/street_lamp_01_diff_1k.jpg",
+        "textures/street_lamp_01_nor_gl_1k.jpg": "curated/high_quality/polyhaven/street_lamp_01/textures/street_lamp_01_nor_gl_1k.jpg",
+        "street_lamp_01.bin": "curated/high_quality/polyhaven/street_lamp_01/street_lamp_01.bin"
+      }
+    },
+    "modular_wooden_pier": {
+      "name": "Modular Wooden Pier",
+      "description": "Free 8K model of a modular, weathered wooden pier: uneven planks, mossy pilings, tied ropes and scaffolded supports conveying a worn maritime character.",
+      "categories": [
+        "structures",
+        "collection: smugglers_cove"
+      ],
+      "tags": [
+        "old",
+        "wooden",
+        "wood",
+        "pier",
+        "ship",
+        "maritime",
+        "sea",
+        "water",
+        "ocean",
+        "worn",
+        "structure",
+        "scaffolding",
+        "dock",
+        "jetty",
+        "landing",
+        "wharf",
+        "mossy",
+        "modular"
+      ],
+      "polycount": 84780,
+      "dimensions": [
+        3101.5628576278687,
+        19026.371479034424,
+        7515.67667722702
+      ],
+      "thumbnail": "curated/high_quality/polyhaven/modular_wooden_pier/modular_wooden_pier_thumbnail.png",
+      "files": {
+        "gltf": "curated/high_quality/polyhaven/modular_wooden_pier/modular_wooden_pier_1k.gltf",
+        "textures/modular_wooden_pier_poles_arm_1k.jpg": "curated/high_quality/polyhaven/modular_wooden_pier/textures/modular_wooden_pier_poles_arm_1k.jpg",
+        "modular_wooden_pier.bin": "curated/high_quality/polyhaven/modular_wooden_pier/modular_wooden_pier.bin",
+        "textures/modular_wooden_pier_planks_arm_1k.jpg": "curated/high_quality/polyhaven/modular_wooden_pier/textures/modular_wooden_pier_planks_arm_1k.jpg",
+        "textures/modular_wooden_pier_planks_diff_1k.jpg": "curated/high_quality/polyhaven/modular_wooden_pier/textures/modular_wooden_pier_planks_diff_1k.jpg",
+        "textures/modular_wooden_pier_poles_diff_1k.jpg": "curated/high_quality/polyhaven/modular_wooden_pier/textures/modular_wooden_pier_poles_diff_1k.jpg",
+        "textures/modular_wooden_pier_poles_nor_gl_1k.jpg": "curated/high_quality/polyhaven/modular_wooden_pier/textures/modular_wooden_pier_poles_nor_gl_1k.jpg",
+        "textures/modular_wooden_pier_planks_nor_gl_1k.jpg": "curated/high_quality/polyhaven/modular_wooden_pier/textures/modular_wooden_pier_planks_nor_gl_1k.jpg"
+      }
+    },
+    "wooden_barrels_01": {
+      "name": "Wooden Barrels 01",
+      "description": "Free 8K model of weathered wooden barrels and loose staves - antique colonial/maritime props for smugglers' cove, farmhouse, or cellar scenes.",
+      "categories": [
+        "containers",
+        "props",
+        "collection: smugglers_cove"
+      ],
+      "tags": [
+        "barrel",
+        "celler",
+        "old",
+        "worn",
+        "wood",
+        "antique",
+        "prop",
+        "maritime",
+        "colonial",
+        "cove",
+        "farmhouse",
+        "farm",
+        "furniture",
+        "wooden"
+      ],
+      "polycount": 33142,
+      "dimensions": [
+        4440.432071685791,
+        3344.5359468460083,
+        956.7059241235256
+      ],
+      "thumbnail": "curated/high_quality/polyhaven/wooden_barrels_01/wooden_barrels_01_thumbnail.png",
+      "files": {
+        "gltf": "curated/high_quality/polyhaven/wooden_barrels_01/wooden_barrels_01_1k.gltf",
+        "textures/wooden_barrels_01_barrel02_nor_gl_1k.jpg": "curated/high_quality/polyhaven/wooden_barrels_01/textures/wooden_barrels_01_barrel02_nor_gl_1k.jpg",
+        "textures/wooden_barrels_01_barrel02_arm_1k.jpg": "curated/high_quality/polyhaven/wooden_barrels_01/textures/wooden_barrels_01_barrel02_arm_1k.jpg",
+        "textures/wooden_barrels_01_barrel01_arm_1k.jpg": "curated/high_quality/polyhaven/wooden_barrels_01/textures/wooden_barrels_01_barrel01_arm_1k.jpg",
+        "textures/wooden_barrels_01_pieces_nor_gl_1k.jpg": "curated/high_quality/polyhaven/wooden_barrels_01/textures/wooden_barrels_01_pieces_nor_gl_1k.jpg",
+        "wooden_barrels_01.bin": "curated/high_quality/polyhaven/wooden_barrels_01/wooden_barrels_01.bin",
+        "textures/wooden_barrels_01_barrel01_nor_gl_1k.jpg": "curated/high_quality/polyhaven/wooden_barrels_01/textures/wooden_barrels_01_barrel01_nor_gl_1k.jpg",
+        "textures/wooden_barrels_01_pieces_diff_1k.jpg": "curated/high_quality/polyhaven/wooden_barrels_01/textures/wooden_barrels_01_pieces_diff_1k.jpg",
+        "textures/wooden_barrels_01_barrel01_diff_1k.jpg": "curated/high_quality/polyhaven/wooden_barrels_01/textures/wooden_barrels_01_barrel01_diff_1k.jpg",
+        "textures/wooden_barrels_01_barrel02_diff_1k.jpg": "curated/high_quality/polyhaven/wooden_barrels_01/textures/wooden_barrels_01_barrel02_diff_1k.jpg",
+        "textures/wooden_barrels_01_pieces_arm_1k.jpg": "curated/high_quality/polyhaven/wooden_barrels_01/textures/wooden_barrels_01_pieces_arm_1k.jpg"
+      }
+    },
+    "metal_jerrycan_green": {
+      "name": "Metal Jerrycan Green",
+      "description": "Free 4K model of an old green metal jerrycan with 20L emboss, triple handle and hinged cap, heavy wear, dents, rust and chipped paint.",
+      "categories": [
+        "collection: project_lighthouse",
+        "props",
+        "containers"
+      ],
+      "tags": [
+        "old",
+        "worn",
+        "jerrycan",
+        "fuel can",
+        "military",
+        "petrol",
+        "garage",
+        "gas",
+        "gasoline",
+        "used"
+      ],
+      "polycount": 9636,
+      "dimensions": [
+        373.92209470272064,
+        170.86732387542725,
+        500.91034173965454
+      ],
+      "thumbnail": "curated/high_quality/polyhaven/metal_jerrycan_green/metal_jerrycan_green_thumbnail.png",
+      "files": {
+        "gltf": "curated/high_quality/polyhaven/metal_jerrycan_green/metal_jerrycan_green_1k.gltf",
+        "textures/metal_jerrycan_green_nor_gl_1k.jpg": "curated/high_quality/polyhaven/metal_jerrycan_green/textures/metal_jerrycan_green_nor_gl_1k.jpg",
+        "textures/metal_jerrycan_green_diff_1k.jpg": "curated/high_quality/polyhaven/metal_jerrycan_green/textures/metal_jerrycan_green_diff_1k.jpg",
+        "textures/metal_jerrycan_green_arm_1k.jpg": "curated/high_quality/polyhaven/metal_jerrycan_green/textures/metal_jerrycan_green_arm_1k.jpg",
+        "metal_jerrycan_green.bin": "curated/high_quality/polyhaven/metal_jerrycan_green/metal_jerrycan_green.bin"
+      }
+    },
+    "modular_industrial_pipes_01": {
+      "name": "Modular Industrial Pipes 01",
+      "description": "Free 8K modular industrial pipe set, aged blue-gray metal with rusted flanges, elbows, tees, crosses, straight runs and a red-handled valve with gauge.",
+      "categories": [
+        "industrial",
+        "structures"
+      ],
+      "tags": [
+        "pipes",
+        "factory",
+        "steam",
+        "modular",
+        "industrial",
+        "utility",
+        "infrastructure"
+      ],
+      "polycount": 12340,
+      "dimensions": [
+        1402.8016328811646,
+        307.5956106185913,
+        1954.6396136283875
+      ],
+      "thumbnail": "curated/high_quality/polyhaven/modular_industrial_pipes_01/modular_industrial_pipes_01_thumbnail.png",
+      "files": {
+        "gltf": "curated/high_quality/polyhaven/modular_industrial_pipes_01/modular_industrial_pipes_01_1k.gltf",
+        "textures/modular_industrial_pipes_01_group02_arm_1k.jpg": "curated/high_quality/polyhaven/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group02_arm_1k.jpg",
+        "textures/modular_industrial_pipes_01_group01_diff_1k.jpg": "curated/high_quality/polyhaven/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group01_diff_1k.jpg",
+        "textures/modular_industrial_pipes_01_group02_nor_gl_1k.jpg": "curated/high_quality/polyhaven/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group02_nor_gl_1k.jpg",
+        "modular_industrial_pipes_01.bin": "curated/high_quality/polyhaven/modular_industrial_pipes_01/modular_industrial_pipes_01.bin",
+        "textures/modular_industrial_pipes_01_group01_nor_gl_1k.jpg": "curated/high_quality/polyhaven/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group01_nor_gl_1k.jpg",
+        "textures/modular_industrial_pipes_01_group01_arm_1k.jpg": "curated/high_quality/polyhaven/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group01_arm_1k.jpg",
+        "textures/modular_industrial_pipes_01_group02_diff_1k.jpg": "curated/high_quality/polyhaven/modular_industrial_pipes_01/textures/modular_industrial_pipes_01_group02_diff_1k.jpg"
+      }
+    },
+    "dutch_ship_medium": {
+      "name": "Dutch Ship Medium",
+      "description": "Free 4K medium Dutch wooden ship model, - ornate, weathered hull, detailed rigging and sails, perfect for maritime, pirate, or historical scenes.",
+      "categories": [
+        "ships",
+        "collection: smugglers_cove"
+      ],
+      "tags": [
+        "ship",
+        "boat",
+        "pirates",
+        "old",
+        "wooden",
+        "wood",
+        "colonial",
+        "maritime",
+        "commercial",
+        "ocean",
+        "sea",
+        "medium",
+        "sail"
+      ],
+      "polycount": 69162,
+      "dimensions": [
+        6808.822154998779,
+        24070.354461669922,
+        24657.122135162354
+      ],
+      "thumbnail": "curated/high_quality/polyhaven/dutch_ship_medium/dutch_ship_medium_thumbnail.png",
+      "files": {
+        "gltf": "curated/high_quality/polyhaven/dutch_ship_medium/dutch_ship_medium_1k.gltf",
+        "textures/dutch_ship_medium_hull_arm_1k.jpg": "curated/high_quality/polyhaven/dutch_ship_medium/textures/dutch_ship_medium_hull_arm_1k.jpg",
+        "textures/dutch_ship_medium_sails_diff_1k.jpg": "curated/high_quality/polyhaven/dutch_ship_medium/textures/dutch_ship_medium_sails_diff_1k.jpg",
+        "textures/dutch_ship_medium_rigging_arm_1k.jpg": "curated/high_quality/polyhaven/dutch_ship_medium/textures/dutch_ship_medium_rigging_arm_1k.jpg",
+        "dutch_ship_medium.bin": "curated/high_quality/polyhaven/dutch_ship_medium/dutch_ship_medium.bin",
+        "textures/dutch_ship_medium_hull_nor_gl_1k.jpg": "curated/high_quality/polyhaven/dutch_ship_medium/textures/dutch_ship_medium_hull_nor_gl_1k.jpg",
+        "textures/dutch_ship_medium_rigging_nor_gl_1k.jpg": "curated/high_quality/polyhaven/dutch_ship_medium/textures/dutch_ship_medium_rigging_nor_gl_1k.jpg",
+        "textures/dutch_ship_medium_sails_arm_1k.jpg": "curated/high_quality/polyhaven/dutch_ship_medium/textures/dutch_ship_medium_sails_arm_1k.jpg",
+        "textures/dutch_ship_medium_hull_diff_1k.jpg": "curated/high_quality/polyhaven/dutch_ship_medium/textures/dutch_ship_medium_hull_diff_1k.jpg",
+        "textures/dutch_ship_medium_sails_nor_gl_1k.jpg": "curated/high_quality/polyhaven/dutch_ship_medium/textures/dutch_ship_medium_sails_nor_gl_1k.jpg",
+        "textures/dutch_ship_medium_rigging_diff_1k.jpg": "curated/high_quality/polyhaven/dutch_ship_medium/textures/dutch_ship_medium_rigging_diff_1k.jpg"
+      }
+    }
+  }
+}

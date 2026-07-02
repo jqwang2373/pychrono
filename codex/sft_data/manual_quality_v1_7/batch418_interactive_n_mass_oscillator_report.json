@@ -1,0 +1,206 @@
+{
+  "batch": "batch418_interactive_n_mass_oscillator",
+  "broad": {
+    "api_mentions": 155,
+    "changed_records": 7,
+    "constant_mentions": 1832,
+    "cue_mentions": 295,
+    "diagnostic_mentions": 1841,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "lie_mentions": 1118,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000438_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000438_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch418.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 94,
+    "visual_mentions": 446,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/interactive_n_mass_oscillator_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch417.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch417.jsonl",
+  "mix": {
+    "api_mentions": 155,
+    "changed_records": 7,
+    "constant_mentions": 1832,
+    "cue_mentions": 295,
+    "diagnostic_mentions": 1841,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "lie_mentions": 1118,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000438_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000438_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch418.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 94,
+    "visual_mentions": 446,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_interactive.py",
+          "oscillator constants, harmonic-driver relation, 12 masses, anchor, driver, TSDA coils, and endpoint cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000438_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_interactive.py",
+          "oscillator constants, harmonic-driver relation, 12 masses, anchor, driver, TSDA coils, and endpoint cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000438_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_interactive.py",
+          "oscillator constants, harmonic-driver relation, 12 masses, anchor, driver, TSDA coils, and endpoint cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000438_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b8d954ffa9062c94fd90869bf0659a5844fe8df079288fcea946a41b932e88ee"
+      ],
+      "python_hashes_before": [
+        "d78512d5cd2ab412a6cdeed59209dc82e012e069cf2d22f1688c66e5ea58fb93"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_interactive.py",
+          "oscillator constants, harmonic-driver relation, 12 masses, anchor, driver, TSDA coils, and endpoint cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000438_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "34834460a547e199319ef41703d9cdbdd770573ba814b66f095428805ad1589a"
+      ],
+      "python_hashes_before": [
+        "d78512d5cd2ab412a6cdeed59209dc82e012e069cf2d22f1688c66e5ea58fb93"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_interactive.py",
+          "oscillator constants, harmonic-driver relation, 12 masses, anchor, driver, TSDA coils, and endpoint cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000438_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "242da793f5e72b4b9cb228334db37a9f6db4433f6743c710ff065771e38fb8c5"
+      ],
+      "python_hashes_before": [
+        "ad6c7d5b1e125b3fbf8555d3d22c382f46c7804fae85abb087fd5e2cb234ac1b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_interactive.py",
+          "oscillator constants, harmonic-driver relation, 12 masses, anchor, driver, TSDA coils, and endpoint cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000438_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d6ff6e278ed113f601d42c51fe34ca8dee481f106d2099728d22cc8f48ebe6a8"
+      ],
+      "python_hashes_before": [
+        "bb7908c86ce5a82989d05f40e2182c37de1701b252582fd251dcb6eac4a5da23"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_interactive.py",
+          "oscillator constants, harmonic-driver relation, 12 masses, anchor, driver, TSDA coils, and endpoint cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000438_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/interactive_n_mass_oscillator_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

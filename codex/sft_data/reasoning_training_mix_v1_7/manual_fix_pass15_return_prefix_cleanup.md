@@ -1,0 +1,43 @@
+# Pass15 return-prefix cleanup
+
+- Target: `codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch493_singleturn_simbench34.jsonl`
+- Lines changed: 36
+- message_updated: 36
+
+## Changed lines
+- line 355: `pychrono_manual_gold_v2_000051_05_nl2code_weak` `nl2code` `fea_load_container`
+- line 356: `pychrono_manual_gold_v2_000051_06_nl2code_precise` `nl2code` `fea_load_container`
+- line 362: `pychrono_manual_gold_v2_000052_05_nl2code_weak` `nl2code` `fea_hexa_ancf_solid`
+- line 363: `pychrono_manual_gold_v2_000052_06_nl2code_precise` `nl2code` `fea_hexa_ancf_solid`
+- line 369: `pychrono_manual_gold_v2_000053_05_nl2code_weak` `nl2code` `fea_ancf_beam`
+- line 370: `pychrono_manual_gold_v2_000053_06_nl2code_precise` `nl2code` `fea_ancf_beam`
+- line 376: `pychrono_manual_gold_v2_000054_05_nl2code_weak` `nl2code` `fea_ancf_shell`
+- line 377: `pychrono_manual_gold_v2_000054_06_nl2code_precise` `nl2code` `fea_ancf_shell`
+- line 383: `pychrono_manual_gold_v2_000055_05_nl2code_weak` `nl2code` `fea_bst_shell`
+- line 384: `pychrono_manual_gold_v2_000055_06_nl2code_precise` `nl2code` `fea_bst_shell`
+- line 390: `pychrono_manual_gold_v2_000056_05_nl2code_weak` `nl2code` `fea_reissner_shell_static`
+- line 391: `pychrono_manual_gold_v2_000056_06_nl2code_precise` `nl2code` `fea_reissner_shell_static`
+- line 397: `pychrono_manual_gold_v2_000057_05_nl2code_weak` `nl2code` `robot_turtlebot_differential_drive`
+- line 398: `pychrono_manual_gold_v2_000057_06_nl2code_precise` `nl2code` `robot_turtlebot_differential_drive`
+- line 404: `pychrono_manual_gold_v2_000058_05_nl2code_weak` `nl2code` `robot_viper_rover_steering`
+- line 405: `pychrono_manual_gold_v2_000058_06_nl2code_precise` `nl2code` `robot_viper_rover_steering`
+- line 411: `pychrono_manual_gold_v2_000059_05_nl2code_weak` `nl2code` `robot_curiosity_rover_steering`
+- line 412: `pychrono_manual_gold_v2_000059_06_nl2code_precise` `nl2code` `robot_curiosity_rover_steering`
+- line 418: `pychrono_manual_gold_v2_000060_05_nl2code_weak` `nl2code` `vehicle_hmmwv_path_follower`
+- line 419: `pychrono_manual_gold_v2_000060_06_nl2code_precise` `nl2code` `vehicle_hmmwv_path_follower`
+- line 425: `pychrono_manual_gold_v2_000061_05_nl2code_weak` `nl2code` `vehicle_hmmwv_tire_model_choice`
+- line 426: `pychrono_manual_gold_v2_000061_06_nl2code_precise` `nl2code` `vehicle_hmmwv_tire_model_choice`
+- line 432: `pychrono_manual_gold_v2_000062_05_nl2code_weak` `nl2code` `vehicle_hmmwv_powertrain_choice`
+- line 433: `pychrono_manual_gold_v2_000062_06_nl2code_precise` `nl2code` `vehicle_hmmwv_powertrain_choice`
+- line 439: `pychrono_manual_gold_v2_000063_05_nl2code_weak` `nl2code` `vehicle_two_hmmwv_data_drivers`
+- line 440: `pychrono_manual_gold_v2_000063_06_nl2code_precise` `nl2code` `vehicle_two_hmmwv_data_drivers`
+- line 446: `pychrono_manual_gold_v2_000064_05_nl2code_weak` `nl2code` `vehicle_hmmwv_rigid_multipatch_terrain`
+- line 447: `pychrono_manual_gold_v2_000064_06_nl2code_precise` `nl2code` `vehicle_hmmwv_rigid_multipatch_terrain`
+- line 453: `pychrono_manual_gold_v2_000065_05_nl2code_weak` `nl2code` `vehicle_hmmwv_circle_steering_controller`
+- line 454: `pychrono_manual_gold_v2_000065_06_nl2code_precise` `nl2code` `vehicle_hmmwv_circle_steering_controller`
+- line 460: `pychrono_manual_gold_v2_000066_05_nl2code_weak` `nl2code` `vehicle_sedan_trailer_json_hitch`
+- line 461: `pychrono_manual_gold_v2_000066_06_nl2code_precise` `nl2code` `vehicle_sedan_trailer_json_hitch`
+- line 467: `pychrono_manual_gold_v2_000067_05_nl2code_weak` `nl2code` `vehicle_scm_single_wheel_soil`
+- line 468: `pychrono_manual_gold_v2_000067_06_nl2code_precise` `nl2code` `vehicle_scm_single_wheel_soil`
+- line 474: `pychrono_manual_gold_v2_000068_05_nl2code_weak` `nl2code` `vehicle_wheeled_json_assembly`
+- line 475: `pychrono_manual_gold_v2_000068_06_nl2code_precise` `nl2code` `vehicle_wheeled_json_assembly`

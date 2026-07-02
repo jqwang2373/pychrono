@@ -1,0 +1,1 @@
+Build a zero-gravity PyChrono mass-point demo with a visible 10 kg sphere starting at x=-0.8 m and a constant 0.001 N x-force applied with `ChForce` and `ChFunctionConst`. Add a fixed scale rail visual, support `--no-vis --duration --step`, and print x, vx, exact x/vx from a=F/m, x/vx errors, max errors, force, mass, acceleration, body count, and link count.

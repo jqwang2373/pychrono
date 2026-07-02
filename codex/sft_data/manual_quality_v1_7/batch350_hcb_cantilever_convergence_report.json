@@ -1,0 +1,214 @@
+{
+  "batch": "batch350_hcb_cantilever_convergence",
+  "broad": {
+    "beam_mentions": 262,
+    "body_mentions": 301,
+    "changed_records": 7,
+    "constant_mentions": 4064,
+    "convergence_mentions": 179,
+    "diagnostic_mentions": 205,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 3883,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 290,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000370_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000370_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch350.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "support_mentions": 187,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 269,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/hcb_cantilever_convergence_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch349.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch349.jsonl",
+  "mix": {
+    "beam_mentions": 262,
+    "body_mentions": 301,
+    "changed_records": 7,
+    "constant_mentions": 4064,
+    "convergence_mentions": 179,
+    "diagnostic_mentions": 205,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 3883,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 290,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000370_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000370_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch350.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "support_mentions": 187,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 139,
+    "visual_mentions": 269,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_beam.py",
+          "HCB cantilever convergence replay, left-plane RBE2 boundary, self-weight tip check, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, a, rho, E, analytical_tip_self_weight, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000370_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_beam.py",
+          "HCB cantilever convergence replay, left-plane RBE2 boundary, self-weight tip check, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, a, rho, E, analytical_tip_self_weight, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000370_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_beam.py",
+          "HCB cantilever convergence replay, left-plane RBE2 boundary, self-weight tip check, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, a, rho, E, analytical_tip_self_weight, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000370_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7a12da128ee484331f4f6c7de3e3ab1522c6e745f7a5ea5be5ccadd14c3c8d9f"
+      ],
+      "python_hashes_before": [
+        "305f369d1120c710891cf3af7d9f97e8ce4e4b4c380897d93a3bf558d5bb457b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_beam.py",
+          "HCB cantilever convergence replay, left-plane RBE2 boundary, self-weight tip check, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, a, rho, E, analytical_tip_self_weight, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000370_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "db7cc8323c781d111f18872eaced8c2002de69d2cce6a3e4cc3267ca1016aca5"
+      ],
+      "python_hashes_before": [
+        "305f369d1120c710891cf3af7d9f97e8ce4e4b4c380897d93a3bf558d5bb457b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_beam.py",
+          "HCB cantilever convergence replay, left-plane RBE2 boundary, self-weight tip check, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, a, rho, E, analytical_tip_self_weight, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000370_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "3a92167379ecaecd2576a2a6527d842c9c0a1fe7829e84511deab621fb3e683b"
+      ],
+      "python_hashes_before": [
+        "3061bffb1d06f700684ea129667cdbfcec9a1308b807066b5ad4e83232613c2c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_beam.py",
+          "HCB cantilever convergence replay, left-plane RBE2 boundary, self-weight tip check, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, a, rho, E, analytical_tip_self_weight, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000370_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e4cbf38185d9259724449fd9ffe4021662b0e60b60944ce63f9ac001436da1ea"
+      ],
+      "python_hashes_before": [
+        "201a4cde904242631a12c014cfcb9c1c9a26ecc490081620f40b872e6c27e24e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_convergence_test_beam.py",
+          "HCB cantilever convergence replay, left-plane RBE2 boundary, self-weight tip check, and deformation trace preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, support, L, a, rho, E, analytical_tip_self_weight, tip, path_length, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000370_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/hcb_cantilever_convergence_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

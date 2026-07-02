@@ -1,0 +1,208 @@
+{
+  "batch": "batch258_coordinate_position_motor_offset",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 228,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "function_mentions": 42,
+    "local_source_mentions": 25,
+    "manual_batch_records": 7,
+    "motor_mentions": 52,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000258_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000258_06_nl2code_precise"
+    ],
+    "offset_mentions": 214,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch258.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tracking_mentions": 413,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 132,
+    "visual_mentions": 111,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/coordinate_motor_offset_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch257.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch257.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 228,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "function_mentions": 42,
+    "local_source_mentions": 28,
+    "manual_batch_records": 7,
+    "motor_mentions": 52,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000258_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000258_06_nl2code_precise"
+    ],
+    "offset_mentions": 214,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch258.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tracking_mentions": 413,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 132,
+    "visual_mentions": 111,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_coordinate_constraint.py",
+          "coordinate motor offset law and ChFunctionInterp tracking preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000258_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_coordinate_constraint.py",
+          "coordinate motor offset law and ChFunctionInterp tracking preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000258_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_coordinate_constraint.py",
+          "coordinate motor offset law and ChFunctionInterp tracking preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000258_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "39380c8ab6350392f3d854c87e91ae6b69bd36768ee59a841433653cdb4af57e"
+      ],
+      "python_hashes_before": [
+        "92ce1c8972097c26d16046c2440afa490997091ec4a6e156de54ee7aa7fd3d0a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_coordinate_constraint.py",
+          "coordinate motor offset law and ChFunctionInterp tracking preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000258_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6146b3ffe2215a1f182ce406535ff1fd3e9b02ad849050ff3f248a7c29338b19"
+      ],
+      "python_hashes_before": [
+        "92ce1c8972097c26d16046c2440afa490997091ec4a6e156de54ee7aa7fd3d0a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_coordinate_constraint.py",
+          "coordinate motor offset law and ChFunctionInterp tracking preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000258_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ca1d0e71992134ebe3e5403f8c7bb7448a2a782a9053fd9753baeb9da3db1eac"
+      ],
+      "python_hashes_before": [
+        "d33d74ca87025c7ca6e4ee3e88c56799b2d9048bfe5c490a10970487e770916c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_coordinate_constraint.py",
+          "coordinate motor offset law and ChFunctionInterp tracking preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000258_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e0da27e000df3d5a0d3466aae00ce6c7d9f8df25e8c186408cc7ff7f6c0c6e0d"
+      ],
+      "python_hashes_before": [
+        "b08e8591a32563818c9ffc1e9833e76774b0c89ffcf4b3a979cee8a616901940"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_coordinate_constraint.py",
+          "coordinate motor offset law and ChFunctionInterp tracking preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "tracking-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000258_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/coordinate_motor_offset_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

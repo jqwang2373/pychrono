@@ -1,0 +1,208 @@
+{
+  "batch": "batch393_mecanum_robot_lidar",
+  "broad": {
+    "api_mentions": 189,
+    "changed_records": 7,
+    "constant_mentions": 535,
+    "cue_mentions": 55,
+    "diagnostic_mentions": 359,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "lidar_mentions": 593,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mecanum_mentions": 232,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000413_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000413_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch393.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 570,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/mecanum_robot_lidar_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch392.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch392.jsonl",
+  "mix": {
+    "api_mentions": 189,
+    "changed_records": 7,
+    "constant_mentions": 535,
+    "cue_mentions": 55,
+    "diagnostic_mentions": 359,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "lidar_mentions": 593,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mecanum_mentions": 232,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000413_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000413_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch393.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 60,
+    "visual_mentions": 570,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mobile_mecanum_wheel_robot_with_lidar.py",
+          "mecanum pose constants, wheel-speed sign pattern, analytic lidar ray-hit relation, obstacle ranges, and hit diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, hits, lidar_min, lidar_mean, lidar_max, wheel_omega, rWheel, wCar, lCar, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000413_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mobile_mecanum_wheel_robot_with_lidar.py",
+          "mecanum pose constants, wheel-speed sign pattern, analytic lidar ray-hit relation, obstacle ranges, and hit diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, hits, lidar_min, lidar_mean, lidar_max, wheel_omega, rWheel, wCar, lCar, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000413_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mobile_mecanum_wheel_robot_with_lidar.py",
+          "mecanum pose constants, wheel-speed sign pattern, analytic lidar ray-hit relation, obstacle ranges, and hit diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, hits, lidar_min, lidar_mean, lidar_max, wheel_omega, rWheel, wCar, lCar, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000413_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "27dce26a727d3a5716917a159e0dd00e30e9ce6a98fc12f7d92846902b55c412"
+      ],
+      "python_hashes_before": [
+        "f4e2f174de6f658d1febcc58972a175174545a325132ed351835211634291987"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mobile_mecanum_wheel_robot_with_lidar.py",
+          "mecanum pose constants, wheel-speed sign pattern, analytic lidar ray-hit relation, obstacle ranges, and hit diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, hits, lidar_min, lidar_mean, lidar_max, wheel_omega, rWheel, wCar, lCar, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000413_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6532981125de71bb482fe1205b62d3ad534c2feb1be3e821ff7a7144e69edf1b"
+      ],
+      "python_hashes_before": [
+        "f4e2f174de6f658d1febcc58972a175174545a325132ed351835211634291987"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mobile_mecanum_wheel_robot_with_lidar.py",
+          "mecanum pose constants, wheel-speed sign pattern, analytic lidar ray-hit relation, obstacle ranges, and hit diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, hits, lidar_min, lidar_mean, lidar_max, wheel_omega, rWheel, wCar, lCar, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000413_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "516a1da0e7e9b4baa79e9c8b47268336514a0a95c6eb5d235072f250ead8f98f"
+      ],
+      "python_hashes_before": [
+        "1fc82199470a8dbe3459b4f207367471dc8bab2be070047093e95d5321910707"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mobile_mecanum_wheel_robot_with_lidar.py",
+          "mecanum pose constants, wheel-speed sign pattern, analytic lidar ray-hit relation, obstacle ranges, and hit diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, hits, lidar_min, lidar_mean, lidar_max, wheel_omega, rWheel, wCar, lCar, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000413_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9c7e5b637ffd07154647313c5071d643896770269afbb117bff7b529d9753775"
+      ],
+      "python_hashes_before": [
+        "21388defc14abae93a75c7083fb3c92dd1eb455601161106cc9db8add525b716"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mobile_mecanum_wheel_robot_with_lidar.py",
+          "mecanum pose constants, wheel-speed sign pattern, analytic lidar ray-hit relation, obstacle ranges, and hit diagnostics preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, pose, hits, lidar_min, lidar_mean, lidar_max, wheel_omega, rWheel, wCar, lCar, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000413_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/mecanum_robot_lidar_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

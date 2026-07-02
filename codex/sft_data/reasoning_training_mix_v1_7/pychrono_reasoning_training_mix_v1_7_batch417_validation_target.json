@@ -1,0 +1,47 @@
+{
+  "dataset": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch417.jsonl",
+  "extract": "/tmp/pychrono_batch417_target_code.jsonl",
+  "failed": 0,
+  "outputs": [
+    {
+      "id": "pychrono_manual_gold_v2_000437_03_nl2api_weak",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch417_03_nl2api_weak.py",
+      "stderr": "",
+      "stdout": "demo=lie_group_two_body_mbs_curated  t=0.200  mode=lie_mbs_spring  MASS=+15  GRAVITY=+9.81  SPRING_K=+10000  spring_length_source=+0.00883228  spring_force_norm_source=+88.3228  source_comment_omegay=+3.49344  bodies=11  visible_bodies=11  links=1  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000437_04_nl2api_precise",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch417_04_nl2api_precise.py",
+      "stderr": "",
+      "stdout": "demo=lie_group_two_body_mbs_curated  t=0.200  mode=lie_mbs_spring  MASS=+15  GRAVITY=+9.81  SPRING_K=+10000  spring_length_source=+0.00883228  spring_force_norm_source=+88.3228  source_comment_omegay=+3.49344  bodies=11  visible_bodies=11  links=1  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000437_05_nl2code_weak",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch417_05_nl2code_weak.py",
+      "stderr": "",
+      "stdout": "demo=lie_group_two_body_mbs_curated  t=0.200  mode=lie_mbs_spring  MASS=+15  GRAVITY=+9.81  SPRING_K=+10000  spring_length_source=+0.00883228  spring_force_norm_source=+88.3228  source_comment_omegay=+3.49344  bodies=11  visible_bodies=11  links=1  all_physical_bodies_visible=True"
+    },
+    {
+      "id": "pychrono_manual_gold_v2_000437_06_nl2code_precise",
+      "ok": true,
+      "returncode": 0,
+      "script": "/tmp/pychrono_batch417_06_nl2code_precise.py",
+      "stderr": "",
+      "stdout": "demo=lie_group_two_body_mbs_curated  t=0.200  mode=lie_mbs_spring  MASS=+15  GRAVITY=+9.81  SPRING_K=+10000  spring_length_source=+0.00883228  spring_force_norm_source=+88.3228  source_comment_omegay=+3.49344  bodies=11  visible_bodies=11  links=1  all_physical_bodies_visible=True"
+    }
+  ],
+  "run_attempted": 4,
+  "run_ok": 4,
+  "target_ids": [
+    "pychrono_manual_gold_v2_000437_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000437_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000437_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000437_06_nl2code_precise"
+  ]
+}

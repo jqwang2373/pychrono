@@ -1,0 +1,50 @@
+{
+  "bad_source_counts": {},
+  "code_records": 40,
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "families": {
+    "api2nl": 40,
+    "nl2api": 40,
+    "nl2code": 40,
+    "repair": 20
+  },
+  "missing_no_vis_in_code_records": [],
+  "missing_think": 0,
+  "provenance_hits": 0,
+  "records": 140,
+  "source_counts": {
+    "pychrono_demos/fea/misc/beamsIGA.py": 7,
+    "pychrono_demos/fea/misc/beams_constr.py": 7,
+    "pychrono_demos/fea/misc/contacts.py": 7,
+    "pychrono_demos/fea/misc/demo_FEA_cables.py": 7,
+    "pychrono_demos/fea/misc/loads_dynamic.py": 7,
+    "pychrono_demos/ports/four_bar_mechanism_3d.py": 7,
+    "pychrono_demos/ports/mini_linear_spring_damper.py": 7,
+    "pychrono_demos/ports/rolling_disc.py": 7,
+    "pychrono_demos/robotics/robosimian/robosimian_rigid.py": 7,
+    "pychrono_demos/vehicle/models/ART.py": 7,
+    "pychrono_demos/vehicle/models/Citybus.py": 7,
+    "pychrono_demos/vehicle/models/FEDA.py": 7,
+    "pychrono_demos/vehicle/models/Gator.py": 7,
+    "pychrono_demos/vehicle/models/HMMWV.py": 7,
+    "pychrono_demos/vehicle/models/Kraz.py": 7,
+    "pychrono_demos/vehicle/models/M113.py": 7,
+    "pychrono_demos/vehicle/models/MAN10t.py": 7,
+    "pychrono_demos/vehicle/models/Sedan.py": 7,
+    "pychrono_demos/vehicle/models/UAZBUS.py": 7,
+    "pychrono_demos/vehicle/terrains/scm.py": 7
+  },
+  "sources": 20,
+  "strengths": {
+    "mixed": 20,
+    "precise": 60,
+    "weak": 60
+  },
+  "unique_assistants": 140,
+  "unique_code_blocks": 40,
+  "unique_think_blocks": 140,
+  "unique_user_prompts": 140
+}

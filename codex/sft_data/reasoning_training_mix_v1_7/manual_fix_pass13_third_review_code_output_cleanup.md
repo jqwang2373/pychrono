@@ -1,0 +1,890 @@
+# Pass13 third-review code/output cleanup
+
+- Target: `codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch493_singleturn_simbench34.jsonl`
+- Lines changed: 875
+- message_updated: 320
+- metadata_name_sync: 764
+
+## Fixes
+- Replaced `api_sketch_only=True` with `api_graph_check=True`.
+- Renamed source/eval-style output names: `SOURCE_REFERENCE_*`, `source_reference_*`, `source_iters`, `source_style_result`, `source_status`, `implemented_in_source`.
+- Removed remaining dataset/training wording from messages, including `generated training code`, `training signal`, and `training correction sample`.
+- Replaced remaining hardcoded generated STL `/tmp` path with `tempfile.gettempdir()` in Python and a neutral runtime-temp label in non-Python text.
+- Removed eight `except Exception: pass` visual-color fallbacks; color setting now fails visibly if the expected shape is missing.
+
+## Changed lines
+- line 3: `pychrono_manual_gold_v2_000001_03_nl2api_weak` `nl2api` `pendulum` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 4: `pychrono_manual_gold_v2_000001_04_nl2api_precise` `nl2api` `pendulum` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 10: `pychrono_manual_gold_v2_000002_03_nl2api_weak` `nl2api` `rigid_body` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 11: `pychrono_manual_gold_v2_000002_04_nl2api_precise` `nl2api` `rigid_body` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 17: `pychrono_manual_gold_v2_000003_03_nl2api_weak` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 18: `pychrono_manual_gold_v2_000003_04_nl2api_precise` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 24: `pychrono_manual_gold_v2_000004_03_nl2api_weak` `nl2api` `contact` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 25: `pychrono_manual_gold_v2_000004_04_nl2api_precise` `nl2api` `contact` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 31: `pychrono_manual_gold_v2_000005_03_nl2api_weak` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 32: `pychrono_manual_gold_v2_000005_04_nl2api_precise` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 38: `pychrono_manual_gold_v2_000006_03_nl2api_weak` `nl2api` `slider_crank` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 39: `pychrono_manual_gold_v2_000006_04_nl2api_precise` `nl2api` `slider_crank` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 45: `pychrono_manual_gold_v2_000007_03_nl2api_weak` `nl2api` `pendulum` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 46: `pychrono_manual_gold_v2_000007_04_nl2api_precise` `nl2api` `pendulum` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 52: `pychrono_manual_gold_v2_000008_03_nl2api_weak` `nl2api` `joint_mechanism` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 53: `pychrono_manual_gold_v2_000008_04_nl2api_precise` `nl2api` `joint_mechanism` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 59: `pychrono_manual_gold_v2_000009_03_nl2api_weak` `nl2api` `joint_mechanism` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 60: `pychrono_manual_gold_v2_000009_04_nl2api_precise` `nl2api` `joint_mechanism` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 66: `pychrono_manual_gold_v2_000010_03_nl2api_weak` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 67: `pychrono_manual_gold_v2_000010_04_nl2api_precise` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 73: `pychrono_manual_gold_v2_000011_03_nl2api_weak` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 74: `pychrono_manual_gold_v2_000011_04_nl2api_precise` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 80: `pychrono_manual_gold_v2_000012_03_nl2api_weak` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 81: `pychrono_manual_gold_v2_000012_04_nl2api_precise` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 87: `pychrono_manual_gold_v2_000013_03_nl2api_weak` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 88: `pychrono_manual_gold_v2_000013_04_nl2api_precise` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 94: `pychrono_manual_gold_v2_000014_03_nl2api_weak` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 95: `pychrono_manual_gold_v2_000014_04_nl2api_precise` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 101: `pychrono_manual_gold_v2_000015_03_nl2api_weak` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 102: `pychrono_manual_gold_v2_000015_04_nl2api_precise` `nl2api` `spring_damper` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 108: `pychrono_manual_gold_v2_000016_03_nl2api_weak` `nl2api` `constraint_pendulum` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 109: `pychrono_manual_gold_v2_000016_04_nl2api_precise` `nl2api` `constraint_pendulum` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 115: `pychrono_manual_gold_v2_000017_03_nl2api_weak` `nl2api` `controlled_multibody` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 116: `pychrono_manual_gold_v2_000017_04_nl2api_precise` `nl2api` `controlled_multibody` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 122: `pychrono_manual_gold_v2_000018_03_nl2api_weak` `nl2api` `nonlinear_spring_replay` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 123: `pychrono_manual_gold_v2_000018_04_nl2api_precise` `nl2api` `nonlinear_spring_replay` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 127: `pychrono_manual_gold_v2_000019_01_api2nl_weak` `api2nl` `coordinate_spring_friction` - metadata constants/diagnostics synced
+- line 128: `pychrono_manual_gold_v2_000019_02_api2nl_precise` `api2nl` `coordinate_spring_friction` - metadata constants/diagnostics synced
+- line 129: `pychrono_manual_gold_v2_000019_03_nl2api_weak` `nl2api` `coordinate_spring_friction` - metadata constants/diagnostics synced
+- line 130: `pychrono_manual_gold_v2_000019_04_nl2api_precise` `nl2api` `coordinate_spring_friction` - metadata constants/diagnostics synced
+- line 131: `pychrono_manual_gold_v2_000019_05_nl2code_weak` `nl2code` `coordinate_spring_friction` - metadata constants/diagnostics synced
+- line 132: `pychrono_manual_gold_v2_000019_06_nl2code_precise` `nl2code` `coordinate_spring_friction` - metadata constants/diagnostics synced
+- line 133: `pychrono_manual_gold_v2_000019_07_repair_mixed` `repair` `coordinate_spring_friction` - metadata constants/diagnostics synced
+- line 136: `pychrono_manual_gold_v2_000020_03_nl2api_weak` `nl2api` `orbital_dynamics` - metadata constants/diagnostics synced
+- line 137: `pychrono_manual_gold_v2_000020_04_nl2api_precise` `nl2api` `orbital_dynamics` - metadata constants/diagnostics synced
+- line 143: `pychrono_manual_gold_v2_000021_03_nl2api_weak` `nl2api` `spring_damper` - metadata constants/diagnostics synced
+- line 144: `pychrono_manual_gold_v2_000021_04_nl2api_precise` `nl2api` `spring_damper` - metadata constants/diagnostics synced
+- line 150: `pychrono_manual_gold_v2_000022_03_nl2api_weak` `nl2api` `vibration_isolation` - metadata constants/diagnostics synced
+- line 151: `pychrono_manual_gold_v2_000022_04_nl2api_precise` `nl2api` `vibration_isolation` - metadata constants/diagnostics synced
+- line 157: `pychrono_manual_gold_v2_000023_03_nl2api_weak` `nl2api` `vibration_control` - metadata constants/diagnostics synced
+- line 158: `pychrono_manual_gold_v2_000023_04_nl2api_precise` `nl2api` `vibration_control` - metadata constants/diagnostics synced
+- line 164: `pychrono_manual_gold_v2_000024_03_nl2api_weak` `nl2api` `contact` - metadata constants/diagnostics synced
+- line 165: `pychrono_manual_gold_v2_000024_04_nl2api_precise` `nl2api` `contact` - metadata constants/diagnostics synced
+- line 171: `pychrono_manual_gold_v2_000025_03_nl2api_weak` `nl2api` `actuated_prismatic_joint` - metadata constants/diagnostics synced
+- line 172: `pychrono_manual_gold_v2_000025_04_nl2api_precise` `nl2api` `actuated_prismatic_joint` - metadata constants/diagnostics synced
+- line 178: `pychrono_manual_gold_v2_000026_03_nl2api_weak` `nl2api` `kinematic_linkage` - metadata constants/diagnostics synced
+- line 179: `pychrono_manual_gold_v2_000026_04_nl2api_precise` `nl2api` `kinematic_linkage` - metadata constants/diagnostics synced
+- line 185: `pychrono_manual_gold_v2_000027_03_nl2api_weak` `nl2api` `shaft_coupling` - metadata constants/diagnostics synced
+- line 186: `pychrono_manual_gold_v2_000027_04_nl2api_precise` `nl2api` `shaft_coupling` - metadata constants/diagnostics synced
+- line 192: `pychrono_manual_gold_v2_000028_03_nl2api_weak` `nl2api` `planar_constraint_spring` - metadata constants/diagnostics synced
+- line 193: `pychrono_manual_gold_v2_000028_04_nl2api_precise` `nl2api` `planar_constraint_spring` - metadata constants/diagnostics synced
+- line 199: `pychrono_manual_gold_v2_000029_03_nl2api_weak` `nl2api` `rotational_spring_damper` - metadata constants/diagnostics synced
+- line 200: `pychrono_manual_gold_v2_000029_04_nl2api_precise` `nl2api` `rotational_spring_damper` - metadata constants/diagnostics synced
+- line 206: `pychrono_manual_gold_v2_000030_03_nl2api_weak` `nl2api` `joint_limits` - metadata constants/diagnostics synced
+- line 207: `pychrono_manual_gold_v2_000030_04_nl2api_precise` `nl2api` `joint_limits` - metadata constants/diagnostics synced
+- line 213: `pychrono_manual_gold_v2_000031_03_nl2api_weak` `nl2api` `pendulum_revolute` - metadata constants/diagnostics synced
+- line 214: `pychrono_manual_gold_v2_000031_04_nl2api_precise` `nl2api` `pendulum_revolute` - metadata constants/diagnostics synced
+- line 220: `pychrono_manual_gold_v2_000032_03_nl2api_weak` `nl2api` `multi_link_pendulum` - metadata constants/diagnostics synced
+- line 221: `pychrono_manual_gold_v2_000032_04_nl2api_precise` `nl2api` `multi_link_pendulum` - metadata constants/diagnostics synced
+- line 227: `pychrono_manual_gold_v2_000033_03_nl2api_weak` `nl2api` `bushing_flexible_joint` - metadata constants/diagnostics synced
+- line 228: `pychrono_manual_gold_v2_000033_04_nl2api_precise` `nl2api` `bushing_flexible_joint` - metadata constants/diagnostics synced
+- line 234: `pychrono_manual_gold_v2_000034_03_nl2api_weak` `nl2api` `rolling_spinning_friction` - metadata constants/diagnostics synced
+- line 235: `pychrono_manual_gold_v2_000034_04_nl2api_precise` `nl2api` `rolling_spinning_friction` - metadata constants/diagnostics synced
+- line 241: `pychrono_manual_gold_v2_000035_03_nl2api_weak` `nl2api` `gear_constraints` - metadata constants/diagnostics synced
+- line 242: `pychrono_manual_gold_v2_000035_04_nl2api_precise` `nl2api` `gear_constraints` - metadata constants/diagnostics synced
+- line 248: `pychrono_manual_gold_v2_000036_03_nl2api_weak` `nl2api` `nsc_collision_mixer` - metadata constants/diagnostics synced
+- line 249: `pychrono_manual_gold_v2_000036_04_nl2api_precise` `nl2api` `nsc_collision_mixer` - metadata constants/diagnostics synced
+- line 255: `pychrono_manual_gold_v2_000037_03_nl2api_weak` `nl2api` `auxiliary_reference_frames` - metadata constants/diagnostics synced
+- line 256: `pychrono_manual_gold_v2_000037_04_nl2api_precise` `nl2api` `auxiliary_reference_frames` - metadata constants/diagnostics synced
+- line 262: `pychrono_manual_gold_v2_000038_03_nl2api_weak` `nl2api` `imposed_motion_functions` - metadata constants/diagnostics synced
+- line 263: `pychrono_manual_gold_v2_000038_04_nl2api_precise` `nl2api` `imposed_motion_functions` - metadata constants/diagnostics synced
+- line 269: `pychrono_manual_gold_v2_000039_03_nl2api_weak` `nl2api` `motor_constraints` - metadata constants/diagnostics synced
+- line 270: `pychrono_manual_gold_v2_000039_04_nl2api_precise` `nl2api` `motor_constraints` - metadata constants/diagnostics synced
+- line 276: `pychrono_manual_gold_v2_000040_03_nl2api_weak` `nl2api` `shaking_table_contacts` - metadata constants/diagnostics synced
+- line 277: `pychrono_manual_gold_v2_000040_04_nl2api_precise` `nl2api` `shaking_table_contacts` - metadata constants/diagnostics synced
+- line 283: `pychrono_manual_gold_v2_000041_03_nl2api_weak` `nl2api` `nsc_contact_callbacks` - metadata constants/diagnostics synced
+- line 284: `pychrono_manual_gold_v2_000041_04_nl2api_precise` `nl2api` `nsc_contact_callbacks` - metadata constants/diagnostics synced
+- line 290: `pychrono_manual_gold_v2_000042_03_nl2api_weak` `nl2api` `smc_contact_callbacks` - metadata constants/diagnostics synced
+- line 291: `pychrono_manual_gold_v2_000042_04_nl2api_precise` `nl2api` `smc_contact_callbacks` - metadata constants/diagnostics synced
+- line 297: `pychrono_manual_gold_v2_000043_03_nl2api_weak` `nl2api` `custom_collision_callbacks` - metadata constants/diagnostics synced
+- line 298: `pychrono_manual_gold_v2_000043_04_nl2api_precise` `nl2api` `custom_collision_callbacks` - metadata constants/diagnostics synced
+- line 304: `pychrono_manual_gold_v2_000044_03_nl2api_weak` `nl2api` `triangle_mesh_collision` - metadata constants/diagnostics synced
+- line 305: `pychrono_manual_gold_v2_000044_04_nl2api_precise` `nl2api` `triangle_mesh_collision` - metadata constants/diagnostics synced
+- line 311: `pychrono_manual_gold_v2_000045_03_nl2api_weak` `nl2api` `smc_contact_mixer` - metadata constants/diagnostics synced
+- line 312: `pychrono_manual_gold_v2_000045_04_nl2api_precise` `nl2api` `smc_contact_mixer` - metadata constants/diagnostics synced
+- line 318: `pychrono_manual_gold_v2_000046_03_nl2api_weak` `nl2api` `associative_friction_convex_hull` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 319: `pychrono_manual_gold_v2_000046_04_nl2api_precise` `nl2api` `associative_friction_convex_hull` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 320: `pychrono_manual_gold_v2_000046_05_nl2code_weak` `nl2code` `associative_friction_convex_hull` - message token/code-output cleanup
+- line 321: `pychrono_manual_gold_v2_000046_06_nl2code_precise` `nl2code` `associative_friction_convex_hull` - message token/code-output cleanup
+- line 325: `pychrono_manual_gold_v2_000047_03_nl2api_weak` `nl2api` `particle_emitter_force_field` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 326: `pychrono_manual_gold_v2_000047_04_nl2api_precise` `nl2api` `particle_emitter_force_field` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 327: `pychrono_manual_gold_v2_000047_05_nl2code_weak` `nl2code` `particle_emitter_force_field` - message token/code-output cleanup
+- line 328: `pychrono_manual_gold_v2_000047_06_nl2code_precise` `nl2code` `particle_emitter_force_field` - message token/code-output cleanup
+- line 332: `pychrono_manual_gold_v2_000048_03_nl2api_weak` `nl2api` `simple_revolute_joint` - metadata constants/diagnostics synced
+- line 333: `pychrono_manual_gold_v2_000048_04_nl2api_precise` `nl2api` `simple_revolute_joint` - metadata constants/diagnostics synced
+- line 339: `pychrono_manual_gold_v2_000049_03_nl2api_weak` `nl2api` `fea_ancf_cable` - metadata constants/diagnostics synced
+- line 340: `pychrono_manual_gold_v2_000049_04_nl2api_precise` `nl2api` `fea_ancf_cable` - metadata constants/diagnostics synced
+- line 346: `pychrono_manual_gold_v2_000050_03_nl2api_weak` `nl2api` `fea_euler_beam` - metadata constants/diagnostics synced
+- line 347: `pychrono_manual_gold_v2_000050_04_nl2api_precise` `nl2api` `fea_euler_beam` - metadata constants/diagnostics synced
+- line 353: `pychrono_manual_gold_v2_000051_03_nl2api_weak` `nl2api` `fea_load_container` - metadata constants/diagnostics synced
+- line 354: `pychrono_manual_gold_v2_000051_04_nl2api_precise` `nl2api` `fea_load_container` - metadata constants/diagnostics synced
+- line 360: `pychrono_manual_gold_v2_000052_03_nl2api_weak` `nl2api` `fea_hexa_ancf_solid` - metadata constants/diagnostics synced
+- line 361: `pychrono_manual_gold_v2_000052_04_nl2api_precise` `nl2api` `fea_hexa_ancf_solid` - metadata constants/diagnostics synced
+- line 367: `pychrono_manual_gold_v2_000053_03_nl2api_weak` `nl2api` `fea_ancf_beam` - metadata constants/diagnostics synced
+- line 368: `pychrono_manual_gold_v2_000053_04_nl2api_precise` `nl2api` `fea_ancf_beam` - metadata constants/diagnostics synced
+- line 374: `pychrono_manual_gold_v2_000054_03_nl2api_weak` `nl2api` `fea_ancf_shell` - metadata constants/diagnostics synced
+- line 375: `pychrono_manual_gold_v2_000054_04_nl2api_precise` `nl2api` `fea_ancf_shell` - metadata constants/diagnostics synced
+- line 381: `pychrono_manual_gold_v2_000055_03_nl2api_weak` `nl2api` `fea_bst_shell` - metadata constants/diagnostics synced
+- line 382: `pychrono_manual_gold_v2_000055_04_nl2api_precise` `nl2api` `fea_bst_shell` - metadata constants/diagnostics synced
+- line 388: `pychrono_manual_gold_v2_000056_03_nl2api_weak` `nl2api` `fea_reissner_shell_static` - metadata constants/diagnostics synced
+- line 389: `pychrono_manual_gold_v2_000056_04_nl2api_precise` `nl2api` `fea_reissner_shell_static` - metadata constants/diagnostics synced
+- line 392: `pychrono_manual_gold_v2_000056_07_repair_mixed` `repair` `fea_reissner_shell_static` - message token/code-output cleanup
+- line 395: `pychrono_manual_gold_v2_000057_03_nl2api_weak` `nl2api` `robot_turtlebot_differential_drive` - metadata constants/diagnostics synced
+- line 396: `pychrono_manual_gold_v2_000057_04_nl2api_precise` `nl2api` `robot_turtlebot_differential_drive` - metadata constants/diagnostics synced
+- line 402: `pychrono_manual_gold_v2_000058_03_nl2api_weak` `nl2api` `robot_viper_rover_steering` - metadata constants/diagnostics synced
+- line 403: `pychrono_manual_gold_v2_000058_04_nl2api_precise` `nl2api` `robot_viper_rover_steering` - metadata constants/diagnostics synced
+- line 409: `pychrono_manual_gold_v2_000059_03_nl2api_weak` `nl2api` `robot_curiosity_rover_steering` - metadata constants/diagnostics synced
+- line 410: `pychrono_manual_gold_v2_000059_04_nl2api_precise` `nl2api` `robot_curiosity_rover_steering` - metadata constants/diagnostics synced
+- line 414: `pychrono_manual_gold_v2_000060_01_api2nl_weak` `api2nl` `vehicle_hmmwv_path_follower` - metadata constants/diagnostics synced
+- line 415: `pychrono_manual_gold_v2_000060_02_api2nl_precise` `api2nl` `vehicle_hmmwv_path_follower` - metadata constants/diagnostics synced
+- line 416: `pychrono_manual_gold_v2_000060_03_nl2api_weak` `nl2api` `vehicle_hmmwv_path_follower` - metadata constants/diagnostics synced
+- line 417: `pychrono_manual_gold_v2_000060_04_nl2api_precise` `nl2api` `vehicle_hmmwv_path_follower` - metadata constants/diagnostics synced
+- line 418: `pychrono_manual_gold_v2_000060_05_nl2code_weak` `nl2code` `vehicle_hmmwv_path_follower` - metadata constants/diagnostics synced
+- line 419: `pychrono_manual_gold_v2_000060_06_nl2code_precise` `nl2code` `vehicle_hmmwv_path_follower` - metadata constants/diagnostics synced
+- line 420: `pychrono_manual_gold_v2_000060_07_repair_mixed` `repair` `vehicle_hmmwv_path_follower` - metadata constants/diagnostics synced
+- line 421: `pychrono_manual_gold_v2_000061_01_api2nl_weak` `api2nl` `vehicle_hmmwv_tire_model_choice` - metadata constants/diagnostics synced
+- line 422: `pychrono_manual_gold_v2_000061_02_api2nl_precise` `api2nl` `vehicle_hmmwv_tire_model_choice` - metadata constants/diagnostics synced
+- line 423: `pychrono_manual_gold_v2_000061_03_nl2api_weak` `nl2api` `vehicle_hmmwv_tire_model_choice` - metadata constants/diagnostics synced
+- line 424: `pychrono_manual_gold_v2_000061_04_nl2api_precise` `nl2api` `vehicle_hmmwv_tire_model_choice` - metadata constants/diagnostics synced
+- line 425: `pychrono_manual_gold_v2_000061_05_nl2code_weak` `nl2code` `vehicle_hmmwv_tire_model_choice` - metadata constants/diagnostics synced
+- line 426: `pychrono_manual_gold_v2_000061_06_nl2code_precise` `nl2code` `vehicle_hmmwv_tire_model_choice` - metadata constants/diagnostics synced
+- line 427: `pychrono_manual_gold_v2_000061_07_repair_mixed` `repair` `vehicle_hmmwv_tire_model_choice` - metadata constants/diagnostics synced
+- line 430: `pychrono_manual_gold_v2_000062_03_nl2api_weak` `nl2api` `vehicle_hmmwv_powertrain_choice` - metadata constants/diagnostics synced
+- line 431: `pychrono_manual_gold_v2_000062_04_nl2api_precise` `nl2api` `vehicle_hmmwv_powertrain_choice` - metadata constants/diagnostics synced
+- line 437: `pychrono_manual_gold_v2_000063_03_nl2api_weak` `nl2api` `vehicle_two_hmmwv_data_drivers` - metadata constants/diagnostics synced
+- line 438: `pychrono_manual_gold_v2_000063_04_nl2api_precise` `nl2api` `vehicle_two_hmmwv_data_drivers` - metadata constants/diagnostics synced
+- line 442: `pychrono_manual_gold_v2_000064_01_api2nl_weak` `api2nl` `vehicle_hmmwv_rigid_multipatch_terrain` - metadata constants/diagnostics synced
+- line 443: `pychrono_manual_gold_v2_000064_02_api2nl_precise` `api2nl` `vehicle_hmmwv_rigid_multipatch_terrain` - metadata constants/diagnostics synced
+- line 444: `pychrono_manual_gold_v2_000064_03_nl2api_weak` `nl2api` `vehicle_hmmwv_rigid_multipatch_terrain` - metadata constants/diagnostics synced
+- line 445: `pychrono_manual_gold_v2_000064_04_nl2api_precise` `nl2api` `vehicle_hmmwv_rigid_multipatch_terrain` - metadata constants/diagnostics synced
+- line 446: `pychrono_manual_gold_v2_000064_05_nl2code_weak` `nl2code` `vehicle_hmmwv_rigid_multipatch_terrain` - metadata constants/diagnostics synced
+- line 447: `pychrono_manual_gold_v2_000064_06_nl2code_precise` `nl2code` `vehicle_hmmwv_rigid_multipatch_terrain` - metadata constants/diagnostics synced
+- line 448: `pychrono_manual_gold_v2_000064_07_repair_mixed` `repair` `vehicle_hmmwv_rigid_multipatch_terrain` - metadata constants/diagnostics synced
+- line 451: `pychrono_manual_gold_v2_000065_03_nl2api_weak` `nl2api` `vehicle_hmmwv_circle_steering_controller` - metadata constants/diagnostics synced
+- line 452: `pychrono_manual_gold_v2_000065_04_nl2api_precise` `nl2api` `vehicle_hmmwv_circle_steering_controller` - metadata constants/diagnostics synced
+- line 458: `pychrono_manual_gold_v2_000066_03_nl2api_weak` `nl2api` `vehicle_sedan_trailer_json_hitch` - metadata constants/diagnostics synced
+- line 459: `pychrono_manual_gold_v2_000066_04_nl2api_precise` `nl2api` `vehicle_sedan_trailer_json_hitch` - metadata constants/diagnostics synced
+- line 463: `pychrono_manual_gold_v2_000067_01_api2nl_weak` `api2nl` `vehicle_scm_single_wheel_soil` - metadata constants/diagnostics synced
+- line 464: `pychrono_manual_gold_v2_000067_02_api2nl_precise` `api2nl` `vehicle_scm_single_wheel_soil` - metadata constants/diagnostics synced
+- line 465: `pychrono_manual_gold_v2_000067_03_nl2api_weak` `nl2api` `vehicle_scm_single_wheel_soil` - metadata constants/diagnostics synced
+- line 466: `pychrono_manual_gold_v2_000067_04_nl2api_precise` `nl2api` `vehicle_scm_single_wheel_soil` - metadata constants/diagnostics synced
+- line 467: `pychrono_manual_gold_v2_000067_05_nl2code_weak` `nl2code` `vehicle_scm_single_wheel_soil` - metadata constants/diagnostics synced
+- line 468: `pychrono_manual_gold_v2_000067_06_nl2code_precise` `nl2code` `vehicle_scm_single_wheel_soil` - metadata constants/diagnostics synced
+- line 469: `pychrono_manual_gold_v2_000067_07_repair_mixed` `repair` `vehicle_scm_single_wheel_soil` - metadata constants/diagnostics synced
+- line 472: `pychrono_manual_gold_v2_000068_03_nl2api_weak` `nl2api` `vehicle_wheeled_json_assembly` - metadata constants/diagnostics synced
+- line 473: `pychrono_manual_gold_v2_000068_04_nl2api_precise` `nl2api` `vehicle_wheeled_json_assembly` - metadata constants/diagnostics synced
+- line 477: `pychrono_manual_gold_v2_000069_01_api2nl_weak` `api2nl` `vehicle_hmmwv_full_subsystems` - metadata constants/diagnostics synced
+- line 478: `pychrono_manual_gold_v2_000069_02_api2nl_precise` `api2nl` `vehicle_hmmwv_full_subsystems` - metadata constants/diagnostics synced
+- line 479: `pychrono_manual_gold_v2_000069_03_nl2api_weak` `nl2api` `vehicle_hmmwv_full_subsystems` - metadata constants/diagnostics synced
+- line 480: `pychrono_manual_gold_v2_000069_04_nl2api_precise` `nl2api` `vehicle_hmmwv_full_subsystems` - metadata constants/diagnostics synced
+- line 481: `pychrono_manual_gold_v2_000069_05_nl2code_weak` `nl2code` `vehicle_hmmwv_full_subsystems` - metadata constants/diagnostics synced
+- line 482: `pychrono_manual_gold_v2_000069_06_nl2code_precise` `nl2code` `vehicle_hmmwv_full_subsystems` - metadata constants/diagnostics synced
+- line 483: `pychrono_manual_gold_v2_000069_07_repair_mixed` `repair` `vehicle_hmmwv_full_subsystems` - metadata constants/diagnostics synced
+- line 484: `pychrono_manual_gold_v2_000070_01_api2nl_weak` `api2nl` `vehicle_gator_utility_vehicle` - metadata constants/diagnostics synced
+- line 485: `pychrono_manual_gold_v2_000070_02_api2nl_precise` `api2nl` `vehicle_gator_utility_vehicle` - metadata constants/diagnostics synced
+- line 486: `pychrono_manual_gold_v2_000070_03_nl2api_weak` `nl2api` `vehicle_gator_utility_vehicle` - metadata constants/diagnostics synced
+- line 487: `pychrono_manual_gold_v2_000070_04_nl2api_precise` `nl2api` `vehicle_gator_utility_vehicle` - metadata constants/diagnostics synced
+- line 488: `pychrono_manual_gold_v2_000070_05_nl2code_weak` `nl2code` `vehicle_gator_utility_vehicle` - metadata constants/diagnostics synced
+- line 489: `pychrono_manual_gold_v2_000070_06_nl2code_precise` `nl2code` `vehicle_gator_utility_vehicle` - metadata constants/diagnostics synced
+- line 490: `pychrono_manual_gold_v2_000070_07_repair_mixed` `repair` `vehicle_gator_utility_vehicle` - metadata constants/diagnostics synced
+- line 491: `pychrono_manual_gold_v2_000071_01_api2nl_weak` `api2nl` `vehicle_citybus_full_model` - metadata constants/diagnostics synced
+- line 492: `pychrono_manual_gold_v2_000071_02_api2nl_precise` `api2nl` `vehicle_citybus_full_model` - metadata constants/diagnostics synced
+- line 493: `pychrono_manual_gold_v2_000071_03_nl2api_weak` `nl2api` `vehicle_citybus_full_model` - metadata constants/diagnostics synced
+- line 494: `pychrono_manual_gold_v2_000071_04_nl2api_precise` `nl2api` `vehicle_citybus_full_model` - metadata constants/diagnostics synced
+- line 497: `pychrono_manual_gold_v2_000071_07_repair_mixed` `repair` `vehicle_citybus_full_model` - metadata constants/diagnostics synced
+- line 498: `pychrono_manual_gold_v2_000072_01_api2nl_weak` `api2nl` `vehicle_hmmwv_rigid_highway_mesh_terrain` - metadata constants/diagnostics synced
+- line 499: `pychrono_manual_gold_v2_000072_02_api2nl_precise` `api2nl` `vehicle_hmmwv_rigid_highway_mesh_terrain` - metadata constants/diagnostics synced
+- line 500: `pychrono_manual_gold_v2_000072_03_nl2api_weak` `nl2api` `vehicle_hmmwv_rigid_highway_mesh_terrain` - metadata constants/diagnostics synced
+- line 501: `pychrono_manual_gold_v2_000072_04_nl2api_precise` `nl2api` `vehicle_hmmwv_rigid_highway_mesh_terrain` - metadata constants/diagnostics synced
+- line 502: `pychrono_manual_gold_v2_000072_05_nl2code_weak` `nl2code` `vehicle_hmmwv_rigid_highway_mesh_terrain` - metadata constants/diagnostics synced
+- line 503: `pychrono_manual_gold_v2_000072_06_nl2code_precise` `nl2code` `vehicle_hmmwv_rigid_highway_mesh_terrain` - metadata constants/diagnostics synced
+- line 504: `pychrono_manual_gold_v2_000072_07_repair_mixed` `repair` `vehicle_hmmwv_rigid_highway_mesh_terrain` - metadata constants/diagnostics synced
+- line 505: `pychrono_manual_gold_v2_000073_01_api2nl_weak` `api2nl` `vehicle_uazbus_leafspring_kingpin` - metadata constants/diagnostics synced
+- line 506: `pychrono_manual_gold_v2_000073_02_api2nl_precise` `api2nl` `vehicle_uazbus_leafspring_kingpin` - metadata constants/diagnostics synced
+- line 507: `pychrono_manual_gold_v2_000073_03_nl2api_weak` `nl2api` `vehicle_uazbus_leafspring_kingpin` - metadata constants/diagnostics synced
+- line 508: `pychrono_manual_gold_v2_000073_04_nl2api_precise` `nl2api` `vehicle_uazbus_leafspring_kingpin` - metadata constants/diagnostics synced
+- line 509: `pychrono_manual_gold_v2_000073_05_nl2code_weak` `nl2code` `vehicle_uazbus_leafspring_kingpin` - metadata constants/diagnostics synced
+- line 510: `pychrono_manual_gold_v2_000073_06_nl2code_precise` `nl2code` `vehicle_uazbus_leafspring_kingpin` - metadata constants/diagnostics synced
+- line 511: `pychrono_manual_gold_v2_000073_07_repair_mixed` `repair` `vehicle_uazbus_leafspring_kingpin` - metadata constants/diagnostics synced
+- line 512: `pychrono_manual_gold_v2_000074_01_api2nl_weak` `api2nl` `vehicle_man10t_8wd_truck` - metadata constants/diagnostics synced
+- line 513: `pychrono_manual_gold_v2_000074_02_api2nl_precise` `api2nl` `vehicle_man10t_8wd_truck` - metadata constants/diagnostics synced
+- line 514: `pychrono_manual_gold_v2_000074_03_nl2api_weak` `nl2api` `vehicle_man10t_8wd_truck` - metadata constants/diagnostics synced
+- line 515: `pychrono_manual_gold_v2_000074_04_nl2api_precise` `nl2api` `vehicle_man10t_8wd_truck` - metadata constants/diagnostics synced
+- line 516: `pychrono_manual_gold_v2_000074_05_nl2code_weak` `nl2code` `vehicle_man10t_8wd_truck` - metadata constants/diagnostics synced
+- line 517: `pychrono_manual_gold_v2_000074_06_nl2code_precise` `nl2code` `vehicle_man10t_8wd_truck` - metadata constants/diagnostics synced
+- line 518: `pychrono_manual_gold_v2_000074_07_repair_mixed` `repair` `vehicle_man10t_8wd_truck` - metadata constants/diagnostics synced
+- line 519: `pychrono_manual_gold_v2_000075_01_api2nl_weak` `api2nl` `vehicle_m113_tracked_single_pin` - metadata constants/diagnostics synced
+- line 520: `pychrono_manual_gold_v2_000075_02_api2nl_precise` `api2nl` `vehicle_m113_tracked_single_pin` - metadata constants/diagnostics synced
+- line 521: `pychrono_manual_gold_v2_000075_03_nl2api_weak` `nl2api` `vehicle_m113_tracked_single_pin` - metadata constants/diagnostics synced
+- line 522: `pychrono_manual_gold_v2_000075_04_nl2api_precise` `nl2api` `vehicle_m113_tracked_single_pin` - metadata constants/diagnostics synced
+- line 523: `pychrono_manual_gold_v2_000075_05_nl2code_weak` `nl2code` `vehicle_m113_tracked_single_pin` - metadata constants/diagnostics synced
+- line 524: `pychrono_manual_gold_v2_000075_06_nl2code_precise` `nl2code` `vehicle_m113_tracked_single_pin` - metadata constants/diagnostics synced
+- line 525: `pychrono_manual_gold_v2_000075_07_repair_mixed` `repair` `vehicle_m113_tracked_single_pin` - metadata constants/diagnostics synced
+- line 526: `pychrono_manual_gold_v2_000076_01_api2nl_weak` `api2nl` `vehicle_hmmwv_scm_deformable_soil` - metadata constants/diagnostics synced
+- line 527: `pychrono_manual_gold_v2_000076_02_api2nl_precise` `api2nl` `vehicle_hmmwv_scm_deformable_soil` - metadata constants/diagnostics synced
+- line 528: `pychrono_manual_gold_v2_000076_03_nl2api_weak` `nl2api` `vehicle_hmmwv_scm_deformable_soil` - metadata constants/diagnostics synced
+- line 529: `pychrono_manual_gold_v2_000076_04_nl2api_precise` `nl2api` `vehicle_hmmwv_scm_deformable_soil` - metadata constants/diagnostics synced
+- line 530: `pychrono_manual_gold_v2_000076_05_nl2code_weak` `nl2code` `vehicle_hmmwv_scm_deformable_soil` - metadata constants/diagnostics synced
+- line 531: `pychrono_manual_gold_v2_000076_06_nl2code_precise` `nl2code` `vehicle_hmmwv_scm_deformable_soil` - metadata constants/diagnostics synced
+- line 532: `pychrono_manual_gold_v2_000076_07_repair_mixed` `repair` `vehicle_hmmwv_scm_deformable_soil` - metadata constants/diagnostics synced
+- line 533: `pychrono_manual_gold_v2_000077_01_api2nl_weak` `api2nl` `vehicle_artcar_data_driver_motor` - metadata constants/diagnostics synced
+- line 534: `pychrono_manual_gold_v2_000077_02_api2nl_precise` `api2nl` `vehicle_artcar_data_driver_motor` - metadata constants/diagnostics synced
+- line 535: `pychrono_manual_gold_v2_000077_03_nl2api_weak` `nl2api` `vehicle_artcar_data_driver_motor` - metadata constants/diagnostics synced
+- line 536: `pychrono_manual_gold_v2_000077_04_nl2api_precise` `nl2api` `vehicle_artcar_data_driver_motor` - metadata constants/diagnostics synced
+- line 537: `pychrono_manual_gold_v2_000077_05_nl2code_weak` `nl2code` `vehicle_artcar_data_driver_motor` - metadata constants/diagnostics synced
+- line 538: `pychrono_manual_gold_v2_000077_06_nl2code_precise` `nl2code` `vehicle_artcar_data_driver_motor` - metadata constants/diagnostics synced
+- line 539: `pychrono_manual_gold_v2_000077_07_repair_mixed` `repair` `vehicle_artcar_data_driver_motor` - metadata constants/diagnostics synced
+- line 540: `pychrono_manual_gold_v2_000078_01_api2nl_weak` `api2nl` `vehicle_feda_simple_map_powertrain` - metadata constants/diagnostics synced
+- line 541: `pychrono_manual_gold_v2_000078_02_api2nl_precise` `api2nl` `vehicle_feda_simple_map_powertrain` - metadata constants/diagnostics synced
+- line 542: `pychrono_manual_gold_v2_000078_03_nl2api_weak` `nl2api` `vehicle_feda_simple_map_powertrain` - metadata constants/diagnostics synced
+- line 543: `pychrono_manual_gold_v2_000078_04_nl2api_precise` `nl2api` `vehicle_feda_simple_map_powertrain` - metadata constants/diagnostics synced
+- line 544: `pychrono_manual_gold_v2_000078_05_nl2code_weak` `nl2code` `vehicle_feda_simple_map_powertrain` - metadata constants/diagnostics synced
+- line 545: `pychrono_manual_gold_v2_000078_06_nl2code_precise` `nl2code` `vehicle_feda_simple_map_powertrain` - metadata constants/diagnostics synced
+- line 546: `pychrono_manual_gold_v2_000078_07_repair_mixed` `repair` `vehicle_feda_simple_map_powertrain` - metadata constants/diagnostics synced
+- line 547: `pychrono_manual_gold_v2_000079_01_api2nl_weak` `api2nl` `vehicle_hmmwv_reduced_yup_world_frame` - metadata constants/diagnostics synced
+- line 548: `pychrono_manual_gold_v2_000079_02_api2nl_precise` `api2nl` `vehicle_hmmwv_reduced_yup_world_frame` - metadata constants/diagnostics synced
+- line 549: `pychrono_manual_gold_v2_000079_03_nl2api_weak` `nl2api` `vehicle_hmmwv_reduced_yup_world_frame` - metadata constants/diagnostics synced
+- line 550: `pychrono_manual_gold_v2_000079_04_nl2api_precise` `nl2api` `vehicle_hmmwv_reduced_yup_world_frame` - metadata constants/diagnostics synced
+- line 551: `pychrono_manual_gold_v2_000079_05_nl2code_weak` `nl2code` `vehicle_hmmwv_reduced_yup_world_frame` - metadata constants/diagnostics synced
+- line 552: `pychrono_manual_gold_v2_000079_06_nl2code_precise` `nl2code` `vehicle_hmmwv_reduced_yup_world_frame` - metadata constants/diagnostics synced
+- line 553: `pychrono_manual_gold_v2_000079_07_repair_mixed` `repair` `vehicle_hmmwv_reduced_yup_world_frame` - metadata constants/diagnostics synced
+- line 554: `pychrono_manual_gold_v2_000080_01_api2nl_weak` `api2nl` `vehicle_hmmwv_scm_heightmap_hill` - metadata constants/diagnostics synced
+- line 555: `pychrono_manual_gold_v2_000080_02_api2nl_precise` `api2nl` `vehicle_hmmwv_scm_heightmap_hill` - metadata constants/diagnostics synced
+- line 556: `pychrono_manual_gold_v2_000080_03_nl2api_weak` `nl2api` `vehicle_hmmwv_scm_heightmap_hill` - metadata constants/diagnostics synced
+- line 557: `pychrono_manual_gold_v2_000080_04_nl2api_precise` `nl2api` `vehicle_hmmwv_scm_heightmap_hill` - metadata constants/diagnostics synced
+- line 558: `pychrono_manual_gold_v2_000080_05_nl2code_weak` `nl2code` `vehicle_hmmwv_scm_heightmap_hill` - metadata constants/diagnostics synced
+- line 559: `pychrono_manual_gold_v2_000080_06_nl2code_precise` `nl2code` `vehicle_hmmwv_scm_heightmap_hill` - metadata constants/diagnostics synced
+- line 560: `pychrono_manual_gold_v2_000080_07_repair_mixed` `repair` `vehicle_hmmwv_scm_heightmap_hill` - metadata constants/diagnostics synced
+- line 563: `pychrono_manual_gold_v2_000081_03_nl2api_weak` `nl2api` `planar_joint_with_tsda_spring` - metadata constants/diagnostics synced
+- line 564: `pychrono_manual_gold_v2_000081_04_nl2api_precise` `nl2api` `planar_joint_with_tsda_spring` - metadata constants/diagnostics synced
+- line 568: `pychrono_manual_gold_v2_000082_01_api2nl_weak` `api2nl` `tsda_default_vs_force_functor` - metadata constants/diagnostics synced
+- line 569: `pychrono_manual_gold_v2_000082_02_api2nl_precise` `api2nl` `tsda_default_vs_force_functor` - metadata constants/diagnostics synced
+- line 570: `pychrono_manual_gold_v2_000082_03_nl2api_weak` `nl2api` `tsda_default_vs_force_functor` - metadata constants/diagnostics synced
+- line 571: `pychrono_manual_gold_v2_000082_04_nl2api_precise` `nl2api` `tsda_default_vs_force_functor` - metadata constants/diagnostics synced
+- line 572: `pychrono_manual_gold_v2_000082_05_nl2code_weak` `nl2code` `tsda_default_vs_force_functor` - metadata constants/diagnostics synced
+- line 573: `pychrono_manual_gold_v2_000082_06_nl2code_precise` `nl2code` `tsda_default_vs_force_functor` - metadata constants/diagnostics synced
+- line 574: `pychrono_manual_gold_v2_000082_07_repair_mixed` `repair` `tsda_default_vs_force_functor` - metadata constants/diagnostics synced
+- line 575: `pychrono_manual_gold_v2_000083_01_api2nl_weak` `api2nl` `universal_joint_bent_shafts` - metadata constants/diagnostics synced
+- line 576: `pychrono_manual_gold_v2_000083_02_api2nl_precise` `api2nl` `universal_joint_bent_shafts` - metadata constants/diagnostics synced
+- line 577: `pychrono_manual_gold_v2_000083_03_nl2api_weak` `nl2api` `universal_joint_bent_shafts` - metadata constants/diagnostics synced
+- line 578: `pychrono_manual_gold_v2_000083_04_nl2api_precise` `nl2api` `universal_joint_bent_shafts` - metadata constants/diagnostics synced
+- line 579: `pychrono_manual_gold_v2_000083_05_nl2code_weak` `nl2code` `universal_joint_bent_shafts` - metadata constants/diagnostics synced
+- line 580: `pychrono_manual_gold_v2_000083_06_nl2code_precise` `nl2code` `universal_joint_bent_shafts` - metadata constants/diagnostics synced
+- line 581: `pychrono_manual_gold_v2_000083_07_repair_mixed` `repair` `universal_joint_bent_shafts` - metadata constants/diagnostics synced
+- line 582: `pychrono_manual_gold_v2_000084_01_api2nl_weak` `api2nl` `slider_crank_plot_diagnostics` - metadata constants/diagnostics synced
+- line 583: `pychrono_manual_gold_v2_000084_02_api2nl_precise` `api2nl` `slider_crank_plot_diagnostics` - metadata constants/diagnostics synced
+- line 584: `pychrono_manual_gold_v2_000084_03_nl2api_weak` `nl2api` `slider_crank_plot_diagnostics` - metadata constants/diagnostics synced
+- line 585: `pychrono_manual_gold_v2_000084_04_nl2api_precise` `nl2api` `slider_crank_plot_diagnostics` - metadata constants/diagnostics synced
+- line 586: `pychrono_manual_gold_v2_000084_05_nl2code_weak` `nl2code` `slider_crank_plot_diagnostics` - metadata constants/diagnostics synced
+- line 587: `pychrono_manual_gold_v2_000084_06_nl2code_precise` `nl2code` `slider_crank_plot_diagnostics` - metadata constants/diagnostics synced
+- line 588: `pychrono_manual_gold_v2_000084_07_repair_mixed` `repair` `slider_crank_plot_diagnostics` - metadata constants/diagnostics synced
+- line 589: `pychrono_manual_gold_v2_000085_01_api2nl_weak` `api2nl` `fea_iga_euler_beam_crank_constraints` - metadata constants/diagnostics synced
+- line 590: `pychrono_manual_gold_v2_000085_02_api2nl_precise` `api2nl` `fea_iga_euler_beam_crank_constraints` - metadata constants/diagnostics synced
+- line 591: `pychrono_manual_gold_v2_000085_03_nl2api_weak` `nl2api` `fea_iga_euler_beam_crank_constraints` - metadata constants/diagnostics synced
+- line 592: `pychrono_manual_gold_v2_000085_04_nl2api_precise` `nl2api` `fea_iga_euler_beam_crank_constraints` - metadata constants/diagnostics synced
+- line 593: `pychrono_manual_gold_v2_000085_05_nl2code_weak` `nl2code` `fea_iga_euler_beam_crank_constraints` - metadata constants/diagnostics synced
+- line 594: `pychrono_manual_gold_v2_000085_06_nl2code_precise` `nl2code` `fea_iga_euler_beam_crank_constraints` - metadata constants/diagnostics synced
+- line 595: `pychrono_manual_gold_v2_000085_07_repair_mixed` `repair` `fea_iga_euler_beam_crank_constraints` - metadata constants/diagnostics synced
+- line 596: `pychrono_manual_gold_v2_000086_01_api2nl_weak` `api2nl` `fea_iga_jeffcott_rotor` - metadata constants/diagnostics synced
+- line 597: `pychrono_manual_gold_v2_000086_02_api2nl_precise` `api2nl` `fea_iga_jeffcott_rotor` - metadata constants/diagnostics synced
+- line 598: `pychrono_manual_gold_v2_000086_03_nl2api_weak` `nl2api` `fea_iga_jeffcott_rotor` - metadata constants/diagnostics synced
+- line 599: `pychrono_manual_gold_v2_000086_04_nl2api_precise` `nl2api` `fea_iga_jeffcott_rotor` - metadata constants/diagnostics synced
+- line 600: `pychrono_manual_gold_v2_000086_05_nl2code_weak` `nl2code` `fea_iga_jeffcott_rotor` - metadata constants/diagnostics synced
+- line 601: `pychrono_manual_gold_v2_000086_06_nl2code_precise` `nl2code` `fea_iga_jeffcott_rotor` - metadata constants/diagnostics synced
+- line 602: `pychrono_manual_gold_v2_000086_07_repair_mixed` `repair` `fea_iga_jeffcott_rotor` - metadata constants/diagnostics synced
+- line 603: `pychrono_manual_gold_v2_000087_01_api2nl_weak` `api2nl` `fea_dynamic_custom_stiff_load` - metadata constants/diagnostics synced
+- line 604: `pychrono_manual_gold_v2_000087_02_api2nl_precise` `api2nl` `fea_dynamic_custom_stiff_load` - metadata constants/diagnostics synced
+- line 605: `pychrono_manual_gold_v2_000087_03_nl2api_weak` `nl2api` `fea_dynamic_custom_stiff_load` - metadata constants/diagnostics synced
+- line 606: `pychrono_manual_gold_v2_000087_04_nl2api_precise` `nl2api` `fea_dynamic_custom_stiff_load` - metadata constants/diagnostics synced
+- line 607: `pychrono_manual_gold_v2_000087_05_nl2code_weak` `nl2code` `fea_dynamic_custom_stiff_load` - metadata constants/diagnostics synced
+- line 608: `pychrono_manual_gold_v2_000087_06_nl2code_precise` `nl2code` `fea_dynamic_custom_stiff_load` - metadata constants/diagnostics synced
+- line 609: `pychrono_manual_gold_v2_000087_07_repair_mixed` `repair` `fea_dynamic_custom_stiff_load` - metadata constants/diagnostics synced
+- line 610: `pychrono_manual_gold_v2_000088_01_api2nl_weak` `api2nl` `fea_contact_surface_mesh_node_cloud` - metadata constants/diagnostics synced
+- line 611: `pychrono_manual_gold_v2_000088_02_api2nl_precise` `api2nl` `fea_contact_surface_mesh_node_cloud` - metadata constants/diagnostics synced
+- line 612: `pychrono_manual_gold_v2_000088_03_nl2api_weak` `nl2api` `fea_contact_surface_mesh_node_cloud` - metadata constants/diagnostics synced
+- line 613: `pychrono_manual_gold_v2_000088_04_nl2api_precise` `nl2api` `fea_contact_surface_mesh_node_cloud` - metadata constants/diagnostics synced
+- line 614: `pychrono_manual_gold_v2_000088_05_nl2code_weak` `nl2code` `fea_contact_surface_mesh_node_cloud` - metadata constants/diagnostics synced
+- line 615: `pychrono_manual_gold_v2_000088_06_nl2code_precise` `nl2code` `fea_contact_surface_mesh_node_cloud` - metadata constants/diagnostics synced
+- line 616: `pychrono_manual_gold_v2_000088_07_repair_mixed` `repair` `fea_contact_surface_mesh_node_cloud` - metadata constants/diagnostics synced
+- line 617: `pychrono_manual_gold_v2_000089_01_api2nl_weak` `api2nl` `fea_ancf_cable_model3_multichain` - metadata constants/diagnostics synced
+- line 618: `pychrono_manual_gold_v2_000089_02_api2nl_precise` `api2nl` `fea_ancf_cable_model3_multichain` - metadata constants/diagnostics synced
+- line 619: `pychrono_manual_gold_v2_000089_03_nl2api_weak` `nl2api` `fea_ancf_cable_model3_multichain` - metadata constants/diagnostics synced
+- line 620: `pychrono_manual_gold_v2_000089_04_nl2api_precise` `nl2api` `fea_ancf_cable_model3_multichain` - metadata constants/diagnostics synced
+- line 621: `pychrono_manual_gold_v2_000089_05_nl2code_weak` `nl2code` `fea_ancf_cable_model3_multichain` - metadata constants/diagnostics synced
+- line 622: `pychrono_manual_gold_v2_000089_06_nl2code_precise` `nl2code` `fea_ancf_cable_model3_multichain` - metadata constants/diagnostics synced
+- line 623: `pychrono_manual_gold_v2_000089_07_repair_mixed` `repair` `fea_ancf_cable_model3_multichain` - metadata constants/diagnostics synced
+- line 624: `pychrono_manual_gold_v2_000090_01_api2nl_weak` `api2nl` `robot_robosimian_rigid_terrain_driver` - metadata constants/diagnostics synced
+- line 625: `pychrono_manual_gold_v2_000090_02_api2nl_precise` `api2nl` `robot_robosimian_rigid_terrain_driver` - metadata constants/diagnostics synced
+- line 626: `pychrono_manual_gold_v2_000090_03_nl2api_weak` `nl2api` `robot_robosimian_rigid_terrain_driver` - metadata constants/diagnostics synced
+- line 627: `pychrono_manual_gold_v2_000090_04_nl2api_precise` `nl2api` `robot_robosimian_rigid_terrain_driver` - metadata constants/diagnostics synced
+- line 628: `pychrono_manual_gold_v2_000090_05_nl2code_weak` `nl2code` `robot_robosimian_rigid_terrain_driver` - metadata constants/diagnostics synced
+- line 629: `pychrono_manual_gold_v2_000090_06_nl2code_precise` `nl2code` `robot_robosimian_rigid_terrain_driver` - metadata constants/diagnostics synced
+- line 630: `pychrono_manual_gold_v2_000090_07_repair_mixed` `repair` `robot_robosimian_rigid_terrain_driver` - metadata constants/diagnostics synced
+- line 631: `pychrono_manual_gold_v2_000091_01_api2nl_weak` `api2nl` `vehicle_hmmwv_scm_deformable_patch` - metadata constants/diagnostics synced
+- line 632: `pychrono_manual_gold_v2_000091_02_api2nl_precise` `api2nl` `vehicle_hmmwv_scm_deformable_patch` - metadata constants/diagnostics synced
+- line 633: `pychrono_manual_gold_v2_000091_03_nl2api_weak` `nl2api` `vehicle_hmmwv_scm_deformable_patch` - metadata constants/diagnostics synced
+- line 634: `pychrono_manual_gold_v2_000091_04_nl2api_precise` `nl2api` `vehicle_hmmwv_scm_deformable_patch` - metadata constants/diagnostics synced
+- line 635: `pychrono_manual_gold_v2_000091_05_nl2code_weak` `nl2code` `vehicle_hmmwv_scm_deformable_patch` - metadata constants/diagnostics synced
+- line 636: `pychrono_manual_gold_v2_000091_06_nl2code_precise` `nl2code` `vehicle_hmmwv_scm_deformable_patch` - metadata constants/diagnostics synced
+- line 637: `pychrono_manual_gold_v2_000091_07_repair_mixed` `repair` `vehicle_hmmwv_scm_deformable_patch` - metadata constants/diagnostics synced
+- line 638: `pychrono_manual_gold_v2_000092_01_api2nl_weak` `api2nl` `vehicle_kraz_rigid_terrain_demo` - metadata constants/diagnostics synced
+- line 639: `pychrono_manual_gold_v2_000092_02_api2nl_precise` `api2nl` `vehicle_kraz_rigid_terrain_demo` - metadata constants/diagnostics synced
+- line 640: `pychrono_manual_gold_v2_000092_03_nl2api_weak` `nl2api` `vehicle_kraz_rigid_terrain_demo` - metadata constants/diagnostics synced
+- line 641: `pychrono_manual_gold_v2_000092_04_nl2api_precise` `nl2api` `vehicle_kraz_rigid_terrain_demo` - metadata constants/diagnostics synced
+- line 642: `pychrono_manual_gold_v2_000092_05_nl2code_weak` `nl2code` `vehicle_kraz_rigid_terrain_demo` - metadata constants/diagnostics synced
+- line 644: `pychrono_manual_gold_v2_000092_07_repair_mixed` `repair` `vehicle_kraz_rigid_terrain_demo` - metadata constants/diagnostics synced
+- line 645: `pychrono_manual_gold_v2_000093_01_api2nl_weak` `api2nl` `vehicle_bmw_e90_sedan_model` - metadata constants/diagnostics synced
+- line 646: `pychrono_manual_gold_v2_000093_02_api2nl_precise` `api2nl` `vehicle_bmw_e90_sedan_model` - metadata constants/diagnostics synced
+- line 647: `pychrono_manual_gold_v2_000093_03_nl2api_weak` `nl2api` `vehicle_bmw_e90_sedan_model` - metadata constants/diagnostics synced
+- line 648: `pychrono_manual_gold_v2_000093_04_nl2api_precise` `nl2api` `vehicle_bmw_e90_sedan_model` - metadata constants/diagnostics synced
+- line 651: `pychrono_manual_gold_v2_000093_07_repair_mixed` `repair` `vehicle_bmw_e90_sedan_model` - metadata constants/diagnostics synced
+- line 652: `pychrono_manual_gold_v2_000094_01_api2nl_weak` `api2nl` `vehicle_hmmwv_full_primitives_rigid_terrain` - metadata constants/diagnostics synced
+- line 654: `pychrono_manual_gold_v2_000094_03_nl2api_weak` `nl2api` `vehicle_hmmwv_full_primitives_rigid_terrain` - metadata constants/diagnostics synced
+- line 655: `pychrono_manual_gold_v2_000094_04_nl2api_precise` `nl2api` `vehicle_hmmwv_full_primitives_rigid_terrain` - metadata constants/diagnostics synced
+- line 661: `pychrono_manual_gold_v2_000095_03_nl2api_weak` `nl2api` `vehicle_m113_tracked_bds_smc` - metadata constants/diagnostics synced
+- line 662: `pychrono_manual_gold_v2_000095_04_nl2api_precise` `nl2api` `vehicle_m113_tracked_bds_smc` - metadata constants/diagnostics synced
+- line 666: `pychrono_manual_gold_v2_000096_01_api2nl_weak` `api2nl` `vehicle_man10t_heavy_wheeled_rigid_terrain` - metadata constants/diagnostics synced
+- line 668: `pychrono_manual_gold_v2_000096_03_nl2api_weak` `nl2api` `vehicle_man10t_heavy_wheeled_rigid_terrain` - metadata constants/diagnostics synced
+- line 669: `pychrono_manual_gold_v2_000096_04_nl2api_precise` `nl2api` `vehicle_man10t_heavy_wheeled_rigid_terrain` - metadata constants/diagnostics synced
+- line 675: `pychrono_manual_gold_v2_000097_03_nl2api_weak` `nl2api` `vehicle_artcar_motor_parameters_rigid_terrain` - metadata constants/diagnostics synced
+- line 676: `pychrono_manual_gold_v2_000097_04_nl2api_precise` `nl2api` `vehicle_artcar_motor_parameters_rigid_terrain` - metadata constants/diagnostics synced
+- line 682: `pychrono_manual_gold_v2_000098_03_nl2api_weak` `nl2api` `vehicle_citybus_mixed_visualization_rigid_terrain` - metadata constants/diagnostics synced
+- line 683: `pychrono_manual_gold_v2_000098_04_nl2api_precise` `nl2api` `vehicle_citybus_mixed_visualization_rigid_terrain` - metadata constants/diagnostics synced
+- line 689: `pychrono_manual_gold_v2_000099_03_nl2api_weak` `nl2api` `vehicle_feda_mesh_tmeasy_rigid_terrain` - metadata constants/diagnostics synced
+- line 690: `pychrono_manual_gold_v2_000099_04_nl2api_precise` `nl2api` `vehicle_feda_mesh_tmeasy_rigid_terrain` - metadata constants/diagnostics synced
+- line 696: `pychrono_manual_gold_v2_000100_03_nl2api_weak` `nl2api` `vehicle_gator_mesh_tmeasy_rigid_terrain` - metadata constants/diagnostics synced
+- line 697: `pychrono_manual_gold_v2_000100_04_nl2api_precise` `nl2api` `vehicle_gator_mesh_tmeasy_rigid_terrain` - metadata constants/diagnostics synced
+- line 703: `pychrono_manual_gold_v2_000101_03_nl2api_weak` `nl2api` `vehicle_uazbus_mesh_tmeasy_rigid_terrain` - metadata constants/diagnostics synced
+- line 704: `pychrono_manual_gold_v2_000101_04_nl2api_precise` `nl2api` `vehicle_uazbus_mesh_tmeasy_rigid_terrain` - metadata constants/diagnostics synced
+- line 710: `pychrono_manual_gold_v2_000102_03_nl2api_weak` `nl2api` `prismatic_linear_spring_damper` - metadata constants/diagnostics synced
+- line 711: `pychrono_manual_gold_v2_000102_04_nl2api_precise` `nl2api` `prismatic_linear_spring_damper` - metadata constants/diagnostics synced
+- line 714: `pychrono_manual_gold_v2_000102_07_repair_mixed` `repair` `prismatic_linear_spring_damper` - message token/code-output cleanup
+- line 717: `pychrono_manual_gold_v2_000103_03_nl2api_weak` `nl2api` `rolling_disc_contact` - metadata constants/diagnostics synced
+- line 718: `pychrono_manual_gold_v2_000103_04_nl2api_precise` `nl2api` `rolling_disc_contact` - metadata constants/diagnostics synced
+- line 721: `pychrono_manual_gold_v2_000103_07_repair_mixed` `repair` `rolling_disc_contact` - message token/code-output cleanup
+- line 722: `pychrono_manual_gold_v2_000104_01_api2nl_weak` `api2nl` `four_bar_linkage_3d` - metadata constants/diagnostics synced
+- line 723: `pychrono_manual_gold_v2_000104_02_api2nl_precise` `api2nl` `four_bar_linkage_3d` - metadata constants/diagnostics synced
+- line 724: `pychrono_manual_gold_v2_000104_03_nl2api_weak` `nl2api` `four_bar_linkage_3d` - metadata constants/diagnostics synced
+- line 725: `pychrono_manual_gold_v2_000104_04_nl2api_precise` `nl2api` `four_bar_linkage_3d` - metadata constants/diagnostics synced
+- line 726: `pychrono_manual_gold_v2_000104_05_nl2code_weak` `nl2code` `four_bar_linkage_3d` - metadata constants/diagnostics synced
+- line 727: `pychrono_manual_gold_v2_000104_06_nl2code_precise` `nl2code` `four_bar_linkage_3d` - metadata constants/diagnostics synced
+- line 728: `pychrono_manual_gold_v2_000104_07_repair_mixed` `repair` `four_bar_linkage_3d` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 731: `pychrono_manual_gold_v2_000105_03_nl2api_weak` `nl2api` `distance_constraint_mass` - metadata constants/diagnostics synced
+- line 732: `pychrono_manual_gold_v2_000105_04_nl2api_precise` `nl2api` `distance_constraint_mass` - metadata constants/diagnostics synced
+- line 738: `pychrono_manual_gold_v2_000106_03_nl2api_weak` `nl2api` `coordinate_motor_offset` - metadata constants/diagnostics synced
+- line 739: `pychrono_manual_gold_v2_000106_04_nl2api_precise` `nl2api` `coordinate_motor_offset` - metadata constants/diagnostics synced
+- line 745: `pychrono_manual_gold_v2_000107_03_nl2api_weak` `nl2api` `torsional_spring_damper` - metadata constants/diagnostics synced
+- line 746: `pychrono_manual_gold_v2_000107_04_nl2api_precise` `nl2api` `torsional_spring_damper` - metadata constants/diagnostics synced
+- line 752: `pychrono_manual_gold_v2_000108_03_nl2api_weak` `nl2api` `newtonian_gravity_orbit` - metadata constants/diagnostics synced
+- line 753: `pychrono_manual_gold_v2_000108_04_nl2api_precise` `nl2api` `newtonian_gravity_orbit` - metadata constants/diagnostics synced
+- line 756: `pychrono_manual_gold_v2_000108_07_repair_mixed` `repair` `newtonian_gravity_orbit` - message token/code-output cleanup
+- line 759: `pychrono_manual_gold_v2_000109_03_nl2api_weak` `nl2api` `cartesian_bushing_spring_damper` - metadata constants/diagnostics synced
+- line 760: `pychrono_manual_gold_v2_000109_04_nl2api_precise` `nl2api` `cartesian_bushing_spring_damper` - metadata constants/diagnostics synced
+- line 763: `pychrono_manual_gold_v2_000109_07_repair_mixed` `repair` `cartesian_bushing_spring_damper` - message token/code-output cleanup
+- line 766: `pychrono_manual_gold_v2_000110_03_nl2api_weak` `nl2api` `nonlinear_coordinate_spring_damper` - metadata constants/diagnostics synced
+- line 767: `pychrono_manual_gold_v2_000110_04_nl2api_precise` `nl2api` `nonlinear_coordinate_spring_damper` - metadata constants/diagnostics synced
+- line 773: `pychrono_manual_gold_v2_000111_03_nl2api_weak` `nl2api` `free_mass_point_constant_velocity` - metadata constants/diagnostics synced
+- line 774: `pychrono_manual_gold_v2_000111_04_nl2api_precise` `nl2api` `free_mass_point_constant_velocity` - metadata constants/diagnostics synced
+- line 780: `pychrono_manual_gold_v2_000112_03_nl2api_weak` `nl2api` `revolute_z_torque` - metadata constants/diagnostics synced
+- line 781: `pychrono_manual_gold_v2_000112_04_nl2api_precise` `nl2api` `revolute_z_torque` - metadata constants/diagnostics synced
+- line 787: `pychrono_manual_gold_v2_000113_03_nl2api_weak` `nl2api` `linear_tsda_spring_mass` - metadata constants/diagnostics synced
+- line 788: `pychrono_manual_gold_v2_000113_04_nl2api_precise` `nl2api` `linear_tsda_spring_mass` - metadata constants/diagnostics synced
+- line 794: `pychrono_manual_gold_v2_000114_03_nl2api_weak` `nl2api` `rigid_body_bushing_launch` - metadata constants/diagnostics synced
+- line 795: `pychrono_manual_gold_v2_000114_04_nl2api_precise` `nl2api` `rigid_body_bushing_launch` - metadata constants/diagnostics synced
+- line 801: `pychrono_manual_gold_v2_000115_03_nl2api_weak` `nl2api` `prismatic_mass_1d` - metadata constants/diagnostics synced
+- line 802: `pychrono_manual_gold_v2_000115_04_nl2api_precise` `nl2api` `prismatic_mass_1d` - metadata constants/diagnostics synced
+- line 808: `pychrono_manual_gold_v2_000116_03_nl2api_weak` `nl2api` `shaft_rotational_mass_1d` - metadata constants/diagnostics synced
+- line 809: `pychrono_manual_gold_v2_000116_04_nl2api_precise` `nl2api` `shaft_rotational_mass_1d` - metadata constants/diagnostics synced
+- line 815: `pychrono_manual_gold_v2_000117_03_nl2api_weak` `nl2api` `mass_proportional_gravity_load` - metadata constants/diagnostics synced
+- line 816: `pychrono_manual_gold_v2_000117_04_nl2api_precise` `nl2api` `mass_proportional_gravity_load` - metadata constants/diagnostics synced
+- line 822: `pychrono_manual_gold_v2_000118_03_nl2api_weak` `nl2api` `planar_mass_point_2d` - metadata constants/diagnostics synced
+- line 823: `pychrono_manual_gold_v2_000118_04_nl2api_precise` `nl2api` `planar_mass_point_2d` - metadata constants/diagnostics synced
+- line 829: `pychrono_manual_gold_v2_000119_03_nl2api_weak` `nl2api` `planar_rigid_body_2d` - metadata constants/diagnostics synced
+- line 830: `pychrono_manual_gold_v2_000119_04_nl2api_precise` `nl2api` `planar_rigid_body_2d` - metadata constants/diagnostics synced
+- line 836: `pychrono_manual_gold_v2_000120_03_nl2api_weak` `nl2api` `one_link_revolute_tree` - metadata constants/diagnostics synced
+- line 837: `pychrono_manual_gold_v2_000120_04_nl2api_precise` `nl2api` `one_link_revolute_tree` - metadata constants/diagnostics synced
+- line 843: `pychrono_manual_gold_v2_000121_03_nl2api_weak` `nl2api` `static_ancf_cable_cantilever` - metadata constants/diagnostics synced
+- line 844: `pychrono_manual_gold_v2_000121_04_nl2api_precise` `nl2api` `static_ancf_cable_cantilever` - metadata constants/diagnostics synced
+- line 850: `pychrono_manual_gold_v2_000122_03_nl2api_weak` `nl2api` `distance_constraint_with_two_tsda_springs` - metadata constants/diagnostics synced
+- line 851: `pychrono_manual_gold_v2_000122_04_nl2api_precise` `nl2api` `distance_constraint_with_two_tsda_springs` - metadata constants/diagnostics synced
+- line 857: `pychrono_manual_gold_v2_000123_03_nl2api_weak` `nl2api` `spring_mass_stribeck_friction` - metadata constants/diagnostics synced
+- line 858: `pychrono_manual_gold_v2_000123_04_nl2api_precise` `nl2api` `spring_mass_stribeck_friction` - metadata constants/diagnostics synced
+- line 864: `pychrono_manual_gold_v2_000124_03_nl2api_weak` `nl2api` `frictional_revolute_pendulum` - metadata constants/diagnostics synced
+- line 865: `pychrono_manual_gold_v2_000124_04_nl2api_precise` `nl2api` `frictional_revolute_pendulum` - metadata constants/diagnostics synced
+- line 871: `pychrono_manual_gold_v2_000125_03_nl2api_weak` `nl2api` `rigid_revolute_pendulum` - metadata constants/diagnostics synced
+- line 872: `pychrono_manual_gold_v2_000125_04_nl2api_precise` `nl2api` `rigid_revolute_pendulum` - metadata constants/diagnostics synced
+- line 878: `pychrono_manual_gold_v2_000126_03_nl2api_weak` `nl2api` `stiff_tsda_spring_pendulum` - metadata constants/diagnostics synced
+- line 879: `pychrono_manual_gold_v2_000126_04_nl2api_precise` `nl2api` `stiff_tsda_spring_pendulum` - metadata constants/diagnostics synced
+- line 885: `pychrono_manual_gold_v2_000127_03_nl2api_weak` `nl2api` `ideal_tilted_rolling_coin` - metadata constants/diagnostics synced
+- line 886: `pychrono_manual_gold_v2_000127_04_nl2api_precise` `nl2api` `ideal_tilted_rolling_coin` - metadata constants/diagnostics synced
+- line 892: `pychrono_manual_gold_v2_000128_03_nl2api_weak` `nl2api` `universal_joint_speed_transmission` - metadata constants/diagnostics synced
+- line 893: `pychrono_manual_gold_v2_000128_04_nl2api_precise` `nl2api` `universal_joint_speed_transmission` - metadata constants/diagnostics synced
+- line 899: `pychrono_manual_gold_v2_000129_03_nl2api_weak` `nl2api` `base_driven_n_mass_oscillator` - metadata constants/diagnostics synced
+- line 900: `pychrono_manual_gold_v2_000129_04_nl2api_precise` `nl2api` `base_driven_n_mass_oscillator` - metadata constants/diagnostics synced
+- line 906: `pychrono_manual_gold_v2_000130_03_nl2api_weak` `nl2api` `global_axis_revolute_joint_chain` - metadata constants/diagnostics synced
+- line 907: `pychrono_manual_gold_v2_000130_04_nl2api_precise` `nl2api` `global_axis_revolute_joint_chain` - metadata constants/diagnostics synced
+- line 913: `pychrono_manual_gold_v2_000131_03_nl2api_weak` `nl2api` `global_axis_prismatic_joint_chain` - metadata constants/diagnostics synced
+- line 914: `pychrono_manual_gold_v2_000131_04_nl2api_precise` `nl2api` `global_axis_prismatic_joint_chain` - metadata constants/diagnostics synced
+- line 920: `pychrono_manual_gold_v2_000132_03_nl2api_weak` `nl2api` `mass_spring_bungee_jumper` - metadata constants/diagnostics synced
+- line 921: `pychrono_manual_gold_v2_000132_04_nl2api_precise` `nl2api` `mass_spring_bungee_jumper` - metadata constants/diagnostics synced
+- line 927: `pychrono_manual_gold_v2_000133_03_nl2api_weak` `nl2api` `tiny_constant_force_mass_point` - metadata constants/diagnostics synced
+- line 928: `pychrono_manual_gold_v2_000133_04_nl2api_precise` `nl2api` `tiny_constant_force_mass_point` - metadata constants/diagnostics synced
+- line 934: `pychrono_manual_gold_v2_000134_03_nl2api_weak` `nl2api` `newton_cradle_restitution_rows` - metadata constants/diagnostics synced
+- line 935: `pychrono_manual_gold_v2_000134_04_nl2api_precise` `nl2api` `newton_cradle_restitution_rows` - metadata constants/diagnostics synced
+- line 941: `pychrono_manual_gold_v2_000135_03_nl2api_weak` `nl2api` `thin_rolling_coin_contact` - metadata constants/diagnostics synced
+- line 942: `pychrono_manual_gold_v2_000135_04_nl2api_precise` `nl2api` `thin_rolling_coin_contact` - metadata constants/diagnostics synced
+- line 948: `pychrono_manual_gold_v2_000136_03_nl2api_weak` `nl2api` `constrained_tsda_slider` - metadata constants/diagnostics synced
+- line 949: `pychrono_manual_gold_v2_000136_04_nl2api_precise` `nl2api` `constrained_tsda_slider` - metadata constants/diagnostics synced
+- line 955: `pychrono_manual_gold_v2_000137_03_nl2api_weak` `nl2api` `coordinate_spring_damper_tutorial` - metadata constants/diagnostics synced
+- line 956: `pychrono_manual_gold_v2_000137_04_nl2api_precise` `nl2api` `coordinate_spring_damper_tutorial` - metadata constants/diagnostics synced
+- line 962: `pychrono_manual_gold_v2_000138_03_nl2api_weak` `nl2api` `user_function_spring_grid` - metadata constants/diagnostics synced
+- line 963: `pychrono_manual_gold_v2_000138_04_nl2api_precise` `nl2api` `user_function_spring_grid` - metadata constants/diagnostics synced
+- line 969: `pychrono_manual_gold_v2_000139_03_nl2api_weak` `nl2api` `spring_deactivation_grid` - metadata constants/diagnostics synced
+- line 970: `pychrono_manual_gold_v2_000139_04_nl2api_precise` `nl2api` `spring_deactivation_grid` - metadata constants/diagnostics synced
+- line 976: `pychrono_manual_gold_v2_000140_03_nl2api_weak` `nl2api` `switching_constraint_pendulum` - metadata constants/diagnostics synced
+- line 977: `pychrono_manual_gold_v2_000140_04_nl2api_precise` `nl2api` `switching_constraint_pendulum` - metadata constants/diagnostics synced
+- line 983: `pychrono_manual_gold_v2_000141_03_nl2api_weak` `nl2api` `rigid_body_revolute_tutorial` - metadata constants/diagnostics synced
+- line 984: `pychrono_manual_gold_v2_000141_04_nl2api_precise` `nl2api` `rigid_body_revolute_tutorial` - metadata constants/diagnostics synced
+- line 990: `pychrono_manual_gold_v2_000142_03_nl2api_weak` `nl2api` `articulated_rolling_disc_tangential` - metadata constants/diagnostics synced
+- line 991: `pychrono_manual_gold_v2_000142_04_nl2api_precise` `nl2api` `articulated_rolling_disc_tangential` - metadata constants/diagnostics synced
+- line 997: `pychrono_manual_gold_v2_000143_03_nl2api_weak` `nl2api` `revolute_prismatic_bushing_chain` - metadata constants/diagnostics synced
+- line 998: `pychrono_manual_gold_v2_000143_04_nl2api_precise` `nl2api` `revolute_prismatic_bushing_chain` - metadata constants/diagnostics synced
+- line 1004: `pychrono_manual_gold_v2_000144_03_nl2api_weak` `nl2api` `right_angle_frame_static_load` - metadata constants/diagnostics synced
+- line 1005: `pychrono_manual_gold_v2_000144_04_nl2api_precise` `nl2api` `right_angle_frame_static_load` - metadata constants/diagnostics synced
+- line 1051: `pychrono_manual_gold_v2_000151_01_api2nl_weak` `api2nl` `scissor_revolute_cartesian_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 1052: `pychrono_manual_gold_v2_000151_02_api2nl_precise` `api2nl` `scissor_revolute_cartesian_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 1053: `pychrono_manual_gold_v2_000151_03_nl2api_weak` `nl2api` `scissor_revolute_cartesian_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 1054: `pychrono_manual_gold_v2_000151_04_nl2api_precise` `nl2api` `scissor_revolute_cartesian_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 1055: `pychrono_manual_gold_v2_000151_05_nl2code_weak` `nl2code` `scissor_revolute_cartesian_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 1056: `pychrono_manual_gold_v2_000151_06_nl2code_precise` `nl2code` `scissor_revolute_cartesian_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 1057: `pychrono_manual_gold_v2_000151_07_repair_mixed` `repair` `scissor_revolute_cartesian_comparison` - metadata constants/diagnostics synced
+- line 1088: `pychrono_manual_gold_v2_000156_03_nl2api_weak` `nl2api` `four_link_revolute_pendulum` - metadata constants/diagnostics synced
+- line 1089: `pychrono_manual_gold_v2_000156_04_nl2api_precise` `nl2api` `four_link_revolute_pendulum` - metadata constants/diagnostics synced
+- line 1179: `pychrono_manual_gold_v2_000169_03_nl2api_weak` `nl2api` `distance_constraint_pendulum` - metadata constants/diagnostics synced
+- line 1180: `pychrono_manual_gold_v2_000169_04_nl2api_precise` `nl2api` `distance_constraint_pendulum` - metadata constants/diagnostics synced
+- line 1246: `pychrono_manual_gold_v2_000178_07_repair_mixed` `repair` `cartesian_spring_user_force` - message token/code-output cleanup
+- line 2089: `pychrono_manual_gold_v2_000299_03_nl2api_weak` `nl2api` `ancf_frictional_cable_roll_contact` - message token/code-output cleanup
+- line 2090: `pychrono_manual_gold_v2_000299_04_nl2api_precise` `nl2api` `ancf_frictional_cable_roll_contact` - message token/code-output cleanup
+- line 2091: `pychrono_manual_gold_v2_000299_05_nl2code_weak` `nl2code` `ancf_frictional_cable_roll_contact` - message token/code-output cleanup
+- line 2092: `pychrono_manual_gold_v2_000299_06_nl2code_precise` `nl2code` `ancf_frictional_cable_roll_contact` - message token/code-output cleanup
+- line 2094: `pychrono_manual_gold_v2_000300_01_api2nl_weak` `api2nl` `ancf_general_contact_belt_replay` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2095: `pychrono_manual_gold_v2_000300_02_api2nl_precise` `api2nl` `ancf_general_contact_belt_replay` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2096: `pychrono_manual_gold_v2_000300_03_nl2api_weak` `nl2api` `ancf_general_contact_belt_replay` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2097: `pychrono_manual_gold_v2_000300_04_nl2api_precise` `nl2api` `ancf_general_contact_belt_replay` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2098: `pychrono_manual_gold_v2_000300_05_nl2code_weak` `nl2code` `ancf_general_contact_belt_replay` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2099: `pychrono_manual_gold_v2_000300_06_nl2code_precise` `nl2code` `ancf_general_contact_belt_replay` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2100: `pychrono_manual_gold_v2_000300_07_repair_mixed` `repair` `ancf_general_contact_belt_replay` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2297: `pychrono_manual_gold_v2_000329_01_api2nl_weak` `api2nl` `ancf_belt_drive_measurement_roll` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2298: `pychrono_manual_gold_v2_000329_02_api2nl_precise` `api2nl` `ancf_belt_drive_measurement_roll` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2299: `pychrono_manual_gold_v2_000329_03_nl2api_weak` `nl2api` `ancf_belt_drive_measurement_roll` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2300: `pychrono_manual_gold_v2_000329_04_nl2api_precise` `nl2api` `ancf_belt_drive_measurement_roll` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2301: `pychrono_manual_gold_v2_000329_05_nl2code_weak` `nl2code` `ancf_belt_drive_measurement_roll` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2302: `pychrono_manual_gold_v2_000329_06_nl2code_precise` `nl2code` `ancf_belt_drive_measurement_roll` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2303: `pychrono_manual_gold_v2_000329_07_repair_mixed` `repair` `ancf_belt_drive_measurement_roll` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2304: `pychrono_manual_gold_v2_000330_01_api2nl_weak` `api2nl` `ancf_cable_user_force_laws` - metadata constants/diagnostics synced
+- line 2305: `pychrono_manual_gold_v2_000330_02_api2nl_precise` `api2nl` `ancf_cable_user_force_laws` - metadata constants/diagnostics synced
+- line 2306: `pychrono_manual_gold_v2_000330_03_nl2api_weak` `nl2api` `ancf_cable_user_force_laws` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2307: `pychrono_manual_gold_v2_000330_04_nl2api_precise` `nl2api` `ancf_cable_user_force_laws` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2308: `pychrono_manual_gold_v2_000330_05_nl2code_weak` `nl2code` `ancf_cable_user_force_laws` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2309: `pychrono_manual_gold_v2_000330_06_nl2code_precise` `nl2code` `ancf_cable_user_force_laws` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2310: `pychrono_manual_gold_v2_000330_07_repair_mixed` `repair` `ancf_cable_user_force_laws` - metadata constants/diagnostics synced
+- line 2325: `pychrono_manual_gold_v2_000333_01_api2nl_weak` `api2nl` `ancf_contact_circle_cable` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2326: `pychrono_manual_gold_v2_000333_02_api2nl_precise` `api2nl` `ancf_contact_circle_cable` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2327: `pychrono_manual_gold_v2_000333_03_nl2api_weak` `nl2api` `ancf_contact_circle_cable` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2328: `pychrono_manual_gold_v2_000333_04_nl2api_precise` `nl2api` `ancf_contact_circle_cable` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2329: `pychrono_manual_gold_v2_000333_05_nl2code_weak` `nl2code` `ancf_contact_circle_cable` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2330: `pychrono_manual_gold_v2_000333_06_nl2code_precise` `nl2code` `ancf_contact_circle_cable` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2331: `pychrono_manual_gold_v2_000333_07_repair_mixed` `repair` `ancf_contact_circle_cable` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2430: `pychrono_manual_gold_v2_000368_01_api2nl_weak` `api2nl` `hcb_reduced_order_rotor` - message token/code-output cleanup
+- line 2431: `pychrono_manual_gold_v2_000368_02_api2nl_precise` `api2nl` `hcb_reduced_order_rotor` - message token/code-output cleanup
+- line 2432: `pychrono_manual_gold_v2_000368_03_nl2api_weak` `nl2api` `hcb_reduced_order_rotor` - message token/code-output cleanup
+- line 2433: `pychrono_manual_gold_v2_000368_04_nl2api_precise` `nl2api` `hcb_reduced_order_rotor` - message token/code-output cleanup
+- line 2434: `pychrono_manual_gold_v2_000368_05_nl2code_weak` `nl2code` `hcb_reduced_order_rotor` - message token/code-output cleanup
+- line 2435: `pychrono_manual_gold_v2_000368_06_nl2code_precise` `nl2code` `hcb_reduced_order_rotor` - message token/code-output cleanup
+- line 2436: `pychrono_manual_gold_v2_000368_07_repair_mixed` `repair` `hcb_reduced_order_rotor` - message token/code-output cleanup
+- line 2530: `pychrono_manual_gold_v2_000382_03_nl2api_weak` `nl2api` `super_element_rigid_joint_pair` - metadata constants/diagnostics synced
+- line 2531: `pychrono_manual_gold_v2_000382_04_nl2api_precise` `nl2api` `super_element_rigid_joint_pair` - metadata constants/diagnostics synced
+- line 2537: `pychrono_manual_gold_v2_000383_03_nl2api_weak` `nl2api` `netgen_stl_gyro_cms` - metadata constants/diagnostics synced
+- line 2538: `pychrono_manual_gold_v2_000383_04_nl2api_precise` `nl2api` `netgen_stl_gyro_cms` - metadata constants/diagnostics synced
+- line 2544: `pychrono_manual_gold_v2_000384_03_nl2api_weak` `nl2api` `generated_stl_import_pendulum` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2545: `pychrono_manual_gold_v2_000384_04_nl2api_precise` `nl2api` `generated_stl_import_pendulum` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2546: `pychrono_manual_gold_v2_000384_05_nl2code_weak` `nl2code` `generated_stl_import_pendulum` - message token/code-output cleanup
+- line 2547: `pychrono_manual_gold_v2_000384_06_nl2code_precise` `nl2code` `generated_stl_import_pendulum` - message token/code-output cleanup
+- line 2551: `pychrono_manual_gold_v2_000385_03_nl2api_weak` `nl2api` `ale_ancf_pipe` - metadata constants/diagnostics synced
+- line 2552: `pychrono_manual_gold_v2_000385_04_nl2api_precise` `nl2api` `ale_ancf_pipe` - metadata constants/diagnostics synced
+- line 2558: `pychrono_manual_gold_v2_000386_03_nl2api_weak` `nl2api` `ale_discrete_masses` - metadata constants/diagnostics synced
+- line 2559: `pychrono_manual_gold_v2_000386_04_nl2api_precise` `nl2api` `ale_discrete_masses` - metadata constants/diagnostics synced
+- line 2565: `pychrono_manual_gold_v2_000387_03_nl2api_weak` `nl2api` `ale_mass_postprocessing` - metadata constants/diagnostics synced
+- line 2566: `pychrono_manual_gold_v2_000387_04_nl2api_precise` `nl2api` `ale_mass_postprocessing` - metadata constants/diagnostics synced
+- line 2572: `pychrono_manual_gold_v2_000388_03_nl2api_weak` `nl2api` `ge_beam_2d_diagonal_load` - metadata constants/diagnostics synced
+- line 2573: `pychrono_manual_gold_v2_000388_04_nl2api_precise` `nl2api` `ge_beam_2d_diagonal_load` - metadata constants/diagnostics synced
+- line 2579: `pychrono_manual_gold_v2_000389_03_nl2api_weak` `nl2api` `ge_beam_3d_twist` - metadata constants/diagnostics synced
+- line 2580: `pychrono_manual_gold_v2_000389_04_nl2api_precise` `nl2api` `ge_beam_3d_twist` - metadata constants/diagnostics synced
+- line 2586: `pychrono_manual_gold_v2_000390_03_nl2api_weak` `nl2api` `ge_beam_static_cases` - metadata constants/diagnostics synced
+- line 2587: `pychrono_manual_gold_v2_000390_04_nl2api_precise` `nl2api` `ge_beam_static_cases` - metadata constants/diagnostics synced
+- line 2593: `pychrono_manual_gold_v2_000391_03_nl2api_weak` `nl2api` `ge_beam_grid_2d` - metadata constants/diagnostics synced
+- line 2594: `pychrono_manual_gold_v2_000391_04_nl2api_precise` `nl2api` `ge_beam_grid_2d` - metadata constants/diagnostics synced
+- line 2600: `pychrono_manual_gold_v2_000392_03_nl2api_weak` `nl2api` `ge_l_shape_beam` - metadata constants/diagnostics synced
+- line 2601: `pychrono_manual_gold_v2_000392_04_nl2api_precise` `nl2api` `ge_l_shape_beam` - metadata constants/diagnostics synced
+- line 2607: `pychrono_manual_gold_v2_000393_03_nl2api_weak` `nl2api` `ge_pendulum_explicit_nodes` - metadata constants/diagnostics synced
+- line 2608: `pychrono_manual_gold_v2_000393_04_nl2api_precise` `nl2api` `ge_pendulum_explicit_nodes` - metadata constants/diagnostics synced
+- line 2614: `pychrono_manual_gold_v2_000394_03_nl2api_weak` `nl2api` `ge_pendulum_generated_beam` - metadata constants/diagnostics synced
+- line 2615: `pychrono_manual_gold_v2_000394_04_nl2api_precise` `nl2api` `ge_pendulum_generated_beam` - metadata constants/diagnostics synced
+- line 2621: `pychrono_manual_gold_v2_000395_03_nl2api_weak` `nl2api` `kt_rotated_axis_tree` - metadata constants/diagnostics synced
+- line 2622: `pychrono_manual_gold_v2_000395_04_nl2api_precise` `nl2api` `kt_rotated_axis_tree` - metadata constants/diagnostics synced
+- line 2628: `pychrono_manual_gold_v2_000396_03_nl2api_weak` `nl2api` `kt_two_formulations` - metadata constants/diagnostics synced
+- line 2629: `pychrono_manual_gold_v2_000396_04_nl2api_precise` `nl2api` `kt_two_formulations` - metadata constants/diagnostics synced
+- line 2635: `pychrono_manual_gold_v2_000397_03_nl2api_weak` `nl2api` `kt_mbs_comparison_set` - metadata constants/diagnostics synced
+- line 2636: `pychrono_manual_gold_v2_000397_04_nl2api_precise` `nl2api` `kt_mbs_comparison_set` - metadata constants/diagnostics synced
+- line 2642: `pychrono_manual_gold_v2_000398_03_nl2api_weak` `nl2api` `kt_tip_constraint_chain` - metadata constants/diagnostics synced
+- line 2643: `pychrono_manual_gold_v2_000398_04_nl2api_precise` `nl2api` `kt_tip_constraint_chain` - metadata constants/diagnostics synced
+- line 2649: `pychrono_manual_gold_v2_000399_03_nl2api_weak` `nl2api` `ur5_numerical_ik` - metadata constants/diagnostics synced
+- line 2650: `pychrono_manual_gold_v2_000399_04_nl2api_precise` `nl2api` `ur5_numerical_ik` - metadata constants/diagnostics synced
+- line 2656: `pychrono_manual_gold_v2_000400_03_nl2api_weak` `nl2api` `human_puma_contact` - metadata constants/diagnostics synced
+- line 2657: `pychrono_manual_gold_v2_000400_04_nl2api_precise` `nl2api` `human_puma_contact` - metadata constants/diagnostics synced
+- line 2663: `pychrono_manual_gold_v2_000401_03_nl2api_weak` `nl2api` `rolling_foot_legged_robot` - metadata constants/diagnostics synced
+- line 2664: `pychrono_manual_gold_v2_000401_04_nl2api_precise` `nl2api` `rolling_foot_legged_robot` - metadata constants/diagnostics synced
+- line 2670: `pychrono_manual_gold_v2_000402_03_nl2api_weak` `nl2api` `puma_redundant_torque` - metadata constants/diagnostics synced
+- line 2671: `pychrono_manual_gold_v2_000402_04_nl2api_precise` `nl2api` `puma_redundant_torque` - metadata constants/diagnostics synced
+- line 2677: `pychrono_manual_gold_v2_000403_03_nl2api_weak` `nl2api` `puma_torsional_spring_damper` - metadata constants/diagnostics synced
+- line 2678: `pychrono_manual_gold_v2_000403_04_nl2api_precise` `nl2api` `puma_torsional_spring_damper` - metadata constants/diagnostics synced
+- line 2684: `pychrono_manual_gold_v2_000404_03_nl2api_weak` `nl2api` `puma_digging_cup_particles` - metadata constants/diagnostics synced
+- line 2685: `pychrono_manual_gold_v2_000404_04_nl2api_precise` `nl2api` `puma_digging_cup_particles` - metadata constants/diagnostics synced
+- line 2691: `pychrono_manual_gold_v2_000405_03_nl2api_weak` `nl2api` `ancf_ale_convergence` - metadata constants/diagnostics synced
+- line 2692: `pychrono_manual_gold_v2_000405_04_nl2api_precise` `nl2api` `ancf_ale_convergence` - metadata constants/diagnostics synced
+- line 2698: `pychrono_manual_gold_v2_000406_03_nl2api_weak` `nl2api` `ancf_ale_moving_mass_factor` - metadata constants/diagnostics synced
+- line 2699: `pychrono_manual_gold_v2_000406_04_nl2api_precise` `nl2api` `ancf_ale_moving_mass_factor` - metadata constants/diagnostics synced
+- line 2705: `pychrono_manual_gold_v2_000407_03_nl2api_weak` `nl2api` `ancf_two_cable_gondola` - metadata constants/diagnostics synced
+- line 2706: `pychrono_manual_gold_v2_000407_04_nl2api_precise` `nl2api` `ancf_two_cable_gondola` - metadata constants/diagnostics synced
+- line 2712: `pychrono_manual_gold_v2_000408_03_nl2api_weak` `nl2api` `ancf_output_sensor` - metadata constants/diagnostics synced
+- line 2713: `pychrono_manual_gold_v2_000408_04_nl2api_precise` `nl2api` `ancf_output_sensor` - metadata constants/diagnostics synced
+- line 2719: `pychrono_manual_gold_v2_000409_03_nl2api_weak` `nl2api` `ancf_sliding_ale_joint` - metadata constants/diagnostics synced
+- line 2720: `pychrono_manual_gold_v2_000409_04_nl2api_precise` `nl2api` `ancf_sliding_ale_joint` - metadata constants/diagnostics synced
+- line 2726: `pychrono_manual_gold_v2_000410_03_nl2api_weak` `nl2api` `ancf_large_bending_cable` - metadata constants/diagnostics synced
+- line 2727: `pychrono_manual_gold_v2_000410_04_nl2api_precise` `nl2api` `ancf_large_bending_cable` - metadata constants/diagnostics synced
+- line 2733: `pychrono_manual_gold_v2_000411_03_nl2api_weak` `nl2api` `sphere_triangle_quad_contact` - metadata constants/diagnostics synced
+- line 2734: `pychrono_manual_gold_v2_000411_04_nl2api_precise` `nl2api` `sphere_triangle_quad_contact` - metadata constants/diagnostics synced
+- line 2740: `pychrono_manual_gold_v2_000412_03_nl2api_weak` `nl2api` `laser_scanner_mecanum` - metadata constants/diagnostics synced
+- line 2741: `pychrono_manual_gold_v2_000412_04_nl2api_precise` `nl2api` `laser_scanner_mecanum` - metadata constants/diagnostics synced
+- line 2747: `pychrono_manual_gold_v2_000413_03_nl2api_weak` `nl2api` `mecanum_robot_lidar` - metadata constants/diagnostics synced
+- line 2748: `pychrono_manual_gold_v2_000413_04_nl2api_precise` `nl2api` `mecanum_robot_lidar` - metadata constants/diagnostics synced
+- line 2754: `pychrono_manual_gold_v2_000414_03_nl2api_weak` `nl2api` `moving_ground_robot_redundant` - metadata constants/diagnostics synced
+- line 2755: `pychrono_manual_gold_v2_000414_04_nl2api_precise` `nl2api` `moving_ground_robot_redundant` - metadata constants/diagnostics synced
+- line 2761: `pychrono_manual_gold_v2_000415_03_nl2api_weak` `nl2api` `rigid_rotor_nutation` - metadata constants/diagnostics synced
+- line 2762: `pychrono_manual_gold_v2_000415_04_nl2api_precise` `nl2api` `rigid_rotor_nutation` - metadata constants/diagnostics synced
+- line 2768: `pychrono_manual_gold_v2_000416_03_nl2api_weak` `nl2api` `velocity_verlet_spring_oscillator` - metadata constants/diagnostics synced
+- line 2769: `pychrono_manual_gold_v2_000416_04_nl2api_precise` `nl2api` `velocity_verlet_spring_oscillator` - metadata constants/diagnostics synced
+- line 2775: `pychrono_manual_gold_v2_000417_03_nl2api_weak` `nl2api` `symbolic_mass_spring_lattice` - metadata constants/diagnostics synced
+- line 2776: `pychrono_manual_gold_v2_000417_04_nl2api_precise` `nl2api` `symbolic_mass_spring_lattice` - metadata constants/diagnostics synced
+- line 2782: `pychrono_manual_gold_v2_000418_03_nl2api_weak` `nl2api` `symbolic_nonlinear_spring` - metadata constants/diagnostics synced
+- line 2783: `pychrono_manual_gold_v2_000418_04_nl2api_precise` `nl2api` `symbolic_nonlinear_spring` - metadata constants/diagnostics synced
+- line 2789: `pychrono_manual_gold_v2_000419_03_nl2api_weak` `nl2api` `stiff_flyball_governor` - metadata constants/diagnostics synced
+- line 2790: `pychrono_manual_gold_v2_000419_04_nl2api_precise` `nl2api` `stiff_flyball_governor` - metadata constants/diagnostics synced
+- line 2796: `pychrono_manual_gold_v2_000420_03_nl2api_weak` `nl2api` `flyball_governor_kt` - metadata constants/diagnostics synced
+- line 2797: `pychrono_manual_gold_v2_000420_04_nl2api_precise` `nl2api` `flyball_governor_kt` - metadata constants/diagnostics synced
+- line 2803: `pychrono_manual_gold_v2_000421_03_nl2api_weak` `nl2api` `iftomm_distance_pendulum` - metadata constants/diagnostics synced
+- line 2804: `pychrono_manual_gold_v2_000421_04_nl2api_precise` `nl2api` `iftomm_distance_pendulum` - metadata constants/diagnostics synced
+- line 2810: `pychrono_manual_gold_v2_000422_03_nl2api_weak` `nl2api` `ur5_urdf_trajectory` - metadata constants/diagnostics synced
+- line 2811: `pychrono_manual_gold_v2_000422_04_nl2api_precise` `nl2api` `ur5_urdf_trajectory` - metadata constants/diagnostics synced
+- line 2817: `pychrono_manual_gold_v2_000423_03_nl2api_weak` `nl2api` `puma_interactive_limits` - metadata constants/diagnostics synced
+- line 2818: `pychrono_manual_gold_v2_000423_04_nl2api_precise` `nl2api` `puma_interactive_limits` - metadata constants/diagnostics synced
+- line 2824: `pychrono_manual_gold_v2_000424_03_nl2api_weak` `nl2api` `spot_quadruped_urdf` - metadata constants/diagnostics synced
+- line 2825: `pychrono_manual_gold_v2_000424_04_nl2api_precise` `nl2api` `spot_quadruped_urdf` - metadata constants/diagnostics synced
+- line 2831: `pychrono_manual_gold_v2_000425_03_nl2api_weak` `nl2api` `abaqus_fem_hcb_import` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2832: `pychrono_manual_gold_v2_000425_04_nl2api_precise` `nl2api` `abaqus_fem_hcb_import` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2833: `pychrono_manual_gold_v2_000425_05_nl2code_weak` `nl2code` `abaqus_fem_hcb_import` - message token/code-output cleanup
+- line 2834: `pychrono_manual_gold_v2_000425_06_nl2code_precise` `nl2code` `abaqus_fem_hcb_import` - message token/code-output cleanup
+- line 2838: `pychrono_manual_gold_v2_000426_03_nl2api_weak` `nl2api` `acf_nonlinear_fem_block` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2839: `pychrono_manual_gold_v2_000426_04_nl2api_precise` `nl2api` `acf_nonlinear_fem_block` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2840: `pychrono_manual_gold_v2_000426_05_nl2code_weak` `nl2code` `acf_nonlinear_fem_block` - message token/code-output cleanup
+- line 2841: `pychrono_manual_gold_v2_000426_06_nl2code_precise` `nl2code` `acf_nonlinear_fem_block` - message token/code-output cleanup
+- line 2845: `pychrono_manual_gold_v2_000427_03_nl2api_weak` `nl2api` `sliding_ale_joint_legacy_name` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2846: `pychrono_manual_gold_v2_000427_04_nl2api_precise` `nl2api` `sliding_ale_joint_legacy_name` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2847: `pychrono_manual_gold_v2_000427_05_nl2code_weak` `nl2code` `sliding_ale_joint_legacy_name` - message token/code-output cleanup
+- line 2848: `pychrono_manual_gold_v2_000427_06_nl2code_precise` `nl2code` `sliding_ale_joint_legacy_name` - message token/code-output cleanup
+- line 2852: `pychrono_manual_gold_v2_000428_03_nl2api_weak` `nl2api` `main_system_extensions_mixed` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2853: `pychrono_manual_gold_v2_000428_04_nl2api_precise` `nl2api` `main_system_extensions_mixed` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2854: `pychrono_manual_gold_v2_000428_05_nl2code_weak` `nl2code` `main_system_extensions_mixed` - message token/code-output cleanup
+- line 2855: `pychrono_manual_gold_v2_000428_06_nl2code_precise` `nl2code` `main_system_extensions_mixed` - message token/code-output cleanup
+- line 2859: `pychrono_manual_gold_v2_000429_03_nl2api_weak` `nl2api` `rigid_chain_distance_revolute` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2860: `pychrono_manual_gold_v2_000429_04_nl2api_precise` `nl2api` `rigid_chain_distance_revolute` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2861: `pychrono_manual_gold_v2_000429_05_nl2code_weak` `nl2code` `rigid_chain_distance_revolute` - message token/code-output cleanup
+- line 2862: `pychrono_manual_gold_v2_000429_06_nl2code_precise` `nl2code` `rigid_chain_distance_revolute` - message token/code-output cleanup
+- line 2866: `pychrono_manual_gold_v2_000430_03_nl2api_weak` `nl2api` `rotor_fem_frequency_compare` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2867: `pychrono_manual_gold_v2_000430_04_nl2api_precise` `nl2api` `rotor_fem_frequency_compare` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2868: `pychrono_manual_gold_v2_000430_05_nl2code_weak` `nl2code` `rotor_fem_frequency_compare` - message token/code-output cleanup
+- line 2869: `pychrono_manual_gold_v2_000430_06_nl2code_precise` `nl2code` `rotor_fem_frequency_compare` - message token/code-output cleanup
+- line 2873: `pychrono_manual_gold_v2_000431_03_nl2api_weak` `nl2api` `complex_damped_eigen_scenes` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2874: `pychrono_manual_gold_v2_000431_04_nl2api_precise` `nl2api` `complex_damped_eigen_scenes` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2875: `pychrono_manual_gold_v2_000431_05_nl2code_weak` `nl2code` `complex_damped_eigen_scenes` - message token/code-output cleanup
+- line 2876: `pychrono_manual_gold_v2_000431_06_nl2code_precise` `nl2code` `complex_damped_eigen_scenes` - message token/code-output cleanup
+- line 2878: `pychrono_manual_gold_v2_000432_01_api2nl_weak` `api2nl` `constrained_ode2_ae_eigen` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2879: `pychrono_manual_gold_v2_000432_02_api2nl_precise` `api2nl` `constrained_ode2_ae_eigen` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2880: `pychrono_manual_gold_v2_000432_03_nl2api_weak` `nl2api` `constrained_ode2_ae_eigen` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2881: `pychrono_manual_gold_v2_000432_04_nl2api_precise` `nl2api` `constrained_ode2_ae_eigen` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2882: `pychrono_manual_gold_v2_000432_05_nl2code_weak` `nl2code` `constrained_ode2_ae_eigen` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2883: `pychrono_manual_gold_v2_000432_06_nl2code_precise` `nl2code` `constrained_ode2_ae_eigen` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2884: `pychrono_manual_gold_v2_000432_07_repair_mixed` `repair` `constrained_ode2_ae_eigen` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2887: `pychrono_manual_gold_v2_000433_03_nl2api_weak` `nl2api` `free_free_beam_eigenvalues` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2888: `pychrono_manual_gold_v2_000433_04_nl2api_precise` `nl2api` `free_free_beam_eigenvalues` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2889: `pychrono_manual_gold_v2_000433_05_nl2code_weak` `nl2code` `free_free_beam_eigenvalues` - message token/code-output cleanup
+- line 2890: `pychrono_manual_gold_v2_000433_06_nl2code_precise` `nl2code` `free_free_beam_eigenvalues` - message token/code-output cleanup
+- line 2894: `pychrono_manual_gold_v2_000434_03_nl2api_weak` `nl2api` `mass_spring_sensitivity` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2895: `pychrono_manual_gold_v2_000434_04_nl2api_precise` `nl2api` `mass_spring_sensitivity` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2896: `pychrono_manual_gold_v2_000434_05_nl2code_weak` `nl2code` `mass_spring_sensitivity` - message token/code-output cleanup
+- line 2897: `pychrono_manual_gold_v2_000434_06_nl2code_precise` `nl2code` `mass_spring_sensitivity` - message token/code-output cleanup
+- line 2901: `pychrono_manual_gold_v2_000435_03_nl2api_weak` `nl2api` `heavy_top_lie_rk4_python` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2902: `pychrono_manual_gold_v2_000435_04_nl2api_precise` `nl2api` `heavy_top_lie_rk4_python` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2903: `pychrono_manual_gold_v2_000435_05_nl2code_weak` `nl2code` `heavy_top_lie_rk4_python` - message token/code-output cleanup
+- line 2904: `pychrono_manual_gold_v2_000435_06_nl2code_precise` `nl2code` `heavy_top_lie_rk4_python` - message token/code-output cleanup
+- line 2906: `pychrono_manual_gold_v2_000436_01_api2nl_weak` `api2nl` `lie_group_solver_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2907: `pychrono_manual_gold_v2_000436_02_api2nl_precise` `api2nl` `lie_group_solver_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2908: `pychrono_manual_gold_v2_000436_03_nl2api_weak` `nl2api` `lie_group_solver_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2909: `pychrono_manual_gold_v2_000436_04_nl2api_precise` `nl2api` `lie_group_solver_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2910: `pychrono_manual_gold_v2_000436_05_nl2code_weak` `nl2code` `lie_group_solver_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2911: `pychrono_manual_gold_v2_000436_06_nl2code_precise` `nl2code` `lie_group_solver_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2912: `pychrono_manual_gold_v2_000436_07_repair_mixed` `repair` `lie_group_solver_comparison` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2915: `pychrono_manual_gold_v2_000437_03_nl2api_weak` `nl2api` `lie_group_two_body_mbs` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2916: `pychrono_manual_gold_v2_000437_04_nl2api_precise` `nl2api` `lie_group_two_body_mbs` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2917: `pychrono_manual_gold_v2_000437_05_nl2code_weak` `nl2code` `lie_group_two_body_mbs` - message token/code-output cleanup
+- line 2918: `pychrono_manual_gold_v2_000437_06_nl2code_precise` `nl2code` `lie_group_two_body_mbs` - message token/code-output cleanup
+- line 2922: `pychrono_manual_gold_v2_000438_03_nl2api_weak` `nl2api` `interactive_n_mass_oscillator` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2923: `pychrono_manual_gold_v2_000438_04_nl2api_precise` `nl2api` `interactive_n_mass_oscillator` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2924: `pychrono_manual_gold_v2_000438_05_nl2code_weak` `nl2code` `interactive_n_mass_oscillator` - message token/code-output cleanup
+- line 2925: `pychrono_manual_gold_v2_000438_06_nl2code_precise` `nl2code` `interactive_n_mass_oscillator` - message token/code-output cleanup
+- line 2929: `pychrono_manual_gold_v2_000439_03_nl2api_weak` `nl2api` `ffrf_rotor_acceleration` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2930: `pychrono_manual_gold_v2_000439_04_nl2api_precise` `nl2api` `ffrf_rotor_acceleration` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2931: `pychrono_manual_gold_v2_000439_05_nl2code_weak` `nl2code` `ffrf_rotor_acceleration` - message token/code-output cleanup
+- line 2932: `pychrono_manual_gold_v2_000439_06_nl2code_precise` `nl2code` `ffrf_rotor_acceleration` - message token/code-output cleanup
+- line 2936: `pychrono_manual_gold_v2_000440_03_nl2api_weak` `nl2api` `netgen_reduced_order_beam` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2937: `pychrono_manual_gold_v2_000440_04_nl2api_precise` `nl2api` `netgen_reduced_order_beam` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2938: `pychrono_manual_gold_v2_000440_05_nl2code_weak` `nl2code` `netgen_reduced_order_beam` - message token/code-output cleanup
+- line 2939: `pychrono_manual_gold_v2_000440_06_nl2code_precise` `nl2code` `netgen_reduced_order_beam` - message token/code-output cleanup
+- line 2943: `pychrono_manual_gold_v2_000441_03_nl2api_weak` `nl2api` `ffrf_rotor_stress_modes` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2944: `pychrono_manual_gold_v2_000441_04_nl2api_precise` `nl2api` `ffrf_rotor_stress_modes` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2945: `pychrono_manual_gold_v2_000441_05_nl2code_weak` `nl2code` `ffrf_rotor_stress_modes` - message token/code-output cleanup
+- line 2946: `pychrono_manual_gold_v2_000441_06_nl2code_precise` `nl2code` `ffrf_rotor_stress_modes` - message token/code-output cleanup
+- line 2950: `pychrono_manual_gold_v2_000442_03_nl2api_weak` `nl2api` `mass_spring_parameter_variation` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2951: `pychrono_manual_gold_v2_000442_04_nl2api_precise` `nl2api` `mass_spring_parameter_variation` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2952: `pychrono_manual_gold_v2_000442_05_nl2code_weak` `nl2code` `mass_spring_parameter_variation` - message token/code-output cleanup
+- line 2953: `pychrono_manual_gold_v2_000442_06_nl2code_precise` `nl2code` `mass_spring_parameter_variation` - message token/code-output cleanup
+- line 2957: `pychrono_manual_gold_v2_000443_03_nl2api_weak` `nl2api` `ngsolve_hcb_pendulum_verify` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2958: `pychrono_manual_gold_v2_000443_04_nl2api_precise` `nl2api` `ngsolve_hcb_pendulum_verify` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2959: `pychrono_manual_gold_v2_000443_05_nl2code_weak` `nl2code` `ngsolve_hcb_pendulum_verify` - message token/code-output cleanup
+- line 2960: `pychrono_manual_gold_v2_000443_06_nl2code_precise` `nl2code` `ngsolve_hcb_pendulum_verify` - message token/code-output cleanup
+- line 2964: `pychrono_manual_gold_v2_000444_03_nl2api_weak` `nl2api` `cms_acme_slider_crank` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2965: `pychrono_manual_gold_v2_000444_04_nl2api_precise` `nl2api` `cms_acme_slider_crank` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 2966: `pychrono_manual_gold_v2_000444_05_nl2code_weak` `nl2code` `cms_acme_slider_crank` - message token/code-output cleanup
+- line 2967: `pychrono_manual_gold_v2_000444_06_nl2code_precise` `nl2code` `cms_acme_slider_crank` - message token/code-output cleanup
+- line 2971: `pychrono_manual_gold_v2_000445_03_nl2api_weak` `nl2api` `serial_robot_flexible_tsd` - metadata constants/diagnostics synced
+- line 2972: `pychrono_manual_gold_v2_000445_04_nl2api_precise` `nl2api` `serial_robot_flexible_tsd` - metadata constants/diagnostics synced
+- line 2978: `pychrono_manual_gold_v2_000446_03_nl2api_weak` `nl2api` `four_link_revolute_pendulum` - metadata constants/diagnostics synced
+- line 2979: `pychrono_manual_gold_v2_000446_04_nl2api_precise` `nl2api` `four_link_revolute_pendulum` - metadata constants/diagnostics synced
+- line 2985: `pychrono_manual_gold_v2_000447_03_nl2api_weak` `nl2api` `car_particle_coupling` - metadata constants/diagnostics synced
+- line 2986: `pychrono_manual_gold_v2_000447_04_nl2api_precise` `nl2api` `car_particle_coupling` - metadata constants/diagnostics synced
+- line 2992: `pychrono_manual_gold_v2_000448_03_nl2api_weak` `nl2api` `explicit_ode1_ode2_oscillator` - metadata constants/diagnostics synced
+- line 2993: `pychrono_manual_gold_v2_000448_04_nl2api_precise` `nl2api` `explicit_ode1_ode2_oscillator` - metadata constants/diagnostics synced
+- line 2999: `pychrono_manual_gold_v2_000449_03_nl2api_weak` `nl2api` `solver_function_beam_eigenvalues` - metadata constants/diagnostics synced
+- line 3000: `pychrono_manual_gold_v2_000449_04_nl2api_precise` `nl2api` `solver_function_beam_eigenvalues` - metadata constants/diagnostics synced
+- line 3006: `pychrono_manual_gold_v2_000450_03_nl2api_weak` `nl2api` `marker_two_link_rigid_tutorial` - metadata constants/diagnostics synced
+- line 3007: `pychrono_manual_gold_v2_000450_04_nl2api_precise` `nl2api` `marker_two_link_rigid_tutorial` - metadata constants/diagnostics synced
+- line 3013: `pychrono_manual_gold_v2_000451_03_nl2api_weak` `nl2api` `rigid_body_user_function_compare` - metadata constants/diagnostics synced
+- line 3014: `pychrono_manual_gold_v2_000451_04_nl2api_precise` `nl2api` `rigid_body_user_function_compare` - metadata constants/diagnostics synced
+- line 3020: `pychrono_manual_gold_v2_000452_03_nl2api_weak` `nl2api` `atan2_sensor_user_function` - metadata constants/diagnostics synced
+- line 3021: `pychrono_manual_gold_v2_000452_04_nl2api_precise` `nl2api` `atan2_sensor_user_function` - metadata constants/diagnostics synced
+- line 3027: `pychrono_manual_gold_v2_000453_03_nl2api_weak` `nl2api` `main_system_extensions_suite` - metadata constants/diagnostics synced
+- line 3028: `pychrono_manual_gold_v2_000453_04_nl2api_precise` `nl2api` `main_system_extensions_suite` - metadata constants/diagnostics synced
+- line 3034: `pychrono_manual_gold_v2_000454_03_nl2api_weak` `nl2api` `revolute_joint_args_compare` - metadata constants/diagnostics synced
+- line 3035: `pychrono_manual_gold_v2_000454_04_nl2api_precise` `nl2api` `revolute_joint_args_compare` - metadata constants/diagnostics synced
+- line 3041: `pychrono_manual_gold_v2_000455_03_nl2api_weak` `nl2api` `multi_mbs_hinged_links` - metadata constants/diagnostics synced
+- line 3042: `pychrono_manual_gold_v2_000455_04_nl2api_precise` `nl2api` `multi_mbs_hinged_links` - metadata constants/diagnostics synced
+- line 3048: `pychrono_manual_gold_v2_000456_03_nl2api_weak` `nl2api` `spot_quadruped_rl` - metadata constants/diagnostics synced
+- line 3049: `pychrono_manual_gold_v2_000456_04_nl2api_precise` `nl2api` `spot_quadruped_rl` - metadata constants/diagnostics synced
+- line 3055: `pychrono_manual_gold_v2_000457_03_nl2api_weak` `nl2api` `differential_drive_rl_robot` - metadata constants/diagnostics synced
+- line 3056: `pychrono_manual_gold_v2_000457_04_nl2api_precise` `nl2api` `differential_drive_rl_robot` - metadata constants/diagnostics synced
+- line 3062: `pychrono_manual_gold_v2_000458_03_nl2api_weak` `nl2api` `ros_mass_point_replay` - metadata constants/diagnostics synced
+- line 3063: `pychrono_manual_gold_v2_000458_04_nl2api_precise` `nl2api` `ros_mass_point_replay` - metadata constants/diagnostics synced
+- line 3069: `pychrono_manual_gold_v2_000459_03_nl2api_weak` `nl2api` `ros_turtle_replay` - metadata constants/diagnostics synced
+- line 3070: `pychrono_manual_gold_v2_000459_04_nl2api_precise` `nl2api` `ros_turtle_replay` - metadata constants/diagnostics synced
+- line 3076: `pychrono_manual_gold_v2_000460_03_nl2api_weak` `nl2api` `ros_mobile_manipulator` - metadata constants/diagnostics synced
+- line 3077: `pychrono_manual_gold_v2_000460_04_nl2api_precise` `nl2api` `ros_mobile_manipulator` - metadata constants/diagnostics synced
+- line 3083: `pychrono_manual_gold_v2_000461_03_nl2api_weak` `nl2api` `gym_cartpole_driver` - metadata constants/diagnostics synced
+- line 3084: `pychrono_manual_gold_v2_000461_04_nl2api_precise` `nl2api` `gym_cartpole_driver` - metadata constants/diagnostics synced
+- line 3090: `pychrono_manual_gold_v2_000462_03_nl2api_weak` `nl2api` `gym_double_pendulum_driver` - metadata constants/diagnostics synced
+- line 3091: `pychrono_manual_gold_v2_000462_04_nl2api_precise` `nl2api` `gym_double_pendulum_driver` - metadata constants/diagnostics synced
+- line 3097: `pychrono_manual_gold_v2_000463_03_nl2api_weak` `nl2api` `gym_triple_pendulum` - metadata constants/diagnostics synced
+- line 3098: `pychrono_manual_gold_v2_000463_04_nl2api_precise` `nl2api` `gym_triple_pendulum` - metadata constants/diagnostics synced
+- line 3104: `pychrono_manual_gold_v2_000464_03_nl2api_weak` `nl2api` `gym_nlink_continuous` - metadata constants/diagnostics synced
+- line 3105: `pychrono_manual_gold_v2_000464_04_nl2api_precise` `nl2api` `gym_nlink_continuous` - metadata constants/diagnostics synced
+- line 3111: `pychrono_manual_gold_v2_000465_03_nl2api_weak` `nl2api` `parameter_sweep_spring_damper` - metadata constants/diagnostics synced
+- line 3112: `pychrono_manual_gold_v2_000465_04_nl2api_precise` `nl2api` `parameter_sweep_spring_damper` - metadata constants/diagnostics synced
+- line 3118: `pychrono_manual_gold_v2_000466_03_nl2api_weak` `nl2api` `genetic_spring_optimizer` - metadata constants/diagnostics synced
+- line 3119: `pychrono_manual_gold_v2_000466_04_nl2api_precise` `nl2api` `genetic_spring_optimizer` - metadata constants/diagnostics synced
+- line 3125: `pychrono_manual_gold_v2_000467_03_nl2api_weak` `nl2api` `graphics_primitive_gallery` - metadata constants/diagnostics synced
+- line 3126: `pychrono_manual_gold_v2_000467_04_nl2api_precise` `nl2api` `graphics_primitive_gallery` - metadata constants/diagnostics synced
+- line 3132: `pychrono_manual_gold_v2_000468_03_nl2api_weak` `nl2api` `interactive_node_load_tutorial` - metadata constants/diagnostics synced
+- line 3133: `pychrono_manual_gold_v2_000468_04_nl2api_precise` `nl2api` `interactive_node_load_tutorial` - metadata constants/diagnostics synced
+- line 3139: `pychrono_manual_gold_v2_000469_03_nl2api_weak` `nl2api` `main_system_interface_benchmark` - metadata constants/diagnostics synced
+- line 3140: `pychrono_manual_gold_v2_000469_04_nl2api_precise` `nl2api` `main_system_interface_benchmark` - metadata constants/diagnostics synced
+- line 3146: `pychrono_manual_gold_v2_000470_03_nl2api_weak` `nl2api` `matrix_container_api_replay` - metadata constants/diagnostics synced
+- line 3147: `pychrono_manual_gold_v2_000470_04_nl2api_precise` `nl2api` `matrix_container_api_replay` - metadata constants/diagnostics synced
+- line 3153: `pychrono_manual_gold_v2_000471_03_nl2api_weak` `nl2api` `minimize_spring_mass` - metadata constants/diagnostics synced
+- line 3154: `pychrono_manual_gold_v2_000471_04_nl2api_precise` `nl2api` `minimize_spring_mass` - metadata constants/diagnostics synced
+- line 3160: `pychrono_manual_gold_v2_000472_03_nl2api_weak` `nl2api` `mouse_drag_chain` - metadata constants/diagnostics synced
+- line 3161: `pychrono_manual_gold_v2_000472_04_nl2api_precise` `nl2api` `mouse_drag_chain` - metadata constants/diagnostics synced
+- line 3167: `pychrono_manual_gold_v2_000473_03_nl2api_weak` `nl2api` `multiprocessing_free_mass` - metadata constants/diagnostics synced
+- line 3168: `pychrono_manual_gold_v2_000473_04_nl2api_precise` `nl2api` `multiprocessing_free_mass` - metadata constants/diagnostics synced
+- line 3174: `pychrono_manual_gold_v2_000474_03_nl2api_weak` `nl2api` `csg_geometry_import` - metadata constants/diagnostics synced
+- line 3175: `pychrono_manual_gold_v2_000474_04_nl2api_precise` `nl2api` `csg_geometry_import` - metadata constants/diagnostics synced
+- line 3181: `pychrono_manual_gold_v2_000475_03_nl2api_weak` `nl2api` `occ_stl_geometry_import` - metadata constants/diagnostics synced
+- line 3182: `pychrono_manual_gold_v2_000475_04_nl2api_precise` `nl2api` `occ_stl_geometry_import` - metadata constants/diagnostics synced
+- line 3188: `pychrono_manual_gold_v2_000476_03_nl2api_weak` `nl2api` `gym_interface_double_pendulum` - metadata constants/diagnostics synced
+- line 3189: `pychrono_manual_gold_v2_000476_04_nl2api_precise` `nl2api` `gym_interface_double_pendulum` - metadata constants/diagnostics synced
+- line 3195: `pychrono_manual_gold_v2_000477_03_nl2api_weak` `nl2api` `gym_advanced_triple_pendulum` - metadata constants/diagnostics synced
+- line 3196: `pychrono_manual_gold_v2_000477_04_nl2api_precise` `nl2api` `gym_advanced_triple_pendulum` - metadata constants/diagnostics synced
+- line 3202: `pychrono_manual_gold_v2_000478_03_nl2api_weak` `nl2api` `four_piston_engine_room` - metadata constants/diagnostics synced
+- line 3203: `pychrono_manual_gold_v2_000478_04_nl2api_precise` `nl2api` `four_piston_engine_room` - metadata constants/diagnostics synced
+- line 3209: `pychrono_manual_gold_v2_000479_03_nl2api_weak` `nl2api` `parts_ate_spring_mesh` - metadata constants/diagnostics synced
+- line 3210: `pychrono_manual_gold_v2_000479_04_nl2api_precise` `nl2api` `parts_ate_spring_mesh` - metadata constants/diagnostics synced
+- line 3216: `pychrono_manual_gold_v2_000480_03_nl2api_weak` `nl2api` `multithreading_body_benchmark` - metadata constants/diagnostics synced
+- line 3217: `pychrono_manual_gold_v2_000480_04_nl2api_precise` `nl2api` `multithreading_body_benchmark` - metadata constants/diagnostics synced
+- line 3223: `pychrono_manual_gold_v2_000481_03_nl2api_weak` `nl2api` `sensor_trace_oscillator_cuboid` - metadata constants/diagnostics synced
+- line 3224: `pychrono_manual_gold_v2_000481_04_nl2api_precise` `nl2api` `sensor_trace_oscillator_cuboid` - metadata constants/diagnostics synced
+- line 3230: `pychrono_manual_gold_v2_000482_03_nl2api_weak` `nl2api` `hinged_sensor_load_test` - metadata constants/diagnostics synced
+- line 3231: `pychrono_manual_gold_v2_000482_04_nl2api_precise` `nl2api` `hinged_sensor_load_test` - metadata constants/diagnostics synced
+- line 3237: `pychrono_manual_gold_v2_000483_03_nl2api_weak` `nl2api` `three_hole_shape_optimization` - metadata constants/diagnostics synced
+- line 3238: `pychrono_manual_gold_v2_000483_04_nl2api_precise` `nl2api` `three_hole_shape_optimization` - metadata constants/diagnostics synced
+- line 3244: `pychrono_manual_gold_v2_000484_03_nl2api_weak` `nl2api` `interactive_dialog_oscillator` - metadata constants/diagnostics synced
+- line 3245: `pychrono_manual_gold_v2_000484_04_nl2api_precise` `nl2api` `interactive_dialog_oscillator` - metadata constants/diagnostics synced
+- line 3251: `pychrono_manual_gold_v2_000485_03_nl2api_weak` `nl2api` `test_suite_runner` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3252: `pychrono_manual_gold_v2_000485_04_nl2api_precise` `nl2api` `test_suite_runner` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3253: `pychrono_manual_gold_v2_000485_05_nl2code_weak` `nl2code` `test_suite_runner` - message token/code-output cleanup
+- line 3254: `pychrono_manual_gold_v2_000485_06_nl2code_precise` `nl2code` `test_suite_runner` - message token/code-output cleanup
+- line 3256: `pychrono_manual_gold_v2_000486_01_api2nl_weak` `api2nl` `mini_ancf_plate_placeholder` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3257: `pychrono_manual_gold_v2_000486_02_api2nl_precise` `api2nl` `mini_ancf_plate_placeholder` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3258: `pychrono_manual_gold_v2_000486_03_nl2api_weak` `nl2api` `mini_ancf_plate_placeholder` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3259: `pychrono_manual_gold_v2_000486_04_nl2api_precise` `nl2api` `mini_ancf_plate_placeholder` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3260: `pychrono_manual_gold_v2_000486_05_nl2code_weak` `nl2code` `mini_ancf_plate_placeholder` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3261: `pychrono_manual_gold_v2_000486_06_nl2code_precise` `nl2code` `mini_ancf_plate_placeholder` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3262: `pychrono_manual_gold_v2_000486_07_repair_mixed` `repair` `mini_ancf_plate_placeholder` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3265: `pychrono_manual_gold_v2_000487_03_nl2api_weak` `nl2api` `mini_examples_catalog` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3266: `pychrono_manual_gold_v2_000487_04_nl2api_precise` `nl2api` `mini_examples_catalog` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3267: `pychrono_manual_gold_v2_000487_05_nl2code_weak` `nl2code` `mini_examples_catalog` - message token/code-output cleanup
+- line 3268: `pychrono_manual_gold_v2_000487_06_nl2code_precise` `nl2code` `mini_examples_catalog` - message token/code-output cleanup
+- line 3272: `pychrono_manual_gold_v2_000488_03_nl2api_weak` `nl2api` `test_suite_runner` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3273: `pychrono_manual_gold_v2_000488_04_nl2api_precise` `nl2api` `test_suite_runner` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3274: `pychrono_manual_gold_v2_000488_05_nl2code_weak` `nl2code` `test_suite_runner` - message token/code-output cleanup
+- line 3275: `pychrono_manual_gold_v2_000488_06_nl2code_precise` `nl2code` `test_suite_runner` - message token/code-output cleanup
+- line 3279: `pychrono_manual_gold_v2_000489_03_nl2api_weak` `nl2api` `mpi_parameter_variation` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3280: `pychrono_manual_gold_v2_000489_04_nl2api_precise` `nl2api` `mpi_parameter_variation` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3281: `pychrono_manual_gold_v2_000489_05_nl2code_weak` `nl2code` `mpi_parameter_variation` - message token/code-output cleanup
+- line 3282: `pychrono_manual_gold_v2_000489_06_nl2code_precise` `nl2code` `mpi_parameter_variation` - message token/code-output cleanup
+- line 3286: `pychrono_manual_gold_v2_000490_03_nl2api_weak` `nl2api` `distance_pendulum_array` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3287: `pychrono_manual_gold_v2_000490_04_nl2api_precise` `nl2api` `distance_pendulum_array` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3288: `pychrono_manual_gold_v2_000490_05_nl2code_weak` `nl2code` `distance_pendulum_array` - message token/code-output cleanup
+- line 3289: `pychrono_manual_gold_v2_000490_06_nl2code_precise` `nl2code` `distance_pendulum_array` - message token/code-output cleanup
+- line 3293: `pychrono_manual_gold_v2_000491_03_nl2api_weak` `nl2api` `ros_mass_point_legacy` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3294: `pychrono_manual_gold_v2_000491_04_nl2api_precise` `nl2api` `ros_mass_point_legacy` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3295: `pychrono_manual_gold_v2_000491_05_nl2code_weak` `nl2code` `ros_mass_point_legacy` - message token/code-output cleanup
+- line 3296: `pychrono_manual_gold_v2_000491_06_nl2code_precise` `nl2code` `ros_mass_point_legacy` - message token/code-output cleanup
+- line 3300: `pychrono_manual_gold_v2_000492_03_nl2api_weak` `nl2api` `ros_turtle_legacy` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3301: `pychrono_manual_gold_v2_000492_04_nl2api_precise` `nl2api` `ros_turtle_legacy` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3302: `pychrono_manual_gold_v2_000492_05_nl2code_weak` `nl2code` `ros_turtle_legacy` - message token/code-output cleanup
+- line 3303: `pychrono_manual_gold_v2_000492_06_nl2code_precise` `nl2code` `ros_turtle_legacy` - message token/code-output cleanup
+- line 3307: `pychrono_manual_gold_v2_000493_03_nl2api_weak` `nl2api` `test_suite_runner` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3308: `pychrono_manual_gold_v2_000493_04_nl2api_precise` `nl2api` `test_suite_runner` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3309: `pychrono_manual_gold_v2_000493_05_nl2code_weak` `nl2code` `test_suite_runner` - message token/code-output cleanup
+- line 3310: `pychrono_manual_gold_v2_000493_06_nl2code_precise` `nl2code` `test_suite_runner` - message token/code-output cleanup
+- line 3314: `pychrono_manual_gold_v2_000494_03_nl2api_weak` `nl2api` `test_suite_runner` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3315: `pychrono_manual_gold_v2_000494_04_nl2api_precise` `nl2api` `test_suite_runner` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3316: `pychrono_manual_gold_v2_000494_05_nl2code_weak` `nl2code` `test_suite_runner` - message token/code-output cleanup
+- line 3317: `pychrono_manual_gold_v2_000494_06_nl2code_precise` `nl2code` `test_suite_runner` - message token/code-output cleanup
+- line 3321: `pychrono_manual_gold_v2_000495_03_nl2api_weak` `nl2api` `test_suite_runner` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3322: `pychrono_manual_gold_v2_000495_04_nl2api_precise` `nl2api` `test_suite_runner` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3323: `pychrono_manual_gold_v2_000495_05_nl2code_weak` `nl2code` `test_suite_runner` - message token/code-output cleanup
+- line 3324: `pychrono_manual_gold_v2_000495_06_nl2code_precise` `nl2code` `test_suite_runner` - message token/code-output cleanup
+- line 3328: `pychrono_manual_gold_v2_000496_03_nl2api_weak` `nl2api` `reference_solution_bank` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3329: `pychrono_manual_gold_v2_000496_04_nl2api_precise` `nl2api` `reference_solution_bank` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3330: `pychrono_manual_gold_v2_000496_05_nl2code_weak` `nl2code` `reference_solution_bank` - message token/code-output cleanup
+- line 3331: `pychrono_manual_gold_v2_000496_06_nl2code_precise` `nl2code` `reference_solution_bank` - message token/code-output cleanup
+- line 3335: `pychrono_manual_gold_v2_000497_03_nl2api_weak` `nl2api` `test_suite_runner` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3336: `pychrono_manual_gold_v2_000497_04_nl2api_precise` `nl2api` `test_suite_runner` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3337: `pychrono_manual_gold_v2_000497_05_nl2code_weak` `nl2code` `test_suite_runner` - message token/code-output cleanup
+- line 3338: `pychrono_manual_gold_v2_000497_06_nl2code_precise` `nl2code` `test_suite_runner` - message token/code-output cleanup
+- line 3342: `pychrono_manual_gold_v2_000498_03_nl2api_weak` `nl2api` `solution_stack_cantilever` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3343: `pychrono_manual_gold_v2_000498_04_nl2api_precise` `nl2api` `solution_stack_cantilever` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3344: `pychrono_manual_gold_v2_000498_05_nl2code_weak` `nl2code` `solution_stack_cantilever` - message token/code-output cleanup
+- line 3345: `pychrono_manual_gold_v2_000498_06_nl2code_precise` `nl2code` `solution_stack_cantilever` - message token/code-output cleanup
+- line 3349: `pychrono_manual_gold_v2_000499_03_nl2api_weak` `nl2api` `solution_viewer_revolute_chain` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3350: `pychrono_manual_gold_v2_000499_04_nl2api_precise` `nl2api` `solution_viewer_revolute_chain` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3351: `pychrono_manual_gold_v2_000499_05_nl2code_weak` `nl2code` `solution_viewer_revolute_chain` - message token/code-output cleanup
+- line 3352: `pychrono_manual_gold_v2_000499_06_nl2code_precise` `nl2code` `solution_viewer_revolute_chain` - message token/code-output cleanup
+- line 3356: `pychrono_manual_gold_v2_000500_03_nl2api_weak` `nl2api` `symbolic_operation_suite` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3357: `pychrono_manual_gold_v2_000500_04_nl2api_precise` `nl2api` `symbolic_operation_suite` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3358: `pychrono_manual_gold_v2_000500_05_nl2code_weak` `nl2code` `symbolic_operation_suite` - message token/code-output cleanup
+- line 3359: `pychrono_manual_gold_v2_000500_06_nl2code_precise` `nl2code` `symbolic_operation_suite` - message token/code-output cleanup
+- line 3361: `pychrono_manual_gold_v2_000501_01_api2nl_weak` `api2nl` `taskmanager_case_sweep` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3362: `pychrono_manual_gold_v2_000501_02_api2nl_precise` `api2nl` `taskmanager_case_sweep` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3363: `pychrono_manual_gold_v2_000501_03_nl2api_weak` `nl2api` `taskmanager_case_sweep` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3364: `pychrono_manual_gold_v2_000501_04_nl2api_precise` `nl2api` `taskmanager_case_sweep` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3365: `pychrono_manual_gold_v2_000501_05_nl2code_weak` `nl2code` `taskmanager_case_sweep` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3366: `pychrono_manual_gold_v2_000501_06_nl2code_precise` `nl2code` `taskmanager_case_sweep` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3367: `pychrono_manual_gold_v2_000501_07_repair_mixed` `repair` `taskmanager_case_sweep` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3370: `pychrono_manual_gold_v2_000502_03_nl2api_weak` `nl2api` `tcp_packet_client` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3371: `pychrono_manual_gold_v2_000502_04_nl2api_precise` `nl2api` `tcp_packet_client` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3372: `pychrono_manual_gold_v2_000502_05_nl2code_weak` `nl2code` `tcp_packet_client` - message token/code-output cleanup
+- line 3373: `pychrono_manual_gold_v2_000502_06_nl2code_precise` `nl2code` `tcp_packet_client` - message token/code-output cleanup
+- line 3377: `pychrono_manual_gold_v2_000503_03_nl2api_weak` `nl2api` `tcp_matlab_double_pendulum` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3378: `pychrono_manual_gold_v2_000503_04_nl2api_precise` `nl2api` `tcp_matlab_double_pendulum` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3379: `pychrono_manual_gold_v2_000503_05_nl2code_weak` `nl2code` `tcp_matlab_double_pendulum` - message token/code-output cleanup
+- line 3380: `pychrono_manual_gold_v2_000503_06_nl2code_precise` `nl2code` `tcp_matlab_double_pendulum` - message token/code-output cleanup
+- line 3384: `pychrono_manual_gold_v2_000504_03_nl2api_weak` `nl2api` `tcp_packet_server` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3385: `pychrono_manual_gold_v2_000504_04_nl2api_precise` `nl2api` `tcp_packet_server` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3386: `pychrono_manual_gold_v2_000504_05_nl2code_weak` `nl2code` `tcp_packet_server` - message token/code-output cleanup
+- line 3387: `pychrono_manual_gold_v2_000504_06_nl2code_precise` `nl2code` `tcp_packet_server` - message token/code-output cleanup
+- line 3391: `pychrono_manual_gold_v2_000505_03_nl2api_weak` `nl2api` `gym_cartpole_environment` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3392: `pychrono_manual_gold_v2_000505_04_nl2api_precise` `nl2api` `gym_cartpole_environment` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3393: `pychrono_manual_gold_v2_000505_05_nl2code_weak` `nl2code` `gym_cartpole_environment` - message token/code-output cleanup
+- line 3394: `pychrono_manual_gold_v2_000505_06_nl2code_precise` `nl2code` `gym_cartpole_environment` - message token/code-output cleanup
+- line 3398: `pychrono_manual_gold_v2_000506_03_nl2api_weak` `nl2api` `gym_cartpole_slow_environment` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3399: `pychrono_manual_gold_v2_000506_04_nl2api_precise` `nl2api` `gym_cartpole_slow_environment` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3400: `pychrono_manual_gold_v2_000506_05_nl2code_weak` `nl2code` `gym_cartpole_slow_environment` - message token/code-output cleanup
+- line 3401: `pychrono_manual_gold_v2_000506_06_nl2code_precise` `nl2code` `gym_cartpole_slow_environment` - message token/code-output cleanup
+- line 3405: `pychrono_manual_gold_v2_000507_03_nl2api_weak` `nl2api` `gym_double_pendulum_environment` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3406: `pychrono_manual_gold_v2_000507_04_nl2api_precise` `nl2api` `gym_double_pendulum_environment` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3407: `pychrono_manual_gold_v2_000507_05_nl2code_weak` `nl2code` `gym_double_pendulum_environment` - message token/code-output cleanup
+- line 3408: `pychrono_manual_gold_v2_000507_06_nl2code_precise` `nl2code` `gym_double_pendulum_environment` - message token/code-output cleanup
+- line 3412: `pychrono_manual_gold_v2_000508_03_nl2api_weak` `nl2api` `hdf5_roundtrip` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3413: `pychrono_manual_gold_v2_000508_04_nl2api_precise` `nl2api` `hdf5_roundtrip` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3414: `pychrono_manual_gold_v2_000508_05_nl2code_weak` `nl2code` `hdf5_roundtrip` - message token/code-output cleanup
+- line 3415: `pychrono_manual_gold_v2_000508_06_nl2code_precise` `nl2code` `hdf5_roundtrip` - message token/code-output cleanup
+- line 3419: `pychrono_manual_gold_v2_000509_03_nl2api_weak` `nl2api` `neural_cable_robot` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3420: `pychrono_manual_gold_v2_000509_04_nl2api_precise` `nl2api` `neural_cable_robot` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3421: `pychrono_manual_gold_v2_000509_05_nl2code_weak` `nl2code` `neural_cable_robot` - message token/code-output cleanup
+- line 3422: `pychrono_manual_gold_v2_000509_06_nl2code_precise` `nl2code` `neural_cable_robot` - message token/code-output cleanup
+- line 3426: `pychrono_manual_gold_v2_000510_03_nl2api_weak` `nl2api` `config_special_forced_mass` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3427: `pychrono_manual_gold_v2_000510_04_nl2api_precise` `nl2api` `config_special_forced_mass` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3428: `pychrono_manual_gold_v2_000510_05_nl2code_weak` `nl2code` `config_special_forced_mass` - message token/code-output cleanup
+- line 3429: `pychrono_manual_gold_v2_000510_06_nl2code_precise` `nl2code` `config_special_forced_mass` - message token/code-output cleanup
+- line 3433: `pychrono_manual_gold_v2_000511_03_nl2api_weak` `nl2api` `ros_custom_handler_box` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3434: `pychrono_manual_gold_v2_000511_04_nl2api_precise` `nl2api` `ros_custom_handler_box` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3435: `pychrono_manual_gold_v2_000511_05_nl2code_weak` `nl2code` `ros_custom_handler_box` - message token/code-output cleanup
+- line 3436: `pychrono_manual_gold_v2_000511_06_nl2code_precise` `nl2code` `ros_custom_handler_box` - message token/code-output cleanup
+- line 3440: `pychrono_manual_gold_v2_000512_03_nl2api_weak` `nl2api` `ros_sensor_rig` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3441: `pychrono_manual_gold_v2_000512_04_nl2api_precise` `nl2api` `ros_sensor_rig` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3442: `pychrono_manual_gold_v2_000512_05_nl2code_weak` `nl2code` `ros_sensor_rig` - message token/code-output cleanup
+- line 3443: `pychrono_manual_gold_v2_000512_06_nl2code_precise` `nl2code` `ros_sensor_rig` - message token/code-output cleanup
+- line 3445: `pychrono_manual_gold_v2_000513_01_api2nl_weak` `api2nl` `ros_hmmwv_vehicle` - metadata constants/diagnostics synced
+- line 3446: `pychrono_manual_gold_v2_000513_02_api2nl_precise` `api2nl` `ros_hmmwv_vehicle` - metadata constants/diagnostics synced
+- line 3447: `pychrono_manual_gold_v2_000513_03_nl2api_weak` `nl2api` `ros_hmmwv_vehicle` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3448: `pychrono_manual_gold_v2_000513_04_nl2api_precise` `nl2api` `ros_hmmwv_vehicle` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3449: `pychrono_manual_gold_v2_000513_05_nl2code_weak` `nl2code` `ros_hmmwv_vehicle` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3450: `pychrono_manual_gold_v2_000513_06_nl2code_precise` `nl2code` `ros_hmmwv_vehicle` - message token/code-output cleanup; metadata constants/diagnostics synced
+- line 3451: `pychrono_manual_gold_v2_000513_07_repair_mixed` `repair` `ros_hmmwv_vehicle` - metadata constants/diagnostics synced
+- line 3500: `pychrono_simbench_reasoning_v1_3_000029_modify_rotational_spring_damper` `simbench_code_modify` `rotational_spring_damper` - metadata constants/diagnostics synced

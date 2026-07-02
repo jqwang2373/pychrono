@@ -1,0 +1,206 @@
+{
+  "batch": "batch250_cartesian_bushing_spring_damper",
+  "broad": {
+    "bushing_mentions": 195,
+    "changed_records": 7,
+    "diagnostic_mentions": 154,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "force_mentions": 126,
+    "local_source_mentions": 25,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000250_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000250_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch250.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 188,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 98,
+    "visual_mentions": 202,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/cartesian_bushing_spring_damper_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch249.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch249.jsonl",
+  "mix": {
+    "bushing_mentions": 195,
+    "changed_records": 7,
+    "diagnostic_mentions": 154,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "force_mentions": 126,
+    "local_source_mentions": 28,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000250_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000250_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch250.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 188,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 98,
+    "visual_mentions": 202,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_cartesian_spring_damper.py",
+          "Cartesian bushing spring-damper and zero-force TSDA visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "displacement, velocity, bushing-force, visual-spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000250_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_cartesian_spring_damper.py",
+          "Cartesian bushing spring-damper and zero-force TSDA visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "displacement, velocity, bushing-force, visual-spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000250_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_cartesian_spring_damper.py",
+          "Cartesian bushing spring-damper and zero-force TSDA visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "displacement, velocity, bushing-force, visual-spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000250_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "734362186d12a01730f07fff1b56d64e3c2f6fd1d2ddd761c39ce3c8c0af585f"
+      ],
+      "python_hashes_before": [
+        "1c0383d96e312a1bd0f82c2c45ca24a633d937f52c0fe7b8d023ebec7ef5d5db"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_cartesian_spring_damper.py",
+          "Cartesian bushing spring-damper and zero-force TSDA visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "displacement, velocity, bushing-force, visual-spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000250_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "13211a3454c09f665d19c2274ca41d3519e88f81057c1b19e291bad80db64632"
+      ],
+      "python_hashes_before": [
+        "1c0383d96e312a1bd0f82c2c45ca24a633d937f52c0fe7b8d023ebec7ef5d5db"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_cartesian_spring_damper.py",
+          "Cartesian bushing spring-damper and zero-force TSDA visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "displacement, velocity, bushing-force, visual-spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000250_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "373e6c00e8cb1cb7980f8634d76160cfc4e50c710e8484ff7f98e3b8a858825b"
+      ],
+      "python_hashes_before": [
+        "c5f2d41372c95da70c10b5cb9babf3d738880562ea0598769c1a53626c49ebc6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_cartesian_spring_damper.py",
+          "Cartesian bushing spring-damper and zero-force TSDA visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "displacement, velocity, bushing-force, visual-spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000250_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6f6618429cf0938502782e0b5356ddae95ea967a7d8ee24fd12533153237150e"
+      ],
+      "python_hashes_before": [
+        "c975da9e7aeb390a781a6116b97a38f371b99de187a2355497b93fbc999fb77a"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_cartesian_spring_damper.py",
+          "Cartesian bushing spring-damper and zero-force TSDA visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "displacement, velocity, bushing-force, visual-spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000250_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/cartesian_bushing_spring_damper_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

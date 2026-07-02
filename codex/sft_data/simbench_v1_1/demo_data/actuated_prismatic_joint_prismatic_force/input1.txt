@@ -1,0 +1,1 @@
+Can you make a PyChrono demo that compares pushing a prismatic slider with a joint force versus pushing a second slider with an equivalent body force?

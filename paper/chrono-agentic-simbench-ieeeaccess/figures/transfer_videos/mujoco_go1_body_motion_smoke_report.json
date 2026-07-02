@@ -1,0 +1,28 @@
+{
+  "output_name": "mujoco_go1_body_motion_smoke",
+  "frames": 24,
+  "fps": 8,
+  "step": 0.002,
+  "duration_scale": 1.0,
+  "camera_orbit_degrees": 8.0,
+  "tile_size": [
+    1812,
+    884
+  ],
+  "tiles": [
+    {
+      "key": "menagerie_go1",
+      "label": "Menagerie Go1",
+      "tag": "MJCF",
+      "status": "recorded",
+      "frames": 24,
+      "duration": 1.8,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/mujoco_menagerie_import_demo.py",
+      "model": "go1",
+      "visual_only": true,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_go1_body_motion_smoke_tiles/menagerie_go1"
+    }
+  ],
+  "video": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_go1_body_motion_smoke.avi",
+  "poster": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_go1_body_motion_smoke_poster.png"
+}

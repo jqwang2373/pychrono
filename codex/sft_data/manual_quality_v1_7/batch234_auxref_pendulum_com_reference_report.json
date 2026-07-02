@@ -1,0 +1,204 @@
+{
+  "batch": "batch234_auxref_pendulum_com_reference",
+  "broad": {
+    "auxref_mentions": 148,
+    "changed_records": 7,
+    "chbody_mentions": 215,
+    "diagnostic_mentions": 172,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000234_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000234_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch234.jsonl",
+    "records": 3451,
+    "revolute_mentions": 90,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 99,
+    "visual_mentions": 97,
+    "wrong_external_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/auxref_pendulum_pair_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch233.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch233.jsonl",
+  "mix": {
+    "auxref_mentions": 148,
+    "changed_records": 7,
+    "chbody_mentions": 215,
+    "diagnostic_mentions": 172,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000234_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000234_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch234.jsonl",
+    "records": 3580,
+    "revolute_mentions": 90,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 99,
+    "visual_mentions": 97,
+    "wrong_external_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/aux_ref.py",
+          "ChBodyAuxRef COM-to-reference offset and revolute pins preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "COM/reference, angle-gap, length-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000234_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/aux_ref.py",
+          "ChBodyAuxRef COM-to-reference offset and revolute pins preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "COM/reference, angle-gap, length-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000234_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/aux_ref.py",
+          "ChBodyAuxRef COM-to-reference offset and revolute pins preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "COM/reference, angle-gap, length-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000234_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d6e56215cf0b6109beb5e9b10674bf04f33a5491a8c2f5ff6f7c36dde641acbe"
+      ],
+      "python_hashes_before": [
+        "2ef77bd40c7ff501238aefdf13e44abf2fc424eee72c2acf1600028f67214a53"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/aux_ref.py",
+          "ChBodyAuxRef COM-to-reference offset and revolute pins preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "COM/reference, angle-gap, length-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000234_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3764aa2f49785188e364d5e64aa2890d62caa2360590e59afeea308b9424675f"
+      ],
+      "python_hashes_before": [
+        "2ef77bd40c7ff501238aefdf13e44abf2fc424eee72c2acf1600028f67214a53"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/aux_ref.py",
+          "ChBodyAuxRef COM-to-reference offset and revolute pins preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "COM/reference, angle-gap, length-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000234_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "94f73c18e97f6117717595575d8a514cfdd51e286eef2d53217a99f12ddbadca"
+      ],
+      "python_hashes_before": [
+        "3942b98722968d4cf8f1c28f3b9d13fa24ee6cc60b4d60685c5d0c7ca025b416"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/aux_ref.py",
+          "ChBodyAuxRef COM-to-reference offset and revolute pins preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "COM/reference, angle-gap, length-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000234_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "63c87d693b815ad96ab8d5a6e1c4b97afd00a19d2f667ebb6eb7f5aa6b580bcd"
+      ],
+      "python_hashes_before": [
+        "0ff0aa991f2e379b9bd824a4dd364d478132b783a5016ad4f1b0e7ea3fbb401f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to mbs/misc/aux_ref.py",
+          "ChBodyAuxRef COM-to-reference offset and revolute pins preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "COM/reference, angle-gap, length-error, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000234_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/auxref_pendulum_pair_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

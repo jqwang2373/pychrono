@@ -1,0 +1,13 @@
+newmtl modular_wooden_pier_poles
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/modular_wooden_pier_poles_diff_1k.jpg
+
+newmtl modular_wooden_pier_planks
+Kd 0.800000 0.800000 0.800000
+Ka 0.050000 0.050000 0.050000
+Ks 0.150000 0.150000 0.150000
+Ns 32.0
+map_Kd textures/modular_wooden_pier_planks_diff_1k.jpg

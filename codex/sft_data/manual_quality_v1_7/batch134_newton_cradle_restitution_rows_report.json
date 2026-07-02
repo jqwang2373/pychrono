@@ -1,0 +1,295 @@
+{
+  "batch": "batch134_newton_cradle_restitution_rows",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 115,
+    "diagnostic_mentions": 135,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000134_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000134_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch134.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "velocity_mentions": 78,
+    "visibility_mentions": 78,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch133.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch133.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 115,
+    "diagnostic_mentions": 135,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000134_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000134_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch134.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "velocity_mentions": 78,
+    "visibility_mentions": 78,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "9712a9033ea16a26526ad490435d2e1ae8d220da",
+      "assistant_hash_before": "d001ed43ab4197762654a4c0dd56229c935cd1b8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Newton-cradle restitution comparison",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasySphere, ChBodyEasyBox, Bullet collision, PSOR, and ChVisualSystemIrrlicht correctly",
+          "uses per-row restitution materials rather than one global material",
+          "keeps all spheres and support rails visible",
+          "checks contacts, max contacts, leading and incoming velocities, ranges, counts, restitution values, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, wrong projectile-offset wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000134_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "9397fbe26b9a5e940b653977226c3e644183b59f",
+      "assistant_hash_before": "74f87eb587961739272dd92c6d8c99c810fd1646",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Newton-cradle restitution comparison",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasySphere, ChBodyEasyBox, Bullet collision, PSOR, and ChVisualSystemIrrlicht correctly",
+          "uses per-row restitution materials rather than one global material",
+          "keeps all spheres and support rails visible",
+          "checks contacts, max contacts, leading and incoming velocities, ranges, counts, restitution values, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, wrong projectile-offset wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000134_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "657bd805247299dc2f6e476e8bada9748a9f5230",
+      "assistant_hash_before": "eb37cc6ad681a946ef7aee917ecd897f3a6b42ac",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Newton-cradle restitution comparison",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasySphere, ChBodyEasyBox, Bullet collision, PSOR, and ChVisualSystemIrrlicht correctly",
+          "uses per-row restitution materials rather than one global material",
+          "keeps all spheres and support rails visible",
+          "checks contacts, max contacts, leading and incoming velocities, ranges, counts, restitution values, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, wrong projectile-offset wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000134_03_nl2api_weak",
+      "python_hashes_after": [
+        "7d87ef9c0a5e08e48b414adbbb3675d7f3512e4d"
+      ],
+      "python_hashes_before": [
+        "ac37365b8208a4656dad76063614355ac7731c2a"
+      ]
+    },
+    {
+      "assistant_hash_after": "609f661f60e1ad2ce8c69259718a2507373acebd",
+      "assistant_hash_before": "6a8ecad57cc7e7e9ebb5334e704459a4bddfc64b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Newton-cradle restitution comparison",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasySphere, ChBodyEasyBox, Bullet collision, PSOR, and ChVisualSystemIrrlicht correctly",
+          "uses per-row restitution materials rather than one global material",
+          "keeps all spheres and support rails visible",
+          "checks contacts, max contacts, leading and incoming velocities, ranges, counts, restitution values, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, wrong projectile-offset wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000134_04_nl2api_precise",
+      "python_hashes_after": [
+        "7d87ef9c0a5e08e48b414adbbb3675d7f3512e4d"
+      ],
+      "python_hashes_before": [
+        "ac37365b8208a4656dad76063614355ac7731c2a"
+      ]
+    },
+    {
+      "assistant_hash_after": "98003751ca1e53ffa5eb60b9c8c0eb957ebfe29a",
+      "assistant_hash_before": "d2dbef505209130f10a6d4b860786ad76d203f2c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Newton-cradle restitution comparison",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasySphere, ChBodyEasyBox, Bullet collision, PSOR, and ChVisualSystemIrrlicht correctly",
+          "uses per-row restitution materials rather than one global material",
+          "keeps all spheres and support rails visible",
+          "checks contacts, max contacts, leading and incoming velocities, ranges, counts, restitution values, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, wrong projectile-offset wording, and placeholder NL2API sketches",
+          "the runnable code exposes contact and restitution-response diagnostics for every row"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000134_05_nl2code_weak",
+      "python_hashes_after": [
+        "de17cc71a1d31f698c593f3e7a0103af81058ded"
+      ],
+      "python_hashes_before": [
+        "b60151f6cf7a888016524fe84eb07ec339a6d3a8"
+      ]
+    },
+    {
+      "assistant_hash_after": "41a52cf342842a47e19556a02356d167a72764c3",
+      "assistant_hash_before": "484bfae5fc8f2b73d7ad813397b6340113cdbb41",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Newton-cradle restitution comparison",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasySphere, ChBodyEasyBox, Bullet collision, PSOR, and ChVisualSystemIrrlicht correctly",
+          "uses per-row restitution materials rather than one global material",
+          "keeps all spheres and support rails visible",
+          "checks contacts, max contacts, leading and incoming velocities, ranges, counts, restitution values, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, wrong projectile-offset wording, and placeholder NL2API sketches",
+          "the runnable code exposes contact and restitution-response diagnostics for every row"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000134_06_nl2code_precise",
+      "python_hashes_after": [
+        "bfb65ecd42cb4dd0674e4dfaf9f50d4154d4e36d"
+      ],
+      "python_hashes_before": [
+        "ddeb73c75faccc746f6e6bf8ebc25d6992b70cf5"
+      ]
+    },
+    {
+      "assistant_hash_after": "25b3691749e3b2ca144b46eab69f4f25144f825a",
+      "assistant_hash_before": "07bd71cd3007aa52d870b03421b2b7c13d59cd97",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono Newton-cradle restitution comparison",
+          "uses ChSystemNSC, ChContactMaterialNSC, ChBodyEasySphere, ChBodyEasyBox, Bullet collision, PSOR, and ChVisualSystemIrrlicht correctly",
+          "uses per-row restitution materials rather than one global material",
+          "keeps all spheres and support rails visible",
+          "checks contacts, max contacts, leading and incoming velocities, ranges, counts, restitution values, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, wrong projectile-offset wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000134_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

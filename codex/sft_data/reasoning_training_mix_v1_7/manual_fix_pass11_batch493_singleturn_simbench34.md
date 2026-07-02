@@ -1,0 +1,293 @@
+# Manual fix pass 11 - prompt/schema and reasoning cleanup
+
+- Target: `pychrono_reasoning_training_mix_v1_7_batch493_singleturn_simbench34.jsonl`
+- Backup: `created pychrono_reasoning_training_mix_v1_7_batch493_singleturn_simbench34.before_pass11.jsonl`
+- Scope: user prompt cleanup, metadata prompt_strength additions, and targeted assistant reasoning fixes.
+
+## Summary
+
+- Changed records: 278
+- Removed generator-template prompt sentences: 101
+- Added SimBench prompt_strength values: 170
+- Fixed mechanism reasoning mismatches: 8
+
+## Line-Level Ledger
+
+- line 19: `pychrono_manual_gold_v2_000003_05_nl2code_weak` (`ports/stiff_spring_pendulum.py`) -> removed 1 template request sentence(s)
+- line 24: `pychrono_manual_gold_v2_000004_03_nl2api_weak` (`ports/newton_cradle_restitution_comparison.py`) -> removed 1 template request sentence(s)
+- line 25: `pychrono_manual_gold_v2_000004_04_nl2api_precise` (`ports/newton_cradle_restitution_comparison.py`) -> removed 1 template request sentence(s)
+- line 26: `pychrono_manual_gold_v2_000004_05_nl2code_weak` (`ports/newton_cradle_restitution_comparison.py`) -> removed 1 template request sentence(s)
+- line 28: `pychrono_manual_gold_v2_000004_07_repair_mixed` (`ports/newton_cradle_restitution_comparison.py`) -> removed 1 template request sentence(s)
+- line 73: `pychrono_manual_gold_v2_000011_03_nl2api_weak` (`ports/coordinate_spring_damper_analytic_oscillator.py`) -> removed 1 template request sentence(s)
+- line 74: `pychrono_manual_gold_v2_000011_04_nl2api_precise` (`ports/coordinate_spring_damper_analytic_oscillator.py`) -> removed 1 template request sentence(s)
+- line 75: `pychrono_manual_gold_v2_000011_05_nl2code_weak` (`ports/coordinate_spring_damper_analytic_oscillator.py`) -> removed 1 template request sentence(s)
+- line 76: `pychrono_manual_gold_v2_000011_06_nl2code_precise` (`ports/coordinate_spring_damper_analytic_oscillator.py`) -> removed 1 template request sentence(s)
+- line 77: `pychrono_manual_gold_v2_000011_07_repair_mixed` (`ports/coordinate_spring_damper_analytic_oscillator.py`) -> removed 1 template request sentence(s)
+- line 89: `pychrono_manual_gold_v2_000013_05_nl2code_weak` (`codex/sft_data/gold_rewrite/scripts/000021_nl2code_constrained_spring_x_load.py`) -> removed 1 template request sentence(s)
+- line 94: `pychrono_manual_gold_v2_000014_03_nl2api_weak` (`ports/spring_damper_masspoint_grid.py`) -> removed 1 template request sentence(s)
+- line 95: `pychrono_manual_gold_v2_000014_04_nl2api_precise` (`ports/spring_damper_masspoint_grid.py`) -> removed 1 template request sentence(s)
+- line 96: `pychrono_manual_gold_v2_000014_05_nl2code_weak` (`ports/spring_damper_masspoint_grid.py`) -> removed 1 template request sentence(s)
+- line 97: `pychrono_manual_gold_v2_000014_06_nl2code_precise` (`ports/spring_damper_masspoint_grid.py`) -> removed 1 template request sentence(s)
+- line 98: `pychrono_manual_gold_v2_000014_07_repair_mixed` (`ports/spring_damper_masspoint_grid.py`) -> removed 1 template request sentence(s)
+- line 129: `pychrono_manual_gold_v2_000019_03_nl2api_weak` (`ports/coordinate_spring_friction_limit_gears.py`) -> removed 1 template request sentence(s)
+- line 130: `pychrono_manual_gold_v2_000019_04_nl2api_precise` (`ports/coordinate_spring_friction_limit_gears.py`) -> removed 1 template request sentence(s)
+- line 131: `pychrono_manual_gold_v2_000019_05_nl2code_weak` (`ports/coordinate_spring_friction_limit_gears.py`) -> removed 1 template request sentence(s)
+- line 132: `pychrono_manual_gold_v2_000019_06_nl2code_precise` (`ports/coordinate_spring_friction_limit_gears.py`) -> removed 1 template request sentence(s)
+- line 145: `pychrono_manual_gold_v2_000021_05_nl2code_weak` (`mbs/misc/tsda_builtin_vs_force_functor.py`) -> removed 1 template request sentence(s)
+- line 152: `pychrono_manual_gold_v2_000022_05_nl2code_weak` (`codex/meaningful_demos/seismic_isolation.py`) -> removed 1 template request sentence(s)
+- line 159: `pychrono_manual_gold_v2_000023_05_nl2code_weak` (`codex/meaningful_demos/tuned_mass_damper.py`) -> removed 1 template request sentence(s)
+- line 166: `pychrono_manual_gold_v2_000024_05_nl2code_weak` (`codex/meaningful_demos/momentum_transfer.py`) -> removed 1 template request sentence(s)
+- line 173: `pychrono_manual_gold_v2_000025_05_nl2code_weak` (`mbs/misc/prismatic_force.py`) -> removed 1 template request sentence(s)
+- line 180: `pychrono_manual_gold_v2_000026_05_nl2code_weak` (`mbs/slider_crank/SliderCrank.py`) -> removed 1 template request sentence(s)
+- line 187: `pychrono_manual_gold_v2_000027_05_nl2code_weak` (`mbs/universal_joint/universal_joint_simulation.py`) -> removed 1 template request sentence(s)
+- line 199: `pychrono_manual_gold_v2_000029_03_nl2api_weak` (`mbs/misc/rot_spring.py`) -> removed 1 template request sentence(s)
+- line 200: `pychrono_manual_gold_v2_000029_04_nl2api_precise` (`mbs/misc/rot_spring.py`) -> removed 1 template request sentence(s)
+- line 201: `pychrono_manual_gold_v2_000029_05_nl2code_weak` (`mbs/misc/rot_spring.py`) -> removed 1 template request sentence(s)
+- line 208: `pychrono_manual_gold_v2_000030_05_nl2code_weak` (`mbs/misc/rev_limits.py`) -> removed 1 template request sentence(s)
+- line 215: `pychrono_manual_gold_v2_000031_05_nl2code_weak` (`mbs/single_pendulum/SinglePendulum.py`) -> removed 1 template request sentence(s)
+- line 222: `pychrono_manual_gold_v2_000032_05_nl2code_weak` (`mbs/double_pendulum/double-pendulum.py`) -> removed 1 template request sentence(s)
+- line 229: `pychrono_manual_gold_v2_000033_05_nl2code_weak` (`mbs/misc/link_bushing.py`) -> removed 1 template request sentence(s)
+- line 234: `pychrono_manual_gold_v2_000034_03_nl2api_weak` (`mbs/misc/friction.py`) -> removed 1 template request sentence(s)
+- line 236: `pychrono_manual_gold_v2_000034_05_nl2code_weak` (`mbs/misc/friction.py`) -> removed 1 template request sentence(s)
+- line 243: `pychrono_manual_gold_v2_000035_05_nl2code_weak` (`mbs/misc/gears.py`) -> removed 1 template request sentence(s)
+- line 341: `pychrono_manual_gold_v2_000049_05_nl2code_weak` (`fea/misc/cables.py`) -> removed 1 template request sentence(s)
+- line 348: `pychrono_manual_gold_v2_000050_05_nl2code_weak` (`fea/misc/beams.py`) -> removed 1 template request sentence(s)
+- line 369: `pychrono_manual_gold_v2_000053_05_nl2code_weak` (`fea/misc/beamsANCF.py`) -> removed 1 template request sentence(s)
+- line 397: `pychrono_manual_gold_v2_000057_05_nl2code_weak` (`robotics/turtlebot/turtlebot_rigid.py`) -> removed 1 template request sentence(s)
+- line 404: `pychrono_manual_gold_v2_000058_05_nl2code_weak` (`robotics/viper/viper_rigid.py`) -> removed 1 template request sentence(s)
+- line 418: `pychrono_manual_gold_v2_000060_05_nl2code_weak` (`vehicle/misc/steering_controller.py`) -> removed 1 template request sentence(s)
+- line 425: `pychrono_manual_gold_v2_000061_05_nl2code_weak` (`vehicle/misc/tire.py`) -> removed 1 template request sentence(s)
+- line 565: `pychrono_manual_gold_v2_000081_05_nl2code_weak` (`mbs/misc/planar.py`) -> removed 1 template request sentence(s)
+- line 782: `pychrono_manual_gold_v2_000112_05_nl2code_weak` (`ports/mini_revolute_z.py`) -> removed 1 template request sentence(s)
+- line 796: `pychrono_manual_gold_v2_000114_05_nl2code_weak` (`ports/mini_rigid_body_spring_damper.py`) -> removed 1 template request sentence(s)
+- line 803: `pychrono_manual_gold_v2_000115_05_nl2code_weak` (`ports/mini_mass_1d.py`) -> removed 1 template request sentence(s)
+- line 990: `pychrono_manual_gold_v2_000142_03_nl2api_weak` (`ports/rolling_disc_tangential_forces.py`) -> removed 1 template request sentence(s)
+- line 991: `pychrono_manual_gold_v2_000142_04_nl2api_precise` (`ports/rolling_disc_tangential_forces.py`) -> removed 1 template request sentence(s)
+- line 992: `pychrono_manual_gold_v2_000142_05_nl2code_weak` (`ports/rolling_disc_tangential_forces.py`) -> removed 1 template request sentence(s)
+- line 993: `pychrono_manual_gold_v2_000142_06_nl2code_precise` (`ports/rolling_disc_tangential_forces.py`) -> removed 1 template request sentence(s)
+- line 994: `pychrono_manual_gold_v2_000142_07_repair_mixed` (`ports/rolling_disc_tangential_forces.py`) -> removed 1 template request sentence(s)
+- line 995: `pychrono_manual_gold_v2_000143_01_api2nl_weak` (`ports/revolute_prismatic_joint_test.py`) -> fixed bushing-chain reasoning leftovers
+- line 996: `pychrono_manual_gold_v2_000143_02_api2nl_precise` (`ports/revolute_prismatic_joint_test.py`) -> fixed bushing-chain reasoning leftovers
+- line 997: `pychrono_manual_gold_v2_000143_03_nl2api_weak` (`ports/revolute_prismatic_joint_test.py`) -> fixed bushing-chain reasoning leftovers
+- line 998: `pychrono_manual_gold_v2_000143_04_nl2api_precise` (`ports/revolute_prismatic_joint_test.py`) -> fixed bushing-chain reasoning leftovers
+- line 999: `pychrono_manual_gold_v2_000143_05_nl2code_weak` (`ports/revolute_prismatic_joint_test.py`) -> fixed bushing-chain reasoning leftovers
+- line 1000: `pychrono_manual_gold_v2_000143_06_nl2code_precise` (`ports/revolute_prismatic_joint_test.py`) -> fixed bushing-chain reasoning leftovers
+- line 1001: `pychrono_manual_gold_v2_000143_07_repair_mixed` (`ports/revolute_prismatic_joint_test.py`) -> fixed bushing-chain reasoning leftovers
+- line 1181: `pychrono_manual_gold_v2_000169_05_nl2code_weak` (`ports/distance_constraint_pendulum.py`) -> removed 1 template request sentence(s)
+- line 1270: `pychrono_manual_gold_v2_000182_03_nl2api_weak` (`ports/newtons_cradle_restitution.py`) -> removed 1 template request sentence(s)
+- line 1271: `pychrono_manual_gold_v2_000182_04_nl2api_precise` (`ports/newtons_cradle_restitution.py`) -> removed 1 template request sentence(s)
+- line 1272: `pychrono_manual_gold_v2_000182_05_nl2code_weak` (`ports/newtons_cradle_restitution.py`) -> removed 1 template request sentence(s)
+- line 1274: `pychrono_manual_gold_v2_000182_07_repair_mixed` (`ports/newtons_cradle_restitution.py`) -> removed 1 template request sentence(s)
+- line 1277: `pychrono_manual_gold_v2_000183_03_nl2api_weak` (`ports/rolling_disc_tangential_forces.py`) -> removed 1 template request sentence(s)
+- line 1278: `pychrono_manual_gold_v2_000183_04_nl2api_precise` (`ports/rolling_disc_tangential_forces.py`) -> removed 1 template request sentence(s)
+- line 1279: `pychrono_manual_gold_v2_000183_05_nl2code_weak` (`ports/rolling_disc_tangential_forces.py`) -> removed 1 template request sentence(s)
+- line 1280: `pychrono_manual_gold_v2_000183_06_nl2code_precise` (`ports/rolling_disc_tangential_forces.py`) -> removed 1 template request sentence(s)
+- line 1281: `pychrono_manual_gold_v2_000183_07_repair_mixed` (`ports/rolling_disc_tangential_forces.py`) -> removed 1 template request sentence(s)
+- line 1410: `pychrono_manual_gold_v2_000202_03_nl2api_weak` (`ports/coordinate_spring_damper.py`) -> removed 1 template request sentence(s)
+- line 1411: `pychrono_manual_gold_v2_000202_04_nl2api_precise` (`ports/coordinate_spring_damper.py`) -> removed 1 template request sentence(s)
+- line 1412: `pychrono_manual_gold_v2_000202_05_nl2code_weak` (`ports/coordinate_spring_damper.py`) -> removed 1 template request sentence(s)
+- line 1413: `pychrono_manual_gold_v2_000202_06_nl2code_precise` (`ports/coordinate_spring_damper.py`) -> removed 1 template request sentence(s)
+- line 1414: `pychrono_manual_gold_v2_000202_07_repair_mixed` (`ports/coordinate_spring_damper.py`) -> removed 1 template request sentence(s)
+- line 1452: `pychrono_manual_gold_v2_000208_03_nl2api_weak` (`ports/coordinate_spring_damper_ext.py`) -> removed 1 template request sentence(s)
+- line 1453: `pychrono_manual_gold_v2_000208_04_nl2api_precise` (`ports/coordinate_spring_damper_ext.py`) -> removed 1 template request sentence(s)
+- line 1454: `pychrono_manual_gold_v2_000208_05_nl2code_weak` (`ports/coordinate_spring_damper_ext.py`) -> removed 1 template request sentence(s)
+- line 1455: `pychrono_manual_gold_v2_000208_06_nl2code_precise` (`ports/coordinate_spring_damper_ext.py`) -> removed 1 template request sentence(s)
+- line 1585: `pychrono_manual_gold_v2_000227_03_nl2api_weak` (`mbs/misc/rot_spring.py`) -> removed 1 template request sentence(s)
+- line 1586: `pychrono_manual_gold_v2_000227_04_nl2api_precise` (`mbs/misc/rot_spring.py`) -> removed 1 template request sentence(s)
+- line 1587: `pychrono_manual_gold_v2_000227_05_nl2code_weak` (`mbs/misc/rot_spring.py`) -> removed 1 template request sentence(s)
+- line 1606: `pychrono_manual_gold_v2_000230_03_nl2api_weak` (`mbs/misc/friction.py`) -> removed 1 template request sentence(s)
+- line 1608: `pychrono_manual_gold_v2_000230_05_nl2code_weak` (`mbs/misc/friction.py`) -> removed 1 template request sentence(s)
+- line 1690: `pychrono_manual_gold_v2_000242_03_nl2api_weak` (`ports/n_mass_oscillator_eigenmodes.py`) -> removed 1 template request sentence(s)
+- line 1691: `pychrono_manual_gold_v2_000242_04_nl2api_precise` (`ports/n_mass_oscillator_eigenmodes.py`) -> removed 1 template request sentence(s)
+- line 1692: `pychrono_manual_gold_v2_000242_05_nl2code_weak` (`ports/n_mass_oscillator_eigenmodes.py`) -> removed 1 template request sentence(s)
+- line 1694: `pychrono_manual_gold_v2_000242_07_repair_mixed` (`ports/n_mass_oscillator_eigenmodes.py`) -> removed 1 template request sentence(s)
+- line 1949: `pychrono_manual_gold_v2_000279_03_nl2api_weak` (`ports/n_mass_oscillator_eigenmodes.py`) -> removed 1 template request sentence(s)
+- line 1950: `pychrono_manual_gold_v2_000279_04_nl2api_precise` (`ports/n_mass_oscillator_eigenmodes.py`) -> removed 1 template request sentence(s)
+- line 1951: `pychrono_manual_gold_v2_000279_05_nl2code_weak` (`ports/n_mass_oscillator_eigenmodes.py`) -> removed 1 template request sentence(s)
+- line 1953: `pychrono_manual_gold_v2_000279_07_repair_mixed` (`ports/n_mass_oscillator_eigenmodes.py`) -> removed 1 template request sentence(s)
+- line 2133: `pychrono_manual_gold_v2_000305_05_nl2code_weak` (`sensor/models/camera.py`) -> removed 1 template request sentence(s)
+- line 2166: `pychrono_manual_gold_v2_000310_03_nl2api_weak` (`ports/ancf_belt_drive.py`) -> removed 1 template request sentence(s)
+- line 2167: `pychrono_manual_gold_v2_000310_04_nl2api_precise` (`ports/ancf_belt_drive.py`) -> removed 1 template request sentence(s)
+- line 2168: `pychrono_manual_gold_v2_000310_05_nl2code_weak` (`ports/ancf_belt_drive.py`) -> removed 1 template request sentence(s)
+- line 2169: `pychrono_manual_gold_v2_000310_06_nl2code_precise` (`ports/ancf_belt_drive.py`) -> removed 1 template request sentence(s)
+- line 2170: `pychrono_manual_gold_v2_000310_07_repair_mixed` (`ports/ancf_belt_drive.py`) -> removed 1 template request sentence(s)
+- line 2194: `pychrono_manual_gold_v2_000314_03_nl2api_weak` (`ports/spring_damper_masspoint_grid.py`) -> removed 1 template request sentence(s)
+- line 2195: `pychrono_manual_gold_v2_000314_04_nl2api_precise` (`ports/spring_damper_masspoint_grid.py`) -> removed 1 template request sentence(s)
+- line 2196: `pychrono_manual_gold_v2_000314_05_nl2code_weak` (`ports/spring_damper_masspoint_grid.py`) -> removed 1 template request sentence(s)
+- line 2197: `pychrono_manual_gold_v2_000314_06_nl2code_precise` (`ports/spring_damper_masspoint_grid.py`) -> removed 1 template request sentence(s)
+- line 2198: `pychrono_manual_gold_v2_000314_07_repair_mixed` (`ports/spring_damper_masspoint_grid.py`) -> removed 1 template request sentence(s)
+- line 2299: `pychrono_manual_gold_v2_000329_03_nl2api_weak` (`ports/ancf_belt_drive_test.py`) -> removed 1 template request sentence(s)
+- line 2300: `pychrono_manual_gold_v2_000329_04_nl2api_precise` (`ports/ancf_belt_drive_test.py`) -> removed 1 template request sentence(s)
+- line 2301: `pychrono_manual_gold_v2_000329_05_nl2code_weak` (`ports/ancf_belt_drive_test.py`) -> removed 1 template request sentence(s)
+- line 2302: `pychrono_manual_gold_v2_000329_06_nl2code_precise` (`ports/ancf_belt_drive_test.py`) -> removed 1 template request sentence(s)
+- line 2303: `pychrono_manual_gold_v2_000329_07_repair_mixed` (`ports/ancf_belt_drive_test.py`) -> removed 1 template request sentence(s)
+- line 3452: `pychrono_simbench_reasoning_v1_3_000001_multiturn_fea_euler_beam_turn01` (`fea/misc/beams.py`) -> added prompt_strength=weak
+- line 3453: `pychrono_simbench_reasoning_v1_3_000001_multiturn_fea_euler_beam_turn02` (`fea/misc/beams.py`) -> added prompt_strength=mixed
+- line 3454: `pychrono_simbench_reasoning_v1_3_000001_multiturn_fea_euler_beam_turn03` (`fea/misc/beams.py`) -> added prompt_strength=mixed
+- line 3455: `pychrono_simbench_reasoning_v1_3_000002_modify_fea_euler_beam` (`fea/misc/beams.py`) -> added prompt_strength=mixed
+- line 3456: `pychrono_simbench_reasoning_v1_3_000003_repair_fea_euler_beam` (`fea/misc/beams.py`) -> added prompt_strength=mixed
+- line 3457: `pychrono_simbench_reasoning_v1_3_000004_multiturn_fea_ancf_beam_turn01` (`fea/misc/beamsANCF.py`) -> added prompt_strength=weak
+- line 3458: `pychrono_simbench_reasoning_v1_3_000004_multiturn_fea_ancf_beam_turn02` (`fea/misc/beamsANCF.py`) -> added prompt_strength=mixed
+- line 3459: `pychrono_simbench_reasoning_v1_3_000004_multiturn_fea_ancf_beam_turn03` (`fea/misc/beamsANCF.py`) -> added prompt_strength=mixed
+- line 3460: `pychrono_simbench_reasoning_v1_3_000005_modify_fea_ancf_beam` (`fea/misc/beamsANCF.py`) -> added prompt_strength=mixed
+- line 3461: `pychrono_simbench_reasoning_v1_3_000006_repair_fea_ancf_beam` (`fea/misc/beamsANCF.py`) -> added prompt_strength=mixed
+- line 3462: `pychrono_simbench_reasoning_v1_3_000007_multiturn_fea_ancf_cable_turn01` (`fea/misc/cables.py`) -> added prompt_strength=weak
+- line 3463: `pychrono_simbench_reasoning_v1_3_000007_multiturn_fea_ancf_cable_turn02` (`fea/misc/cables.py`) -> added prompt_strength=mixed
+- line 3464: `pychrono_simbench_reasoning_v1_3_000007_multiturn_fea_ancf_cable_turn03` (`fea/misc/cables.py`) -> added prompt_strength=mixed
+- line 3465: `pychrono_simbench_reasoning_v1_3_000008_modify_fea_ancf_cable` (`fea/misc/cables.py`) -> added prompt_strength=mixed
+- line 3466: `pychrono_simbench_reasoning_v1_3_000009_repair_fea_ancf_cable` (`fea/misc/cables.py`) -> added prompt_strength=mixed
+- line 3467: `pychrono_simbench_reasoning_v1_3_000010_multiturn_multi_link_pendulum_turn01` (`mbs/double_pendulum/double-pendulum.py`) -> added prompt_strength=weak
+- line 3468: `pychrono_simbench_reasoning_v1_3_000010_multiturn_multi_link_pendulum_turn02` (`mbs/double_pendulum/double-pendulum.py`) -> added prompt_strength=mixed
+- line 3469: `pychrono_simbench_reasoning_v1_3_000010_multiturn_multi_link_pendulum_turn03` (`mbs/double_pendulum/double-pendulum.py`) -> added prompt_strength=mixed
+- line 3470: `pychrono_simbench_reasoning_v1_3_000011_modify_multi_link_pendulum` (`mbs/double_pendulum/double-pendulum.py`) -> added prompt_strength=mixed
+- line 3471: `pychrono_simbench_reasoning_v1_3_000012_repair_multi_link_pendulum` (`mbs/double_pendulum/double-pendulum.py`) -> added prompt_strength=mixed
+- line 3472: `pychrono_simbench_reasoning_v1_3_000013_multiturn_gear_constraints_turn01` (`mbs/misc/gears.py`) -> added prompt_strength=weak
+- line 3473: `pychrono_simbench_reasoning_v1_3_000013_multiturn_gear_constraints_turn02` (`mbs/misc/gears.py`) -> added prompt_strength=mixed
+- line 3474: `pychrono_simbench_reasoning_v1_3_000013_multiturn_gear_constraints_turn03` (`mbs/misc/gears.py`) -> added prompt_strength=mixed
+- line 3475: `pychrono_simbench_reasoning_v1_3_000014_modify_gear_constraints` (`mbs/misc/gears.py`) -> added prompt_strength=mixed
+- line 3476: `pychrono_simbench_reasoning_v1_3_000015_repair_gear_constraints` (`mbs/misc/gears.py`) -> added prompt_strength=mixed
+- line 3477: `pychrono_simbench_reasoning_v1_3_000016_multiturn_bushing_flexible_joint_turn01` (`mbs/misc/link_bushing.py`) -> added prompt_strength=weak
+- line 3478: `pychrono_simbench_reasoning_v1_3_000016_multiturn_bushing_flexible_joint_turn02` (`mbs/misc/link_bushing.py`) -> added prompt_strength=mixed
+- line 3479: `pychrono_simbench_reasoning_v1_3_000016_multiturn_bushing_flexible_joint_turn03` (`mbs/misc/link_bushing.py`) -> added prompt_strength=mixed
+- line 3480: `pychrono_simbench_reasoning_v1_3_000017_modify_bushing_flexible_joint` (`mbs/misc/link_bushing.py`) -> added prompt_strength=mixed
+- line 3481: `pychrono_simbench_reasoning_v1_3_000018_repair_bushing_flexible_joint` (`mbs/misc/link_bushing.py`) -> added prompt_strength=mixed
+- line 3482: `pychrono_simbench_reasoning_v1_3_000019_multiturn_planar_joint_with_tsda_spring_turn01` (`mbs/misc/planar.py`) -> added prompt_strength=weak
+- line 3483: `pychrono_simbench_reasoning_v1_3_000019_multiturn_planar_joint_with_tsda_spring_turn02` (`mbs/misc/planar.py`) -> added prompt_strength=mixed
+- line 3484: `pychrono_simbench_reasoning_v1_3_000019_multiturn_planar_joint_with_tsda_spring_turn03` (`mbs/misc/planar.py`) -> added prompt_strength=mixed
+- line 3485: `pychrono_simbench_reasoning_v1_3_000020_modify_planar_joint_with_tsda_spring` (`mbs/misc/planar.py`) -> added prompt_strength=mixed
+- line 3486: `pychrono_simbench_reasoning_v1_3_000021_repair_planar_joint_with_tsda_spring` (`mbs/misc/planar.py`) -> added prompt_strength=mixed
+- line 3487: `pychrono_simbench_reasoning_v1_3_000022_multiturn_actuated_prismatic_joint_turn01` (`mbs/misc/prismatic_force.py`) -> added prompt_strength=weak
+- line 3488: `pychrono_simbench_reasoning_v1_3_000022_multiturn_actuated_prismatic_joint_turn02` (`mbs/misc/prismatic_force.py`) -> added prompt_strength=mixed
+- line 3489: `pychrono_simbench_reasoning_v1_3_000022_multiturn_actuated_prismatic_joint_turn03` (`mbs/misc/prismatic_force.py`) -> added prompt_strength=mixed
+- line 3490: `pychrono_simbench_reasoning_v1_3_000023_modify_actuated_prismatic_joint` (`mbs/misc/prismatic_force.py`) -> added prompt_strength=mixed
+- line 3491: `pychrono_simbench_reasoning_v1_3_000024_repair_actuated_prismatic_joint` (`mbs/misc/prismatic_force.py`) -> added prompt_strength=mixed
+- line 3492: `pychrono_simbench_reasoning_v1_3_000025_multiturn_joint_limits_turn01` (`mbs/misc/rev_limits.py`) -> added prompt_strength=weak
+- line 3493: `pychrono_simbench_reasoning_v1_3_000025_multiturn_joint_limits_turn02` (`mbs/misc/rev_limits.py`) -> added prompt_strength=mixed
+- line 3494: `pychrono_simbench_reasoning_v1_3_000025_multiturn_joint_limits_turn03` (`mbs/misc/rev_limits.py`) -> added prompt_strength=mixed
+- line 3495: `pychrono_simbench_reasoning_v1_3_000026_modify_joint_limits` (`mbs/misc/rev_limits.py`) -> added prompt_strength=mixed
+- line 3496: `pychrono_simbench_reasoning_v1_3_000027_repair_joint_limits` (`mbs/misc/rev_limits.py`) -> added prompt_strength=mixed
+- line 3497: `pychrono_simbench_reasoning_v1_3_000028_multiturn_rotational_spring_damper_turn01` (`mbs/misc/rot_spring.py`) -> added prompt_strength=weak
+- line 3498: `pychrono_simbench_reasoning_v1_3_000028_multiturn_rotational_spring_damper_turn02` (`mbs/misc/rot_spring.py`) -> added prompt_strength=mixed
+- line 3499: `pychrono_simbench_reasoning_v1_3_000028_multiturn_rotational_spring_damper_turn03` (`mbs/misc/rot_spring.py`) -> added prompt_strength=mixed
+- line 3500: `pychrono_simbench_reasoning_v1_3_000029_modify_rotational_spring_damper` (`mbs/misc/rot_spring.py`) -> fixed rotational spring reasoning; added prompt_strength=mixed
+- line 3501: `pychrono_simbench_reasoning_v1_3_000030_repair_rotational_spring_damper` (`mbs/misc/rot_spring.py`) -> added prompt_strength=mixed
+- line 3502: `pychrono_simbench_reasoning_v1_3_000031_multiturn_spring_damper_turn01` (`mbs/misc/tsda_builtin_vs_force_functor.py`) -> added prompt_strength=weak
+- line 3503: `pychrono_simbench_reasoning_v1_3_000031_multiturn_spring_damper_turn02` (`mbs/misc/tsda_builtin_vs_force_functor.py`) -> added prompt_strength=mixed
+- line 3504: `pychrono_simbench_reasoning_v1_3_000031_multiturn_spring_damper_turn03` (`mbs/misc/tsda_builtin_vs_force_functor.py`) -> added prompt_strength=mixed
+- line 3505: `pychrono_simbench_reasoning_v1_3_000032_modify_spring_damper` (`mbs/misc/tsda_builtin_vs_force_functor.py`) -> added prompt_strength=mixed
+- line 3506: `pychrono_simbench_reasoning_v1_3_000033_repair_spring_damper` (`mbs/misc/tsda_builtin_vs_force_functor.py`) -> added prompt_strength=mixed
+- line 3507: `pychrono_simbench_reasoning_v1_3_000034_multiturn_pendulum_revolute_turn01` (`mbs/single_pendulum/SinglePendulum.py`) -> added prompt_strength=weak
+- line 3508: `pychrono_simbench_reasoning_v1_3_000034_multiturn_pendulum_revolute_turn02` (`mbs/single_pendulum/SinglePendulum.py`) -> added prompt_strength=mixed
+- line 3509: `pychrono_simbench_reasoning_v1_3_000034_multiturn_pendulum_revolute_turn03` (`mbs/single_pendulum/SinglePendulum.py`) -> added prompt_strength=mixed
+- line 3510: `pychrono_simbench_reasoning_v1_3_000035_modify_pendulum_revolute` (`mbs/single_pendulum/SinglePendulum.py`) -> added prompt_strength=mixed
+- line 3511: `pychrono_simbench_reasoning_v1_3_000036_repair_pendulum_revolute` (`mbs/single_pendulum/SinglePendulum.py`) -> added prompt_strength=mixed
+- line 3512: `pychrono_simbench_reasoning_v1_3_000037_multiturn_kinematic_linkage_turn01` (`mbs/slider_crank/SliderCrank.py`) -> added prompt_strength=weak
+- line 3513: `pychrono_simbench_reasoning_v1_3_000037_multiturn_kinematic_linkage_turn02` (`mbs/slider_crank/SliderCrank.py`) -> added prompt_strength=mixed
+- line 3514: `pychrono_simbench_reasoning_v1_3_000037_multiturn_kinematic_linkage_turn03` (`mbs/slider_crank/SliderCrank.py`) -> added prompt_strength=mixed
+- line 3515: `pychrono_simbench_reasoning_v1_3_000038_modify_kinematic_linkage` (`mbs/slider_crank/SliderCrank.py`) -> added prompt_strength=mixed
+- line 3516: `pychrono_simbench_reasoning_v1_3_000039_repair_kinematic_linkage` (`mbs/slider_crank/SliderCrank.py`) -> added prompt_strength=mixed
+- line 3517: `pychrono_simbench_reasoning_v1_3_000040_multiturn_shaft_coupling_turn01` (`mbs/universal_joint/universal_joint_simulation.py`) -> added prompt_strength=weak
+- line 3518: `pychrono_simbench_reasoning_v1_3_000040_multiturn_shaft_coupling_turn02` (`mbs/universal_joint/universal_joint_simulation.py`) -> added prompt_strength=mixed
+- line 3519: `pychrono_simbench_reasoning_v1_3_000040_multiturn_shaft_coupling_turn03` (`mbs/universal_joint/universal_joint_simulation.py`) -> added prompt_strength=mixed
+- line 3520: `pychrono_simbench_reasoning_v1_3_000041_modify_shaft_coupling` (`mbs/universal_joint/universal_joint_simulation.py`) -> added prompt_strength=mixed
+- line 3521: `pychrono_simbench_reasoning_v1_3_000042_repair_shaft_coupling` (`mbs/universal_joint/universal_joint_simulation.py`) -> added prompt_strength=mixed
+- line 3522: `pychrono_simbench_reasoning_v1_3_000043_multiturn_contact_turn01` (`codex/meaningful_demos/momentum_transfer.py`) -> added prompt_strength=weak
+- line 3523: `pychrono_simbench_reasoning_v1_3_000043_multiturn_contact_turn02` (`codex/meaningful_demos/momentum_transfer.py`) -> added prompt_strength=mixed
+- line 3524: `pychrono_simbench_reasoning_v1_3_000043_multiturn_contact_turn03` (`codex/meaningful_demos/momentum_transfer.py`) -> added prompt_strength=mixed
+- line 3525: `pychrono_simbench_reasoning_v1_3_000044_modify_contact` (`codex/meaningful_demos/momentum_transfer.py`) -> added prompt_strength=mixed
+- line 3526: `pychrono_simbench_reasoning_v1_3_000045_repair_contact` (`codex/meaningful_demos/momentum_transfer.py`) -> added prompt_strength=mixed
+- line 3527: `pychrono_simbench_reasoning_v1_3_000046_multiturn_vibration_isolation_turn01` (`codex/meaningful_demos/seismic_isolation.py`) -> added prompt_strength=weak
+- line 3528: `pychrono_simbench_reasoning_v1_3_000046_multiturn_vibration_isolation_turn02` (`codex/meaningful_demos/seismic_isolation.py`) -> added prompt_strength=mixed
+- line 3529: `pychrono_simbench_reasoning_v1_3_000046_multiturn_vibration_isolation_turn03` (`codex/meaningful_demos/seismic_isolation.py`) -> added prompt_strength=mixed
+- line 3530: `pychrono_simbench_reasoning_v1_3_000047_modify_vibration_isolation` (`codex/meaningful_demos/seismic_isolation.py`) -> added prompt_strength=mixed
+- line 3531: `pychrono_simbench_reasoning_v1_3_000048_repair_vibration_isolation` (`codex/meaningful_demos/seismic_isolation.py`) -> added prompt_strength=mixed
+- line 3532: `pychrono_simbench_reasoning_v1_3_000049_multiturn_vibration_control_turn01` (`codex/meaningful_demos/tuned_mass_damper.py`) -> added prompt_strength=weak
+- line 3533: `pychrono_simbench_reasoning_v1_3_000049_multiturn_vibration_control_turn02` (`codex/meaningful_demos/tuned_mass_damper.py`) -> added prompt_strength=mixed
+- line 3534: `pychrono_simbench_reasoning_v1_3_000049_multiturn_vibration_control_turn03` (`codex/meaningful_demos/tuned_mass_damper.py`) -> added prompt_strength=mixed
+- line 3535: `pychrono_simbench_reasoning_v1_3_000050_modify_vibration_control` (`codex/meaningful_demos/tuned_mass_damper.py`) -> added prompt_strength=mixed
+- line 3536: `pychrono_simbench_reasoning_v1_3_000051_repair_vibration_control` (`codex/meaningful_demos/tuned_mass_damper.py`) -> added prompt_strength=mixed
+- line 3537: `pychrono_simbench_reasoning_v1_3_000052_multiturn_spring_damper_turn01` (`codex/sft_data/gold_rewrite/scripts/000021_nl2code_constrained_spring_x_load.py`) -> added prompt_strength=weak
+- line 3538: `pychrono_simbench_reasoning_v1_3_000052_multiturn_spring_damper_turn02` (`codex/sft_data/gold_rewrite/scripts/000021_nl2code_constrained_spring_x_load.py`) -> added prompt_strength=mixed
+- line 3539: `pychrono_simbench_reasoning_v1_3_000052_multiturn_spring_damper_turn03` (`codex/sft_data/gold_rewrite/scripts/000021_nl2code_constrained_spring_x_load.py`) -> added prompt_strength=mixed
+- line 3540: `pychrono_simbench_reasoning_v1_3_000053_modify_spring_damper` (`codex/sft_data/gold_rewrite/scripts/000021_nl2code_constrained_spring_x_load.py`) -> added prompt_strength=mixed
+- line 3541: `pychrono_simbench_reasoning_v1_3_000054_repair_spring_damper` (`codex/sft_data/gold_rewrite/scripts/000021_nl2code_constrained_spring_x_load.py`) -> added prompt_strength=mixed
+- line 3542: `pychrono_simbench_reasoning_v1_3_000055_multiturn_distance_constraint_pendulum_turn01` (`ports/distance_constraint_pendulum.py`) -> added prompt_strength=weak
+- line 3543: `pychrono_simbench_reasoning_v1_3_000055_multiturn_distance_constraint_pendulum_turn02` (`ports/distance_constraint_pendulum.py`) -> added prompt_strength=mixed
+- line 3544: `pychrono_simbench_reasoning_v1_3_000055_multiturn_distance_constraint_pendulum_turn03` (`ports/distance_constraint_pendulum.py`) -> added prompt_strength=mixed
+- line 3545: `pychrono_simbench_reasoning_v1_3_000056_modify_distance_constraint_pendulum` (`ports/distance_constraint_pendulum.py`) -> added prompt_strength=mixed
+- line 3546: `pychrono_simbench_reasoning_v1_3_000057_repair_distance_constraint_pendulum` (`ports/distance_constraint_pendulum.py`) -> added prompt_strength=mixed
+- line 3547: `pychrono_simbench_reasoning_v1_3_000058_multiturn_tiny_constant_force_mass_point_turn01` (`ports/mass_point_force.py`) -> added prompt_strength=weak
+- line 3548: `pychrono_simbench_reasoning_v1_3_000058_multiturn_tiny_constant_force_mass_point_turn02` (`ports/mass_point_force.py`) -> added prompt_strength=mixed
+- line 3549: `pychrono_simbench_reasoning_v1_3_000058_multiturn_tiny_constant_force_mass_point_turn03` (`ports/mass_point_force.py`) -> added prompt_strength=mixed
+- line 3550: `pychrono_simbench_reasoning_v1_3_000059_modify_tiny_constant_force_mass_point` (`ports/mass_point_force.py`) -> added prompt_strength=mixed
+- line 3551: `pychrono_simbench_reasoning_v1_3_000060_repair_tiny_constant_force_mass_point` (`ports/mass_point_force.py`) -> added prompt_strength=mixed
+- line 3552: `pychrono_simbench_reasoning_v1_3_000061_multiturn_cartesian_bushing_spring_damper_turn01` (`ports/mini_cartesian_spring_damper.py`) -> added prompt_strength=weak
+- line 3553: `pychrono_simbench_reasoning_v1_3_000061_multiturn_cartesian_bushing_spring_damper_turn02` (`ports/mini_cartesian_spring_damper.py`) -> added prompt_strength=mixed
+- line 3554: `pychrono_simbench_reasoning_v1_3_000061_multiturn_cartesian_bushing_spring_damper_turn03` (`ports/mini_cartesian_spring_damper.py`) -> added prompt_strength=mixed
+- line 3555: `pychrono_simbench_reasoning_v1_3_000062_modify_cartesian_bushing_spring_damper` (`ports/mini_cartesian_spring_damper.py`) -> added prompt_strength=mixed
+- line 3556: `pychrono_simbench_reasoning_v1_3_000063_repair_cartesian_bushing_spring_damper` (`ports/mini_cartesian_spring_damper.py`) -> added prompt_strength=mixed
+- line 3557: `pychrono_simbench_reasoning_v1_3_000064_multiturn_coordinate_motor_offset_turn01` (`ports/mini_coordinate_constraint.py`) -> added prompt_strength=weak
+- line 3558: `pychrono_simbench_reasoning_v1_3_000064_multiturn_coordinate_motor_offset_turn02` (`ports/mini_coordinate_constraint.py`) -> added prompt_strength=mixed
+- line 3559: `pychrono_simbench_reasoning_v1_3_000064_multiturn_coordinate_motor_offset_turn03` (`ports/mini_coordinate_constraint.py`) -> added prompt_strength=mixed
+- line 3560: `pychrono_simbench_reasoning_v1_3_000065_modify_coordinate_motor_offset` (`ports/mini_coordinate_constraint.py`) -> added prompt_strength=mixed
+- line 3561: `pychrono_simbench_reasoning_v1_3_000066_repair_coordinate_motor_offset` (`ports/mini_coordinate_constraint.py`) -> added prompt_strength=mixed
+- line 3562: `pychrono_simbench_reasoning_v1_3_000067_multiturn_nonlinear_coordinate_spring_damper_turn01` (`ports/mini_coordinate_spring_damper.py`) -> added prompt_strength=weak
+- line 3563: `pychrono_simbench_reasoning_v1_3_000067_multiturn_nonlinear_coordinate_spring_damper_turn02` (`ports/mini_coordinate_spring_damper.py`) -> added prompt_strength=mixed
+- line 3564: `pychrono_simbench_reasoning_v1_3_000067_multiturn_nonlinear_coordinate_spring_damper_turn03` (`ports/mini_coordinate_spring_damper.py`) -> added prompt_strength=mixed
+- line 3565: `pychrono_simbench_reasoning_v1_3_000068_modify_nonlinear_coordinate_spring_damper` (`ports/mini_coordinate_spring_damper.py`) -> added prompt_strength=mixed
+- line 3566: `pychrono_simbench_reasoning_v1_3_000069_repair_nonlinear_coordinate_spring_damper` (`ports/mini_coordinate_spring_damper.py`) -> added prompt_strength=mixed
+- line 3567: `pychrono_simbench_reasoning_v1_3_000070_multiturn_distance_constraint_mass_turn01` (`ports/mini_distance_constraint.py`) -> added prompt_strength=weak
+- line 3568: `pychrono_simbench_reasoning_v1_3_000070_multiturn_distance_constraint_mass_turn02` (`ports/mini_distance_constraint.py`) -> added prompt_strength=mixed
+- line 3569: `pychrono_simbench_reasoning_v1_3_000070_multiturn_distance_constraint_mass_turn03` (`ports/mini_distance_constraint.py`) -> added prompt_strength=mixed
+- line 3570: `pychrono_simbench_reasoning_v1_3_000071_modify_distance_constraint_mass` (`ports/mini_distance_constraint.py`) -> added prompt_strength=mixed
+- line 3571: `pychrono_simbench_reasoning_v1_3_000072_repair_distance_constraint_mass` (`ports/mini_distance_constraint.py`) -> added prompt_strength=mixed
+- line 3572: `pychrono_simbench_reasoning_v1_3_000073_multiturn_prismatic_linear_spring_damper_turn01` (`ports/mini_linear_spring_damper.py`) -> added prompt_strength=weak
+- line 3573: `pychrono_simbench_reasoning_v1_3_000073_multiturn_prismatic_linear_spring_damper_turn02` (`ports/mini_linear_spring_damper.py`) -> added prompt_strength=mixed
+- line 3574: `pychrono_simbench_reasoning_v1_3_000073_multiturn_prismatic_linear_spring_damper_turn03` (`ports/mini_linear_spring_damper.py`) -> added prompt_strength=mixed
+- line 3575: `pychrono_simbench_reasoning_v1_3_000074_modify_prismatic_linear_spring_damper` (`ports/mini_linear_spring_damper.py`) -> added prompt_strength=mixed
+- line 3576: `pychrono_simbench_reasoning_v1_3_000075_repair_prismatic_linear_spring_damper` (`ports/mini_linear_spring_damper.py`) -> added prompt_strength=mixed
+- line 3577: `pychrono_simbench_reasoning_v1_3_000076_multiturn_mass_proportional_gravity_load_turn01` (`ports/mini_load_mass_proportional.py`) -> added prompt_strength=weak
+- line 3578: `pychrono_simbench_reasoning_v1_3_000076_multiturn_mass_proportional_gravity_load_turn02` (`ports/mini_load_mass_proportional.py`) -> added prompt_strength=mixed
+- line 3579: `pychrono_simbench_reasoning_v1_3_000076_multiturn_mass_proportional_gravity_load_turn03` (`ports/mini_load_mass_proportional.py`) -> added prompt_strength=mixed
+- line 3580: `pychrono_simbench_reasoning_v1_3_000077_modify_mass_proportional_gravity_load` (`ports/mini_load_mass_proportional.py`) -> added prompt_strength=mixed
+- line 3581: `pychrono_simbench_reasoning_v1_3_000078_repair_mass_proportional_gravity_load` (`ports/mini_load_mass_proportional.py`) -> added prompt_strength=mixed
+- line 3582: `pychrono_simbench_reasoning_v1_3_000079_multiturn_prismatic_mass_1d_turn01` (`ports/mini_mass_1d.py`) -> added prompt_strength=weak
+- line 3583: `pychrono_simbench_reasoning_v1_3_000079_multiturn_prismatic_mass_1d_turn02` (`ports/mini_mass_1d.py`) -> added prompt_strength=mixed
+- line 3584: `pychrono_simbench_reasoning_v1_3_000079_multiturn_prismatic_mass_1d_turn03` (`ports/mini_mass_1d.py`) -> added prompt_strength=mixed
+- line 3585: `pychrono_simbench_reasoning_v1_3_000080_modify_prismatic_mass_1d` (`ports/mini_mass_1d.py`) -> added prompt_strength=mixed
+- line 3586: `pychrono_simbench_reasoning_v1_3_000081_repair_prismatic_mass_1d` (`ports/mini_mass_1d.py`) -> added prompt_strength=mixed
+- line 3587: `pychrono_simbench_reasoning_v1_3_000082_multiturn_free_mass_point_constant_velocity_turn01` (`ports/mini_mass_point.py`) -> added prompt_strength=weak
+- line 3588: `pychrono_simbench_reasoning_v1_3_000082_multiturn_free_mass_point_constant_velocity_turn02` (`ports/mini_mass_point.py`) -> added prompt_strength=mixed
+- line 3589: `pychrono_simbench_reasoning_v1_3_000082_multiturn_free_mass_point_constant_velocity_turn03` (`ports/mini_mass_point.py`) -> added prompt_strength=mixed
+- line 3590: `pychrono_simbench_reasoning_v1_3_000083_modify_free_mass_point_constant_velocity` (`ports/mini_mass_point.py`) -> added prompt_strength=mixed
+- line 3591: `pychrono_simbench_reasoning_v1_3_000084_repair_free_mass_point_constant_velocity` (`ports/mini_mass_point.py`) -> added prompt_strength=mixed
+- line 3592: `pychrono_simbench_reasoning_v1_3_000085_multiturn_planar_mass_point_2d_turn01` (`ports/mini_mass_point_2d.py`) -> added prompt_strength=weak
+- line 3593: `pychrono_simbench_reasoning_v1_3_000085_multiturn_planar_mass_point_2d_turn02` (`ports/mini_mass_point_2d.py`) -> added prompt_strength=mixed
+- line 3594: `pychrono_simbench_reasoning_v1_3_000085_multiturn_planar_mass_point_2d_turn03` (`ports/mini_mass_point_2d.py`) -> added prompt_strength=mixed
+- line 3595: `pychrono_simbench_reasoning_v1_3_000086_modify_planar_mass_point_2d` (`ports/mini_mass_point_2d.py`) -> added prompt_strength=mixed
+- line 3596: `pychrono_simbench_reasoning_v1_3_000087_repair_planar_mass_point_2d` (`ports/mini_mass_point_2d.py`) -> added prompt_strength=mixed
+- line 3597: `pychrono_simbench_reasoning_v1_3_000088_multiturn_revolute_z_torque_turn01` (`ports/mini_revolute_z.py`) -> added prompt_strength=weak
+- line 3598: `pychrono_simbench_reasoning_v1_3_000088_multiturn_revolute_z_torque_turn02` (`ports/mini_revolute_z.py`) -> added prompt_strength=mixed
+- line 3599: `pychrono_simbench_reasoning_v1_3_000088_multiturn_revolute_z_torque_turn03` (`ports/mini_revolute_z.py`) -> added prompt_strength=mixed
+- line 3600: `pychrono_simbench_reasoning_v1_3_000089_modify_revolute_z_torque` (`ports/mini_revolute_z.py`) -> added prompt_strength=mixed
+- line 3601: `pychrono_simbench_reasoning_v1_3_000090_repair_revolute_z_torque` (`ports/mini_revolute_z.py`) -> added prompt_strength=mixed
+- line 3602: `pychrono_simbench_reasoning_v1_3_000091_multiturn_planar_rigid_body_2d_turn01` (`ports/mini_rigid_body_2d.py`) -> added prompt_strength=weak
+- line 3603: `pychrono_simbench_reasoning_v1_3_000091_multiturn_planar_rigid_body_2d_turn02` (`ports/mini_rigid_body_2d.py`) -> added prompt_strength=mixed
+- line 3604: `pychrono_simbench_reasoning_v1_3_000091_multiturn_planar_rigid_body_2d_turn03` (`ports/mini_rigid_body_2d.py`) -> added prompt_strength=mixed
+- line 3605: `pychrono_simbench_reasoning_v1_3_000092_modify_planar_rigid_body_2d` (`ports/mini_rigid_body_2d.py`) -> added prompt_strength=mixed
+- line 3606: `pychrono_simbench_reasoning_v1_3_000093_repair_planar_rigid_body_2d` (`ports/mini_rigid_body_2d.py`) -> added prompt_strength=mixed
+- line 3607: `pychrono_simbench_reasoning_v1_3_000094_multiturn_rigid_body_bushing_launch_turn01` (`ports/mini_rigid_body_spring_damper.py`) -> added prompt_strength=weak
+- line 3608: `pychrono_simbench_reasoning_v1_3_000094_multiturn_rigid_body_bushing_launch_turn02` (`ports/mini_rigid_body_spring_damper.py`) -> added prompt_strength=mixed
+- line 3609: `pychrono_simbench_reasoning_v1_3_000094_multiturn_rigid_body_bushing_launch_turn03` (`ports/mini_rigid_body_spring_damper.py`) -> added prompt_strength=mixed
+- line 3610: `pychrono_simbench_reasoning_v1_3_000095_modify_rigid_body_bushing_launch` (`ports/mini_rigid_body_spring_damper.py`) -> added prompt_strength=mixed
+- line 3611: `pychrono_simbench_reasoning_v1_3_000096_repair_rigid_body_bushing_launch` (`ports/mini_rigid_body_spring_damper.py`) -> added prompt_strength=mixed
+- line 3612: `pychrono_simbench_reasoning_v1_3_000097_multiturn_shaft_rotational_mass_1d_turn01` (`ports/mini_rotational_mass_1d.py`) -> added prompt_strength=weak
+- line 3613: `pychrono_simbench_reasoning_v1_3_000097_multiturn_shaft_rotational_mass_1d_turn02` (`ports/mini_rotational_mass_1d.py`) -> added prompt_strength=mixed
+- line 3614: `pychrono_simbench_reasoning_v1_3_000097_multiturn_shaft_rotational_mass_1d_turn03` (`ports/mini_rotational_mass_1d.py`) -> added prompt_strength=mixed
+- line 3615: `pychrono_simbench_reasoning_v1_3_000098_modify_shaft_rotational_mass_1d` (`ports/mini_rotational_mass_1d.py`) -> added prompt_strength=mixed
+- line 3616: `pychrono_simbench_reasoning_v1_3_000099_repair_shaft_rotational_mass_1d` (`ports/mini_rotational_mass_1d.py`) -> added prompt_strength=mixed
+- line 3617: `pychrono_simbench_reasoning_v1_3_000100_multiturn_linear_tsda_spring_mass_turn01` (`ports/mini_spring_damper.py`) -> added prompt_strength=weak
+- line 3618: `pychrono_simbench_reasoning_v1_3_000100_multiturn_linear_tsda_spring_mass_turn02` (`ports/mini_spring_damper.py`) -> added prompt_strength=mixed
+- line 3619: `pychrono_simbench_reasoning_v1_3_000100_multiturn_linear_tsda_spring_mass_turn03` (`ports/mini_spring_damper.py`) -> added prompt_strength=mixed
+- line 3620: `pychrono_simbench_reasoning_v1_3_000101_modify_linear_tsda_spring_mass` (`ports/mini_spring_damper.py`) -> added prompt_strength=mixed
+- line 3621: `pychrono_simbench_reasoning_v1_3_000102_repair_linear_tsda_spring_mass` (`ports/mini_spring_damper.py`) -> added prompt_strength=mixed

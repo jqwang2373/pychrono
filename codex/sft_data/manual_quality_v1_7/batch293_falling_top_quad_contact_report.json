@@ -1,0 +1,210 @@
+{
+  "batch": "batch293_falling_top_quad_contact",
+  "broad": {
+    "changed_records": 7,
+    "contact_mentions": 342,
+    "diagnostic_mentions": 362,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gap_mentions": 293,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 238,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000293_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000293_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch293.jsonl",
+    "plate_mentions": 688,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "sphere_mentions": 657,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 154,
+    "visual_mentions": 187,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/falling_top_quad_contact_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch292.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch292.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "contact_mentions": 342,
+    "diagnostic_mentions": 362,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gap_mentions": 293,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 238,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000293_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000293_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch293.jsonl",
+    "plate_mentions": 688,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "sphere_mentions": 657,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 154,
+    "visual_mentions": 187,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact2.py",
+          "SMC system, Bullet collision, shared contact material, fixed lower plate, falling top plate, and five visible rolling spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "sphere height/speed, top plate state, gap, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000293_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact2.py",
+          "SMC system, Bullet collision, shared contact material, fixed lower plate, falling top plate, and five visible rolling spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "sphere height/speed, top plate state, gap, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000293_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact2.py",
+          "SMC system, Bullet collision, shared contact material, fixed lower plate, falling top plate, and five visible rolling spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "sphere height/speed, top plate state, gap, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000293_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "47452905b30e2216cd9a03b14972d7de95bff4f61ade7380ac0e8dffb47b3f84"
+      ],
+      "python_hashes_before": [
+        "db1749709b8b961bba964bd2fbb73876f761286c5dd48cd4e327ad137c11b7ea"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact2.py",
+          "SMC system, Bullet collision, shared contact material, fixed lower plate, falling top plate, and five visible rolling spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "sphere height/speed, top plate state, gap, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000293_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "eb3b057195b0aed08f4a55ad8dbc43b76b575e216ba7180941598fec20b20693"
+      ],
+      "python_hashes_before": [
+        "db1749709b8b961bba964bd2fbb73876f761286c5dd48cd4e327ad137c11b7ea"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact2.py",
+          "SMC system, Bullet collision, shared contact material, fixed lower plate, falling top plate, and five visible rolling spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "sphere height/speed, top plate state, gap, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000293_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "bb872a76d2869f2fd21cc6694a94154fe4ea9f357869571b54c5e380fb098c97"
+      ],
+      "python_hashes_before": [
+        "10c6be9cb5ab894abadba1400d76a500c177614e26fc53b8028c2123581f8d2d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact2.py",
+          "SMC system, Bullet collision, shared contact material, fixed lower plate, falling top plate, and five visible rolling spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "sphere height/speed, top plate state, gap, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000293_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "cc0f76a791430965dea29b5c22049b7f473f8ff437e9dc56f3d15840914f96af"
+      ],
+      "python_hashes_before": [
+        "6dd673a759870fb3a3ae1b4ba7ef585a3591747a174cf4da8a727fad9b00e3c8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/create_sphere_quad_contact2.py",
+          "SMC system, Bullet collision, shared contact material, fixed lower plate, falling top plate, and five visible rolling spheres preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "sphere height/speed, top plate state, gap, contact-count, material-constant, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000293_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/falling_top_quad_contact_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,1 @@
+Finalize this rotational spring damper PyChrono simulation for SimBench-style evaluation. Preserve the physical model, keep visualization for bodies and springs, and ensure `--no-vis --duration --step` prints useful diagnostics.

@@ -1,0 +1,326 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "constraint_mask_mentions": 80,
+    "deflection_mentions": 126,
+    "diagnostic_mentions": 705,
+    "element_mentions": 60,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gravity_mentions": 31,
+    "load_mentions": 138,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "mate_mentions": 64,
+    "mesh_mentions": 37,
+    "nl2api_sketches_rewritten": 2,
+    "node_mentions": 68,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch050.jsonl",
+    "records": 3451,
+    "section_mentions": 46,
+    "self_judge_passes": 7,
+    "solver_mentions": 54,
+    "system_mentions": 30,
+    "template_residue_mentions": 0,
+    "visual_fea_mentions": 58,
+    "visual_mentions": 112,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "constraint_mask_mentions": 80,
+    "deflection_mentions": 126,
+    "diagnostic_mentions": 705,
+    "element_mentions": 60,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gravity_mentions": 31,
+    "load_mentions": 138,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "mate_mentions": 64,
+    "mesh_mentions": 37,
+    "nl2api_sketches_rewritten": 2,
+    "node_mentions": 68,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch050.jsonl",
+    "records": 3580,
+    "section_mentions": 46,
+    "self_judge_passes": 7,
+    "solver_mentions": 54,
+    "system_mentions": 30,
+    "template_residue_mentions": 0,
+    "visual_fea_mentions": 58,
+    "visual_mentions": 112,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "724bbd3dc02958688bacfc69d30e3f7b4b726281",
+      "assistant_hash_before": "3bb0d8e7ee3884f1de016b89191c97e07ae7c5db",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual Euler beam APIs: ChMesh, ChNodeFEAxyzrot, ChBeamSectionEulerAdvanced, and ChElementBeamEuler",
+          "keeps node2 force and node3 torque as the explicit loading conditions",
+          "models the two support conditions with ChLinkMateGeneric coordinate masks rather than generic rigid constraints",
+          "disables automatic gravity on the FEA mesh, matching the demo intent",
+          "uses ChVisualShapeFEA beam coloring and node coordinate glyphs for visualization",
+          "checks nodes, elements, node positions, mid_disp, max_mid_disp, applied_force, tip_torque, and support_modes in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, and generic beam/cable/shell wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000050_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "ad20f0a73ae54f873b68ef981588d1f9904c8c25",
+      "assistant_hash_before": "58cafbee78b08751dc258cde5709c126d5179d8a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual Euler beam APIs: ChMesh, ChNodeFEAxyzrot, ChBeamSectionEulerAdvanced, and ChElementBeamEuler",
+          "keeps node2 force and node3 torque as the explicit loading conditions",
+          "models the two support conditions with ChLinkMateGeneric coordinate masks rather than generic rigid constraints",
+          "disables automatic gravity on the FEA mesh, matching the demo intent",
+          "uses ChVisualShapeFEA beam coloring and node coordinate glyphs for visualization",
+          "checks nodes, elements, node positions, mid_disp, max_mid_disp, applied_force, tip_torque, and support_modes in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, and generic beam/cable/shell wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000050_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "99e0c9e06dc5a7e12a5b15175fea582c1310776b",
+      "assistant_hash_before": "8eadccc935a91485f7bdf251da52925c70fc31f3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual Euler beam APIs: ChMesh, ChNodeFEAxyzrot, ChBeamSectionEulerAdvanced, and ChElementBeamEuler",
+          "keeps node2 force and node3 torque as the explicit loading conditions",
+          "models the two support conditions with ChLinkMateGeneric coordinate masks rather than generic rigid constraints",
+          "disables automatic gravity on the FEA mesh, matching the demo intent",
+          "uses ChVisualShapeFEA beam coloring and node coordinate glyphs for visualization",
+          "checks nodes, elements, node positions, mid_disp, max_mid_disp, applied_force, tip_torque, and support_modes in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, and generic beam/cable/shell wording",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000050_03_nl2api_weak",
+      "python_hashes_after": [
+        "e395ed2d401a1f94b7f10c001f1754c332f57e86"
+      ],
+      "python_hashes_before": [
+        "3b6f25ea4ff4fc7ab08f8c79503d0e93630a22d1"
+      ]
+    },
+    {
+      "assistant_hash_after": "fe63f854085d36c712ec22022cbcde3b3a396bed",
+      "assistant_hash_before": "0aa96ad1c511589c49b68363b938461f84bc1f2d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual Euler beam APIs: ChMesh, ChNodeFEAxyzrot, ChBeamSectionEulerAdvanced, and ChElementBeamEuler",
+          "keeps node2 force and node3 torque as the explicit loading conditions",
+          "models the two support conditions with ChLinkMateGeneric coordinate masks rather than generic rigid constraints",
+          "disables automatic gravity on the FEA mesh, matching the demo intent",
+          "uses ChVisualShapeFEA beam coloring and node coordinate glyphs for visualization",
+          "checks nodes, elements, node positions, mid_disp, max_mid_disp, applied_force, tip_torque, and support_modes in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, and generic beam/cable/shell wording",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000050_04_nl2api_precise",
+      "python_hashes_after": [
+        "e395ed2d401a1f94b7f10c001f1754c332f57e86"
+      ],
+      "python_hashes_before": [
+        "3b6f25ea4ff4fc7ab08f8c79503d0e93630a22d1"
+      ]
+    },
+    {
+      "assistant_hash_after": "c9c5d9d87dda7d7880ec3ba9d30af43528243a38",
+      "assistant_hash_before": "e828934514e5ed0f15b72bf27a5aef8e824732b4",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual Euler beam APIs: ChMesh, ChNodeFEAxyzrot, ChBeamSectionEulerAdvanced, and ChElementBeamEuler",
+          "keeps node2 force and node3 torque as the explicit loading conditions",
+          "models the two support conditions with ChLinkMateGeneric coordinate masks rather than generic rigid constraints",
+          "disables automatic gravity on the FEA mesh, matching the demo intent",
+          "uses ChVisualShapeFEA beam coloring and node coordinate glyphs for visualization",
+          "checks nodes, elements, node positions, mid_disp, max_mid_disp, applied_force, tip_torque, and support_modes in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, and generic beam/cable/shell wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000050_05_nl2code_weak",
+      "python_hashes_after": [
+        "1199b41726ab84fbeb5b522f7b72d5b03c9ef0f0"
+      ],
+      "python_hashes_before": [
+        "1199b41726ab84fbeb5b522f7b72d5b03c9ef0f0"
+      ]
+    },
+    {
+      "assistant_hash_after": "6b07e6f058ec82ece94690565e814f9f262bf550",
+      "assistant_hash_before": "983fb35b9c7c981c359d7735c1ac201d50f6cb3d",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual Euler beam APIs: ChMesh, ChNodeFEAxyzrot, ChBeamSectionEulerAdvanced, and ChElementBeamEuler",
+          "keeps node2 force and node3 torque as the explicit loading conditions",
+          "models the two support conditions with ChLinkMateGeneric coordinate masks rather than generic rigid constraints",
+          "disables automatic gravity on the FEA mesh, matching the demo intent",
+          "uses ChVisualShapeFEA beam coloring and node coordinate glyphs for visualization",
+          "checks nodes, elements, node positions, mid_disp, max_mid_disp, applied_force, tip_torque, and support_modes in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, and generic beam/cable/shell wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000050_06_nl2code_precise",
+      "python_hashes_after": [
+        "89e1a1ad18ec972b9530bca2974f1ad78a587def"
+      ],
+      "python_hashes_before": [
+        "89e1a1ad18ec972b9530bca2974f1ad78a587def"
+      ]
+    },
+    {
+      "assistant_hash_after": "fa75daf9d7adc362b5ad2aa7de72c46ca9ff2ebc",
+      "assistant_hash_before": "fbe9ae529f104de8895faf1215f08afb85d95bce",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual Euler beam APIs: ChMesh, ChNodeFEAxyzrot, ChBeamSectionEulerAdvanced, and ChElementBeamEuler",
+          "keeps node2 force and node3 torque as the explicit loading conditions",
+          "models the two support conditions with ChLinkMateGeneric coordinate masks rather than generic rigid constraints",
+          "disables automatic gravity on the FEA mesh, matching the demo intent",
+          "uses ChVisualShapeFEA beam coloring and node coordinate glyphs for visualization",
+          "checks nodes, elements, node positions, mid_disp, max_mid_disp, applied_force, tip_torque, and support_modes in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count template residue, and generic beam/cable/shell wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000050_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000050_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000050_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000050_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000050_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000050_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000050_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000050_07_repair_mixed"
+  ]
+}

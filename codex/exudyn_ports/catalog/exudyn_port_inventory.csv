@@ -1,0 +1,346 @@
+folder,file,status,reason,source_path
+Examples,3SpringsDistance.py,direct,direct mechanical analogue: spring,main/pythonDev/Examples/3SpringsDistance.py
+Examples,ALEANCFpipe.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ALEANCFpipe.py
+Examples,ANCFALEtest.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFALEtest.py
+Examples,ANCFbeltDrive.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFbeltDrive.py
+Examples,ANCFcableCantilevered.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFcableCantilevered.py
+Examples,ANCFcantileverTest.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFcantileverTest.py
+Examples,ANCFcantileverTestDyn.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFcantileverTestDyn.py
+Examples,ANCFcontactCircle.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFcontactCircle.py
+Examples,ANCFcontactCircle2.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFcontactCircle2.py
+Examples,ANCFmovingRigidbody.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFmovingRigidbody.py
+Examples,ANCFrotatingCable2D.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFrotatingCable2D.py
+Examples,ANCFslidingJoint2D.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFslidingJoint2D.py
+Examples,ANCFslidingJoint2Drigid.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFslidingJoint2Drigid.py
+Examples,ANCFswitchingSlidingJoint2D.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFswitchingSlidingJoint2D.py
+Examples,ANCFtestHalfcircle.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFtestHalfcircle.py
+Examples,ANCFtests2.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/ANCFtests2.py
+Examples,CMSexampleCourse.py,partial,requires approximation or missing PyChrono parity: CMS,main/pythonDev/Examples/CMSexampleCourse.py
+Examples,ComputeSensitivitiesExample.py,direct,spring-damper model,main/pythonDev/Examples/ComputeSensitivitiesExample.py
+Examples/FurtherExamples,bicycleIftommBenchmarkMarkerBasedJoints.py,direct,rigid body model,main/pythonDev/Examples/FurtherExamples/bicycleIftommBenchmarkMarkerBasedJoints.py
+Examples/FurtherExamples,fourBarKinematicTreeGravity.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/Examples/FurtherExamples/fourBarKinematicTreeGravity.py
+Examples/FurtherExamples,fourBarKinematicTreeJointControl.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/Examples/FurtherExamples/fourBarKinematicTreeJointControl.py
+Examples/FurtherExamples,fourBarKinematicTreeLoadDep.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/Examples/FurtherExamples/fourBarKinematicTreeLoadDep.py
+Examples/FurtherExamples,fourBarKinematicTreeRobot.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/Examples/FurtherExamples/fourBarKinematicTreeRobot.py
+Examples/FurtherExamples,fourBarKinematicTreeUF.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/Examples/FurtherExamples/fourBarKinematicTreeUF.py
+Examples/FurtherExamples,spotModel.py,partial,robotics helper API,main/pythonDev/Examples/FurtherExamples/spotModel.py
+Examples/FurtherExamples,spotReinforcementLearning.py,partial,robotics helper API,main/pythonDev/Examples/FurtherExamples/spotReinforcementLearning.py
+Examples,HydraulicActuator2Arms.py,partial,requires approximation or missing PyChrono parity: hydraulic,main/pythonDev/Examples/HydraulicActuator2Arms.py
+Examples,HydraulicActuatorStaticInitialization.py,partial,requires approximation or missing PyChrono parity: hydraulic,main/pythonDev/Examples/HydraulicActuatorStaticInitialization.py
+Examples,HydraulicsUserFunction.py,partial,requires approximation or missing PyChrono parity: hydraulic,main/pythonDev/Examples/HydraulicsUserFunction.py
+Examples,InverseKinematicsNumericalExample.py,partial,requires approximation or missing PyChrono parity: ALE,main/pythonDev/Examples/InverseKinematicsNumericalExample.py
+Examples,NGsolveCMStutorial.py,not_direct,external workflow or integration: NGsolve,main/pythonDev/Examples/NGsolveCMStutorial.py
+Examples,NGsolveCraigBampton.py,not_direct,external workflow or integration: NGsolve,main/pythonDev/Examples/NGsolveCraigBampton.py
+Examples,NGsolveFFRF.py,not_direct,external workflow or integration: NGsolve,main/pythonDev/Examples/NGsolveFFRF.py
+Examples,NGsolveGeometry.py,not_direct,external workflow or integration: NGsolve,main/pythonDev/Examples/NGsolveGeometry.py
+Examples,NGsolveLinearFEM.py,not_direct,external workflow or integration: NGsolve,main/pythonDev/Examples/NGsolveLinearFEM.py
+Examples,NGsolveModalAnalysis.py,not_direct,external workflow or integration: NGsolve,main/pythonDev/Examples/NGsolveModalAnalysis.py
+Examples,NGsolveOCCgeometry.py,not_direct,external workflow or integration: NGsolve,main/pythonDev/Examples/NGsolveOCCgeometry.py
+Examples,NGsolvePistonEngine.py,not_direct,external workflow or integration: NGsolve,main/pythonDev/Examples/NGsolvePistonEngine.py
+Examples,NGsolvePostProcessingStresses.py,not_direct,external workflow or integration: NGsolve,main/pythonDev/Examples/NGsolvePostProcessingStresses.py
+Examples,ObjectFFRFconvergenceTestBeam.py,partial,requires approximation or missing PyChrono parity: FFRF,main/pythonDev/Examples/ObjectFFRFconvergenceTestBeam.py
+Examples,ObjectFFRFconvergenceTestHinge.py,partial,requires approximation or missing PyChrono parity: FFRF,main/pythonDev/Examples/ObjectFFRFconvergenceTestHinge.py
+Examples,ROSExampleMassPoint.py,not_direct,external workflow or integration: ROS,main/pythonDev/Examples/ROSExampleMassPoint.py
+Examples,ROSExampleTurtle.py,not_direct,external workflow or integration: ROS,main/pythonDev/Examples/ROSExampleTurtle.py
+Examples,ROSMassPoint.py,not_direct,external workflow or integration: ROS,main/pythonDev/Examples/ROSMassPoint.py
+Examples,ROSMobileManipulator.py,not_direct,external workflow or integration: ROS,main/pythonDev/Examples/ROSMobileManipulator.py
+Examples,ROSTurtle.py,not_direct,external workflow or integration: ROS,main/pythonDev/Examples/ROSTurtle.py
+Examples,SliderCrank.py,direct,direct mechanical analogue: SliderCrank,main/pythonDev/Examples/SliderCrank.py
+Examples,SpringDamperMassUserFunction.py,partial,requires approximation or missing PyChrono parity: userFunction,main/pythonDev/Examples/SpringDamperMassUserFunction.py
+Examples,SpringDamperMasspointSystem.py,direct,direct mechanical analogue: spring,main/pythonDev/Examples/SpringDamperMasspointSystem.py
+Examples,SpringWithConstraints.py,direct,direct mechanical analogue: spring,main/pythonDev/Examples/SpringWithConstraints.py
+Examples,TCPIPclientTest.py,not_direct,external workflow or integration: TCPIP,main/pythonDev/Examples/TCPIPclientTest.py
+Examples,TCPIPexudynMatlab.py,not_direct,external workflow or integration: TCPIP,main/pythonDev/Examples/TCPIPexudynMatlab.py
+Examples,TCPIPserverTest.py,not_direct,external workflow or integration: TCPIP,main/pythonDev/Examples/TCPIPserverTest.py
+Examples,addPrismaticJoint.py,direct,rigid body model,main/pythonDev/Examples/addPrismaticJoint.py
+Examples,addRevoluteJoint.py,direct,rigid body model,main/pythonDev/Examples/addRevoluteJoint.py
+Examples,ballBearningModel.py,direct,rigid body model,main/pythonDev/Examples/ballBearningModel.py
+Examples,basicTutorial2024.py,direct,mass point model,main/pythonDev/Examples/basicTutorial2024.py
+Examples,beamTutorial.py,partial,requires approximation or missing PyChrono parity: beam,main/pythonDev/Examples/beamTutorial.py
+Examples,beltDriveALE.py,partial,requires approximation or missing PyChrono parity: ALE,main/pythonDev/Examples/beltDriveALE.py
+Examples,beltDriveReevingSystem.py,direct,contact model can be approximated in PyChrono,main/pythonDev/Examples/beltDriveReevingSystem.py
+Examples,beltDrivesComparison.py,direct,contact model can be approximated in PyChrono,main/pythonDev/Examples/beltDrivesComparison.py
+Examples,bicycleIftommBenchmark.py,direct,rigid body model,main/pythonDev/Examples/bicycleIftommBenchmark.py
+Examples,bungeeJump.py,direct,rigid body model,main/pythonDev/Examples/bungeeJump.py
+Examples,camFollowerExample.py,direct,contact model can be approximated in PyChrono,main/pythonDev/Examples/camFollowerExample.py
+Examples,cartesianSpringDamper.py,direct,mass point model,main/pythonDev/Examples/cartesianSpringDamper.py
+Examples,cartesianSpringDamperUserFunction.py,partial,requires approximation or missing PyChrono parity: userFunction,main/pythonDev/Examples/cartesianSpringDamperUserFunction.py
+Examples,chainDriveExample.py,direct,contact model can be approximated in PyChrono,main/pythonDev/Examples/chainDriveExample.py
+Examples,chatGPTupdate.py,direct,rigid body model,main/pythonDev/Examples/chatGPTupdate.py
+Examples,chatGPTupdate2.py,direct,rigid body model,main/pythonDev/Examples/chatGPTupdate2.py
+Examples,contactCurvePolynomial.py,direct,contact model can be approximated in PyChrono,main/pythonDev/Examples/contactCurvePolynomial.py
+Examples,contactCurveWithLongCurve.py,direct,contact model can be approximated in PyChrono,main/pythonDev/Examples/contactCurveWithLongCurve.py
+Examples,coordinateSpringDamper.py,direct,spring-damper model,main/pythonDev/Examples/coordinateSpringDamper.py
+Examples,craneReevingSystem.py,partial,generic ODE object,main/pythonDev/Examples/craneReevingSystem.py
+Examples,dispyParameterVariationExample.py,not_direct,external workflow or integration: dispy,main/pythonDev/Examples/dispyParameterVariationExample.py
+Examples,doublePendulum2D.py,direct,direct mechanical analogue: pendulum,main/pythonDev/Examples/doublePendulum2D.py
+Examples,finiteSegmentMethod.py,partial,ANCF/ALE flexible element,main/pythonDev/Examples/finiteSegmentMethod.py
+Examples,flexiblePendulumANCF.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/flexiblePendulumANCF.py
+Examples,flexibleRotor3Dtest.py,direct,direct mechanical analogue: spring,main/pythonDev/Examples/flexibleRotor3Dtest.py
+Examples,fourBarMechanism3D.py,direct,rigid body model,main/pythonDev/Examples/fourBarMechanism3D.py
+Examples,geneticOptimizationExample.py,partial,requires approximation or missing PyChrono parity: optimization,main/pythonDev/Examples/geneticOptimizationExample.py
+Examples,geneticOptimizationSliderCrank.py,partial,requires approximation or missing PyChrono parity: optimization,main/pythonDev/Examples/geneticOptimizationSliderCrank.py
+Examples,graphicsDataExample.py,direct,rigid body model,main/pythonDev/Examples/graphicsDataExample.py
+Examples,gyroStability.py,direct,rigid body model,main/pythonDev/Examples/gyroStability.py
+Examples,humanRobotInteraction.py,partial,robotics helper API,main/pythonDev/Examples/humanRobotInteraction.py
+Examples,interactiveTutorial.py,not_direct,external workflow or integration: interactive,main/pythonDev/Examples/interactiveTutorial.py
+Examples,involuteGearGraphics.py,direct,rigid body model,main/pythonDev/Examples/involuteGearGraphics.py
+Examples,kinematicTreeAndMBS.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/Examples/kinematicTreeAndMBS.py
+Examples,kinematicTreePendulum.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/Examples/kinematicTreePendulum.py
+Examples,lavalRotor2Dtest.py,direct,direct mechanical analogue: spring,main/pythonDev/Examples/lavalRotor2Dtest.py
+Examples,leggedRobot.py,direct,rigid body model,main/pythonDev/Examples/leggedRobot.py
+Examples,lugreFrictionODE1.py,partial,requires approximation or missing PyChrono parity: lugre,main/pythonDev/Examples/lugreFrictionODE1.py
+Examples,lugreFrictionTest.py,partial,requires approximation or missing PyChrono parity: lugre,main/pythonDev/Examples/lugreFrictionTest.py
+Examples,massSpringFrictionInteractive.py,not_direct,external workflow or integration: interactive,main/pythonDev/Examples/massSpringFrictionInteractive.py
+Examples,minimizeExample.py,direct,spring-damper model,main/pythonDev/Examples/minimizeExample.py
+Examples,mobileMecanumWheelRobotWithLidar.py,partial,robotics helper API,main/pythonDev/Examples/mobileMecanumWheelRobotWithLidar.py
+Examples,mouseInteractionExample.py,not_direct,external workflow or integration: mouse,main/pythonDev/Examples/mouseInteractionExample.py
+Examples,mpi4pyExample.py,not_direct,external workflow or integration: mpi,main/pythonDev/Examples/mpi4pyExample.py
+Examples,multiMbsTest.py,direct,rigid body model,main/pythonDev/Examples/multiMbsTest.py
+Examples,multiprocessingTest.py,not_direct,external workflow or integration: multiprocessing,main/pythonDev/Examples/multiprocessingTest.py
+Examples,myFirstExample.py,direct,direct mechanical analogue: MassPoint,main/pythonDev/Examples/myFirstExample.py
+Examples,nMassOscillator.py,partial,generic ODE object,main/pythonDev/Examples/nMassOscillator.py
+Examples,nMassOscillatorEigenmodes.py,direct,spring-damper model,main/pythonDev/Examples/nMassOscillatorEigenmodes.py
+Examples,nMassOscillatorInteractive.py,not_direct,external workflow or integration: interactive,main/pythonDev/Examples/nMassOscillatorInteractive.py
+Examples,netgenSTLtest.py,not_direct,external workflow or integration: netgen,main/pythonDev/Examples/netgenSTLtest.py
+Examples,newtonsCradle.py,direct,contact model can be approximated in PyChrono,main/pythonDev/Examples/newtonsCradle.py
+Examples,objectFFRFreducedOrderNetgen.py,not_direct,external workflow or integration: netgen,main/pythonDev/Examples/objectFFRFreducedOrderNetgen.py
+Examples,openAIgymInterfaceTest.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/Examples/openAIgymInterfaceTest.py
+Examples,openAIgymNLinkAdvanced.py,not_direct,external workflow or integration: openAI,main/pythonDev/Examples/openAIgymNLinkAdvanced.py
+Examples,openAIgymNLinkContinuous.py,not_direct,external workflow or integration: openAI,main/pythonDev/Examples/openAIgymNLinkContinuous.py
+Examples,openAIgymTriplePendulum.py,not_direct,external workflow or integration: openAI,main/pythonDev/Examples/openAIgymTriplePendulum.py
+Examples,openVRengine.py,not_direct,external workflow or integration: openVR,main/pythonDev/Examples/openVRengine.py
+Examples,parameterVariationExample.py,direct,spring-damper model,main/pythonDev/Examples/parameterVariationExample.py
+Examples,particleClusters.py,direct,rigid body model,main/pythonDev/Examples/particleClusters.py
+Examples,particlesSilo.py,direct,rigid body model,main/pythonDev/Examples/particlesSilo.py
+Examples,particlesTest.py,direct,direct mechanical analogue: rigidBody,main/pythonDev/Examples/particlesTest.py
+Examples,particlesTest3D.py,direct,direct mechanical analogue: Spring,main/pythonDev/Examples/particlesTest3D.py
+Examples,particlesTest3D2.py,direct,direct mechanical analogue: rigidBody,main/pythonDev/Examples/particlesTest3D2.py
+Examples,pendulum.py,direct,direct mechanical analogue: pendulum,main/pythonDev/Examples/pendulum.py
+Examples,pendulum2Dconstraint.py,direct,direct mechanical analogue: pendulum,main/pythonDev/Examples/pendulum2Dconstraint.py
+Examples,pendulumGeomExactBeam2D.py,partial,requires approximation or missing PyChrono parity: beam,main/pythonDev/Examples/pendulumGeomExactBeam2D.py
+Examples,pendulumGeomExactBeam2Dsimple.py,partial,requires approximation or missing PyChrono parity: beam,main/pythonDev/Examples/pendulumGeomExactBeam2Dsimple.py
+Examples,pendulumIftommBenchmark.py,direct,direct mechanical analogue: pendulum,main/pythonDev/Examples/pendulumIftommBenchmark.py
+Examples,pendulumVerify.py,not_direct,NGsolve dependency,main/pythonDev/Examples/pendulumVerify.py
+Examples,performanceMultiThreadingNG.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/Examples/performanceMultiThreadingNG.py
+Examples,pistonEngine.py,direct,rigid body model,main/pythonDev/Examples/pistonEngine.py
+Examples,plotSensorExamples.py,partial,requires approximation or missing PyChrono parity: sensor,main/pythonDev/Examples/plotSensorExamples.py
+Examples/publications/CND2022PieberNtarladimaGerstmayr,allTestsConvergenceParameterVariation.py,partial,EXUDYN FEM workflow,main/pythonDev/Examples/publications/CND2022PieberNtarladimaGerstmayr/allTestsConvergenceParameterVariation.py
+Examples/publications/CND2022PieberNtarladimaGerstmayr,allTestsMovingMassFactor.py,partial,EXUDYN FEM workflow,main/pythonDev/Examples/publications/CND2022PieberNtarladimaGerstmayr/allTestsMovingMassFactor.py
+Examples/publications/CND2022PieberNtarladimaGerstmayr,fixedFixedANCFALEdiscreteMasses.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/publications/CND2022PieberNtarladimaGerstmayr/fixedFixedANCFALEdiscreteMasses.py
+Examples/publications/CND2022PieberNtarladimaGerstmayr,fixedFixedANCFALEdiscreteMassesPostprocessing.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/publications/CND2022PieberNtarladimaGerstmayr/fixedFixedANCFALEdiscreteMassesPostprocessing.py
+Examples/publications,sliderCrankCMSacme.py,partial,requires approximation or missing PyChrono parity: CMS,main/pythonDev/Examples/publications/sliderCrankCMSacme.py
+Examples,reevingSystem.py,direct,spring-damper model,main/pythonDev/Examples/reevingSystem.py
+Examples,reevingSystemOpen.py,partial,robotics helper API,main/pythonDev/Examples/reevingSystemOpen.py
+Examples,reinforcementLearningRobot.py,partial,robotics helper API,main/pythonDev/Examples/reinforcementLearningRobot.py
+Examples,rigid3Dexample.py,direct,direct mechanical analogue: spring,main/pythonDev/Examples/rigid3Dexample.py
+Examples,rigidBodyIMUtest.py,direct,direct mechanical analogue: rigidBody,main/pythonDev/Examples/rigidBodyIMUtest.py
+Examples,rigidBodyTutorial.py,direct,rigid body model,main/pythonDev/Examples/rigidBodyTutorial.py
+Examples,rigidBodyTutorial2.py,direct,rigid body model,main/pythonDev/Examples/rigidBodyTutorial2.py
+Examples,rigidBodyTutorial3.py,direct,rigid body model,main/pythonDev/Examples/rigidBodyTutorial3.py
+Examples,rigidBodyTutorial3withMarkers.py,direct,rigid body model,main/pythonDev/Examples/rigidBodyTutorial3withMarkers.py
+Examples,rigidPendulum.py,direct,direct mechanical analogue: pendulum,main/pythonDev/Examples/rigidPendulum.py
+Examples,rigidRotor3DFWBW.py,direct,direct mechanical analogue: spring,main/pythonDev/Examples/rigidRotor3DFWBW.py
+Examples,rigidRotor3DbasicBehaviour.py,direct,direct mechanical analogue: spring,main/pythonDev/Examples/rigidRotor3DbasicBehaviour.py
+Examples,rigidRotor3Dnutation.py,direct,direct mechanical analogue: spring,main/pythonDev/Examples/rigidRotor3Dnutation.py
+Examples,rigidRotor3Drunup.py,direct,direct mechanical analogue: spring,main/pythonDev/Examples/rigidRotor3Drunup.py
+Examples,rollerBearningModel.py,direct,contact model can be approximated in PyChrono,main/pythonDev/Examples/rollerBearningModel.py
+Examples,serialRobotFlexible.py,not_direct,NGsolve dependency,main/pythonDev/Examples/serialRobotFlexible.py
+Examples,serialRobotInteractiveLimits.py,not_direct,external workflow or integration: interactive,main/pythonDev/Examples/serialRobotInteractiveLimits.py
+Examples,serialRobotInverseKinematics.py,partial,requires approximation or missing PyChrono parity: inverseKinematics,main/pythonDev/Examples/serialRobotInverseKinematics.py
+Examples,serialRobotKinematicTree.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/Examples/serialRobotKinematicTree.py
+Examples,serialRobotKinematicTreeDigging.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/Examples/serialRobotKinematicTreeDigging.py
+Examples,serialRobotTSD.py,partial,robotics helper API,main/pythonDev/Examples/serialRobotTSD.py
+Examples,serialRobotURDF.py,partial,robotics helper API,main/pythonDev/Examples/serialRobotURDF.py
+Examples,shapeOptimization.py,partial,requires approximation or missing PyChrono parity: optimization,main/pythonDev/Examples/shapeOptimization.py
+Examples,simple4linkPendulumBing.py,direct,direct mechanical analogue: pendulum,main/pythonDev/Examples/simple4linkPendulumBing.py
+Examples,simulateInteractively.py,not_direct,external workflow or integration: interactive,main/pythonDev/Examples/simulateInteractively.py
+Examples,sliderCrank3DwithANCFbeltDrive.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/sliderCrank3DwithANCFbeltDrive.py
+Examples,sliderCrank3DwithANCFbeltDrive2.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/Examples/sliderCrank3DwithANCFbeltDrive2.py
+Examples,sliderCrankCMSacme.py,partial,requires approximation or missing PyChrono parity: CMS,main/pythonDev/Examples/sliderCrankCMSacme.py
+Examples,slidercrankWithMassSpring.py,direct,spring-damper model,main/pythonDev/Examples/slidercrankWithMassSpring.py
+Examples,solutionViewerMultipleSimulations.py,direct,direct mechanical analogue: rigidBody,main/pythonDev/Examples/solutionViewerMultipleSimulations.py
+Examples,solutionViewerTest.py,direct,rigid body model,main/pythonDev/Examples/solutionViewerTest.py
+Examples,solverFunctionsTestEigenvalues.py,review,needs manual review,main/pythonDev/Examples/solverFunctionsTestEigenvalues.py
+Examples,springDamperTutorial.py,direct,spring-damper model,main/pythonDev/Examples/springDamperTutorial.py
+Examples,springDamperTutorialNew.py,direct,mass point model,main/pythonDev/Examples/springDamperTutorialNew.py
+Examples,springDamperUserFunctionNumbaJIT.py,partial,requires approximation or missing PyChrono parity: userFunction,main/pythonDev/Examples/springDamperUserFunctionNumbaJIT.py
+Examples,springMassFriction.py,partial,requires approximation or missing PyChrono parity: friction,main/pythonDev/Examples/springMassFriction.py
+Examples,springsDeactivateConnectors.py,direct,direct mechanical analogue: spring,main/pythonDev/Examples/springsDeactivateConnectors.py
+Examples,stiffFlyballGovernor2.py,direct,rigid body model,main/pythonDev/Examples/stiffFlyballGovernor2.py
+Examples,stiffFlyballGovernorKT.py,partial,generic ODE object,main/pythonDev/Examples/stiffFlyballGovernorKT.py
+Examples,stlFileImport.py,direct,rigid body model,main/pythonDev/Examples/stlFileImport.py
+Examples,switchingConstraintsPendulum.py,direct,direct mechanical analogue: pendulum,main/pythonDev/Examples/switchingConstraintsPendulum.py
+Examples,symbolicUserFunctionMasses.py,partial,requires approximation or missing PyChrono parity: userFunction,main/pythonDev/Examples/symbolicUserFunctionMasses.py
+Examples,testGymCartpole.py,not_direct,external workflow or integration: gym,main/pythonDev/Examples/testGymCartpole.py
+Examples,testGymCartpoleEnv.py,not_direct,external workflow or integration: gym,main/pythonDev/Examples/testGymCartpoleEnv.py
+Examples,testGymCartpoleEnvSlow.py,not_direct,external workflow or integration: gym,main/pythonDev/Examples/testGymCartpoleEnvSlow.py
+Examples,testGymDoublePendulum.py,not_direct,external workflow or integration: gym,main/pythonDev/Examples/testGymDoublePendulum.py
+Examples,testGymDoublePendulumEnv.py,not_direct,external workflow or integration: gym,main/pythonDev/Examples/testGymDoublePendulumEnv.py
+Examples,testHDF5loadSave.py,review,needs manual review,main/pythonDev/Examples/testHDF5loadSave.py
+Examples,tippeTop.py,direct,rigid body model,main/pythonDev/Examples/tippeTop.py
+Examples,tutorialNeuralNetwork.py,direct,rigid body model,main/pythonDev/Examples/tutorialNeuralNetwork.py
+Examples,universalJoint.py,direct,rigid body model,main/pythonDev/Examples/universalJoint.py
+Examples,xExudynConfigSpecial.py,direct,direct mechanical analogue: MassPoint,main/pythonDev/Examples/xExudynConfigSpecial.py
+TestModels,ACFtest.py,not_direct,NGsolve dependency,main/pythonDev/TestModels/ACFtest.py
+TestModels,ACNFslidingAndALEjointTest.py,partial,requires approximation or missing PyChrono parity: ALE,main/pythonDev/TestModels/ACNFslidingAndALEjointTest.py
+TestModels,ANCFBeam3DeigTest.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/ANCFBeam3DeigTest.py
+TestModels,ANCFBeam3Dtest.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/ANCFBeam3Dtest.py
+TestModels,ANCFBeamEigTest.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/ANCFBeamEigTest.py
+TestModels,ANCFBeamTest.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/ANCFBeamTest.py
+TestModels,ANCFbeltDrive.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/ANCFbeltDrive.py
+TestModels,ANCFcable2DuserFunction.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/ANCFcable2DuserFunction.py
+TestModels,ANCFcontactCircleTest.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/ANCFcontactCircleTest.py
+TestModels,ANCFcontactFrictionTest.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/ANCFcontactFrictionTest.py
+TestModels,ANCFgeneralContactCircle.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/ANCFgeneralContactCircle.py
+TestModels,ANCFmovingRigidBodyTest.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/ANCFmovingRigidBodyTest.py
+TestModels,ANCFoutputTest.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/ANCFoutputTest.py
+TestModels,ANCFslidingAndALEjointTest.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/ANCFslidingAndALEjointTest.py
+TestModels,ConvexContactTest.py,direct,contact model can be approximated in PyChrono,main/pythonDev/TestModels/ConvexContactTest.py
+TestModels,LShapeGeomExactBeam2D.py,partial,requires approximation or missing PyChrono parity: beam,main/pythonDev/TestModels/LShapeGeomExactBeam2D.py
+TestModels,LieGroupIntegrationUnitTests.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/LieGroupIntegrationUnitTests.py
+TestModels/MiniExamples,LoadMassProportional.py,direct,direct mechanical analogue: MassPoint,main/pythonDev/TestModels/MiniExamples/LoadMassProportional.py
+TestModels/MiniExamples,MarkerSuperElementPosition.py,partial,generic ODE object,main/pythonDev/TestModels/MiniExamples/MarkerSuperElementPosition.py
+TestModels/MiniExamples,ObjectANCFCable.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/MiniExamples/ObjectANCFCable.py
+TestModels/MiniExamples,ObjectANCFCable2D.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/MiniExamples/ObjectANCFCable2D.py
+TestModels/MiniExamples,ObjectANCFThinPlate.py,partial,requires approximation or missing PyChrono parity: ANCF,main/pythonDev/TestModels/MiniExamples/ObjectANCFThinPlate.py
+TestModels/MiniExamples,ObjectConnectorCartesianSpringDamper.py,direct,direct mechanical analogue: spring,main/pythonDev/TestModels/MiniExamples/ObjectConnectorCartesianSpringDamper.py
+TestModels/MiniExamples,ObjectConnectorCoordinate.py,direct,direct mechanical analogue: Spring,main/pythonDev/TestModels/MiniExamples/ObjectConnectorCoordinate.py
+TestModels/MiniExamples,ObjectConnectorCoordinateSpringDamper.py,direct,spring-damper model,main/pythonDev/TestModels/MiniExamples/ObjectConnectorCoordinateSpringDamper.py
+TestModels/MiniExamples,ObjectConnectorDistance.py,direct,direct mechanical analogue: pendulum,main/pythonDev/TestModels/MiniExamples/ObjectConnectorDistance.py
+TestModels/MiniExamples,ObjectConnectorGravity.py,direct,direct mechanical analogue: MassPoint,main/pythonDev/TestModels/MiniExamples/ObjectConnectorGravity.py
+TestModels/MiniExamples,ObjectConnectorLinearSpringDamper.py,direct,direct mechanical analogue: spring,main/pythonDev/TestModels/MiniExamples/ObjectConnectorLinearSpringDamper.py
+TestModels/MiniExamples,ObjectConnectorRigidBodySpringDamper.py,direct,direct mechanical analogue: spring,main/pythonDev/TestModels/MiniExamples/ObjectConnectorRigidBodySpringDamper.py
+TestModels/MiniExamples,ObjectConnectorSpringDamper.py,direct,direct mechanical analogue: spring,main/pythonDev/TestModels/MiniExamples/ObjectConnectorSpringDamper.py
+TestModels/MiniExamples,ObjectConnectorTorsionalSpringDamper.py,direct,direct mechanical analogue: spring,main/pythonDev/TestModels/MiniExamples/ObjectConnectorTorsionalSpringDamper.py
+TestModels/MiniExamples,ObjectGenericODE1.py,partial,requires approximation or missing PyChrono parity: GenericODE,main/pythonDev/TestModels/MiniExamples/ObjectGenericODE1.py
+TestModels/MiniExamples,ObjectGenericODE2.py,partial,requires approximation or missing PyChrono parity: GenericODE,main/pythonDev/TestModels/MiniExamples/ObjectGenericODE2.py
+TestModels/MiniExamples,ObjectJointRevoluteZ.py,direct,direct mechanical analogue: revolute,main/pythonDev/TestModels/MiniExamples/ObjectJointRevoluteZ.py
+TestModels/MiniExamples,ObjectKinematicTree.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/TestModels/MiniExamples/ObjectKinematicTree.py
+TestModels/MiniExamples,ObjectMass1D.py,review,needs manual review,main/pythonDev/TestModels/MiniExamples/ObjectMass1D.py
+TestModels/MiniExamples,ObjectMassPoint.py,direct,direct mechanical analogue: massPoint,main/pythonDev/TestModels/MiniExamples/ObjectMassPoint.py
+TestModels/MiniExamples,ObjectMassPoint2D.py,direct,direct mechanical analogue: massPoint,main/pythonDev/TestModels/MiniExamples/ObjectMassPoint2D.py
+TestModels/MiniExamples,ObjectRigidBody2D.py,direct,direct mechanical analogue: rigidBody,main/pythonDev/TestModels/MiniExamples/ObjectRigidBody2D.py
+TestModels/MiniExamples,ObjectRotationalMass1D.py,review,needs manual review,main/pythonDev/TestModels/MiniExamples/ObjectRotationalMass1D.py
+TestModels/MiniExamples,miniExamplesFileList.py,partial,ANCF/ALE flexible element,main/pythonDev/TestModels/MiniExamples/miniExamplesFileList.py
+TestModels,NGsolveCMStest.py,not_direct,external workflow or integration: NGsolve,main/pythonDev/TestModels/NGsolveCMStest.py
+TestModels,NGsolveCrankShaftTest.py,not_direct,external workflow or integration: NGsolve,main/pythonDev/TestModels/NGsolveCrankShaftTest.py
+TestModels,PARTS_ATEs_moving.py,direct,direct mechanical analogue: pendulum,main/pythonDev/TestModels/PARTS_ATEs_moving.py
+TestModels,abaqusImportTest.py,partial,EXUDYN FEM workflow,main/pythonDev/TestModels/abaqusImportTest.py
+TestModels,ballBearingTest.py,direct,rigid body model,main/pythonDev/TestModels/ballBearingTest.py
+TestModels,bricardMechanism.py,direct,rigid body model,main/pythonDev/TestModels/bricardMechanism.py
+TestModels,carRollingDiscTest.py,direct,rigid body model,main/pythonDev/TestModels/carRollingDiscTest.py
+TestModels,compareAbaqusAnsysRotorEigenfrequencies.py,partial,EXUDYN FEM workflow,main/pythonDev/TestModels/compareAbaqusAnsysRotorEigenfrequencies.py
+TestModels,compareFullModifiedNewton.py,direct,direct mechanical analogue: pendulum,main/pythonDev/TestModels/compareFullModifiedNewton.py
+TestModels,complexEigenvaluesTest.py,direct,rigid body model,main/pythonDev/TestModels/complexEigenvaluesTest.py
+TestModels,computeODE2AEeigenvaluesTest.py,partial,requires approximation or missing PyChrono parity: ODE2,main/pythonDev/TestModels/computeODE2AEeigenvaluesTest.py
+TestModels,computeODE2EigenvaluesTest.py,partial,requires approximation or missing PyChrono parity: ODE2,main/pythonDev/TestModels/computeODE2EigenvaluesTest.py
+TestModels,connectorGravityTest.py,direct,direct mechanical analogue: rigidBody,main/pythonDev/TestModels/connectorGravityTest.py
+TestModels,connectorRigidBodySpringDamperTest.py,direct,direct mechanical analogue: spring,main/pythonDev/TestModels/connectorRigidBodySpringDamperTest.py
+TestModels,contactCoordinateTest.py,direct,contact model can be approximated in PyChrono,main/pythonDev/TestModels/contactCoordinateTest.py
+TestModels,contactCurveExample.py,direct,contact model can be approximated in PyChrono,main/pythonDev/TestModels/contactCurveExample.py
+TestModels,contactSphereSphereTest.py,direct,contact model can be approximated in PyChrono,main/pythonDev/TestModels/contactSphereSphereTest.py
+TestModels,contactSphereSphereTestEAPM.py,direct,contact model can be approximated in PyChrono,main/pythonDev/TestModels/contactSphereSphereTestEAPM.py
+TestModels,coordinateSpringDamperExt.py,direct,spring-damper model,main/pythonDev/TestModels/coordinateSpringDamperExt.py
+TestModels,coordinateVectorConstraint.py,direct,direct mechanical analogue: pendulum,main/pythonDev/TestModels/coordinateVectorConstraint.py
+TestModels,coordinateVectorConstraintGenericODE2.py,partial,requires approximation or missing PyChrono parity: GenericODE,main/pythonDev/TestModels/coordinateVectorConstraintGenericODE2.py
+TestModels,createFunctionsTest.py,direct,rigid body model,main/pythonDev/TestModels/createFunctionsTest.py
+TestModels,createKinematicTreeTest.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/TestModels/createKinematicTreeTest.py
+TestModels,createRollingDiscPenaltyTest.py,direct,rigid body model,main/pythonDev/TestModels/createRollingDiscPenaltyTest.py
+TestModels,createRollingDiscTest.py,direct,rigid body model,main/pythonDev/TestModels/createRollingDiscTest.py
+TestModels,createSphereQuadContact.py,direct,contact model can be approximated in PyChrono,main/pythonDev/TestModels/createSphereQuadContact.py
+TestModels,createSphereQuadContact2.py,direct,rigid body model,main/pythonDev/TestModels/createSphereQuadContact2.py
+TestModels,createSphereTriangleContact.py,direct,contact model can be approximated in PyChrono,main/pythonDev/TestModels/createSphereTriangleContact.py
+TestModels,deleteItemsTest.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/deleteItemsTest.py
+TestModels,distanceSensor.py,partial,requires approximation or missing PyChrono parity: sensor,main/pythonDev/TestModels/distanceSensor.py
+TestModels,doublePendulum2DControl.py,direct,direct mechanical analogue: pendulum,main/pythonDev/TestModels/doublePendulum2DControl.py
+TestModels,driveTrainTest.py,partial,EXUDYN FEM workflow,main/pythonDev/TestModels/driveTrainTest.py
+TestModels,explicitLieGroupIntegratorPythonTest.py,partial,requires approximation or missing PyChrono parity: LieGroup,main/pythonDev/TestModels/explicitLieGroupIntegratorPythonTest.py
+TestModels,explicitLieGroupIntegratorTest.py,partial,requires approximation or missing PyChrono parity: LieGroup,main/pythonDev/TestModels/explicitLieGroupIntegratorTest.py
+TestModels,explicitLieGroupMBSTest.py,partial,requires approximation or missing PyChrono parity: LieGroup,main/pythonDev/TestModels/explicitLieGroupMBSTest.py
+TestModels,fourBarMechanismIftomm.py,direct,direct mechanical analogue: fourBar,main/pythonDev/TestModels/fourBarMechanismIftomm.py
+TestModels,fourBarMechanismTest.py,direct,direct mechanical analogue: spring,main/pythonDev/TestModels/fourBarMechanismTest.py
+TestModels,generalContactCylinderTest.py,direct,rigid body model,main/pythonDev/TestModels/generalContactCylinderTest.py
+TestModels,generalContactCylinderTrigsTest.py,direct,rigid body model,main/pythonDev/TestModels/generalContactCylinderTrigsTest.py
+TestModels,generalContactFrictionTests.py,partial,requires approximation or missing PyChrono parity: friction,main/pythonDev/TestModels/generalContactFrictionTests.py
+TestModels,generalContactImplicit1.py,direct,rigid body model,main/pythonDev/TestModels/generalContactImplicit1.py
+TestModels,generalContactImplicit2.py,direct,rigid body model,main/pythonDev/TestModels/generalContactImplicit2.py
+TestModels,generalContactSpheresTest.py,direct,direct mechanical analogue: rigidBody,main/pythonDev/TestModels/generalContactSpheresTest.py
+TestModels,genericJointUserFunctionTest.py,partial,requires approximation or missing PyChrono parity: userFunction,main/pythonDev/TestModels/genericJointUserFunctionTest.py
+TestModels,genericODE2test.py,partial,requires approximation or missing PyChrono parity: GenericODE,main/pythonDev/TestModels/genericODE2test.py
+TestModels,geneticOptimizationTest.py,partial,requires approximation or missing PyChrono parity: optimization,main/pythonDev/TestModels/geneticOptimizationTest.py
+TestModels,geometricallyExactBeam2Dtest.py,partial,requires approximation or missing PyChrono parity: beam,main/pythonDev/TestModels/geometricallyExactBeam2Dtest.py
+TestModels,geometricallyExactBeam3Dtest.py,partial,requires approximation or missing PyChrono parity: beam,main/pythonDev/TestModels/geometricallyExactBeam3Dtest.py
+TestModels,geometricallyExactBeamTest.py,partial,requires approximation or missing PyChrono parity: beam,main/pythonDev/TestModels/geometricallyExactBeamTest.py
+TestModels,gridGeomExactBeam2D.py,partial,requires approximation or missing PyChrono parity: beam,main/pythonDev/TestModels/gridGeomExactBeam2D.py
+TestModels,heavyTop.py,direct,direct mechanical analogue: rigidBody,main/pythonDev/TestModels/heavyTop.py
+TestModels,hydraulicActuatorSimpleTest.py,partial,requires approximation or missing PyChrono parity: hydraulic,main/pythonDev/TestModels/hydraulicActuatorSimpleTest.py
+TestModels,interfaceTest.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/interfaceTest.py
+TestModels,jointArgsTest.py,direct,rigid body model,main/pythonDev/TestModels/jointArgsTest.py
+TestModels,kinematicTreeAndMBStest.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/TestModels/kinematicTreeAndMBStest.py
+TestModels,kinematicTreeConstraintTest.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/TestModels/kinematicTreeConstraintTest.py
+TestModels,kinematicTreeTest.py,partial,requires approximation or missing PyChrono parity: kinematicTree,main/pythonDev/TestModels/kinematicTreeTest.py
+TestModels,laserScannerTest.py,partial,robotics helper API,main/pythonDev/TestModels/laserScannerTest.py
+TestModels,linearFEMgenericODE2.py,partial,requires approximation or missing PyChrono parity: FEM,main/pythonDev/TestModels/linearFEMgenericODE2.py
+TestModels,linearFEMgenericODE2Test.py,partial,requires approximation or missing PyChrono parity: FEM,main/pythonDev/TestModels/linearFEMgenericODE2Test.py
+TestModels,loadUserFunctionTest.py,partial,requires approximation or missing PyChrono parity: userFunction,main/pythonDev/TestModels/loadUserFunctionTest.py
+TestModels,mainSystemExtensionsTests.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/mainSystemExtensionsTests.py
+TestModels,mainSystemUserFunctionsTest.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/mainSystemUserFunctionsTest.py
+TestModels,manualExplicitIntegrator.py,partial,requires approximation or missing PyChrono parity: ALE,main/pythonDev/TestModels/manualExplicitIntegrator.py
+TestModels,matrixContainerTest.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/matrixContainerTest.py
+TestModels,mecanumWheelRollingDiscTest.py,direct,rigid body model,main/pythonDev/TestModels/mecanumWheelRollingDiscTest.py
+TestModels,modelUnitTests.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/modelUnitTests.py
+TestModels,movingGroundRobotTest.py,partial,robotics helper API,main/pythonDev/TestModels/movingGroundRobotTest.py
+TestModels,objectFFRFTest.py,partial,requires approximation or missing PyChrono parity: FFRF,main/pythonDev/TestModels/objectFFRFTest.py
+TestModels,objectFFRFTest2.py,partial,requires approximation or missing PyChrono parity: FFRF,main/pythonDev/TestModels/objectFFRFTest2.py
+TestModels,objectFFRFreducedOrderAccelerations.py,partial,requires approximation or missing PyChrono parity: FFRF,main/pythonDev/TestModels/objectFFRFreducedOrderAccelerations.py
+TestModels,objectFFRFreducedOrderShowModes.py,partial,requires approximation or missing PyChrono parity: FFRF,main/pythonDev/TestModels/objectFFRFreducedOrderShowModes.py
+TestModels,objectFFRFreducedOrderStressModesTest.py,partial,requires approximation or missing PyChrono parity: FFRF,main/pythonDev/TestModels/objectFFRFreducedOrderStressModesTest.py
+TestModels,objectFFRFreducedOrderTest.py,partial,requires approximation or missing PyChrono parity: FFRF,main/pythonDev/TestModels/objectFFRFreducedOrderTest.py
+TestModels,objectGenericODE2Test.py,partial,requires approximation or missing PyChrono parity: GenericODE,main/pythonDev/TestModels/objectGenericODE2Test.py
+TestModels,pendulumFriction.py,partial,requires approximation or missing PyChrono parity: friction,main/pythonDev/TestModels/pendulumFriction.py
+TestModels,perf3DRigidBodies.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/perf3DRigidBodies.py
+TestModels,perfObjectFFRFreducedOrder.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/perfObjectFFRFreducedOrder.py
+TestModels,perfRigidPendulum.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/perfRigidPendulum.py
+TestModels,perfSpringDamperExplicit.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/perfSpringDamperExplicit.py
+TestModels,perfSpringDamperUserFunction.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/perfSpringDamperUserFunction.py
+TestModels,pickleCopyMbs.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/pickleCopyMbs.py
+TestModels,plotSensorTest.py,partial,requires approximation or missing PyChrono parity: sensor,main/pythonDev/TestModels/plotSensorTest.py
+TestModels,postNewtonStepContactTest.py,direct,spring-damper model,main/pythonDev/TestModels/postNewtonStepContactTest.py
+TestModels,reevingSystemSpringsTest.py,direct,rigid body model,main/pythonDev/TestModels/reevingSystemSpringsTest.py
+TestModels,relativeRotationTranslationMechanism.py,direct,rigid body model,main/pythonDev/TestModels/relativeRotationTranslationMechanism.py
+TestModels,revoluteJointPrismaticJointTest.py,direct,rigid body model,main/pythonDev/TestModels/revoluteJointPrismaticJointTest.py
+TestModels,rightAngleFrame.py,partial,ANCF/ALE flexible element,main/pythonDev/TestModels/rightAngleFrame.py
+TestModels,rigidBody2Dtest.py,direct,rigid body model,main/pythonDev/TestModels/rigidBody2Dtest.py
+TestModels,rigidBodyAsUserFunctionTest.py,partial,requires approximation or missing PyChrono parity: userFunction,main/pythonDev/TestModels/rigidBodyAsUserFunctionTest.py
+TestModels,rigidBodyCOMtest.py,partial,EXUDYN FEM workflow,main/pythonDev/TestModels/rigidBodyCOMtest.py
+TestModels,rigidBodySpringDamperIntrinsic.py,direct,rigid body model,main/pythonDev/TestModels/rigidBodySpringDamperIntrinsic.py
+TestModels,rollingCoinPenaltyTest.py,direct,rigid body model,main/pythonDev/TestModels/rollingCoinPenaltyTest.py
+TestModels,rollingCoinTest.py,direct,rigid body model,main/pythonDev/TestModels/rollingCoinTest.py
+TestModels,rollingDiscTangentialForces.py,direct,rigid body model,main/pythonDev/TestModels/rollingDiscTangentialForces.py
+TestModels,rotatingTableTest.py,direct,rigid body model,main/pythonDev/TestModels/rotatingTableTest.py
+TestModels,runPerformanceTests.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/runPerformanceTests.py
+TestModels,runTestExamples.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/runTestExamples.py
+TestModels,runTestSuite.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/runTestSuite.py
+TestModels,runTestSuiteRefSol.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/runTestSuiteRefSol.py
+TestModels,runUnitTests.py,not_direct,test-suite/performance/plumbing example,main/pythonDev/TestModels/runUnitTests.py
+TestModels,scissorPrismaticRevolute2D.py,direct,spring-damper model,main/pythonDev/TestModels/scissorPrismaticRevolute2D.py
+TestModels,sensorUserFunctionTest.py,partial,requires approximation or missing PyChrono parity: sensor,main/pythonDev/TestModels/sensorUserFunctionTest.py
+TestModels,serialRobotTest.py,partial,robotics helper API,main/pythonDev/TestModels/serialRobotTest.py
+TestModels,simulatorCouplingTwoMbs.py,direct,rigid body model,main/pythonDev/TestModels/simulatorCouplingTwoMbs.py
+TestModels,sliderCrank3Dbenchmark.py,direct,rigid body model,main/pythonDev/TestModels/sliderCrank3Dbenchmark.py
+TestModels,sliderCrank3Dtest.py,direct,rigid body model,main/pythonDev/TestModels/sliderCrank3Dtest.py
+TestModels,sliderCrankFloatingTest.py,direct,spring-damper model,main/pythonDev/TestModels/sliderCrankFloatingTest.py
+TestModels,solverExplicitODE1ODE2test.py,partial,requires approximation or missing PyChrono parity: ODE2,main/pythonDev/TestModels/solverExplicitODE1ODE2test.py
+TestModels,sparseMatrixSpringDamperTest.py,direct,direct mechanical analogue: spring,main/pythonDev/TestModels/sparseMatrixSpringDamperTest.py
+TestModels,sphereTriangleTest.py,direct,contact model can be approximated in PyChrono,main/pythonDev/TestModels/sphereTriangleTest.py
+TestModels,sphereTriangleTest2.py,direct,contact model can be approximated in PyChrono,main/pythonDev/TestModels/sphereTriangleTest2.py
+TestModels,sphericalJointTest.py,direct,direct mechanical analogue: spring,main/pythonDev/TestModels/sphericalJointTest.py
+TestModels,springDamperUserFunctionTest.py,partial,requires approximation or missing PyChrono parity: userFunction,main/pythonDev/TestModels/springDamperUserFunctionTest.py
+TestModels,stiffFlyballGovernor.py,direct,rigid body model,main/pythonDev/TestModels/stiffFlyballGovernor.py
+TestModels,superElementRigidJointTest.py,partial,EXUDYN FEM workflow,main/pythonDev/TestModels/superElementRigidJointTest.py
+TestModels,symbolicModuleTest.py,direct,direct mechanical analogue: rigidBody,main/pythonDev/TestModels/symbolicModuleTest.py
+TestModels,symbolicUserFunctionTest.py,partial,requires approximation or missing PyChrono parity: userFunction,main/pythonDev/TestModels/symbolicUserFunctionTest.py
+TestModels,taskmanagerTest.py,partial,generic ODE object,main/pythonDev/TestModels/taskmanagerTest.py
+TestModels,velocityVerletTest.py,direct,mass point model,main/pythonDev/TestModels/velocityVerletTest.py
+.,pytest.py,direct,direct mechanical analogue: pendulum,main/pythonDev/pytest.py

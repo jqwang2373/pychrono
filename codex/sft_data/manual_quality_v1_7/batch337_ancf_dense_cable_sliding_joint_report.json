@@ -1,0 +1,212 @@
+{
+  "batch": "batch337_ancf_dense_cable_sliding_joint",
+  "broad": {
+    "body_mentions": 448,
+    "cable_mentions": 424,
+    "changed_records": 7,
+    "constant_mentions": 167,
+    "diagnostic_mentions": 342,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 254,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 323,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000337_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000337_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch337.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "sliding_mentions": 499,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 123,
+    "visual_mentions": 510,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_sliding_joint_2d_rigid_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch336.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch336.jsonl",
+  "mix": {
+    "body_mentions": 448,
+    "cable_mentions": 424,
+    "changed_records": 7,
+    "constant_mentions": 167,
+    "diagnostic_mentions": 342,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 254,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 323,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000337_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000337_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch337.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "sliding_mentions": 499,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 123,
+    "visual_mentions": 510,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_joint_2d_rigid.py",
+          "dense cable sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root geometry, support link, and load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, active local marker, support and rigid-center positions, cable length, load vector, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000337_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_joint_2d_rigid.py",
+          "dense cable sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root geometry, support link, and load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, active local marker, support and rigid-center positions, cable length, load vector, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000337_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_joint_2d_rigid.py",
+          "dense cable sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root geometry, support link, and load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, active local marker, support and rigid-center positions, cable length, load vector, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000337_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d8aafc8edd2f9744bfbd2770646070424e014d8dff5abfa6b339ae308dd20dff"
+      ],
+      "python_hashes_before": [
+        "0b23ed080b990e9f55ffa3d2f0e36621303ed6a9aa618b4f5fcc977f00b4f840"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_joint_2d_rigid.py",
+          "dense cable sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root geometry, support link, and load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, active local marker, support and rigid-center positions, cable length, load vector, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000337_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "ec69f787c534aba47cf783615e9814a614a3c1eb46da2fd5a82f099919672480"
+      ],
+      "python_hashes_before": [
+        "0b23ed080b990e9f55ffa3d2f0e36621303ed6a9aa618b4f5fcc977f00b4f840"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_joint_2d_rigid.py",
+          "dense cable sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root geometry, support link, and load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, active local marker, support and rigid-center positions, cable length, load vector, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000337_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "33808822c419fcd64266e36c2a03168eb469a6cbc7bb3e7dd5ff532e135fffd6"
+      ],
+      "python_hashes_before": [
+        "26921e3664ecdc11b972e471dab356f3c8b3c12cf7565b848193bd093c553aa4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_joint_2d_rigid.py",
+          "dense cable sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root geometry, support link, and load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, active local marker, support and rigid-center positions, cable length, load vector, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000337_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0bcb7882f814a8f7987f3551231a980c6ec6becd3bdfbb37df34676ba2f51007"
+      ],
+      "python_hashes_before": [
+        "e3f094d2df5ea9e9718775673586f085f52d5d34426d07a637862bfa56613a30"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_sliding_joint_2d_rigid.py",
+          "dense cable sliding-joint replay, cable centerline, visible dense nodes, offset markers, support marker, rigid slider body, center marker, frame/root geometry, support link, and load cues preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, sliding coordinate, active local marker, support and rigid-center positions, cable length, load vector, step/end-time values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000337_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_sliding_joint_2d_rigid_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

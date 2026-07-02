@@ -1,0 +1,198 @@
+{
+  "batch": "batch140_switching_constraint_pendulum",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 21554,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000140_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000140_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch140.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "switch_mentions": 148,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 13834,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch139.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch139.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 22245,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000140_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000140_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch140.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "switch_mentions": 148,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 14268,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/switching_constraints_pendulum.py",
+          "SetDisabled used on the actual Chrono links",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000140_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/switching_constraints_pendulum.py",
+          "SetDisabled used on the actual Chrono links",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000140_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/switching_constraints_pendulum.py",
+          "SetDisabled used on the actual Chrono links",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000140_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "e6a77689b56945214df671d49f1a41996f4e845d370796cdbf28d788314091bb"
+      ],
+      "python_hashes_before": [
+        "89194d3f39abaea74a9c502f0a8e11e792ca667dee1a6ae49bb913fe77dd222e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/switching_constraints_pendulum.py",
+          "SetDisabled used on the actual Chrono links",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000140_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3504faa89e0b52ce2619e4770db3653e11c69644bc1f2a37dd403748f76bd8e6"
+      ],
+      "python_hashes_before": [
+        "89194d3f39abaea74a9c502f0a8e11e792ca667dee1a6ae49bb913fe77dd222e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/switching_constraints_pendulum.py",
+          "SetDisabled used on the actual Chrono links",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000140_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d362f2ca4b5fde4e85b6ae94ade43384145ffbf34d6cbd0e8a2f582924689c3b"
+      ],
+      "python_hashes_before": [
+        "3f804eab4eb21cb0c5eee578cc1e85eae4c232e565fdb27fbf8ac23fc82f6abd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/switching_constraints_pendulum.py",
+          "SetDisabled used on the actual Chrono links",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000140_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0252dd814c6597a046357897ca7264fc7ec9a014b7f2c0ab391f0a5fc974f780"
+      ],
+      "python_hashes_before": [
+        "d8cd156c2c5d5e0e4d8e132e85d83096511ffb44cd28130fc4dd0097cf6bad2d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/switching_constraints_pendulum.py",
+          "SetDisabled used on the actual Chrono links",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "visibility diagnostics added"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000140_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

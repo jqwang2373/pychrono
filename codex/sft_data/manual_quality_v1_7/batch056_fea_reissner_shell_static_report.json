@@ -1,0 +1,335 @@
+{
+  "broad": {
+    "automatic_gravity_mentions": 38,
+    "changed_records": 7,
+    "diagnostic_mentions": 788,
+    "displacement_mentions": 187,
+    "edge_fixed_mentions": 39,
+    "elasticity_mentions": 38,
+    "element_mentions": 56,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "grid_mentions": 140,
+    "inertia_mentions": 28,
+    "layer_mentions": 16,
+    "load_mentions": 110,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 37,
+    "mesh_mentions": 37,
+    "nl2api_sketches_rewritten": 2,
+    "node_mentions": 55,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch056.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "solver_mentions": 117,
+    "static_solve_mentions": 84,
+    "system_mentions": 37,
+    "template_residue_mentions": 0,
+    "timestepper_mentions": 72,
+    "visual_fea_mentions": 74,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "automatic_gravity_mentions": 38,
+    "changed_records": 7,
+    "diagnostic_mentions": 788,
+    "displacement_mentions": 187,
+    "edge_fixed_mentions": 39,
+    "elasticity_mentions": 38,
+    "element_mentions": 56,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "grid_mentions": 140,
+    "inertia_mentions": 28,
+    "layer_mentions": 16,
+    "load_mentions": 110,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 37,
+    "mesh_mentions": 37,
+    "nl2api_sketches_rewritten": 2,
+    "node_mentions": 55,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch056.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "solver_mentions": 117,
+    "static_solve_mentions": 84,
+    "system_mentions": 37,
+    "template_residue_mentions": 0,
+    "timestepper_mentions": 72,
+    "visual_fea_mentions": 74,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "2864df251b3187157d305b107bf2e2d0cbda896a",
+      "assistant_hash_before": "c56ef9d704d895b47363ffc042ce9bdff4146138",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the shells.py benchmark-1 APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElasticityReissnerIsothropic, ChMaterialShellReissner, ChElementShellReissner4, ChVisualShapeFEA, ChSolverSparseQR, and ChTimestepperEulerImplicit",
+          "keeps the stable 10 x 1 x 0.10 strip, 12 x 1 grid, 26 nodes, and 12 Reissner4 shell elements used by the validated code records",
+          "keeps automatic mesh gravity disabled so the response comes from the explicit free-edge load",
+          "fixes the root edge, splits the total Y load across the two free-edge nodes, and reports average free-edge displacement",
+          "uses FEA shell and node-frame visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, loaded_nodes, tip, tip_disp, tip_disp_norm, load_y, element, grid, thickness, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000056_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "e05cb2218fdd7c0df23d101642e7f5d5e495f3eb",
+      "assistant_hash_before": "3e88534a595666e343f4eaa0e1a903f44f47fab8",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the shells.py benchmark-1 APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElasticityReissnerIsothropic, ChMaterialShellReissner, ChElementShellReissner4, ChVisualShapeFEA, ChSolverSparseQR, and ChTimestepperEulerImplicit",
+          "keeps the stable 10 x 1 x 0.10 strip, 12 x 1 grid, 26 nodes, and 12 Reissner4 shell elements used by the validated code records",
+          "keeps automatic mesh gravity disabled so the response comes from the explicit free-edge load",
+          "fixes the root edge, splits the total Y load across the two free-edge nodes, and reports average free-edge displacement",
+          "uses FEA shell and node-frame visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, loaded_nodes, tip, tip_disp, tip_disp_norm, load_y, element, grid, thickness, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000056_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "ec4d3b4e7ea892060d8fb3711b1850a18011c5ed",
+      "assistant_hash_before": "f75b609a530a491df5e127e8589542d065bd29a5",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the shells.py benchmark-1 APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElasticityReissnerIsothropic, ChMaterialShellReissner, ChElementShellReissner4, ChVisualShapeFEA, ChSolverSparseQR, and ChTimestepperEulerImplicit",
+          "keeps the stable 10 x 1 x 0.10 strip, 12 x 1 grid, 26 nodes, and 12 Reissner4 shell elements used by the validated code records",
+          "keeps automatic mesh gravity disabled so the response comes from the explicit free-edge load",
+          "fixes the root edge, splits the total Y load across the two free-edge nodes, and reports average free-edge displacement",
+          "uses FEA shell and node-frame visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, loaded_nodes, tip, tip_disp, tip_disp_norm, load_y, element, grid, thickness, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000056_03_nl2api_weak",
+      "python_hashes_after": [
+        "9d6617da3a3e55966b01b608c724db150a501ad2"
+      ],
+      "python_hashes_before": [
+        "1786a79c850ea7dc9497a1e872ffdcfd5db1663e"
+      ]
+    },
+    {
+      "assistant_hash_after": "4507c6bfc879ecb4f98bf564491c516c560929e1",
+      "assistant_hash_before": "ff262de7522ec448a08baad26f0b44730e70f0bb",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the shells.py benchmark-1 APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElasticityReissnerIsothropic, ChMaterialShellReissner, ChElementShellReissner4, ChVisualShapeFEA, ChSolverSparseQR, and ChTimestepperEulerImplicit",
+          "keeps the stable 10 x 1 x 0.10 strip, 12 x 1 grid, 26 nodes, and 12 Reissner4 shell elements used by the validated code records",
+          "keeps automatic mesh gravity disabled so the response comes from the explicit free-edge load",
+          "fixes the root edge, splits the total Y load across the two free-edge nodes, and reports average free-edge displacement",
+          "uses FEA shell and node-frame visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, loaded_nodes, tip, tip_disp, tip_disp_norm, load_y, element, grid, thickness, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000056_04_nl2api_precise",
+      "python_hashes_after": [
+        "9d6617da3a3e55966b01b608c724db150a501ad2"
+      ],
+      "python_hashes_before": [
+        "1786a79c850ea7dc9497a1e872ffdcfd5db1663e"
+      ]
+    },
+    {
+      "assistant_hash_after": "5f55f644cb8dc66903029290947b06bf02db430d",
+      "assistant_hash_before": "6a37cfad7032645079dc60f242afc1c9f5df5fe6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the shells.py benchmark-1 APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElasticityReissnerIsothropic, ChMaterialShellReissner, ChElementShellReissner4, ChVisualShapeFEA, ChSolverSparseQR, and ChTimestepperEulerImplicit",
+          "keeps the stable 10 x 1 x 0.10 strip, 12 x 1 grid, 26 nodes, and 12 Reissner4 shell elements used by the validated code records",
+          "keeps automatic mesh gravity disabled so the response comes from the explicit free-edge load",
+          "fixes the root edge, splits the total Y load across the two free-edge nodes, and reports average free-edge displacement",
+          "uses FEA shell and node-frame visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, loaded_nodes, tip, tip_disp, tip_disp_norm, load_y, element, grid, thickness, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000056_05_nl2code_weak",
+      "python_hashes_after": [
+        "81ed53e7b207f91f5521504850325d55a904d3ab"
+      ],
+      "python_hashes_before": [
+        "81ed53e7b207f91f5521504850325d55a904d3ab"
+      ]
+    },
+    {
+      "assistant_hash_after": "883b379b77e48a9bec9352f0cbdbe97373aa37c2",
+      "assistant_hash_before": "b1827add46995fec18d76690132677ff91bee5fa",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the shells.py benchmark-1 APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElasticityReissnerIsothropic, ChMaterialShellReissner, ChElementShellReissner4, ChVisualShapeFEA, ChSolverSparseQR, and ChTimestepperEulerImplicit",
+          "keeps the stable 10 x 1 x 0.10 strip, 12 x 1 grid, 26 nodes, and 12 Reissner4 shell elements used by the validated code records",
+          "keeps automatic mesh gravity disabled so the response comes from the explicit free-edge load",
+          "fixes the root edge, splits the total Y load across the two free-edge nodes, and reports average free-edge displacement",
+          "uses FEA shell and node-frame visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, loaded_nodes, tip, tip_disp, tip_disp_norm, load_y, element, grid, thickness, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000056_06_nl2code_precise",
+      "python_hashes_after": [
+        "093f7bb383b25b2386c951209b56e6eeda0aaaba"
+      ],
+      "python_hashes_before": [
+        "093f7bb383b25b2386c951209b56e6eeda0aaaba"
+      ]
+    },
+    {
+      "assistant_hash_after": "110c6128406c60de7cd5385e1753951d1455f89c",
+      "assistant_hash_before": "c73af19542d1b59ce6d14277135b1022ee9f8627",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the shells.py benchmark-1 APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzrot, ChElasticityReissnerIsothropic, ChMaterialShellReissner, ChElementShellReissner4, ChVisualShapeFEA, ChSolverSparseQR, and ChTimestepperEulerImplicit",
+          "keeps the stable 10 x 1 x 0.10 strip, 12 x 1 grid, 26 nodes, and 12 Reissner4 shell elements used by the validated code records",
+          "keeps automatic mesh gravity disabled so the response comes from the explicit free-edge load",
+          "fixes the root edge, splits the total Y load across the two free-edge nodes, and reports average free-edge displacement",
+          "uses FEA shell and node-frame visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, loaded_nodes, tip, tip_disp, tip_disp_norm, load_y, element, grid, thickness, and static_solve in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "focuses the repair on replacing unstable nonlinear/static settings with SparseQR DoStaticLinear and finite diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000056_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000056_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000056_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000056_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000056_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000056_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000056_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000056_07_repair_mixed"
+  ]
+}

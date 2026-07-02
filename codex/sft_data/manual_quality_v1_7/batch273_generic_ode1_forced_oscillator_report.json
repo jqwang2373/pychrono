@@ -1,0 +1,206 @@
+{
+  "batch": "batch273_generic_ode1_forced_oscillator",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 186,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "load_mentions": 146,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000273_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000273_06_nl2code_precise"
+    ],
+    "ode_mentions": 268,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch273.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "state_mentions": 383,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 143,
+    "visual_mentions": 237,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/generic_ode1_oscillator_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch272.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch272.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 186,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "load_mentions": 146,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000273_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000273_06_nl2code_precise"
+    ],
+    "ode_mentions": 268,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch273.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "state_mentions": 383,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 143,
+    "visual_mentions": 237,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode1.py",
+          "generic ODE1 oscillator replay, RK4 state, and exact harmonic check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "state, exact-solution, residual-force, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000273_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode1.py",
+          "generic ODE1 oscillator replay, RK4 state, and exact harmonic check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "state, exact-solution, residual-force, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000273_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode1.py",
+          "generic ODE1 oscillator replay, RK4 state, and exact harmonic check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "state, exact-solution, residual-force, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000273_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "063575ba649d9f319ddfa063b8d289b3f5e13e5f86f4ae37094708fa65fafdad"
+      ],
+      "python_hashes_before": [
+        "c5883ed03ecda19495ae802ba20a954815ed95578d64e68939f7f8b6683d4ad6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode1.py",
+          "generic ODE1 oscillator replay, RK4 state, and exact harmonic check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "state, exact-solution, residual-force, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000273_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "6e1b01d252fd488c7395cb272b868fac16030e4547d7d631e393b2026a9fba4a"
+      ],
+      "python_hashes_before": [
+        "c5883ed03ecda19495ae802ba20a954815ed95578d64e68939f7f8b6683d4ad6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode1.py",
+          "generic ODE1 oscillator replay, RK4 state, and exact harmonic check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "state, exact-solution, residual-force, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000273_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "94cc4e42ba4094d11b99b42af504e055bc1f1009c83917241a7574100bf6edf0"
+      ],
+      "python_hashes_before": [
+        "f32fcb9dc620264a496b2a6dc1212e50343b3622c14e7e9e541bf2496bf0ff65"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode1.py",
+          "generic ODE1 oscillator replay, RK4 state, and exact harmonic check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "state, exact-solution, residual-force, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000273_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3272e49f2ca221110fa52488fdff7e5f81f4dc8749a5d5b11734cd8662b45e8e"
+      ],
+      "python_hashes_before": [
+        "4ce243e16080340da9fa418374b823feeb8fa4301953434f9b8705f8e36233c6"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_generic_ode1.py",
+          "generic ODE1 oscillator replay, RK4 state, and exact harmonic check preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "state, exact-solution, residual-force, energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000273_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/generic_ode1_oscillator_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

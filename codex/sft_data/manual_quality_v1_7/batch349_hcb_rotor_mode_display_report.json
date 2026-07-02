@@ -1,0 +1,214 @@
+{
+  "batch": "batch349_hcb_rotor_mode_display",
+  "broad": {
+    "body_mentions": 360,
+    "changed_records": 7,
+    "constant_mentions": 237,
+    "diagnostic_mentions": 342,
+    "display_mentions": 246,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 176,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 206,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000369_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000369_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch349.jsonl",
+    "records": 3451,
+    "rotor_mentions": 285,
+    "self_judge_passes": 7,
+    "support_mentions": 309,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 190,
+    "visual_mentions": 410,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/hcb_rotor_mode_display_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch348.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch348.jsonl",
+  "mix": {
+    "body_mentions": 360,
+    "changed_records": 7,
+    "constant_mentions": 237,
+    "diagnostic_mentions": 342,
+    "display_mentions": 246,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 176,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 206,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000369_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000369_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch349.jsonl",
+    "records": 3580,
+    "rotor_mentions": 285,
+    "self_judge_passes": 7,
+    "support_mentions": 309,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 190,
+    "visual_mentions": 410,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_show_modes.py",
+          "free-free HCB rotor mode display, shaft/disc solids, support-location coils, mode rings, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, support, free_free_display, shaft_length, disc_z, mode_rings, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000369_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_show_modes.py",
+          "free-free HCB rotor mode display, shaft/disc solids, support-location coils, mode rings, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, support, free_free_display, shaft_length, disc_z, mode_rings, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000369_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_show_modes.py",
+          "free-free HCB rotor mode display, shaft/disc solids, support-location coils, mode rings, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, support, free_free_display, shaft_length, disc_z, mode_rings, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000369_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d34a19830066950b3a69da86dd1443e7057e581f9d8926042d3b12c2d5e79341"
+      ],
+      "python_hashes_before": [
+        "8f7d3948543ba18674419e4eceb6e8928f5e41623ffbaf0316f00a7581582ec2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_show_modes.py",
+          "free-free HCB rotor mode display, shaft/disc solids, support-location coils, mode rings, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, support, free_free_display, shaft_length, disc_z, mode_rings, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000369_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "03f3ce630523756f85fc16da5f10394e86a2f5993702abd7a5c9a789bc5a353a"
+      ],
+      "python_hashes_before": [
+        "8f7d3948543ba18674419e4eceb6e8928f5e41623ffbaf0316f00a7581582ec2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_show_modes.py",
+          "free-free HCB rotor mode display, shaft/disc solids, support-location coils, mode rings, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, support, free_free_display, shaft_length, disc_z, mode_rings, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000369_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "f1553285b2abfbc1943da22b299b51544b150640a1bafc966863a2e3909ef8aa"
+      ],
+      "python_hashes_before": [
+        "b269cc85e48237c31decac8a96525bd16ad92423ac38609a2b9d9f709bb5bb61"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_show_modes.py",
+          "free-free HCB rotor mode display, shaft/disc solids, support-location coils, mode rings, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, support, free_free_display, shaft_length, disc_z, mode_rings, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000369_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2207dfee66afbf452f2479b06043de4f74849372e075afff9f693f5cd202978f"
+      ],
+      "python_hashes_before": [
+        "8a8df8e9b0a74eea3db0fdddb6d3df5cebfdadca329f4b689571d7e1b8bbfc26"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_show_modes.py",
+          "free-free HCB rotor mode display, shaft/disc solids, support-location coils, mode rings, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, support, free_free_display, shaft_length, disc_z, mode_rings, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000369_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/hcb_rotor_mode_display_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

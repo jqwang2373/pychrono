@@ -1,0 +1,25 @@
+{
+  "output_name": "exudyn_topdown_orbit_smoke",
+  "frames": 16,
+  "fps": 8,
+  "step": 0.002,
+  "duration_scale": 1.5,
+  "camera_orbit_degrees": 16.0,
+  "tile_size": [
+    1816,
+    888
+  ],
+  "ports": [
+    {
+      "name": "ancf_sliding_and_ale_joint_test",
+      "label": "ANCF sliding + ALE",
+      "status": "recorded",
+      "frames": 16,
+      "duration": 1.4,
+      "configured_duration": 0.8,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_topdown_orbit_smoke_tiles/ancf_sliding_and_ale_joint_test"
+    }
+  ],
+  "video": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_topdown_orbit_smoke.avi",
+  "poster": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/exudyn_topdown_orbit_smoke_poster.png"
+}

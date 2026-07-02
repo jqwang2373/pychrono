@@ -1,0 +1,208 @@
+{
+  "batch": "batch255_newtonian_two_body_orbit_visualizer",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 263,
+    "energy_mentions": 127,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gravity_mentions": 57,
+    "local_source_mentions": 25,
+    "manual_batch_records": 7,
+    "momentum_mentions": 34,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000255_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000255_06_nl2code_precise"
+    ],
+    "orbit_mentions": 155,
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch255.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 117,
+    "visual_mentions": 202,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/newtonian_gravity_orbit_visualizer_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch254.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch254.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 263,
+    "energy_mentions": 127,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gravity_mentions": 57,
+    "local_source_mentions": 25,
+    "manual_batch_records": 7,
+    "momentum_mentions": 34,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000255_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000255_06_nl2code_precise"
+    ],
+    "orbit_mentions": 155,
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch255.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 117,
+    "visual_mentions": 202,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_gravity_orbit.py",
+          "Newtonian two-body orbit visualizer and inverse-square acceleration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radius, speed, energy, angular-momentum, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000255_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_gravity_orbit.py",
+          "Newtonian two-body orbit visualizer and inverse-square acceleration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radius, speed, energy, angular-momentum, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000255_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_gravity_orbit.py",
+          "Newtonian two-body orbit visualizer and inverse-square acceleration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radius, speed, energy, angular-momentum, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000255_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c4e7f19ba65ea569a077c9d49d6e4b0bab0950992423c3f0ea25ff1f8402b90b"
+      ],
+      "python_hashes_before": [
+        "2e701fd2fef59fd8b6c231c24c951aabb7129e715269d24385de7e8a3e39c063"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_gravity_orbit.py",
+          "Newtonian two-body orbit visualizer and inverse-square acceleration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radius, speed, energy, angular-momentum, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000255_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2735d6c7f6aba806812bfd973bc86d88ce2bd217391bb2aa8d092e2a82b83361"
+      ],
+      "python_hashes_before": [
+        "2e701fd2fef59fd8b6c231c24c951aabb7129e715269d24385de7e8a3e39c063"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_gravity_orbit.py",
+          "Newtonian two-body orbit visualizer and inverse-square acceleration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radius, speed, energy, angular-momentum, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000255_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ca58163442b558a38907105b141b88a0cdd21eb0f962245f6fa14e5001f38ec1"
+      ],
+      "python_hashes_before": [
+        "9436816a7abbd606a83463fc1cb49b22cdcc32f0e1ab4fd6950b3f27b9a6a64d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_gravity_orbit.py",
+          "Newtonian two-body orbit visualizer and inverse-square acceleration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radius, speed, energy, angular-momentum, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000255_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "2813d2a2ebef76aa4ea3c7243a289809a650b01392fe10e86b045c91cde1120b"
+      ],
+      "python_hashes_before": [
+        "0de6279830b5ce463238de6e5c1fa04defb08473f91093e57a84b9d15658512b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_gravity_orbit.py",
+          "Newtonian two-body orbit visualizer and inverse-square acceleration preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "radius, speed, energy, angular-momentum, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000255_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/newtonian_gravity_orbit_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

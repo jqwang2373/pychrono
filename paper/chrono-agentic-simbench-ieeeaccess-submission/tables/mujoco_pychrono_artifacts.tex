@@ -1,0 +1,15 @@
+\begin{tabularx}{\linewidth}{@{}L{0.22\linewidth}L{0.40\linewidth}Y@{}}
+\toprule
+Evidence tier & What Chrono Agentic built & Acceptance evidence \\
+\midrule
+Asset and kinematic portability &
+86 portable MJCF robot entries; 83 with parsed joints for kinematic preview. &
+Source cards, screenshots, and explicit ``no dynamics equivalence'' scope. \\
+MuJoCo-style dynamics &
+Cart-pole and guided hopper with dynamic bodies, joints, torque motors, support spring, gravity, and contact. &
+Bounded \texttt{--no-vis}: body/link counts, pole angle, pivot gap, contacts, torso height. \\
+Robot dynamics abstractions &
+Two-link arm, skid-steer base, and stance-leg quadruped with PD motors, wheel torque, payload, spring-damper legs, and contact. &
+Bounded \texttt{--no-vis}: motor spans, torques, chassis velocity, foot contacts, trunk motion, leg force. \\
+\bottomrule
+\end{tabularx}

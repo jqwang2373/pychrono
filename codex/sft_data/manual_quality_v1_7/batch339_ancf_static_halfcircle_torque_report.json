@@ -1,0 +1,214 @@
+{
+  "batch": "batch339_ancf_static_halfcircle_torque",
+  "broad": {
+    "body_mentions": 321,
+    "cable_mentions": 362,
+    "changed_records": 7,
+    "constant_mentions": 310,
+    "diagnostic_mentions": 275,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 439,
+    "halfcircle_mentions": 318,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 241,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000339_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000339_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch339.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "torque_mentions": 114,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 199,
+    "visual_mentions": 349,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_halfcircle_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch338.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch338.jsonl",
+  "mix": {
+    "body_mentions": 321,
+    "cable_mentions": 362,
+    "changed_records": 7,
+    "constant_mentions": 310,
+    "diagnostic_mentions": 275,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 439,
+    "halfcircle_mentions": 318,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 241,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000339_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000339_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch339.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "torque_mentions": 114,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 199,
+    "visual_mentions": 349,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_test_halfcircle.py",
+          "static half-circle cable replay, bent centerline, visible nodes, tip marker, frame/reference geometry, root clamp, source circle marker, tip torque cue, and curvature-radius guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source element count, visible-node count, radius, curvature, tip/mid positions, torque/source-force values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000339_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_test_halfcircle.py",
+          "static half-circle cable replay, bent centerline, visible nodes, tip marker, frame/reference geometry, root clamp, source circle marker, tip torque cue, and curvature-radius guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source element count, visible-node count, radius, curvature, tip/mid positions, torque/source-force values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000339_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_test_halfcircle.py",
+          "static half-circle cable replay, bent centerline, visible nodes, tip marker, frame/reference geometry, root clamp, source circle marker, tip torque cue, and curvature-radius guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source element count, visible-node count, radius, curvature, tip/mid positions, torque/source-force values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000339_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "44dea94f385b8c4a233e0cd95c82e2d0a945a0c7b6713dcf85d0cc0f6515b1cc"
+      ],
+      "python_hashes_before": [
+        "772e3680d823da2650c5f576a620ce725c67a8d66fd24fd068d2eb8eae565f84"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_test_halfcircle.py",
+          "static half-circle cable replay, bent centerline, visible nodes, tip marker, frame/reference geometry, root clamp, source circle marker, tip torque cue, and curvature-radius guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source element count, visible-node count, radius, curvature, tip/mid positions, torque/source-force values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000339_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1898cb42ed3fc72d540b7e384b381c10268a85c5dc069b00fa5509590e641ee8"
+      ],
+      "python_hashes_before": [
+        "772e3680d823da2650c5f576a620ce725c67a8d66fd24fd068d2eb8eae565f84"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_test_halfcircle.py",
+          "static half-circle cable replay, bent centerline, visible nodes, tip marker, frame/reference geometry, root clamp, source circle marker, tip torque cue, and curvature-radius guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source element count, visible-node count, radius, curvature, tip/mid positions, torque/source-force values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000339_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c4022801e64fc27330fd8af96cc8e9c979612e21e9afe6e0bce52cb31414b1ec"
+      ],
+      "python_hashes_before": [
+        "80640e8fe2ea2ccc3047ce8906fc90e8d1e2f6f1e6af19dd6e2573c1974a2448"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_test_halfcircle.py",
+          "static half-circle cable replay, bent centerline, visible nodes, tip marker, frame/reference geometry, root clamp, source circle marker, tip torque cue, and curvature-radius guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source element count, visible-node count, radius, curvature, tip/mid positions, torque/source-force values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000339_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "5f5459654c1066c0106387c1ea4a43c15bac184d45c85eaab28c406050c60291"
+      ],
+      "python_hashes_before": [
+        "8b5d5b3c36e8703cb9663853c87baacefb0e018b9112d7cd3528058c3f8e3992"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_test_halfcircle.py",
+          "static half-circle cable replay, bent centerline, visible nodes, tip marker, frame/reference geometry, root clamp, source circle marker, tip torque cue, and curvature-radius guide preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source element count, visible-node count, radius, curvature, tip/mid positions, torque/source-force values, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000339_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_halfcircle_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

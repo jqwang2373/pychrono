@@ -1,0 +1,214 @@
+{
+  "batch": "batch488_hdf5_roundtrip",
+  "broad": {
+    "api_mentions": 83,
+    "changed_records": 7,
+    "constant_mentions": 2002,
+    "cue_mentions": 109,
+    "diagnostic_mentions": 1066,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 710,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000508_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000508_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch488.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 62,
+    "visual_mentions": 270,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/hdf5_roundtrip_summary_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch487.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch487.jsonl",
+  "mix": {
+    "api_mentions": 83,
+    "changed_records": 7,
+    "constant_mentions": 2009,
+    "cue_mentions": 109,
+    "diagnostic_mentions": 1066,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 710,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000508_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000508_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch488.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 62,
+    "visual_mentions": 270,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_hdf5_load_save.py",
+          "HDF5 round-trip constants, hierarchy bars, success marker, byte count, and recursive-count diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, success, nodes, dicts, lists, arrays, scalars, bytes, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000508_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_hdf5_load_save.py",
+          "HDF5 round-trip constants, hierarchy bars, success marker, byte count, and recursive-count diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, success, nodes, dicts, lists, arrays, scalars, bytes, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000508_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_hdf5_load_save.py",
+          "HDF5 round-trip constants, hierarchy bars, success marker, byte count, and recursive-count diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, success, nodes, dicts, lists, arrays, scalars, bytes, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000508_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "ff4ef90c0a3adfa70175806b91856cff5d3fafd77fc48cab29ecfbf8475fc008"
+      ],
+      "python_hashes_before": [
+        "781422170ae6bc602e2ddeca619ab9941bd03c40a039145639498d0ec071e49e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_hdf5_load_save.py",
+          "HDF5 round-trip constants, hierarchy bars, success marker, byte count, and recursive-count diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, success, nodes, dicts, lists, arrays, scalars, bytes, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000508_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4663d48e15f4ea144ff96f9a9bee787305285056b0c632ebcd0e31a723858941"
+      ],
+      "python_hashes_before": [
+        "781422170ae6bc602e2ddeca619ab9941bd03c40a039145639498d0ec071e49e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_hdf5_load_save.py",
+          "HDF5 round-trip constants, hierarchy bars, success marker, byte count, and recursive-count diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, success, nodes, dicts, lists, arrays, scalars, bytes, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000508_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c714ae8bc1f99e05380506b8264db344dcc0292accda37777de79e3dff5e0a35"
+      ],
+      "python_hashes_before": [
+        "28d25a63d7e89d57f7ae6b49ba642a431422fc1a2f8fac192c4d31bef6546341"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_hdf5_load_save.py",
+          "HDF5 round-trip constants, hierarchy bars, success marker, byte count, and recursive-count diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, success, nodes, dicts, lists, arrays, scalars, bytes, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000508_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3750c734fc1e0018186a4a1076c51f357bb7484846d2a711d7c011a1a52201c5"
+      ],
+      "python_hashes_before": [
+        "68ac563e6a88fa2be9533325b69f30db5e7094171fa7ec8634e60509804c1be1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/test_hdf5_load_save.py",
+          "HDF5 round-trip constants, hierarchy bars, success marker, byte count, and recursive-count diagnostics preserved",
+          "actual visible body count resolved to 7 with links kept at 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, success, nodes, dicts, lists, arrays, scalars, bytes, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000508_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/hdf5_roundtrip_summary_records.jsonl",
+  "spot_check": "mode=hdf5_summary t=0.2000 success=True nodes=46 dicts=6 lists=8 arrays=10 scalars=22 bytes=33720 bodies=7 visible_bodies=7 links=0 all_physical_bodies_visible=True",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

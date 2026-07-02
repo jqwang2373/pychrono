@@ -1,0 +1,1 @@
+Build a zero-gravity PyChrono 1D mass baseline: a visible 1 kg box starts at x=1.5 m with vx=0.5 m/s and is constrained along x by `ChLinkLockPrismatic`. Add a fixed guide rail visual, support `--no-vis --duration --step`, and print x, vx, exact_x=x0+vx0*t, x_error, y/z drift, mass, body count, and link count.

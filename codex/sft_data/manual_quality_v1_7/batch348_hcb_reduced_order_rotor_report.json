@@ -1,0 +1,214 @@
+{
+  "batch": "batch348_hcb_reduced_order_rotor",
+  "broad": {
+    "body_mentions": 361,
+    "changed_records": 7,
+    "constant_mentions": 303,
+    "diagnostic_mentions": 314,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 114,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 226,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000368_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000368_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch348.jsonl",
+    "records": 3451,
+    "result_mentions": 139,
+    "rotor_mentions": 300,
+    "self_judge_passes": 7,
+    "support_mentions": 364,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 165,
+    "visual_mentions": 431,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/hcb_reduced_order_rotor_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch347.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch347.jsonl",
+  "mix": {
+    "body_mentions": 361,
+    "changed_records": 7,
+    "constant_mentions": 303,
+    "diagnostic_mentions": 314,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 114,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "modal_mentions": 226,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000368_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000368_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch348.jsonl",
+    "records": 3580,
+    "result_mentions": 139,
+    "rotor_mentions": 300,
+    "self_judge_passes": 7,
+    "support_mentions": 364,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 165,
+    "visual_mentions": 431,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_test.py",
+          "HCB reduced-order rotor, scaled reported result, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, result_scale, reported_result, support, shaft_length, disc_z, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000368_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_test.py",
+          "HCB reduced-order rotor, scaled reported result, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, result_scale, reported_result, support, shaft_length, disc_z, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000368_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_test.py",
+          "HCB reduced-order rotor, scaled reported result, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, result_scale, reported_result, support, shaft_length, disc_z, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000368_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "932a2681396216d371a65d9e42d6c5d4cdffa694fcf59b28044d705fcbbee561"
+      ],
+      "python_hashes_before": [
+        "699981f5ff2fb0349754023bdc851c74ce39dde4f60e672fc42e165d5742779e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_test.py",
+          "HCB reduced-order rotor, scaled reported result, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, result_scale, reported_result, support, shaft_length, disc_z, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000368_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c8fde9ce139ccd7b94eaae01b8afbe0a2c84ed2c0a730f445db7bb7665272064"
+      ],
+      "python_hashes_before": [
+        "699981f5ff2fb0349754023bdc851c74ce39dde4f60e672fc42e165d5742779e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_test.py",
+          "HCB reduced-order rotor, scaled reported result, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, result_scale, reported_result, support, shaft_length, disc_z, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000368_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "824b62d8f2507153295d0280733a32f14b6103c3463b16bfa46d01d7ab56da41"
+      ],
+      "python_hashes_before": [
+        "8e5df7a7c93f846a806bf6ea7a6daa837af8ae323542ee1ea6525be73ddbde27"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_test.py",
+          "HCB reduced-order rotor, scaled reported result, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, result_scale, reported_result, support, shaft_length, disc_z, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000368_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b7dd606ac30abb8d9f8884756f9a39ef7e9e52ed672fc2e3d408470eb2eab610"
+      ],
+      "python_hashes_before": [
+        "ffc316952bd2145373efa59fd9a2ad39f52399d4c076fce8c43c50f9898393fc"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_test.py",
+          "HCB reduced-order rotor, scaled reported result, shaft/disc solids, support coils, and rotor centerline preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "nModes, duration_source, modeScale, reference, result_scale, reported_result, support, shaft_length, disc_z, visible coil count, body/link count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000368_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/hcb_reduced_order_rotor_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

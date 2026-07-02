@@ -1,0 +1,204 @@
+{
+  "batch": "batch199_involute_gear_rack",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 179,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gear_mentions": 710,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000199_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000199_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch199.jsonl",
+    "ratio_mentions": 251,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 84,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 109,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/involute_gear_rack_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch198.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch198.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 179,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gear_mentions": 710,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000199_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000199_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch199.jsonl",
+    "ratio_mentions": 251,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 84,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 109,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/involute_gear_graphics.py",
+          "explicit tooth rings, toothed rack, pitch circles, rack drive spring, and gear compliance spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rack offset, gear ratio, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000199_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/involute_gear_graphics.py",
+          "explicit tooth rings, toothed rack, pitch circles, rack drive spring, and gear compliance spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rack offset, gear ratio, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000199_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/involute_gear_graphics.py",
+          "explicit tooth rings, toothed rack, pitch circles, rack drive spring, and gear compliance spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rack offset, gear ratio, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000199_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "8aff27bce8bb1c9e5cf86c317e57fd76744479599c04d0283b4b97436c4fb213"
+      ],
+      "python_hashes_before": [
+        "2fab409fc461c7e936989087a90ff31ea1053959bdc2a1ea20ef8bb02056e4f8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/involute_gear_graphics.py",
+          "explicit tooth rings, toothed rack, pitch circles, rack drive spring, and gear compliance spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rack offset, gear ratio, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000199_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e5a60f11a19ef78a149498b67ea304edd5c0631be4f9f91eca1c0e5dbf106c04"
+      ],
+      "python_hashes_before": [
+        "2fab409fc461c7e936989087a90ff31ea1053959bdc2a1ea20ef8bb02056e4f8"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/involute_gear_graphics.py",
+          "explicit tooth rings, toothed rack, pitch circles, rack drive spring, and gear compliance spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rack offset, gear ratio, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000199_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "48257827e8ce65d2ba8417f59b7e74240d95105b741344c5833fa1dcbe8619ef"
+      ],
+      "python_hashes_before": [
+        "62a05dd0c57fd69ab8c2d62738d88cfb2e3c9152d6134ea0836914cf60414395"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/involute_gear_graphics.py",
+          "explicit tooth rings, toothed rack, pitch circles, rack drive spring, and gear compliance spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rack offset, gear ratio, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000199_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "54d56937b44ab8ffc685b45a02c984d61ce5a3f2639b2ab7fb614c9bfff318d4"
+      ],
+      "python_hashes_before": [
+        "33c6c380cfb67ca08e408cd8149cd2a536cba2105194ace9afc428121fb28edd"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/involute_gear_graphics.py",
+          "explicit tooth rings, toothed rack, pitch circles, rack drive spring, and gear compliance spring preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "rack offset, gear ratio, spring, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000199_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/involute_gear_rack_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

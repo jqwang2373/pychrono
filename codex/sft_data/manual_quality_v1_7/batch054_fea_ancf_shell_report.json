@@ -1,0 +1,329 @@
+{
+  "broad": {
+    "cast_mentions": 80,
+    "changed_records": 7,
+    "diagnostic_mentions": 874,
+    "displacement_mentions": 188,
+    "edge_fixed_mentions": 96,
+    "element_mentions": 64,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "gravity_mentions": 109,
+    "grid_mentions": 100,
+    "hht_mentions": 93,
+    "layer_mentions": 50,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 40,
+    "mesh_mentions": 37,
+    "nl2api_sketches_rewritten": 2,
+    "node_mentions": 72,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch054.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "solver_mentions": 77,
+    "system_mentions": 37,
+    "template_residue_mentions": 0,
+    "visual_fea_mentions": 97,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "cast_mentions": 80,
+    "changed_records": 7,
+    "diagnostic_mentions": 874,
+    "displacement_mentions": 188,
+    "edge_fixed_mentions": 96,
+    "element_mentions": 64,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "gravity_mentions": 109,
+    "grid_mentions": 100,
+    "hht_mentions": 93,
+    "layer_mentions": 50,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 40,
+    "mesh_mentions": 37,
+    "nl2api_sketches_rewritten": 2,
+    "node_mentions": 72,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch054.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "solver_mentions": 77,
+    "system_mentions": 37,
+    "template_residue_mentions": 0,
+    "visual_fea_mentions": 97,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "cac52820f6c39dcf72f6dc488c6b3a719046b7a7",
+      "assistant_hash_before": "9890dfc26fea378f5fdbe004c0654787823e8898",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual shellsANCF.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzD, ChMaterialShellANCF, ChElementShellANCF_3423, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the 1.0 x 0.10 x 0.01 m shell plate, 10 x 2 element grid, 33 nodes, and 20 elements",
+          "fixes the whole x=0 edge, not a single corner, and tracks the free-corner node",
+          "casts shell nodes before SetNodes and adds a layer to every ChElementShellANCF_3423 element",
+          "uses FEA mesh visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, grid, thickness, and gravity in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000054_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "2b80790852ddadd4ade777f8d95d98e59e074669",
+      "assistant_hash_before": "3e6989a0627ba16d9219b572c94b9b3d159f159b",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual shellsANCF.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzD, ChMaterialShellANCF, ChElementShellANCF_3423, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the 1.0 x 0.10 x 0.01 m shell plate, 10 x 2 element grid, 33 nodes, and 20 elements",
+          "fixes the whole x=0 edge, not a single corner, and tracks the free-corner node",
+          "casts shell nodes before SetNodes and adds a layer to every ChElementShellANCF_3423 element",
+          "uses FEA mesh visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, grid, thickness, and gravity in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000054_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "7ead47a5352d0265f7bda8cbfd1e669415dc03f5",
+      "assistant_hash_before": "3d8a8c41a827999aab9f00abdc611f25cf91da82",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual shellsANCF.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzD, ChMaterialShellANCF, ChElementShellANCF_3423, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the 1.0 x 0.10 x 0.01 m shell plate, 10 x 2 element grid, 33 nodes, and 20 elements",
+          "fixes the whole x=0 edge, not a single corner, and tracks the free-corner node",
+          "casts shell nodes before SetNodes and adds a layer to every ChElementShellANCF_3423 element",
+          "uses FEA mesh visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, grid, thickness, and gravity in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000054_03_nl2api_weak",
+      "python_hashes_after": [
+        "2753981f3539d8c428505b225c150b851e7302bb"
+      ],
+      "python_hashes_before": [
+        "5737e89de84bf0b91f3cdd12240986f63e592635"
+      ]
+    },
+    {
+      "assistant_hash_after": "76d321c2f0070e5c118947519cef51ad0527e7d6",
+      "assistant_hash_before": "3c6447e43640607cc9462ff337c16975fab1c530",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual shellsANCF.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzD, ChMaterialShellANCF, ChElementShellANCF_3423, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the 1.0 x 0.10 x 0.01 m shell plate, 10 x 2 element grid, 33 nodes, and 20 elements",
+          "fixes the whole x=0 edge, not a single corner, and tracks the free-corner node",
+          "casts shell nodes before SetNodes and adds a layer to every ChElementShellANCF_3423 element",
+          "uses FEA mesh visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, grid, thickness, and gravity in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "includes a runnable PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000054_04_nl2api_precise",
+      "python_hashes_after": [
+        "2753981f3539d8c428505b225c150b851e7302bb"
+      ],
+      "python_hashes_before": [
+        "5737e89de84bf0b91f3cdd12240986f63e592635"
+      ]
+    },
+    {
+      "assistant_hash_after": "706b3a5271e6ae5eb8fa9947908ac999e2c85f84",
+      "assistant_hash_before": "8d126dfd1e0afdaf5537d3892ed23b1f76939be6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual shellsANCF.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzD, ChMaterialShellANCF, ChElementShellANCF_3423, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the 1.0 x 0.10 x 0.01 m shell plate, 10 x 2 element grid, 33 nodes, and 20 elements",
+          "fixes the whole x=0 edge, not a single corner, and tracks the free-corner node",
+          "casts shell nodes before SetNodes and adds a layer to every ChElementShellANCF_3423 element",
+          "uses FEA mesh visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, grid, thickness, and gravity in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000054_05_nl2code_weak",
+      "python_hashes_after": [
+        "365c58243a484933df6f1447624eec2e0563685f"
+      ],
+      "python_hashes_before": [
+        "365c58243a484933df6f1447624eec2e0563685f"
+      ]
+    },
+    {
+      "assistant_hash_after": "a1d37d24a7dfa758b75bac1caf8ca57170e7222f",
+      "assistant_hash_before": "cca9c0d64ac53d9e549f6f9e60676806838a7b91",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual shellsANCF.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzD, ChMaterialShellANCF, ChElementShellANCF_3423, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the 1.0 x 0.10 x 0.01 m shell plate, 10 x 2 element grid, 33 nodes, and 20 elements",
+          "fixes the whole x=0 edge, not a single corner, and tracks the free-corner node",
+          "casts shell nodes before SetNodes and adds a layer to every ChElementShellANCF_3423 element",
+          "uses FEA mesh visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, grid, thickness, and gravity in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000054_06_nl2code_precise",
+      "python_hashes_after": [
+        "c6767ad8d1b3d287611addcd44bbb3fb75d35c6a"
+      ],
+      "python_hashes_before": [
+        "c6767ad8d1b3d287611addcd44bbb3fb75d35c6a"
+      ]
+    },
+    {
+      "assistant_hash_after": "560980d28e72898a8fff84462e88918667f49e3d",
+      "assistant_hash_before": "3a5cff54d991d8b0827cc4d4f599ba045ebbb7b2",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono without external-framework provenance",
+          "uses the actual shellsANCF.py APIs: ChSystemSMC, ChMesh, ChNodeFEAxyzD, ChMaterialShellANCF, ChElementShellANCF_3423, ChVisualShapeFEA, ChSolverMINRES, and ChTimestepperHHT",
+          "keeps the 1.0 x 0.10 x 0.01 m shell plate, 10 x 2 element grid, 33 nodes, and 20 elements",
+          "fixes the whole x=0 edge, not a single corner, and tracks the free-corner node",
+          "casts shell nodes before SetNodes and adds a layer to every ChElementShellANCF_3423 element",
+          "uses FEA mesh visuals rather than rigid-body placeholders",
+          "checks nodes, elements, fixed_nodes, tip, tip_disp, max_tip_disp, min_tip_z, element, grid, thickness, and gravity in no-vis mode",
+          "removes placeholder API-sketch objects, plus-count residue, generic mesh wording, vague displacement instructions, wrong source paths, and wrong domain buckets",
+          "focuses the repair on shell-node casting, AddLayer, edge fixation, FEA visuals, and headless diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 4,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000054_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000054_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000054_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000054_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000054_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000054_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000054_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000054_07_repair_mixed"
+  ]
+}

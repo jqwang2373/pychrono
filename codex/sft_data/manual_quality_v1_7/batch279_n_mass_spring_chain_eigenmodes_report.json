@@ -1,0 +1,208 @@
+{
+  "batch": "batch279_n_mass_spring_chain_eigenmodes",
+  "broad": {
+    "chain_mentions": 863,
+    "changed_records": 7,
+    "diagnostic_mentions": 172,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "matrix_mentions": 410,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000279_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000279_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch279.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 197,
+    "state_mentions": 639,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 145,
+    "visual_mentions": 174,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/n_mass_eigenmode_chain_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch278.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch278.jsonl",
+  "mix": {
+    "chain_mentions": 863,
+    "changed_records": 7,
+    "diagnostic_mentions": 172,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "matrix_mentions": 410,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000279_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000279_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch279.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 197,
+    "state_mentions": 639,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 145,
+    "visual_mentions": 174,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass stiffness eigenproblem, normalized mode replay, mass markers, guide rail, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, modal, spring-energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000279_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass stiffness eigenproblem, normalized mode replay, mass markers, guide rail, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, modal, spring-energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000279_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass stiffness eigenproblem, normalized mode replay, mass markers, guide rail, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, modal, spring-energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000279_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c724e791b6be7ee0ec800cfd6c7bc82b3abf21ceaab02afe5d6021799df6b54a"
+      ],
+      "python_hashes_before": [
+        "b1071696eadf8ec5d49b79cb700b471eb731e12856c57110d8b8b19e5e6528d4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass stiffness eigenproblem, normalized mode replay, mass markers, guide rail, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, modal, spring-energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000279_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "fcb22931b2d0a88e1a6bab1c969f95b59f8af1ab6724960613c6a1e41a8acaf5"
+      ],
+      "python_hashes_before": [
+        "b1071696eadf8ec5d49b79cb700b471eb731e12856c57110d8b8b19e5e6528d4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass stiffness eigenproblem, normalized mode replay, mass markers, guide rail, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, modal, spring-energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000279_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "c4ba05d911e2acec83d4911d651cb745369d2398ca1d5c68f7060f66b97eb12e"
+      ],
+      "python_hashes_before": [
+        "d44f65efac6f085e151a822935550154f9727d11719349c59b198946c552f4ea"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass stiffness eigenproblem, normalized mode replay, mass markers, guide rail, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, modal, spring-energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000279_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3139551c82e3f4ad7e343a9db652d631355ac6b975338b6cf64d75f5203c5a5e"
+      ],
+      "python_hashes_before": [
+        "b98406ede06309fc31760a8ec439724bc937a809e787ecc016ff10ec47f9de19"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/n_mass_oscillator_eigenmodes.py",
+          "12-mass stiffness eigenproblem, normalized mode replay, mass markers, guide rail, and TSDA coil springs preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "frequency, modal, spring-energy, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000279_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/n_mass_eigenmode_chain_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

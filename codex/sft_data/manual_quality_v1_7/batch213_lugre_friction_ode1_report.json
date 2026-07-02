@@ -1,0 +1,204 @@
+{
+  "batch": "batch213_lugre_friction_ode1",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 370,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "friction_mentions": 356,
+    "local_source_mentions": 7,
+    "lugre_mentions": 136,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000213_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000213_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch213.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spring_mentions": 390,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 117,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/lugre_friction_ode1_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch212.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch212.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 370,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "friction_mentions": 356,
+    "local_source_mentions": 7,
+    "lugre_mentions": 136,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000213_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000213_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch213.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spring_mentions": 390,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 117,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_ode1.py",
+          "LuGre ODE, moving drive, sliding mass, coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "bristle-state, force-balance, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000213_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_ode1.py",
+          "LuGre ODE, moving drive, sliding mass, coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "bristle-state, force-balance, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000213_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_ode1.py",
+          "LuGre ODE, moving drive, sliding mass, coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "bristle-state, force-balance, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000213_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "da63895929965f7f57460dd118382d424fdd7ef880244ef11d62ffc8f890f7bb"
+      ],
+      "python_hashes_before": [
+        "c21524064413d84fca38e39d1763ea246066cac07910c9d8f6a1df577b6d79cb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_ode1.py",
+          "LuGre ODE, moving drive, sliding mass, coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "bristle-state, force-balance, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000213_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "d0aaaa15ad07d7711a45ff4f0be3726bba3bd7377e2ded84eba50cfb77a35527"
+      ],
+      "python_hashes_before": [
+        "c21524064413d84fca38e39d1763ea246066cac07910c9d8f6a1df577b6d79cb"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_ode1.py",
+          "LuGre ODE, moving drive, sliding mass, coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "bristle-state, force-balance, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000213_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "b1d12ddfbf8dfc69a58e6cee0e2e865da164046c67140517e1d1fcd948ccc3f4"
+      ],
+      "python_hashes_before": [
+        "1161654361db9d6e3f150dea2d32856f175dcd668647d8777b0010da82b7492e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_ode1.py",
+          "LuGre ODE, moving drive, sliding mass, coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "bristle-state, force-balance, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000213_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "57e44336154b46416c9ba69afb19e09dcf2abe544cc10c9fe8ee1593269991c0"
+      ],
+      "python_hashes_before": [
+        "45711abb23d45277f20182e42704a74a69882f225dda1c937837f2b7073d43fa"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/lugre_friction_ode1.py",
+          "LuGre ODE, moving drive, sliding mass, coil spring, and force arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "bristle-state, force-balance, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000213_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/lugre_friction_ode1_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

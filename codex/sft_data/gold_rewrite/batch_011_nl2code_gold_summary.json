@@ -1,0 +1,42 @@
+{
+  "domains": {
+    "actuated_prismatic_joint": 1,
+    "contact": 1,
+    "kinematic_linkage": 1,
+    "newton_cradle_restitution_rows": 1,
+    "rotational_spring_damper": 1,
+    "shaft_coupling": 1,
+    "spring_damper": 2,
+    "vibration_control": 1,
+    "vibration_isolation": 1
+  },
+  "duplicate_assistants": 0,
+  "duplicate_code_blocks": 0,
+  "duplicate_think_blocks": 0,
+  "duplicate_user_prompts": 0,
+  "families": {
+    "nl2code": 10
+  },
+  "missing_code": 0,
+  "missing_duration": [],
+  "missing_no_vis": [],
+  "missing_step": [],
+  "missing_think": 0,
+  "prompt_strengths": {
+    "precise": 10
+  },
+  "records": 10,
+  "source_files": [
+    "pychrono_demos/ports/constrained_spring_with_x_load.py",
+    "pychrono_demos/meaningful/momentum_transfer.py",
+    "pychrono_demos/ports/newtons_cradle_restitution.py",
+    "pychrono_demos/mbs/misc/tsda_builtin_vs_force_functor.py",
+    "pychrono_demos/meaningful/seismic_isolation.py",
+    "pychrono_demos/meaningful/tuned_mass_damper.py",
+    "pychrono_demos/mbs/misc/prismatic_force.py",
+    "pychrono_demos/mbs/slider_crank/slider_crank.py",
+    "pychrono_demos/mbs/universal_joint/universal_joint_simulation.py",
+    "pychrono_demos/mbs/misc/rot_spring.py"
+  ],
+  "task_family": "nl2code"
+}

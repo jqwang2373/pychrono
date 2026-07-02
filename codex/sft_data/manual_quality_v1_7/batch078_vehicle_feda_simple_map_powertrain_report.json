@@ -1,0 +1,306 @@
+{
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 297,
+    "driver_mentions": 538,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "feda_mentions": 226,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch078.jsonl",
+    "powertrain_mentions": 266,
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 324,
+    "tire_mentions": 200,
+    "visual_mentions": 207,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 297,
+    "driver_mentions": 538,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "feda_mentions": 226,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch078.jsonl",
+    "powertrain_mentions": 266,
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 324,
+    "tire_mentions": 200,
+    "visual_mentions": 207,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "89a84249d1eb6fa0c50750a992aaa98aa1417e5d",
+      "assistant_hash_before": "75082ef5933116276a7f2d6cfec555be7a0aa2c6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FED-alpha vehicle content",
+          "uses the local demo_VEH_FEDA.py structure: FEDA, SMC contact, no chassis collision, free chassis, SimpleMap engine, automatic SimpleMap transmission, PAC02 tires, SMC RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SimpleMap powertrain, PAC02 tires, and SMC material properties as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the FEDA scene: mesh chassis/wheels/tires, primitive suspension/steering, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contact count, max contact count, throttle, steering, braking, contact method, engine, transmission, tire, terrain size, and tire step",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000078_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "7d79fad56b8b62e1528410422f12c01a94c4e8b3",
+      "assistant_hash_before": "5655694f98beaa22055ee97be483620fcc96bc3f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FED-alpha vehicle content",
+          "uses the local demo_VEH_FEDA.py structure: FEDA, SMC contact, no chassis collision, free chassis, SimpleMap engine, automatic SimpleMap transmission, PAC02 tires, SMC RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SimpleMap powertrain, PAC02 tires, and SMC material properties as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the FEDA scene: mesh chassis/wheels/tires, primitive suspension/steering, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contact count, max contact count, throttle, steering, braking, contact method, engine, transmission, tire, terrain size, and tire step",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000078_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "6c1a6a5169be41886000fb7e35863ace10c56a38",
+      "assistant_hash_before": "703e5b7573e710d1451ca4bbc354811a1417e1fc",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FED-alpha vehicle content",
+          "uses the local demo_VEH_FEDA.py structure: FEDA, SMC contact, no chassis collision, free chassis, SimpleMap engine, automatic SimpleMap transmission, PAC02 tires, SMC RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SimpleMap powertrain, PAC02 tires, and SMC material properties as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the FEDA scene: mesh chassis/wheels/tires, primitive suspension/steering, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contact count, max contact count, throttle, steering, braking, contact method, engine, transmission, tire, terrain size, and tire step",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording",
+          "includes a runnable PyChrono FEDA usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000078_03_nl2api_weak",
+      "python_hashes_after": [
+        "37ae144aaebe064da5ef62251b93eeb5b021039d"
+      ],
+      "python_hashes_before": [
+        "70b56cb698d7f38a6cb1e7fc98083d80a0688c73"
+      ]
+    },
+    {
+      "assistant_hash_after": "28c8358cd33155606e046f34e70f496c52b2ea78",
+      "assistant_hash_before": "ca892367d1526bdb3135cfd49968d32788135c17",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FED-alpha vehicle content",
+          "uses the local demo_VEH_FEDA.py structure: FEDA, SMC contact, no chassis collision, free chassis, SimpleMap engine, automatic SimpleMap transmission, PAC02 tires, SMC RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SimpleMap powertrain, PAC02 tires, and SMC material properties as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the FEDA scene: mesh chassis/wheels/tires, primitive suspension/steering, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contact count, max contact count, throttle, steering, braking, contact method, engine, transmission, tire, terrain size, and tire step",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording",
+          "includes a runnable PyChrono FEDA usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000078_04_nl2api_precise",
+      "python_hashes_after": [
+        "37ae144aaebe064da5ef62251b93eeb5b021039d"
+      ],
+      "python_hashes_before": [
+        "70b56cb698d7f38a6cb1e7fc98083d80a0688c73"
+      ]
+    },
+    {
+      "assistant_hash_after": "1144ddd99e7979169a78865372df7f6b2945249f",
+      "assistant_hash_before": "ff696c4847e7a22e7a8fcc5ad63aac6934f4a82a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FED-alpha vehicle content",
+          "uses the local demo_VEH_FEDA.py structure: FEDA, SMC contact, no chassis collision, free chassis, SimpleMap engine, automatic SimpleMap transmission, PAC02 tires, SMC RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SimpleMap powertrain, PAC02 tires, and SMC material properties as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the FEDA scene: mesh chassis/wheels/tires, primitive suspension/steering, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contact count, max contact count, throttle, steering, braking, contact method, engine, transmission, tire, terrain size, and tire step",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000078_05_nl2code_weak",
+      "python_hashes_after": [
+        "57f725f373fb905537d8006e6779a1a8a423abbf"
+      ],
+      "python_hashes_before": [
+        "57f725f373fb905537d8006e6779a1a8a423abbf"
+      ]
+    },
+    {
+      "assistant_hash_after": "4c024e023c8d14919aa8303455fae7de9e5015f0",
+      "assistant_hash_before": "f3fd44d0b7b43c0b02083c743603bce1361ce3dd",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FED-alpha vehicle content",
+          "uses the local demo_VEH_FEDA.py structure: FEDA, SMC contact, no chassis collision, free chassis, SimpleMap engine, automatic SimpleMap transmission, PAC02 tires, SMC RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SimpleMap powertrain, PAC02 tires, and SMC material properties as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the FEDA scene: mesh chassis/wheels/tires, primitive suspension/steering, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contact count, max contact count, throttle, steering, braking, contact method, engine, transmission, tire, terrain size, and tire step",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording",
+          "preserves the validated runnable Python code block"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000078_06_nl2code_precise",
+      "python_hashes_after": [
+        "38fb160f728afc41362e4b4f04c8ab784ff16999"
+      ],
+      "python_hashes_before": [
+        "38fb160f728afc41362e4b4f04c8ab784ff16999"
+      ]
+    },
+    {
+      "assistant_hash_after": "9053d60fb1d78db68b0edb279b7014962a8f6da2",
+      "assistant_hash_before": "0a13063e66c1a643a6f6d00a854373bf2666391f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FED-alpha vehicle content",
+          "uses the local demo_VEH_FEDA.py structure: FEDA, SMC contact, no chassis collision, free chassis, SimpleMap engine, automatic SimpleMap transmission, PAC02 tires, SMC RigidTerrain, and ChWheeledVehicleVisualSystemIrrlicht",
+          "keeps SimpleMap powertrain, PAC02 tires, and SMC material properties as the main training signal",
+          "distinguishes source interactive driving from deterministic DriverInputs used for no-vis validation",
+          "keeps visualization tied to the FEDA scene: mesh chassis/wheels/tires, primitive suspension/steering, textured terrain, attached viewer, logo, light, skybox, and chase camera",
+          "checks mass, pose, speed, max speed, min z, contact count, max contact count, throttle, steering, braking, contact method, engine, transmission, tire, terrain size, and tire step",
+          "removes generic placeholder object setup, old provenance, stale domain labeling, and unrelated trajectory wording",
+          "focuses the repair on FEDA, SimpleMap powertrain, PAC02 tires, SMC terrain material, viewer setup, and no-vis diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000078_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "target_ids": [
+    "pychrono_manual_gold_v2_000078_01_api2nl_weak",
+    "pychrono_manual_gold_v2_000078_02_api2nl_precise",
+    "pychrono_manual_gold_v2_000078_03_nl2api_weak",
+    "pychrono_manual_gold_v2_000078_04_nl2api_precise",
+    "pychrono_manual_gold_v2_000078_05_nl2code_weak",
+    "pychrono_manual_gold_v2_000078_06_nl2code_precise",
+    "pychrono_manual_gold_v2_000078_07_repair_mixed"
+  ]
+}

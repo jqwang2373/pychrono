@@ -1,0 +1,213 @@
+{
+  "batch": "batch456_gym_interface_double_pendulum",
+  "broad": {
+    "api_mentions": 109,
+    "changed_records": 7,
+    "constant_mentions": 288,
+    "cue_mentions": 439,
+    "diagnostic_mentions": 428,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 826,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000476_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000476_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch456.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 68,
+    "visual_mentions": 438,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/gym_interface_double_pendulum_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch455.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch455.jsonl",
+  "mix": {
+    "api_mentions": 109,
+    "changed_records": 7,
+    "constant_mentions": 288,
+    "cue_mentions": 439,
+    "diagnostic_mentions": 428,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 826,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000476_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000476_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch456.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 68,
+    "visual_mentions": 438,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_interface_test.py",
+          "Gym double-pendulum constants, discrete action, cart/link visuals, and reward/done diagnostics preserved",
+          "visual segment relationships are represented by visible bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, stepUpdate, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000476_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_interface_test.py",
+          "Gym double-pendulum constants, discrete action, cart/link visuals, and reward/done diagnostics preserved",
+          "visual segment relationships are represented by visible bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, stepUpdate, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000476_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_interface_test.py",
+          "Gym double-pendulum constants, discrete action, cart/link visuals, and reward/done diagnostics preserved",
+          "visual segment relationships are represented by visible bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, stepUpdate, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000476_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d5ee3ff631280b4933d4dded30bb0c3da18bdcec48b1bc92d029970efbb86a85"
+      ],
+      "python_hashes_before": [
+        "11761520a4a6812a38e77c06f3b18273e27b20cc3cff77b1f5a3d7d90397e3ad"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_interface_test.py",
+          "Gym double-pendulum constants, discrete action, cart/link visuals, and reward/done diagnostics preserved",
+          "visual segment relationships are represented by visible bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, stepUpdate, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000476_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "f8c639feb05a43aac159477081a930a5a6974f032e08d1296bde8f2dd14e6787"
+      ],
+      "python_hashes_before": [
+        "11761520a4a6812a38e77c06f3b18273e27b20cc3cff77b1f5a3d7d90397e3ad"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_interface_test.py",
+          "Gym double-pendulum constants, discrete action, cart/link visuals, and reward/done diagnostics preserved",
+          "visual segment relationships are represented by visible bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, stepUpdate, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000476_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d170964851347e586253ca5778f69befcacd32f5e0434364aa12e0da38090c92"
+      ],
+      "python_hashes_before": [
+        "8f27ad088d13eae0589fc04c170e1db1fa4ee6313a46d0f4aa3b659b9306a27e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_interface_test.py",
+          "Gym double-pendulum constants, discrete action, cart/link visuals, and reward/done diagnostics preserved",
+          "visual segment relationships are represented by visible bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, stepUpdate, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000476_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "9abe08344534161491ef281e12a8f9ea6b971fe65a6f67a53143a4d935589040"
+      ],
+      "python_hashes_before": [
+        "f5c8fd66ec491d31e8542593a10d00bb996130b0ed8d0bcbcc9fad4a1f2c9bae"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/openai_gym_interface_test.py",
+          "Gym double-pendulum constants, discrete action, cart/link visuals, and reward/done diagnostics preserved",
+          "visual segment relationships are represented by visible bodies, with actual Chrono links corrected to 0",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, nLinks, stateSize, action, stepUpdate, x, angleMax, force, rewardProxy, done, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000476_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/gym_interface_double_pendulum_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

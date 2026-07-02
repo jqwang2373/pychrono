@@ -1,0 +1,295 @@
+{
+  "batch": "batch133_tiny_constant_force_mass_point",
+  "broad": {
+    "analytic_mentions": 328,
+    "changed_records": 7,
+    "diagnostic_mentions": 295,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "load_mentions": 109,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000133_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000133_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch133.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 98,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch132.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch132.jsonl",
+  "mix": {
+    "analytic_mentions": 328,
+    "changed_records": 7,
+    "diagnostic_mentions": 295,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "load_mentions": 109,
+    "local_source_mentions": 18,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000133_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000133_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch133.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 98,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "623b604b0ddac2fb0382bae16a8ee4c496433239",
+      "assistant_hash_before": "e0558791c9a974949b6248385d84919a4c62d610",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono tiny constant-force mass-point demo",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLoadContainer, ChLoadBodyForce, and ChVisualSystemIrrlicht correctly",
+          "applies the force as a physical load rather than manually setting position every step",
+          "keeps the mass and reference rail visible",
+          "checks analytic constant-acceleration state, current errors, maximum errors, counts, loads, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, obsolete force-helper API wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000133_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "a05dede63bf16221f38507e12b0c4ac550fb7249",
+      "assistant_hash_before": "171a93e9cd3da8452679eb341a6bd7c1017dc858",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono tiny constant-force mass-point demo",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLoadContainer, ChLoadBodyForce, and ChVisualSystemIrrlicht correctly",
+          "applies the force as a physical load rather than manually setting position every step",
+          "keeps the mass and reference rail visible",
+          "checks analytic constant-acceleration state, current errors, maximum errors, counts, loads, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, obsolete force-helper API wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000133_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "f31c7da43886db2aba76bddb75f9b00032036cb0",
+      "assistant_hash_before": "3e84fb614bd0d5c0946270dab2eea4ac8016d6b3",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono tiny constant-force mass-point demo",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLoadContainer, ChLoadBodyForce, and ChVisualSystemIrrlicht correctly",
+          "applies the force as a physical load rather than manually setting position every step",
+          "keeps the mass and reference rail visible",
+          "checks analytic constant-acceleration state, current errors, maximum errors, counts, loads, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, obsolete force-helper API wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000133_03_nl2api_weak",
+      "python_hashes_after": [
+        "99da6e0a498894d0d53fc587ec42559c1f29e2c2"
+      ],
+      "python_hashes_before": [
+        "78bca778f4d2742cfdba176b9dafddecb53b5fd7"
+      ]
+    },
+    {
+      "assistant_hash_after": "1339524a6f925d696ff4b1824df9d76c6f5b0401",
+      "assistant_hash_before": "eeba1835eaec91fefe07bef60d63e7cbbbdda0ed",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono tiny constant-force mass-point demo",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLoadContainer, ChLoadBodyForce, and ChVisualSystemIrrlicht correctly",
+          "applies the force as a physical load rather than manually setting position every step",
+          "keeps the mass and reference rail visible",
+          "checks analytic constant-acceleration state, current errors, maximum errors, counts, loads, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, obsolete force-helper API wording, and placeholder NL2API sketches",
+          "includes a complete runnable PyChrono usage sketch after the JSON graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000133_04_nl2api_precise",
+      "python_hashes_after": [
+        "99da6e0a498894d0d53fc587ec42559c1f29e2c2"
+      ],
+      "python_hashes_before": [
+        "78bca778f4d2742cfdba176b9dafddecb53b5fd7"
+      ]
+    },
+    {
+      "assistant_hash_after": "d4eea8e6292cc4ae4017a911bc55b4977bd558cb",
+      "assistant_hash_before": "a4c5373b8ff4a614335b2488596be214ad1e5ac1",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono tiny constant-force mass-point demo",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLoadContainer, ChLoadBodyForce, and ChVisualSystemIrrlicht correctly",
+          "applies the force as a physical load rather than manually setting position every step",
+          "keeps the mass and reference rail visible",
+          "checks analytic constant-acceleration state, current errors, maximum errors, counts, loads, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, obsolete force-helper API wording, and placeholder NL2API sketches",
+          "the runnable code exposes physical-load and analytic-error diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000133_05_nl2code_weak",
+      "python_hashes_after": [
+        "e336561a542f72385ed9b3ebe873380e404fa532"
+      ],
+      "python_hashes_before": [
+        "e8f970be5edd394218dfdd7f671f93694e547bd7"
+      ]
+    },
+    {
+      "assistant_hash_after": "221d135cf335aa68422718d062812e632e168c1e",
+      "assistant_hash_before": "4521c2573d9cf48be87ac8182a97b5ac12fba091",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono tiny constant-force mass-point demo",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLoadContainer, ChLoadBodyForce, and ChVisualSystemIrrlicht correctly",
+          "applies the force as a physical load rather than manually setting position every step",
+          "keeps the mass and reference rail visible",
+          "checks analytic constant-acceleration state, current errors, maximum errors, counts, loads, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, obsolete force-helper API wording, and placeholder NL2API sketches",
+          "the runnable code exposes physical-load and analytic-error diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000133_06_nl2code_precise",
+      "python_hashes_after": [
+        "0890007922d2e81752d20a5eb027767f914ea322"
+      ],
+      "python_hashes_before": [
+        "3ab117cd35f4b7c9f2bfd2f993e3cd609c2a6807"
+      ]
+    },
+    {
+      "assistant_hash_after": "90400f35c447eb85402dc0d34fc6993a4ff1fe32",
+      "assistant_hash_before": "db5c3d8b0e084210350cce4097a29faafd47f8b6",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the target as a standalone PyChrono tiny constant-force mass-point demo",
+          "uses ChSystemNSC, ChBodyEasySphere, ChBodyEasyBox, ChLoadContainer, ChLoadBodyForce, and ChVisualSystemIrrlicht correctly",
+          "applies the force as a physical load rather than manually setting position every step",
+          "keeps the mass and reference rail visible",
+          "checks analytic constant-acceleration state, current errors, maximum errors, counts, loads, and visibility",
+          "removes stale pychrono_demos source metadata, plus-N residue, obsolete force-helper API wording, and placeholder NL2API sketches"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000133_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

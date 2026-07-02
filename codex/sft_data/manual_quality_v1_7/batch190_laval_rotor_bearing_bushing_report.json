@@ -1,0 +1,202 @@
+{
+  "batch": "batch190_laval_rotor_bearing_bushing",
+  "broad": {
+    "bearing_mentions": 282,
+    "changed_records": 7,
+    "diagnostic_mentions": 223,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000190_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000190_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch190.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "spin_mentions": 361,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 126,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/laval_rotor_bearing_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch189.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch189.jsonl",
+  "mix": {
+    "bearing_mentions": 282,
+    "changed_records": 7,
+    "diagnostic_mentions": 223,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000190_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000190_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch190.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "spin_mentions": 361,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 126,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_basic_behaviour.py",
+          "Laval rotor, bearing bushings, zero-force visual TSDA coils, and enforced spin preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "deflection, spin, resonance, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000190_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_basic_behaviour.py",
+          "Laval rotor, bearing bushings, zero-force visual TSDA coils, and enforced spin preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "deflection, spin, resonance, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000190_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_basic_behaviour.py",
+          "Laval rotor, bearing bushings, zero-force visual TSDA coils, and enforced spin preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "deflection, spin, resonance, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000190_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "a4ca5c3c57f17e8f203a73945d9ce6947e5764eb5fcd9cc36798f3133ae807da"
+      ],
+      "python_hashes_before": [
+        "6cc45ff44dfcd279b1b9d8568d3c0b50440974ce08d9e69e9af7dd437e027807"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_basic_behaviour.py",
+          "Laval rotor, bearing bushings, zero-force visual TSDA coils, and enforced spin preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "deflection, spin, resonance, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000190_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "b95d1da254f6c694f4d47dd10a0d9c19212d5c8a3bdb7203e6a78218ec95a719"
+      ],
+      "python_hashes_before": [
+        "6cc45ff44dfcd279b1b9d8568d3c0b50440974ce08d9e69e9af7dd437e027807"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_basic_behaviour.py",
+          "Laval rotor, bearing bushings, zero-force visual TSDA coils, and enforced spin preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "deflection, spin, resonance, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000190_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "7df7671eb42b0863b316d57f811b0773b563def7863baecddf92ebe29c700e43"
+      ],
+      "python_hashes_before": [
+        "276ef173f691176b1c8fc103b14d80cb445c18b9d8599b2b5d3291429a999801"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_basic_behaviour.py",
+          "Laval rotor, bearing bushings, zero-force visual TSDA coils, and enforced spin preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "deflection, spin, resonance, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000190_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "af174e0bdc79968e65ad05a39bbd4d2609460a0d1d4105091b78ed3ec7ef7e2b"
+      ],
+      "python_hashes_before": [
+        "1ed974d22a4f1e94e112807774bcf698f4352393b93f704691b760bcda4c176e"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/rigid_rotor_3d_basic_behaviour.py",
+          "Laval rotor, bearing bushings, zero-force visual TSDA coils, and enforced spin preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "deflection, spin, resonance, count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000190_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/laval_rotor_bearing_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

@@ -1,0 +1,212 @@
+{
+  "batch": "batch323_cms_acme_publication_slider_crank",
+  "broad": {
+    "body_mentions": 267,
+    "changed_records": 7,
+    "cms_mentions": 314,
+    "constant_mentions": 101,
+    "damping_mentions": 108,
+    "diagnostic_mentions": 328,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "line_mentions": 109,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000323_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000323_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch323.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "slider_mentions": 505,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 106,
+    "visual_mentions": 307,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/cms_acme_publication_slider_crank_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch322.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch322.jsonl",
+  "mix": {
+    "body_mentions": 267,
+    "changed_records": 7,
+    "cms_mentions": 314,
+    "constant_mentions": 101,
+    "damping_mentions": 108,
+    "diagnostic_mentions": 328,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "line_mentions": 109,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000323_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000323_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch323.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "slider_mentions": 505,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 106,
+    "visual_mentions": 307,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/publication_slider_crank_cms_acme.py",
+          "CMS ACME flexible slider-crank replay, visible modal bodies, mesh nodes, joint markers, and mutable deflection line preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "CMS mode count, torque, scale factors, Rayleigh damping, crank_pin, slider_x, mesh-node/mode-line counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000323_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/publication_slider_crank_cms_acme.py",
+          "CMS ACME flexible slider-crank replay, visible modal bodies, mesh nodes, joint markers, and mutable deflection line preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "CMS mode count, torque, scale factors, Rayleigh damping, crank_pin, slider_x, mesh-node/mode-line counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000323_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/publication_slider_crank_cms_acme.py",
+          "CMS ACME flexible slider-crank replay, visible modal bodies, mesh nodes, joint markers, and mutable deflection line preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "CMS mode count, torque, scale factors, Rayleigh damping, crank_pin, slider_x, mesh-node/mode-line counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000323_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "68ebd758d5312a79ec1563b2e688e09e3a1b405faf5159a076a5951990fa7dd2"
+      ],
+      "python_hashes_before": [
+        "eab89b537e618418cde779dd8ca105c2aa15a26d7f466b39d3b7a776ac0a3b3b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/publication_slider_crank_cms_acme.py",
+          "CMS ACME flexible slider-crank replay, visible modal bodies, mesh nodes, joint markers, and mutable deflection line preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "CMS mode count, torque, scale factors, Rayleigh damping, crank_pin, slider_x, mesh-node/mode-line counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000323_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "e11b074e115f679ee01a230a91359cfc2407a7431f9b1526fda98f8631e32d3b"
+      ],
+      "python_hashes_before": [
+        "eab89b537e618418cde779dd8ca105c2aa15a26d7f466b39d3b7a776ac0a3b3b"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/publication_slider_crank_cms_acme.py",
+          "CMS ACME flexible slider-crank replay, visible modal bodies, mesh nodes, joint markers, and mutable deflection line preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "CMS mode count, torque, scale factors, Rayleigh damping, crank_pin, slider_x, mesh-node/mode-line counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000323_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "bd11e6b738955e282f785248980d52da4ac5bdf47c62db943debbbd586bf1cb3"
+      ],
+      "python_hashes_before": [
+        "6661272621c224d1459be22a601aa65ccdd5446ec898d48001e833e01f20e00f"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/publication_slider_crank_cms_acme.py",
+          "CMS ACME flexible slider-crank replay, visible modal bodies, mesh nodes, joint markers, and mutable deflection line preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "CMS mode count, torque, scale factors, Rayleigh damping, crank_pin, slider_x, mesh-node/mode-line counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000323_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "bd07c93f9529d0c64145928d33508f1597fb9338194d48b96c6fec3fbc3fc049"
+      ],
+      "python_hashes_before": [
+        "03822bc3b37f353aa0745b30071a2d0633b292701e967eb209f3ddb8024f3469"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/publication_slider_crank_cms_acme.py",
+          "CMS ACME flexible slider-crank replay, visible modal bodies, mesh nodes, joint markers, and mutable deflection line preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "CMS mode count, torque, scale factors, Rayleigh damping, crank_pin, slider_x, mesh-node/mode-line counts, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000323_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/cms_acme_publication_slider_crank_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

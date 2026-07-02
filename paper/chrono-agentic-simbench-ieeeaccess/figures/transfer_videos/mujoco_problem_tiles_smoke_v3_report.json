@@ -1,0 +1,52 @@
+{
+  "output_name": "mujoco_problem_tiles_smoke_v3",
+  "frames": 24,
+  "fps": 8,
+  "step": 0.002,
+  "duration_scale": 1.0,
+  "camera_orbit_degrees": 8.0,
+  "tile_size": [
+    898,
+    417
+  ],
+  "tiles": [
+    {
+      "key": "robot_quadruped_compliant_dynamics",
+      "label": "Compliant quadruped",
+      "tag": "DYN",
+      "status": "recorded",
+      "frames": 24,
+      "duration": 0.82,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/robot_quadruped_compliant_dynamics.py",
+      "model": null,
+      "visual_only": false,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_problem_tiles_smoke_v3_tiles/robot_quadruped_compliant_dynamics"
+    },
+    {
+      "key": "robot_skid_steer_dynamics",
+      "label": "Skid-steer contact",
+      "tag": "DYN",
+      "status": "recorded",
+      "frames": 24,
+      "duration": 1.45,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/robot_skid_steer_dynamics.py",
+      "model": null,
+      "visual_only": false,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_problem_tiles_smoke_v3_tiles/robot_skid_steer_dynamics"
+    },
+    {
+      "key": "menagerie_panda",
+      "label": "Menagerie Panda",
+      "tag": "MJCF",
+      "status": "recorded",
+      "frames": 24,
+      "duration": 1.8,
+      "source": "/mnt/c/Users/jingquanw/pychrono-examples/codex/cross_sim_ports/ports/mujoco_menagerie_import_demo.py",
+      "model": "panda",
+      "visual_only": true,
+      "frame_dir": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_problem_tiles_smoke_v3_tiles/menagerie_panda"
+    }
+  ],
+  "video": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_problem_tiles_smoke_v3.avi",
+  "poster": "/mnt/c/Users/jingquanw/pychrono-examples/paper/chrono-agentic-simbench-ieeeaccess/figures/transfer_videos/mujoco_problem_tiles_smoke_v3_poster.png"
+}

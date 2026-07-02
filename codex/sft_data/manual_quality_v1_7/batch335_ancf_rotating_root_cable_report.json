@@ -1,0 +1,212 @@
+{
+  "batch": "batch335_ancf_rotating_root_cable",
+  "broad": {
+    "body_mentions": 374,
+    "cable_mentions": 629,
+    "changed_records": 7,
+    "constant_mentions": 275,
+    "diagnostic_mentions": 327,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "geometry_mentions": 324,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 206,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000335_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000335_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch335.jsonl",
+    "records": 3451,
+    "rotating_mentions": 582,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 123,
+    "visual_mentions": 438,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ancf_rotating_cable_2d_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch334.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch334.jsonl",
+  "mix": {
+    "body_mentions": 374,
+    "cable_mentions": 629,
+    "changed_records": 7,
+    "constant_mentions": 275,
+    "diagnostic_mentions": 327,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "geometry_mentions": 324,
+    "local_source_mentions": 7,
+    "manual_batch_records": 7,
+    "material_mentions": 206,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000335_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000335_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch335.jsonl",
+    "records": 3580,
+    "rotating_mentions": 582,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 123,
+    "visual_mentions": 438,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_rotating_cable_2d.py",
+          "rotating-root ANCF cable replay, cable centerline, visible nodes, root body, revolute hub, angle marker/ring, root axes, tip trace, base grid, undeformed axis, and gravity arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source-time mapping, root angle derivatives, tip position, polyline length, bending damping, nominal tip load, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000335_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_rotating_cable_2d.py",
+          "rotating-root ANCF cable replay, cable centerline, visible nodes, root body, revolute hub, angle marker/ring, root axes, tip trace, base grid, undeformed axis, and gravity arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source-time mapping, root angle derivatives, tip position, polyline length, bending damping, nominal tip load, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000335_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_rotating_cable_2d.py",
+          "rotating-root ANCF cable replay, cable centerline, visible nodes, root body, revolute hub, angle marker/ring, root axes, tip trace, base grid, undeformed axis, and gravity arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source-time mapping, root angle derivatives, tip position, polyline length, bending damping, nominal tip load, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000335_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "43744b247c6aafcd99708d1d5fec6aa77047d8d6afc11e50b81d76c82558e664"
+      ],
+      "python_hashes_before": [
+        "b2b645a7fea94f54920b9bc828b40e144e3114504bb73a4c48922ed85a3cc2b0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_rotating_cable_2d.py",
+          "rotating-root ANCF cable replay, cable centerline, visible nodes, root body, revolute hub, angle marker/ring, root axes, tip trace, base grid, undeformed axis, and gravity arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source-time mapping, root angle derivatives, tip position, polyline length, bending damping, nominal tip load, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000335_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c0b19a70f9fb2ae5fee567d41fe8783eb827c1a1a9da850a39cb4120f8c75435"
+      ],
+      "python_hashes_before": [
+        "b2b645a7fea94f54920b9bc828b40e144e3114504bb73a4c48922ed85a3cc2b0"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_rotating_cable_2d.py",
+          "rotating-root ANCF cable replay, cable centerline, visible nodes, root body, revolute hub, angle marker/ring, root axes, tip trace, base grid, undeformed axis, and gravity arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source-time mapping, root angle derivatives, tip position, polyline length, bending damping, nominal tip load, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000335_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "0efbef167d6474761b67b1d2aca09b745a408aa899424772f1c32768729908d6"
+      ],
+      "python_hashes_before": [
+        "db287ab65776d107f9f88091097d741bbd6d775be866f589e1403b4c425de0dc"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_rotating_cable_2d.py",
+          "rotating-root ANCF cable replay, cable centerline, visible nodes, root body, revolute hub, angle marker/ring, root axes, tip trace, base grid, undeformed axis, and gravity arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source-time mapping, root angle derivatives, tip position, polyline length, bending damping, nominal tip load, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000335_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "1c2fb1e6ac4083005e3491753921c5b2e63016adeb48dacf03be73f6ed5d35d5"
+      ],
+      "python_hashes_before": [
+        "fd69754f75b6b13846e1aadd86d627410afe81ab9ffb68cce1693cb27d7fc481"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/ancf_rotating_cable_2d.py",
+          "rotating-root ANCF cable replay, cable centerline, visible nodes, root body, revolute hub, angle marker/ring, root axes, tip trace, base grid, undeformed axis, and gravity arrows preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "geometry/material constants, source-time mapping, root angle derivatives, tip position, polyline length, bending damping, nominal tip load, body/link counts, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000335_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ancf_rotating_cable_2d_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

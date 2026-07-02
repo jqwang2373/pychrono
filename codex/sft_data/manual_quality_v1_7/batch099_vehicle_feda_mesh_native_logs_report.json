@@ -1,0 +1,303 @@
+{
+  "batch": "batch099_vehicle_feda_mesh_native_logs",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 515,
+    "driver_input_mentions": 444,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "feda_mentions": 275,
+    "local_source_mentions": 27,
+    "manual_batch_records": 7,
+    "mesh_visual_mentions": 224,
+    "native_log_mentions": 97,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000099_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000099_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch099.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 481,
+    "tire_mentions": 248,
+    "unexpected_code_hash_changes": [],
+    "visualization_mentions": 295,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch098.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch098.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 515,
+    "driver_input_mentions": 444,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "feda_mentions": 275,
+    "local_source_mentions": 27,
+    "manual_batch_records": 7,
+    "mesh_visual_mentions": 224,
+    "native_log_mentions": 97,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000099_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000099_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch099.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 481,
+    "tire_mentions": 248,
+    "unexpected_code_hash_changes": [],
+    "visualization_mentions": 295,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "64685946cbde6793c6b48bf512a2791df9903794",
+      "assistant_hash_before": "b4f483328324feef24c6dc7d89fd0e12a4cdc6f0",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEDA vehicle content",
+          "uses the local vehicle/models/FEDA.py structure: FEDA, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, native no-vis log suppression, and diagnostics",
+          "keeps visualization tied to the real scene: FEDA mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, contact method, and native log status",
+          "removes generic low-level actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000099_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "ebc9ea83ac87188b8849c92b6a89ebca70d47d9b",
+      "assistant_hash_before": "f8a51cc1a1db835fca910c546bb0c222bce69a0c",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEDA vehicle content",
+          "uses the local vehicle/models/FEDA.py structure: FEDA, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, native no-vis log suppression, and diagnostics",
+          "keeps visualization tied to the real scene: FEDA mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, contact method, and native log status",
+          "removes generic low-level actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000099_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "ffe7ff7cdc73e968ce9a4899bb91224335c8f94e",
+      "assistant_hash_before": "9931e7cab8e7a524ed62a1da954e4845a0b697ba",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEDA vehicle content",
+          "uses the local vehicle/models/FEDA.py structure: FEDA, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, native no-vis log suppression, and diagnostics",
+          "keeps visualization tied to the real scene: FEDA mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, contact method, and native log status",
+          "removes generic low-level actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue",
+          "includes a runnable FEDA/RigidTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000099_03_nl2api_weak",
+      "python_hashes_after": [
+        "7651f0fd48ce78dae4c7ca78459faa134ddb623e"
+      ],
+      "python_hashes_before": [
+        "e5579f65bd6feb4bfd0ef98126c0141ded057a29"
+      ]
+    },
+    {
+      "assistant_hash_after": "99257b72d334b4daa1658c5bb211c33008f1438f",
+      "assistant_hash_before": "61f7c69285fe49edba1a701025b34283d7366337",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEDA vehicle content",
+          "uses the local vehicle/models/FEDA.py structure: FEDA, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, native no-vis log suppression, and diagnostics",
+          "keeps visualization tied to the real scene: FEDA mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, contact method, and native log status",
+          "removes generic low-level actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue",
+          "includes a runnable FEDA/RigidTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000099_04_nl2api_precise",
+      "python_hashes_after": [
+        "7651f0fd48ce78dae4c7ca78459faa134ddb623e"
+      ],
+      "python_hashes_before": [
+        "e5579f65bd6feb4bfd0ef98126c0141ded057a29"
+      ]
+    },
+    {
+      "assistant_hash_after": "7595a8b5aecbe0de6e2f4ece7573c47bb6282a73",
+      "assistant_hash_before": "456108e35089b53c1c1a6c6599c9a24a204a413a",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEDA vehicle content",
+          "uses the local vehicle/models/FEDA.py structure: FEDA, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, native no-vis log suppression, and diagnostics",
+          "keeps visualization tied to the real scene: FEDA mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, contact method, and native log status",
+          "removes generic low-level actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue",
+          "updates the validated runnable Python code to print a mesh visualization tuple while preserving native log suppression"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000099_05_nl2code_weak",
+      "python_hashes_after": [
+        "adca47cd5b76e99ae998606056a95c65c854d6cb"
+      ],
+      "python_hashes_before": [
+        "ae2ac79735aae5f7db226b784873e601b4766252"
+      ]
+    },
+    {
+      "assistant_hash_after": "30fc4ed752a27bc570dfbf9a802058312fa0b717",
+      "assistant_hash_before": "1e12d073751c1d393bf2e9d43b9fecf66f359371",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEDA vehicle content",
+          "uses the local vehicle/models/FEDA.py structure: FEDA, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, native no-vis log suppression, and diagnostics",
+          "keeps visualization tied to the real scene: FEDA mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, contact method, and native log status",
+          "removes generic low-level actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue",
+          "updates the validated runnable Python code to print a mesh visualization tuple while preserving native log suppression"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000099_06_nl2code_precise",
+      "python_hashes_after": [
+        "782dfc6e4705e22e8e0450cd88af77e5142de482"
+      ],
+      "python_hashes_before": [
+        "6a86644cba9a165e9598c36590cce8f5963f3a8b"
+      ]
+    },
+    {
+      "assistant_hash_after": "55fdbf14f38326331b673b1a55471ad954ffa714",
+      "assistant_hash_before": "66d558ea3da2051daa0e1c47bd3ea7fb229a8ba1",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono FEDA vehicle content",
+          "uses the local vehicle/models/FEDA.py structure: FEDA, NSC contact, TMeasy tires, mesh subsystem visualization, RigidTerrain, ChContactMaterialNSC, DriverInputs, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, tire model, tire step, contact method, mesh visualization, rigid terrain size, material friction/restitution, deterministic inputs, native no-vis log suppression, and diagnostics",
+          "keeps visualization tied to the real scene: FEDA mesh chassis/suspension/steering/wheels/tires, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks model label, mass, pose, speed, max speed, throttle, steering, braking, visualization tuple, body count, contact count, tire label, terrain size, friction, restitution, contact method, and native log status",
+          "removes generic low-level actuator text, route-tracking text, placeholder NL2API body setup, stale external source metadata, broad vehicle bucket residue, and plus-N template residue",
+          "focuses the repair on FEDA mesh visualization calls, deterministic no-vis DriverInputs, native log suppression, update order, and diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000099_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

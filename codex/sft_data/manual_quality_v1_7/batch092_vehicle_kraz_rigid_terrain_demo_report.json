@@ -1,0 +1,289 @@
+{
+  "batch": "batch092_vehicle_kraz_rigid_terrain_demo",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 825,
+    "driver_input_mentions": 448,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "kraz_mentions": 350,
+    "local_source_mentions": 27,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch092.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 382,
+    "visualization_mentions": 245,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch091.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch091.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 825,
+    "driver_input_mentions": 448,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "kraz_mentions": 350,
+    "local_source_mentions": 27,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "non_nl2api_code_hash_changes": [],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch092.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "terrain_mentions": 382,
+    "visualization_mentions": 245,
+    "wrong_domain_bucket_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "assistant_hash_after": "bd3e6df350b336c49cd46c79601b7ae111c6e42e",
+      "assistant_hash_before": "7d07ef472795668df57be7477241658020c32519",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Kraz rigid-terrain content",
+          "uses the local vehicle/models/Kraz.py structure: Kraz, NSC contact, RigidTerrain, ChContactMaterialNSC, DriverInputs, tractor accessor, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Kraz vehicle model, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks vehicle name, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic low-level motor/control text, deformable/mesh-node wording, placeholder NL2API sketches, stale external source metadata, and the wrong FEA bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000092_01_api2nl_weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "285ea4a0a352782b85f86e8eec060366d152107c",
+      "assistant_hash_before": "a882ebb5f09be40a701420096935767823ed8f95",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Kraz rigid-terrain content",
+          "uses the local vehicle/models/Kraz.py structure: Kraz, NSC contact, RigidTerrain, ChContactMaterialNSC, DriverInputs, tractor accessor, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Kraz vehicle model, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks vehicle name, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic low-level motor/control text, deformable/mesh-node wording, placeholder NL2API sketches, stale external source metadata, and the wrong FEA bucket"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000092_02_api2nl_precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "assistant_hash_after": "6ef950ab3633ad560b68d99f35ecba3dd84b11fa",
+      "assistant_hash_before": "0be005137672c9238f09eab9a4a99d819607bf43",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Kraz rigid-terrain content",
+          "uses the local vehicle/models/Kraz.py structure: Kraz, NSC contact, RigidTerrain, ChContactMaterialNSC, DriverInputs, tractor accessor, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Kraz vehicle model, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks vehicle name, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic low-level motor/control text, deformable/mesh-node wording, placeholder NL2API sketches, stale external source metadata, and the wrong FEA bucket",
+          "includes a runnable Kraz/RigidTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000092_03_nl2api_weak",
+      "python_hashes_after": [
+        "14cb9a11813f97b1a7ba41526d2ce9009b207f36"
+      ],
+      "python_hashes_before": [
+        "d73e0e590d3cd510e3ed2a4888e9f5c522e3b753"
+      ]
+    },
+    {
+      "assistant_hash_after": "81206326c477f3041c03d432c4c64d459279714a",
+      "assistant_hash_before": "0be005137672c9238f09eab9a4a99d819607bf43",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Kraz rigid-terrain content",
+          "uses the local vehicle/models/Kraz.py structure: Kraz, NSC contact, RigidTerrain, ChContactMaterialNSC, DriverInputs, tractor accessor, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Kraz vehicle model, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks vehicle name, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic low-level motor/control text, deformable/mesh-node wording, placeholder NL2API sketches, stale external source metadata, and the wrong FEA bucket",
+          "includes a runnable Kraz/RigidTerrain PyChrono usage sketch after the JSON object graph"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000092_04_nl2api_precise",
+      "python_hashes_after": [
+        "14cb9a11813f97b1a7ba41526d2ce9009b207f36"
+      ],
+      "python_hashes_before": [
+        "d73e0e590d3cd510e3ed2a4888e9f5c522e3b753"
+      ]
+    },
+    {
+      "assistant_hash_after": "53aa354b361b140a6dfbe738554d9de275313a3f",
+      "assistant_hash_before": "6ccbc8757c3d511ac23dbf3969f2030595e2c63f",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Kraz rigid-terrain content",
+          "uses the local vehicle/models/Kraz.py structure: Kraz, NSC contact, RigidTerrain, ChContactMaterialNSC, DriverInputs, tractor accessor, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Kraz vehicle model, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks vehicle name, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic low-level motor/control text, deformable/mesh-node wording, placeholder NL2API sketches, stale external source metadata, and the wrong FEA bucket",
+          "preserves the validated runnable Python code hash while improving reasoning, explanation, and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000092_05_nl2code_weak",
+      "python_hashes_after": [
+        "789cfef8384d019dc85281fbc543f4c02e707418"
+      ],
+      "python_hashes_before": [
+        "789cfef8384d019dc85281fbc543f4c02e707418"
+      ]
+    },
+    {
+      "assistant_hash_after": "4c600755a85d0e3e2518c33cd68c9177d161da5d",
+      "assistant_hash_before": "75beeb3054d6c30924b49dfb33978860312313f7",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Kraz rigid-terrain content",
+          "uses the local vehicle/models/Kraz.py structure: Kraz, NSC contact, RigidTerrain, ChContactMaterialNSC, DriverInputs, tractor accessor, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Kraz vehicle model, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks vehicle name, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic low-level motor/control text, deformable/mesh-node wording, placeholder NL2API sketches, stale external source metadata, and the wrong FEA bucket",
+          "preserves the validated runnable Python code hash while improving reasoning, explanation, and metadata"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000092_06_nl2code_precise",
+      "python_hashes_after": [
+        "652ef643cb90f5c10312cb60296d2258b81bc2c2"
+      ],
+      "python_hashes_before": [
+        "652ef643cb90f5c10312cb60296d2258b81bc2c2"
+      ]
+    },
+    {
+      "assistant_hash_after": "fc16766908a312b6211bef280924d4896a4d8851",
+      "assistant_hash_before": "6d706ced04ffe83ac9171d4c833ff4d2ec146478",
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "keeps the record as standalone PyChrono Kraz rigid-terrain content",
+          "uses the local vehicle/models/Kraz.py structure: Kraz, NSC contact, RigidTerrain, ChContactMaterialNSC, DriverInputs, tractor accessor, module synchronization, and ChWheeledVehicleVisualSystemIrrlicht",
+          "preserves source pose, contact method, rigid terrain size, material friction/restitution, mesh visualization intent, deterministic inputs, and no-vis diagnostics",
+          "keeps visualization tied to the real scene: Kraz vehicle model, rigid terrain patch, chase camera, skybox, and directional light",
+          "checks vehicle name, mass, pose, speed, max speed, throttle, steering, braking, body count, contact count, terrain size, friction, restitution, and contact method",
+          "removes truncated reasoning, generic low-level motor/control text, deformable/mesh-node wording, placeholder NL2API sketches, stale external source metadata, and the wrong FEA bucket",
+          "focuses the repair on current visualization constants, deterministic no-vis DriverInputs, tractor accessors, update order, and diagnostics"
+        ],
+        "decision": "pass_after_rewrite",
+        "dimension_scores": {
+          "mechanism_fidelity": 5,
+          "pychrono_api_correctness": 5,
+          "reasoning_think_quality": 5,
+          "simbench_alignment": 5,
+          "training_value": 5,
+          "verification_quality": 5,
+          "visualization_quality": 5
+        },
+        "judge": "codex_self_judge"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000092_07_repair_mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ]
+}

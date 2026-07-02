@@ -1,0 +1,206 @@
+{
+  "batch": "batch419_ffrf_rotor_acceleration",
+  "broad": {
+    "api_mentions": 155,
+    "changed_records": 7,
+    "constant_mentions": 322,
+    "cue_mentions": 407,
+    "diagnostic_mentions": 448,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "lie_mentions": 861,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000439_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000439_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch419.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 96,
+    "visual_mentions": 440,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/ffrf_rotor_acceleration_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch418.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch418.jsonl",
+  "mix": {
+    "api_mentions": 155,
+    "changed_records": 7,
+    "constant_mentions": 322,
+    "cue_mentions": 407,
+    "diagnostic_mentions": 448,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "lie_mentions": 861,
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000439_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000439_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch419.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 96,
+    "visual_mentions": 440,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_accelerations.py",
+          "rotor constants, acceleration-sum relation, shaft/disc, mesh nodes, support coils, unbalance marker, and acceleration cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000439_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_accelerations.py",
+          "rotor constants, acceleration-sum relation, shaft/disc, mesh nodes, support coils, unbalance marker, and acceleration cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000439_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_accelerations.py",
+          "rotor constants, acceleration-sum relation, shaft/disc, mesh nodes, support coils, unbalance marker, and acceleration cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000439_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "29259c8167957eda3815db5b23f987f35eef225c01eb6275a4922b862820ca55"
+      ],
+      "python_hashes_before": [
+        "adb1fe50030e9cb5f31d988b5ebc3dba28277ea0c9f4afd598a77eb8a66908a4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_accelerations.py",
+          "rotor constants, acceleration-sum relation, shaft/disc, mesh nodes, support coils, unbalance marker, and acceleration cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000439_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "c3e9ff1787d63ab1b700757005eaf7cf95f946b38ad41253f6b497fc26733027"
+      ],
+      "python_hashes_before": [
+        "adb1fe50030e9cb5f31d988b5ebc3dba28277ea0c9f4afd598a77eb8a66908a4"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_accelerations.py",
+          "rotor constants, acceleration-sum relation, shaft/disc, mesh nodes, support coils, unbalance marker, and acceleration cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000439_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "d7b9d9a7376467ba130579ba5692fadc92a97abe362d1c003f6cc7bffe7e9f80"
+      ],
+      "python_hashes_before": [
+        "75f1fa4f5c691d1a8c80609fd7bddfb7c2296ef03200de3dd5a91594874fe195"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_accelerations.py",
+          "rotor constants, acceleration-sum relation, shaft/disc, mesh nodes, support coils, unbalance marker, and acceleration cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000439_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "dbaa5c828c2d941963b94511eb5df08f83f808a9dfaf75784ff6c1539097e53c"
+      ],
+      "python_hashes_before": [
+        "742c652bf8d3e82b47a199abdfb6668c0ce0c92912db075812bdb51b932b9dd1"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/object_ffrf_reduced_order_accelerations.py",
+          "rotor constants, acceleration-sum relation, shaft/disc, mesh nodes, support coils, unbalance marker, and acceleration cue preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, constants, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000439_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/ffrf_rotor_acceleration_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

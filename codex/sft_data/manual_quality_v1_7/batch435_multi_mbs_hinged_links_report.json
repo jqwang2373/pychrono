@@ -1,0 +1,206 @@
+{
+  "batch": "batch435_multi_mbs_hinged_links",
+  "broad": {
+    "api_mentions": 153,
+    "changed_records": 7,
+    "constant_mentions": 120,
+    "cue_mentions": 722,
+    "diagnostic_mentions": 310,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 625,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000455_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000455_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch435.jsonl",
+    "records": 3451,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 78,
+    "visual_mentions": 907,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/multi_mbs_hinged_links_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch434.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch434.jsonl",
+  "mix": {
+    "api_mentions": 153,
+    "changed_records": 7,
+    "constant_mentions": 120,
+    "cue_mentions": 722,
+    "diagnostic_mentions": 310,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 14,
+    "manual_batch_records": 7,
+    "mechanism_mentions": 625,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000455_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000455_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch435.jsonl",
+    "records": 3580,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 78,
+    "visual_mentions": 907,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/multi_mbs_test.py",
+          "multi-system hinged pendulum constants, four pivot markers, four visible hinged links, and four ChLinkLockRevolute constraints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, angles, systems, pendulums, LENGTH, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000455_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/multi_mbs_test.py",
+          "multi-system hinged pendulum constants, four pivot markers, four visible hinged links, and four ChLinkLockRevolute constraints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, angles, systems, pendulums, LENGTH, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000455_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/multi_mbs_test.py",
+          "multi-system hinged pendulum constants, four pivot markers, four visible hinged links, and four ChLinkLockRevolute constraints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, angles, systems, pendulums, LENGTH, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000455_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "80ca8be63301189fc706f22806e54cf1def13c6b3611d4c52510ff62f6f10e6e"
+      ],
+      "python_hashes_before": [
+        "fef832b894e7f2c661939b435007a89c451cd4ac39a8264ddf1ed943f41e12ed"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/multi_mbs_test.py",
+          "multi-system hinged pendulum constants, four pivot markers, four visible hinged links, and four ChLinkLockRevolute constraints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, angles, systems, pendulums, LENGTH, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000455_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "3c47f1700ddb72adeaa8e964af1c996de37cf82cb3ffb649a4b086b57f8a4bfd"
+      ],
+      "python_hashes_before": [
+        "fef832b894e7f2c661939b435007a89c451cd4ac39a8264ddf1ed943f41e12ed"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/multi_mbs_test.py",
+          "multi-system hinged pendulum constants, four pivot markers, four visible hinged links, and four ChLinkLockRevolute constraints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, angles, systems, pendulums, LENGTH, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000455_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "be31b08449a8c2af6b5a09685877f5041fc12eac099356a1db5a6e3b7c13a29d"
+      ],
+      "python_hashes_before": [
+        "8dd4e803c5e6394e80cf8ac110c32d5c8da38e80ddc5b1b41c0cd6c02382d75d"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/multi_mbs_test.py",
+          "multi-system hinged pendulum constants, four pivot markers, four visible hinged links, and four ChLinkLockRevolute constraints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, angles, systems, pendulums, LENGTH, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000455_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "4e9c5ce40637a1181a8db6bf375b7284389ba3b3a8a438c0e1b5fcd9ee910ca3"
+      ],
+      "python_hashes_before": [
+        "0b071f812103fd03db6959ba76a8fe63220df9413fe481724733ea65b2d7cdc9"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/multi_mbs_test.py",
+          "multi-system hinged pendulum constants, four pivot markers, four visible hinged links, and four ChLinkLockRevolute constraints preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "mode, angles, systems, pendulums, LENGTH, body/link count, visible_bodies, and all_physical_bodies_visible diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000455_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/multi_mbs_hinged_links_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}

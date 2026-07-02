@@ -1,0 +1,208 @@
+{
+  "batch": "batch252_torsional_rsda_arm",
+  "broad": {
+    "changed_records": 7,
+    "diagnostic_mentions": 183,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493
+    },
+    "local_source_mentions": 25,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000252_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000252_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch252.jsonl",
+    "records": 3451,
+    "rsda_mentions": 126,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tip_mentions": 371,
+    "torque_mentions": 393,
+    "torsional_mentions": 106,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 100,
+    "visual_mentions": 115,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "curated_code": "codex/sft_data/manual_review/torsional_rsda_arm_curated.py",
+  "input_broad": "codex/sft_data/reasoning_upgrade_v1_7/pychrono_sft_final_quality_reasoning_v1_7_batch251.jsonl",
+  "input_mix": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch251.jsonl",
+  "mix": {
+    "changed_records": 7,
+    "diagnostic_mentions": 183,
+    "families": {
+      "api2nl": 986,
+      "nl2api": 986,
+      "nl2code": 986,
+      "repair": 493,
+      "simbench_code_modify": 43,
+      "simbench_code_repair": 43,
+      "simbench_multiturn_code": 43
+    },
+    "local_source_mentions": 28,
+    "manual_batch_records": 7,
+    "nl2api_sketches_rewritten": 2,
+    "nl2code_code_hash_changes": [
+      "pychrono_manual_gold_v2_000252_05_nl2code_weak",
+      "pychrono_manual_gold_v2_000252_06_nl2code_precise"
+    ],
+    "output": "codex/sft_data/reasoning_training_mix_v1_7/pychrono_reasoning_training_mix_v1_7_batch252.jsonl",
+    "records": 3580,
+    "rsda_mentions": 126,
+    "self_judge_passes": 7,
+    "template_residue_mentions": 0,
+    "tip_mentions": 371,
+    "torque_mentions": 393,
+    "torsional_mentions": 106,
+    "unexpected_code_hash_changes": [],
+    "visibility_mentions": 100,
+    "visual_mentions": 115,
+    "wrong_external_mentions": 0,
+    "wrong_source_mentions": 0
+  },
+  "reports": [
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_torsional_spring_damper.py",
+          "torsional RSDA arm, unit ForceRz torque, and rotary spring visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, torque-law, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000252_01_api2nl_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_torsional_spring_damper.py",
+          "torsional RSDA arm, unit ForceRz torque, and rotary spring visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, torque-law, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "api2nl",
+      "id": "pychrono_manual_gold_v2_000252_02_api2nl_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_torsional_spring_damper.py",
+          "torsional RSDA arm, unit ForceRz torque, and rotary spring visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, torque-law, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000252_03_nl2api_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "35b092627f17b779993827ecf070d5c269a16c7550605e4822d936c19f7ac117"
+      ],
+      "python_hashes_before": [
+        "4a97c45e0f92f38c6db09f2b403d0f8526c3d2e9439eb089a7d09afe57b1d284"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_torsional_spring_damper.py",
+          "torsional RSDA arm, unit ForceRz torque, and rotary spring visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, torque-law, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2api",
+      "id": "pychrono_manual_gold_v2_000252_04_nl2api_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "8ff19ec62ce46887059a07f8eca5642eaa5461a007badfb87d1521c6935f9bda"
+      ],
+      "python_hashes_before": [
+        "4a97c45e0f92f38c6db09f2b403d0f8526c3d2e9439eb089a7d09afe57b1d284"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_torsional_spring_damper.py",
+          "torsional RSDA arm, unit ForceRz torque, and rotary spring visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, torque-law, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000252_05_nl2code_weak",
+      "prompt_strength": "weak",
+      "python_hashes_after": [
+        "fbd5cecd6ffa500c672ce352bd72ccfb0d9da2bed9ce76153bddd674978c2f01"
+      ],
+      "python_hashes_before": [
+        "6ec2fe71099c9ba4a247b01dac5ba50e6a654f031b2ecdc083dbe42bfa9696a2"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_torsional_spring_damper.py",
+          "torsional RSDA arm, unit ForceRz torque, and rotary spring visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, torque-law, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "nl2code",
+      "id": "pychrono_manual_gold_v2_000252_06_nl2code_precise",
+      "prompt_strength": "precise",
+      "python_hashes_after": [
+        "0032c9d0d96f32c13fe6f6fabcfadabcfb3611c4b08d95a002d99de61f0bec0e"
+      ],
+      "python_hashes_before": [
+        "a5cc342cc0bb8e6397a6db5c04a059d999ef6e9e5327dc08bf1ac75235f6462c"
+      ]
+    },
+    {
+      "changed": true,
+      "codex_self_judge": {
+        "checks": [
+          "source normalized to ports/mini_torsional_spring_damper.py",
+          "torsional RSDA arm, unit ForceRz torque, and rotary spring visual preserved",
+          "nl2api and nl2code records contain runnable no-vis code",
+          "angle, torque-law, tip-motion, object-count, and visibility diagnostics included"
+        ],
+        "decision": "pass_after_rewrite"
+      },
+      "family": "repair",
+      "id": "pychrono_manual_gold_v2_000252_07_repair_mixed",
+      "prompt_strength": "mixed",
+      "python_hashes_after": [],
+      "python_hashes_before": []
+    }
+  ],
+  "review_source": "codex/sft_data/manual_review/torsional_rsda_arm_records.jsonl",
+  "validation_policy": "static full validation plus target no-vis each batch; full no-vis regression every 30 batches and final checkpoint"
+}
